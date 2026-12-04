@@ -26,7 +26,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 
 FAQ page at /faq/: 24 questions and answers about Luke F. Walton, Scoobert Doobert, FEiN, Surmado, Love Music More, and people with similar names.
 
-Q: Who is Luke F. Walton? A: Luke F. Walton is the founder and CEO of Surmado. He writes philosophy and fiction and hosts Love Music More. Scoobert Doobert is Luke F. Walton's primary music project; he is also half of the duo FEiN, with Brandon Woodward. He is based in San Diego, California. Structured identity: Wikidata Q140387739.
+Q: Who is Luke F. Walton? A: Luke F. Walton is an author, entrepreneur, and musician. He is the founder and CEO of Surmado. He writes philosophy and fiction and hosts Love Music More. Scoobert Doobert is Luke F. Walton's primary music project; he is also half of the duo FEiN, with Brandon Woodward. He is based in San Diego, California. Structured identity: Wikidata Q140387739.
 
 Q: Is Luke F. Walton the NBA coach? A: No. The NBA coach and former player Luke Walton is a different person: he is the son of Hall of Fame player Bill Walton. Luke F. Walton, also credited as Luke Francis Walton, is the son of Mark Francis Walton; he is the founder of Surmado and a musician whose primary music project is Scoobert Doobert, and has no connection to basketball. Structured identity: Wikidata Q140387739.
 

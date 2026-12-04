@@ -17,7 +17,7 @@ recordIds:
 _Static prose extracted from the page source; dynamic parts omitted. See the record below._
 
 <h3>Luke F. Walton</h3>
-<p><a href="technology.html">Technologist</a>, <a href="research.html">philosopher</a>, <a href="music.html">musician</a><a href="https://www.scoobertdoobert.pizza/">.</a></p>
+<p><a href="https://lukefwalton.com/writing/">Author</a>. <a href="technology.html">Entrepreneur</a>. <a href="music.html">Musician</a><a href="https://www.scoobertdoobert.pizza/">.</a></p>
 <p>San Diego</p>
 <p><a href="book.html">Book Luke</a> luke@lukefwalton.com</p>
 <section>
