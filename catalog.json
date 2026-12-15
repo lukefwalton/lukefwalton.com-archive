@@ -34247,6 +34247,32 @@
   },
   {
     "collection": "pages",
+    "slug": "reading-log",
+    "title": "Reading log: When Gods Meet",
+    "type": "WebPage",
+    "recordKind": "surface",
+    "liveUrl": "https://lukefwalton.com/reading-log/",
+    "canonicalUrl": "https://lukefwalton.com/reading-log/",
+    "archive": {
+      "markdown": "pages/reading-log.md",
+      "html": "pages/reading-log.html"
+    },
+    "source": "src/pages/reading-log/index.astro",
+    "derivedFrom": [
+      "ask-the-archive/src/lib/legibility-records.ts",
+      "src/lib/reading-log.mjs"
+    ],
+    "metadata": {
+      "recordIds": [
+        "page:reading-log"
+      ],
+      "themes": [
+        "When Gods Meet"
+      ]
+    }
+  },
+  {
+    "collection": "pages",
     "slug": "research",
     "title": "Research",
     "type": "WebPage",
@@ -36964,6 +36990,44 @@
       "year": 2021,
       "canonical": "https://doi.org/10.25969/mediarep/19281",
       "draft": false
+    }
+  },
+  {
+    "collection": "reading-log",
+    "slug": "maximus-a-naked-tension",
+    "title": "Maximus the Confessor: A Naked Tension",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/reading-log/maximus-a-naked-tension/",
+    "canonicalUrl": "https://lukefwalton.com/reading-log/maximus-a-naked-tension/",
+    "archive": {
+      "markdown": "reading-log/maximus-a-naked-tension.md",
+      "html": "reading-log/maximus-a-naked-tension.html"
+    },
+    "source": "src/content/reading-log/maximus-a-naked-tension.md",
+    "metadata": {
+      "title": "Maximus the Confessor: A Naked Tension",
+      "description": "Reading Maximus the Confessor’s Ambiguum 7: logos, proportionate participation in God, musical tuning and the tension between transcendence and reason.",
+      "date": "2026-12-14",
+      "encounterDate": "2026-12-14",
+      "novelConnection": "The ineffable, transcendence and the participation of all creation in divinity.",
+      "source": {
+        "author": "Maximus the Confessor",
+        "title": "Ambiguum 7",
+        "locator": "§§15–24; Greek quotation: §16, PG 91, 1080B",
+        "language": "grc",
+        "url": "https://ldysinger.com/@texts/0650_max-con/04_max-ambig7.htm",
+        "edition": "Patrologia Graeca 91 (Paris, 1865)",
+        "rightsStatus": "public-domain",
+        "rightsBasis": "Ancient Greek text (Maximus died in 662); checked against the Migne edition, PG 91 (1865), col. 1080. No modern published translation is reproduced."
+      },
+      "translation": {
+        "language": "en",
+        "credit": "Working English translation prepared with AI assistance for this annotation",
+        "provenance": "Independent rendering from the Greek of Ambiguum 7, §16; ellipsis marks the omitted end of the sentence.",
+        "rightsStatus": "permission",
+        "rightsBasis": "Independent rendering of public-domain Greek prepared specifically for this annotation, included with the author’s publication authorization at merge."
+      }
     }
   },
   {

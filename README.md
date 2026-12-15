@@ -59,12 +59,13 @@ The GitHub mirror is a frequently refreshed copy, regenerated on every change to
 - **songs**: 404
 - **albums**: 36
 - **writing**: 7
+- **reading-log**: 1
 - **letters**: 4
 - **publications**: 1
 - **interviews**: 30
 - **lmm-episodes**: 234
 - **lmm-essays**: 4
-- **pages** (identity surfaces): 121
+- **pages** (identity surfaces): 122
 - **media assets**: 372 included, 271 evidence captures, 53 metadata-only, 0 excluded (204,922,434 bytes copied)
 
 ## Citation
