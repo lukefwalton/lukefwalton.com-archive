@@ -1,18 +1,16 @@
 ---
-type: essay
 title: "The Seam"
-subtitle: "essay #2"
 description: "A dog mask, a meme-reader interview, and an answer engine that split Scoobert from Luke. Essay #2, on standing behind the seam."
 date: 2026-06-14
-part: 2
+sequence: 2
 keywords:
-  - authorship
-  - answerability
+  - Authorship
+  - Answerability
+  - Archives and metadata
   - Scoobert Doobert
   - masks
   - memes
   - Guillain-Barré
-draft: false
 ---
 
 My phone rang. I walked outside my apartment in North Park, San Diego, and sat under a different jacaranda tree, blooming violet.
@@ -31,7 +29,7 @@ Then it got published. ISBN, university press, library-archived, a [DOI](https:/
 
 I'd wanted to be a philosopher for a long time — whatever that means beyond ossifying a guy named Phil. 
 
-I'd been a songwriter since 2006. And in my twenties I got [very sick](/writing/the-bent-stick/) — Guillain-Barré. My vision doubled, I lost the ability to walk, and then to play guitar.
+I'd been a songwriter since 2006. And in my twenties I got [very sick](/blog/the-bent-stick/) — Guillain-Barré. My vision doubled, I lost the ability to walk, and then to play guitar.
 
 I got better. But stuck in a body that wouldn't cooperate. Lying eyes that made me dizzy. So I shut them and went heavy into philosophy audiobooks. My favorite early listen was Daniel N. Robinson's *The Great Ideas of Philosophy* on repeat, then Boethius's *[Consolation of Philosophy](https://www.exclassics.com/consol/consol.pdf)*, because I felt imprisoned in my own body too. Thinking about stuff was how I got a little control back.
 
@@ -77,7 +75,7 @@ So I [built this silly website](https://lukefwalton.com/). I'm [writing these es
 
 I am committing to doing it all under my real name — writing, in the manner of the academic establishment that first archived me as a cartoon dog, about the answerability gap. I did that to myself, on purpose, with a dog mask, and I'm telling you: it's lonely on the other side of that cut!
 
-So I'm taking what the mask gave me and applying it all at once, under my own name. The glance, [the bent stick](/writing/the-bent-stick/), the whole thing. Lil scary. But it's real.
+So I'm taking what the mask gave me and applying it all at once, under my own name. The glance, [the bent stick](/blog/the-bent-stick/), the whole thing. Lil scary. But it's real.
 
 And I'm here to answer for it.
 

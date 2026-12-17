@@ -89,7 +89,7 @@ faq:
   - question: "Why does TOMMASO think drummers make good producers?"
     answer: "He came in from the kit with almost no theory. What he had was a say in the energy: how the song moves forward, how the kick and snare sit, how a fill should be the simplest thing that still feels like the best fill. Groove and dynamics were the production ear before other instruments arrived."
   - question: "How is TOMMASO connected to Scoobert Doobert?"
-    answer: "They are Chicago friends who have mixed and collaborated, including [While Away](/songs/while-away/) (TOMMASO × Scoobert Doobert), and two 2023 [Chan Fuze](/with/chan-fuze/) singles Veronesi produced and Walton mixed ([This Is Not Cool](/songs/this-is-not-cool/), [Methadone Nights](/songs/methadone-nights/)). The interview is that relationship on tape, not a first meeting. The week before, the solo episode [To Be like Water, Take a Nap](/love-music-more/episodes/to-be-like-water-take-a-nap/) pointed at this conversation from the drummer's chair."
+    answer: "They are Chicago friends who have mixed and collaborated, including [While Away](/songs/while-away/) (TOMMASO × Scoobert Doobert), and two 2023 [Chan Fuze](/with/chan-fuze/) singles Veronesi produced and Walton mixed ([This Is Not Cool](/songs/this-is-not-cool/), [Methadone Nights](/songs/methadone-nights/)). The interview is that relationship on tape, not a first meeting. The week before, the solo episode [To Be like Water, Take a Nap](/love-music-more/episodes/to-be-like-water-take-a-nap/#transcript-84) pointed at this conversation from the drummer's chair."
 
 transcriptPublished: true
 

@@ -1,33 +1,32 @@
 ---
-title: 'Reading log: When Gods Meet'
-url: https://lukefwalton.com/reading-log/
+title: When Gods Meet — reading notes
+url: https://lukefwalton.com/blog/tag/when-gods-meet/
 recordKind: surface
-source: src/pages/reading-log/index.astro
+source: src/pages/blog/tag/[slug].astro
 derivedFrom:
   - ask-the-archive/src/lib/legibility-records.ts
-  - src/lib/reading-log.mjs
+  - src/lib/blog.mjs
 recordIds:
-  - page:reading-log
+  - page:blog/tag/when-gods-meet
 ---
 
-# Reading log: When Gods Meet
+# When Gods Meet — reading notes
 
 ## Page text
 
 _Static prose extracted from the page source; dynamic parts omitted. See the record below._
 
-<h3>Reading log</h3>
-<p>Annotations from my reading for <a href="https://whengodsmeet.com/"><em>When Gods Meet</em></a>. Not formal essays or settled judgments, but things that occur to me as I read, and the places they lead me.</p>
+<p>All blog posts</p>
 
 ## Record
 
-### Reading log: When Gods Meet
+### When Gods Meet — reading notes
 
-**Summary.** Luke F. Walton’s reading annotations for When Gods Meet: source passages, questions and reflections.
+**Summary.** Reading notes and reflections connected to When Gods Meet by Luke F. Walton.
 
-Reading annotations by Luke F. Walton for When Gods Meet, with dated source passages, questions and reflections. The fiction project is at https://whengodsmeet.com/. The reading log is at /reading-log/.
+Reading notes and reflections connected to When Gods Meet by Luke F. Walton. The fiction project is at https://whengodsmeet.com/. The collection is at /blog/tag/when-gods-meet/.
 
 - Themes: When Gods Meet
-- Record id: page:reading-log
+- Record id: page:blog/tag/when-gods-meet
 
-Archived from https://lukefwalton.com/reading-log/. Canonical: https://lukefwalton.com/reading-log/. This is a surface record: a normalized public-canon summary built from the same data modules as the live page, not a copy of the rendered page.
+Archived from https://lukefwalton.com/blog/tag/when-gods-meet/. Canonical: https://lukefwalton.com/blog/tag/when-gods-meet/. This is a surface record: a normalized public-canon summary built from the same data modules as the live page, not a copy of the rendered page.

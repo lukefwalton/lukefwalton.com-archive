@@ -3,6 +3,12 @@ title: "Maximus the Confessor: A Naked Tension"
 description: "Reading Maximus the Confessor’s Ambiguum 7: logos, proportionate participation in God, musical tuning and the tension between transcendence and reason."
 date: "2026-12-14"
 encounterDate: "2026-12-14"
+sequence: 3
+keywords:
+  - When Gods Meet
+  - Philosophy
+  - Religion and heaven
+  - Music theory
 novelConnection: "The ineffable, transcendence and the participation of all creation in divinity."
 source:
   author: "Maximus the Confessor"
@@ -37,7 +43,7 @@ In §16, Maximus writes:
 
 <blockquote lang="en"><p>For all things, having come into being from God, participate proportionately in God, whether through intellect, reason, sensation, vital movement, or the capacities and dispositions proper to their being…</p></blockquote>
 
-I love that he's talking about all creation rather than just life, mammals, or some set of privileged beings. But *proportionately* is a very interesting choice of word. If something is transcendent and ineffable and incomprehensible, yet proportionate, isn't that an interesting tension?
+I love that he's talking about [all creation](/blog/the-spell-of-the-sensuous/) rather than just life, mammals, or some set of privileged beings. But *proportionately* is a very interesting choice of word. If something is transcendent and ineffable and incomprehensible, yet proportionate, isn't that an interesting tension?
 
 It reminds me a bit of [Pythagoras and musical tuning](https://lukefwalton.com/love-music-more/essays/why-are-there-twelve-notes/). There is a mathematically beautiful thing, but there's also the music we actually make. Consider equal temperament versus just intonation. I like the complications.
 

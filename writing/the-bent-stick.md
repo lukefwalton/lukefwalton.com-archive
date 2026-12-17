@@ -1,18 +1,18 @@
 ---
-type: essay
 title: "The Bent Stick"
-subtitle: "essay #1"
 description: "After Guillain-Barré took guitar and sight, a stick in the river became a lesson about bent knowing, language, and standing behind what you can't prove."
 date: 2026-06-07
-part: 1
+sequence: 1
 keywords:
-  - authorship
-  - answerability
+  - Philosophy
+  - Perception
+  - Japan
+  - Authorship
+  - Answerability
   - epistemology
   - Guillain-Barré
   - translation
   - Zen
-draft: false
 ---
 
 I woke up in my apartment on Ellendale Place, just north of USC's campus. I had a gig late the night before. There was a heat wave in Los Angeles, and my studio apartment was stuffy from my hours spent setting up, playing, and tearing down at a dive bar in Long Beach. I opened my balcony doors, the best part of that tiny place. The balcony looked out at a beautiful jacaranda tree, blooming violet at the time.

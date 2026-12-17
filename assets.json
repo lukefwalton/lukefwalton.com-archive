@@ -10278,6 +10278,27 @@
     ]
   },
   {
+    "path": "/photos/luke-mark-bill-walton-la-jolla-circa-2008.jpg",
+    "archive": "photos/luke-mark-bill-walton-la-jolla-circa-2008.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-mark-bill-walton-la-jolla-circa-2008.jpg",
+    "sourcePath": "public/photos/luke-mark-bill-walton-la-jolla-circa-2008.jpg",
+    "bytes": 80917,
+    "sha256": "4b39670cfbc7d6e0ad972303c33e67bfd2db675730b468c81d285af4a1c2406c",
+    "mediaType": "image/jpeg",
+    "width": 574,
+    "height": 501,
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for The Record; photographer not recorded, no copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-record",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/luke-matsumoto-castle.jpg",
     "archive": "photos/luke-matsumoto-castle.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-matsumoto-castle.jpg",
