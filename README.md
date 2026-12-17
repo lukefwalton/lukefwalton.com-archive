@@ -59,7 +59,7 @@ The GitHub mirror is a frequently refreshed copy, regenerated on every change to
 - **songs**: 404
 - **albums**: 36
 - **writing**: 5
-- **blog**: 7
+- **blog**: 8
 - **letters**: 4
 - **publications**: 1
 - **interviews**: 30

@@ -3609,6 +3609,45 @@
     }
   },
   {
+    "collection": "blog",
+    "slug": "the-spell-of-the-sensuous-iii",
+    "title": "The Spell of the Sensuous, III",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-iii/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-iii/",
+    "archive": {
+      "markdown": "blog/the-spell-of-the-sensuous-iii.md",
+      "html": "blog/the-spell-of-the-sensuous-iii.html"
+    },
+    "source": "src/content/blog/the-spell-of-the-sensuous-iii.md",
+    "metadata": {
+      "title": "The Spell of the Sensuous, III",
+      "description": "Phenomenology, scientific abstractions, child mortality, smell and what I hope to learn through writing When Gods Meet.",
+      "date": "2026-12-17",
+      "encounterDate": "2026-12-15",
+      "keywords": [
+        "When Gods Meet",
+        "Animism",
+        "Philosophy",
+        "Religion and heaven",
+        "Perception",
+        "Japan",
+        "AI"
+      ],
+      "novelConnection": "Embodied perception, the relationship between scientific and lived knowledge, and cultivating attentiveness without surrendering identity.",
+      "source": {
+        "author": "David Abram",
+        "title": "The Spell of the Sensuous",
+        "locator": "Audiobook, chapter two, Philosophy on the Way to Ecology (in progress). Quotation on p. 34 of the 1997 Vintage edition",
+        "language": "en",
+        "url": "https://www.davidabram.org/books",
+        "rightsStatus": "limited-quotation",
+        "rightsBasis": "One sentence from Abram and two short excerpts from Arthur Eddington's The Nature of the Physical World (1928) quoted for comparison and commentary."
+      }
+    }
+  },
+  {
     "collection": "interviews",
     "slug": "91x-91x-loudspeaker-top-5-for-april-2021",
     "title": "91X FM: Loudspeaker Top 5 (April 2021)",
