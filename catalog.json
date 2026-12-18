@@ -3499,6 +3499,29 @@
   },
   {
     "collection": "blog",
+    "slug": "the-consolation-of-philosophy",
+    "title": "The Consolation of Philosophy",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-consolation-of-philosophy/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-consolation-of-philosophy/",
+    "archive": {
+      "markdown": "blog/the-consolation-of-philosophy.md",
+      "html": "blog/the-consolation-of-philosophy.html"
+    },
+    "source": "src/content/blog/the-consolation-of-philosophy.md",
+    "metadata": {
+      "title": "The Consolation of Philosophy",
+      "description": "Dogs, drivers, voters, and Boethius on fortune and free will.",
+      "date": "2026-12-18",
+      "keywords": [
+        "Philosophy",
+        "Religion and heaven"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-record",
     "title": "The Record",
     "type": "BlogPosting",
