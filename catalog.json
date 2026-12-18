@@ -3398,6 +3398,31 @@
   },
   {
     "collection": "blog",
+    "slug": "all-dogs-go-to-heaven",
+    "title": "All Dogs Go to Heaven",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/all-dogs-go-to-heaven/",
+    "canonicalUrl": "https://lukefwalton.com/blog/all-dogs-go-to-heaven/",
+    "archive": {
+      "markdown": "blog/all-dogs-go-to-heaven.md",
+      "html": "blog/all-dogs-go-to-heaven.html"
+    },
+    "source": "src/content/blog/all-dogs-go-to-heaven.md",
+    "metadata": {
+      "title": "All Dogs Go to Heaven",
+      "description": "Dogs, Buddha-nature, a childhood Catholic theological dispute, and the logos of Bobson.",
+      "date": "2026-12-18",
+      "keywords": [
+        "Philosophy",
+        "Religion and heaven",
+        "Animism",
+        "Scoobert Doobert"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "maximus-a-naked-tension",
     "title": "Maximus the Confessor: A Naked Tension",
     "type": "BlogPosting",

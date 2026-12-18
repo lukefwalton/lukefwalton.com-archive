@@ -5,17 +5,17 @@
   "canonicalSite": "https://lukefwalton.com",
   "servedAt": "https://lukefwalton.github.io/lukefwalton.com-archive",
   "doi": "10.5281/zenodo.20683155",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "2f1994e9a4982df34b9b931225fa2de84c48eabe"
+    "commit": "02328cc8e65e0aae5d540ee2459a4ca268c129db"
   },
-  "total": 849,
+  "total": 850,
   "counts": {
     "songs": 404,
     "albums": 36,
     "writing": 5,
-    "blog": 8,
+    "blog": 9,
     "letters": 4,
     "publications": 1,
     "interviews": 30,
@@ -23,7 +23,7 @@
     "lmm-essays": 4
   },
   "records": {
-    "collections": 698,
+    "collections": 699,
     "publisherStubs": 28,
     "surfaces": 123
   },
@@ -32,7 +32,7 @@
     "html": "assets.html",
     "included": 373,
     "evidence": 271,
-    "metadataOnly": 53,
+    "metadataOnly": 54,
     "excluded": 0,
     "missing": 0,
     "bytes": 205003351

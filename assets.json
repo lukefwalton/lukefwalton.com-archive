@@ -4101,6 +4101,27 @@
     ]
   },
   {
+    "path": "/photos/bobson-on-the-couch.jpg",
+    "archive": null,
+    "canonicalUrl": "https://lukefwalton.com/photos/bobson-on-the-couch.jpg",
+    "sourcePath": "public/photos/bobson-on-the-couch.jpg",
+    "bytes": 82481,
+    "sha256": "8e0b6eb6db7e354ab50979aec48c5e2e8ab13e4018199e6cf0ae300376c6214c",
+    "mediaType": "image/jpeg",
+    "width": 900,
+    "height": 675,
+    "rights": "unknown",
+    "archivePolicy": "metadata-only",
+    "basis": "path",
+    "reason": "Conservative floor: media not reached by a registry, frontmatter rule, or override stays metadata-only.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/all-dogs-go-to-heaven",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/brandon-woodward-frank-rosato-tiny-giant-drums.jpg",
     "archive": "photos/brandon-woodward-frank-rosato-tiny-giant-drums.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/brandon-woodward-frank-rosato-tiny-giant-drums.jpg",
