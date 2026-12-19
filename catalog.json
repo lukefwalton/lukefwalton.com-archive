@@ -3696,6 +3696,32 @@
     }
   },
   {
+    "collection": "blog",
+    "slug": "wash-your-bowl",
+    "title": "Wash Your Bowl",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/wash-your-bowl/",
+    "canonicalUrl": "https://lukefwalton.com/blog/wash-your-bowl/",
+    "archive": {
+      "markdown": "blog/wash-your-bowl.md",
+      "html": "blog/wash-your-bowl.html"
+    },
+    "source": "src/content/blog/wash-your-bowl.md",
+    "metadata": {
+      "title": "Wash Your Bowl",
+      "description": "Jōshū’s dog, Huike’s tailor, and the work of cleaning up after yourself.",
+      "date": "2026-12-19",
+      "keywords": [
+        "When Gods Meet",
+        "Philosophy",
+        "Japan",
+        "Perception",
+        "Religion and heaven"
+      ]
+    }
+  },
+  {
     "collection": "interviews",
     "slug": "91x-91x-loudspeaker-top-5-for-april-2021",
     "title": "91X FM: Loudspeaker Top 5 (April 2021)",
