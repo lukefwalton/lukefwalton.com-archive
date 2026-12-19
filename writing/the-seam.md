@@ -19,7 +19,7 @@ My buddy Max was calling to interview me. Max and I were no strangers. We talked
 
 When he said he wanted to interview me, I was confused. Then he explained: academic research into memes. And my solo project was named Scoobert Doobert, after all.
 
-So we talked. Mostly about my album [*Masks and Monsters*](/albums/masks-and-monsters/). Internet culture. Birds not being real. Socratic humor. Absurdism. Platonic love songs. Ya know, the good shit.
+So we talked. Mostly about my album [*Masks and Monsters*](/albums/masks-and-monsters/). Internet culture. Birds not being real. Socratic humor. Absurdism. Platonic love songs.
 
 It felt like every other call we'd had. I didn't prepare. And I was honest, in part because I was speaking from behind a felt dog mask. I didn't think about it again.
 

@@ -55,7 +55,7 @@ Democritus had a name for the kind of knowing the senses give you. *Bastard know
 
 Well, idk about that, Democritus… My eyes were liars, sure. Doubled and wonky. But lying in bed, I wasn't so sure the mind was a trustworthy one either.
 
-Because I started learning Japanese. And Japanese taught me the second half of the lesson the stick started. Language is a stick in the water too. I tried to learn Japanese and port over English. Like a translator or a dictionary. But it's damn hard to speak understandable Japanese while thinking in English. The meaning bends as it crosses the barrier, right at the surface where one mind meets another. I learned (and am still learning) that translation is an art, not a science. Languages are paired with culture. [Meaning is not atomic](/songs/derrida-makes-a-differance/).
+Because I started learning Japanese. And Japanese taught me the second half of the lesson the stick started. Language is a stick in the water too. I tried to learn Japanese and port over English. Like a translator or a dictionary. But it's hard to speak understandable Japanese while thinking in English. The meaning bends as it crosses the barrier, right at the surface where one mind meets another. I learned (and am still learning) that translation is an art, not a science. Languages are paired with culture. [Meaning is not atomic](/songs/derrida-makes-a-differance/).
 
 Anyone who used [Google Translate before AI](https://engrish.com/) showed up knows exactly how broken the stick can look.
 

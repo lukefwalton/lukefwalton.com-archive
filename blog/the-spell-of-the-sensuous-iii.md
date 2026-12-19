@@ -40,7 +40,7 @@ I've had conversations with people who believe in the superiority of artificial 
 
 Curiously, I find myself arguing alongside Abram here for much the same reason I was arguing against him in the previous chapter. I don't want to diminish the dog because it is domesticated, nor the melody because it can be described in terms of frequencies. But I don't want to diminish the frequencies either. There is something of my egalitarianism in this.
 
-I'm quite sympathetic to phenomenology as a method of inquiry. I like Husserl's notion of temporarily suspending our assumptions about the world in order to examine how it presents itself to us. And I find Merleau-Ponty's emphasis on embodiment particularly interesting as a musician. When I'm playing an instrument with which I'm sufficiently familiar, I'm rarely thinking about the instrument itself (nor, for that matter, the physics of the instrument). I'm attending to the music.
+I'm sympathetic to phenomenology as a method of inquiry. I like Husserl's notion of temporarily suspending our assumptions about the world in order to examine how it presents itself to us. And I find Merleau-Ponty's emphasis on embodiment particularly interesting as a musician. When I'm playing an instrument with which I'm sufficiently familiar, I'm rarely thinking about the instrument itself (nor, for that matter, the physics of the instrument). I'm attending to the music.
 
 Where I suspect Abram and I might diverge is in the move from phenomenology to ontology. That something is primary in my experience does not necessarily make it ontologically primary.
 

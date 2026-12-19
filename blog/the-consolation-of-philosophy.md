@@ -11,7 +11,7 @@ It's amazing how little we control. And yet so much.
 
 I can command my dog, but I do not fully control him. I don't control the other drivers on the road (I wish) or the other voters in my county (I don't know if I'm right enough to have that dangerous superpower).
 
-Hell, I get hungry or hot or sleepy and even my own emotions become difficult to manage.
+I get hungry or hot or sleepy and even my own emotions become difficult to manage.
 
 I think about [Boethius](https://plato.stanford.edu/entries/boethius/) and his story often.
 

@@ -60,7 +60,7 @@ Deep inside the cavern, they turned off all the lights.
 
 What a wonderfully embodied philosophical experience. You can talk about Plato's cave all you want, but there's something interesting about having your own capacity to perceive the world so abruptly altered while standing inside an actual cave.
 
-I've been thinking about Plato's cave again recently because there's a rather hilarious discourse on Threads about the Riemann hypothesis proving that numbers are just shadows. I get what they're reaching for, I suppose.
+I've been thinking about Plato's cave again recently because there's a hilarious discourse on Threads about the Riemann hypothesis proving that numbers are just shadows. I get what they're reaching for, I suppose.
 
 Anyway, I can understand how the landscape of New Mexico might produce some interesting people. And the American Southwest more broadly. As one of my professors used to say, the American West was the westernmost expansion. In some respects, it retains something of that frontier.
 
@@ -100,7 +100,7 @@ Very different person, I suppose. Same person? I don't know.
 
 There is a danger I sense in Abram's account so far, one I've also encountered in *The Emerald*, where the appreciation of animism starts to become something explicitly anti-Western. I'm apprehensive about the idea that the power of God is somehow contingent upon our loss of animism. I don't think it needs to be.
 
-I've seen Japanese [shimekazari](https://www.nippon.com/en/articles/-/12567), the woven straw adornments hung above thresholds for the New Year, in the shape of a Christian cross. I find that quite beautiful.
+I've seen Japanese [shimekazari](https://www.nippon.com/en/articles/-/12567), the woven straw adornments hung above thresholds for the New Year, in the shape of a Christian cross. I find that beautiful.
 
 And not because I believe that all religions are secretly the same religion. That seems to me another way of flattening the world.
 

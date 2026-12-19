@@ -14,7 +14,7 @@ keywords:
 
 I'm fascinated by the similarities between the functions of the shaman and the artist.
 
-I've been thinking about this while listening to David Abram's *The Spell of the Sensuous*, which I began writing about in [my previous post](/blog/the-spell-of-the-sensuous/). I think there is quite a lot to explore there, particularly in the context of trance and the ability of an artist to induce a change in the perceptual experience of other people.
+I've been thinking about this while listening to David Abram's *The Spell of the Sensuous*, which I began writing about in [my previous post](/blog/the-spell-of-the-sensuous/). I think there is a lot to explore there, particularly in the context of trance and the ability of an artist to induce a change in the perceptual experience of other people.
 
 And Abram's observations about human perception have me thinking about Thomas Nagel's [*What Is It Like to Be a Bat?*](https://doi.org/10.2307/2183914), one of the most justly celebrated philosophical essays of all time.
 
@@ -26,15 +26,15 @@ I think egalitarianism is particularly difficult to experience in America right 
 
 There's a great MUNA song called [*Big Stick*](https://music.apple.com/us/song/1870703334) that comes to mind. One of my favorite songs of the year, from what is probably my favorite album of the year, [*Dancing on the Wall*](https://muna.bandcamp.com/album/dancing-on-the-wall).
 
-And one of the things that concerns me about the AI economy is the potential misalignment between the incentives of incumbent institutions that stand to benefit from automation and the incentives confronting new entrants. The capital-intensive nature of the industry thus far has been particularly interesting, and I think potentially quite dangerous, in that regard.
+And one of the things that concerns me about the AI economy is the potential misalignment between the incentives of incumbent institutions that stand to benefit from automation and the incentives confronting new entrants. The capital-intensive nature of the industry thus far has been particularly interesting, and I think potentially dangerous, in that regard.
 
 Not necessarily because of ill intent. I think people ascribe ill intent to far too many things. Where ill intent is not required to explain a phenomenon, ascribing it can actually distort the economic and philosophical questions worth asking about that phenomenon.
 
 Another great episode of *The Emerald* was [*So You Want to Be a Sorcerer in the Age of Mythic Powers…*](https://theemeraldpodcast.buzzsprout.com/317042/episodes/13210102), ostensibly about AI, which draws upon the story of the Sorcerer's Apprentice.
 
-I think about that story quite a lot in my work on AI ethics. It reveals the stakes of automation rather well, but it also reveals how old the underlying problem is. There's something deeper than the technological manifestation of the problem. A problem can exist independently of a technology. It can be an impulse, or a temptation.
+I think about that story quite a lot in my work on AI ethics. It reveals the stakes of automation, but it also reveals how old the underlying problem is. There's something deeper than the technological manifestation of the problem. A problem can exist independently of a technology. It can be an impulse, or a temptation.
 
-And temptation leads rather naturally to considerations of sin, which is another wonderfully loaded word.
+And temptation leads naturally to considerations of sin, which is another wonderfully loaded word.
 
 These questions have been occupying me in my academic work, too, particularly in the work that grew out of [*The Decision No One Authored*](https://lukefwalton.com/writing/the-decision-no-one-authored/).
 
@@ -44,9 +44,9 @@ Something approaching an ecstatic trance is what I've experienced as a musician,
 
 I think this is true of creative problem-solving more broadly.
 
-One of the great downfalls of modern corporations, in my view, is that so much of their infrastructure is built to dispel trances. And I understand the impulse. You have large numbers of people working together, and you want mechanisms of oversight and control. That can work quite well when problems are reducible, when people are essentially working on a widget that gets passed from one station to the next.
+One of the great downfalls of modern corporations, in my view, is that so much of their infrastructure is built to dispel trances. And I understand the impulse. You have large numbers of people working together, and you want mechanisms of oversight and control. That can work well when problems are reducible, when people are essentially working on a widget that gets passed from one station to the next.
 
-Part of my fundamental thesis in building [Surmado](https://www.surmado.com/) is that some of the most successful companies of tomorrow will organize themselves quite differently.
+Part of my fundamental thesis in building [Surmado](https://www.surmado.com/) is that some of the most successful companies of tomorrow will organize themselves differently.
 
 The human needs to become a very broad, high-minded, creative problem solver. The human takes in the problem, assesses it, draws upon a considerable amount of context, writes a great specification and steers. Much of the widgetization can then occur at the ML and AI layer.
 

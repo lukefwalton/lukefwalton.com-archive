@@ -80,7 +80,7 @@ I was trying to pull together my Japanese-language credits. Luckily, my Japanese
 
 He’s a musician and a television personality. For an American point of reference, he’s the sort of celebrity you might see on Good Morning America.
 
-The song is quite funny. It’s him rapping in Kansai-ben, a regional dialect with something of the character of slang-laden Southern Californian English to my ears. He’s rapping about Kansai, particularly the Osaka area (no offense to Kobe, the city this time).
+The song is funny. It’s him rapping in Kansai-ben, a regional dialect with something of the character of slang-laden Southern Californian English to my ears. He’s rapping about Kansai, particularly the Osaka area (no offense to Kobe, the city this time).
 
 I found the song, [だれかおるやろ feat. CHAI](https://lukefwalton.com/songs/chai-dareka-oru-yaro/), while going through [CHAI’s](/with/chai/) [old posts](https://x.com/CHAIofficialJPN). I subsequently discovered that it had become the theme song for a Japanese television program, [村上信五のだれおる！](https://www.youtube.com/watch?v=jfh9LDQeux4), and that the first episode of the program on Lemino was largely about the making of the song.
 
@@ -88,7 +88,7 @@ It was never commercially released.
 
 I told my wife, texted [Sam](/with/sam-friend/) at my record label and went to update this website.
 
-I’ve learned quite a lot about the information architecture of music, something I don’t think independent musicians have much access to. I’m working with [Beformer](https://www.instagram.com/beformer/) and through Surmado to try to change some of that.
+I’ve learned a lot about the information architecture of music, something I don’t think independent musicians have much access to. I’m working with [Beformer](https://www.instagram.com/beformer/) and through Surmado to try to change some of that.
 
 In my case, I found out about a credit. But think about how much money might be getting lost in these black boxes, and how many opportunities for discovery might be missed by smaller artists like myself.
 

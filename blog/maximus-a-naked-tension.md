@@ -27,7 +27,7 @@ translation:
   rightsBasis: "Independent rendering of public-domain Greek prepared specifically for this annotation, included with the author’s publication authorization at merge."
 ---
 
-I came across Maximus while reading [*Caring for our Common Home*](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20260821_prendersi-cura-casa-comune_en.html), a rather lengthy 2026 document from the Vatican's International Theological Commission on the theological foundations of ecological care. Alongside scripture and the Church Fathers, it engages with the natural sciences, philosophy and other religious traditions, including Hinduism, Buddhism and Confucianism (sadly, no Shinto).
+I came across Maximus while reading [*Caring for our Common Home*](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20260821_prendersi-cura-casa-comune_en.html), a lengthy 2026 document from the Vatican's International Theological Commission on the theological foundations of ecological care. Alongside scripture and the Church Fathers, it engages with the natural sciences, philosophy and other religious traditions, including Hinduism, Buddhism and Confucianism (sadly, no Shinto).
 
 I am myself a Catholic, raised in the Church and the grandson of [a deacon](https://lukefwalton.com/about/frank-j-walton/#deacon). That said, many of my beliefs might be considered a bit… unorthodox.
 
@@ -55,7 +55,7 @@ I’m also really torn about what follows from this in terms of consumption. Is 
 
 It does make me think of the Jains, though. There’s something very poetic and beautiful about [not wanting to hurt a single living thing](https://jainpedia.org/article/themes/principles/jain-beliefs/non-violence/), no matter how small, even those forms of life we can’t see. And then there is [*sallekhanā*](https://www.jstage.jst.go.jp/article/ibk/64/3/64_KJ00010257973/_pdf#page=2), a Jain religious vow of fasting unto death, traditionally contemplated in exceptional circumstances such as advanced age or terminal illness. I’m struck by the way an ethic of restraint and nonviolence that governs one’s consumption in life also informs the way one approaches death. Is it right? What if, at the end of my own life, I just wanted a piece of bread? Again, I don’t know.
 
-Back to Maximus. In §24, he describes the logoi as divine wills and distinguishes God's knowledge from our own. God doesn't know things through intellection or sensation as we do. That complicates my initial reading in a way I quite like.
+Back to Maximus. In §24, he describes the logoi as divine wills and distinguishes God's knowledge from our own. God doesn't know things through intellection or sensation as we do. That complicates my initial reading in a way I like.
 
 In theology there is a natural tendency to turn towards the mystery of faith. That can feel a bit hand-wavy when you're engaging with everything else at a higher level of scrutiny. That's not to say that mystery is unwarranted. So much of what I'm writing about in *When Gods Meet* is about the ineffable and the transcendent.
 

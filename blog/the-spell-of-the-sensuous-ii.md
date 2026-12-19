@@ -23,7 +23,7 @@ source:
   rightsBasis: "Brief excerpts from chapter one quoted for criticism and commentary; remaining discussion is original reflection or paraphrase. No source passage or translation is reproduced in full."
 ---
 
-Having expressed some apprehension about Abram in [my previous entry](/blog/the-spell-of-the-sensuous/), I was rather delighted by a turn he made in the latter half of the very same chapter.
+Having expressed some apprehension about Abram in [my previous entry](/blog/the-spell-of-the-sensuous/), I was delighted by a turn he made in the latter half of the very same chapter.
 
 He suggests that much of the shaman’s power derives from their sustained relationship with wild nature and its vicissitudes. He wonders whether contemporary practitioners attempting to recover these healing traditions, without the years of experience that underlie them, might merely be trading one symptom for another. I particularly liked his qualification: “if I am correct.”
 
@@ -33,7 +33,7 @@ And then, moments later, Abram lost me again.
 
 One of the things I think I’m getting better at through writing analytical philosophy is identifying where the massive leap occurs in an otherwise persuasive argument. You’ve got me, you’ve got me, you’re losing me, you’ve won me back. Whoa, hang on.
 
-For me, it was Abram’s discussion of immune dysfunction. He moves rather directly from deforestation and species extinction to the prevalence of “increasingly severe immune dysfunctions and cancers” in our society.
+For me, it was Abram’s discussion of immune dysfunction. He moves directly from deforestation and species extinction to the prevalence of “increasingly severe immune dysfunctions and cancers” in our society.
 
 As [someone who has had an autoimmune disease](/blog/the-bent-stick/), my ears perked up at the fact that he began there. He didn’t start with asthma, for instance. There is considerable evidence [linking air pollution to asthma](https://www.epa.gov/americaschildrenenvironment/health-respiratory-diseases).
 
@@ -55,7 +55,7 @@ Sometimes the state of nature doesn’t sound too nice.
 
 I think of Rousseau here. In his 1755 [*Discourse on Inequality*](https://en.wikisource.org/wiki/On_the_Inequality_among_Mankind), he identifies metallurgy and agriculture as pivotal developments in the emergence of human inequality. In a particularly striking passage, he attributes the ruin of humanity to iron and wheat.
 
-[Rousseau himself was rather more complicated](https://iep.utm.edu/rousseau/) than the popular conception of him as an advocate of returning to nature. But there is something seductive, and I think potentially pernicious, about locating our salvation in some primordial conception of human existence.
+[Rousseau himself was more complicated](https://iep.utm.edu/rousseau/) than the popular conception of him as an advocate of returning to nature. But there is something seductive, and I think potentially pernicious, about locating our salvation in some primordial conception of human existence.
 
 And I am a romantic. I get the appeal.
 
@@ -81,7 +81,7 @@ I think we would be better for it, both as people and as inhabitants of this pla
 
 But there is a cost.
 
-And this brings me back to the Jains. I find something quite beautiful in the [Jain tradition of ahiṃsā](https://www.jaina.org/jain-fundamentals/householder-vratas), particularly in its distinction between the obligations of the ascetic and those of the householder. There is an acknowledgment of the harm entailed in the ordinary business of living.
+And this brings me back to the Jains. I find something beautiful in the [Jain tradition of ahiṃsā](https://www.jaina.org/jain-fundamentals/householder-vratas), particularly in its distinction between the obligations of the ascetic and those of the householder. There is an acknowledgment of the harm entailed in the ordinary business of living.
 
 Knowing the cost does not mean that you do not spend it.
 
@@ -123,7 +123,7 @@ I also wonder how much of Abram’s heightened state of perception abroad was at
 
 What would happen if someone from Bali were to visit Yosemite for the first time?
 
-Some of this starts to sound rather familiar to me. I’ve heard versions of it from friends who’ve been to Africa once. It’s also some of what I dislike about Lafcadio Hearn, whom I otherwise quite like.
+Some of this starts to sound familiar to me. I’ve heard versions of it from friends who’ve been to Africa once. It’s also some of what I dislike about Lafcadio Hearn, whom I otherwise like.
 
 And it’s not as though pollution doesn’t exist in these places, either. Cooking over a wood fire might be a wonderful experience for a visitor, but [household air pollution](https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health) is responsible for millions of deaths.
 
@@ -153,15 +153,15 @@ You’re not the only main character here, dude.
 
 And I could certainly levy some of these criticisms at myself. Some of my problems with suburban living might be a me thing rather than an it thing. There are plenty of ways to find community and joy and excitement wherever one finds oneself on the face of the earth.
 
-There is another little episode from the chapter that I rather liked.
+There is another little episode from the chapter that I liked.
 
 The Nepalese shaman danced on the boulder. Abram sat on it and pondered.
 
 I want to dance.
 
-Having just returned from Izumo and Mankusen Shrine, where I observed the closing of the Council of the Eight Million Gods, it’s quite tempting to envision a life in Japan, perhaps as a Shinto priest. Though I have terrible handwriting, so I doubt that’s my path.
+Having just returned from Izumo and Mankusen Shrine, where I observed the closing of the Council of the Eight Million Gods, it’s tempting to envision a life in Japan, perhaps as a Shinto priest. Though I have terrible handwriting, so I doubt that’s my path.
 
-But truly, even the notion of “becoming Shinto” strikes me as quite odd. I’m not Japanese, and I’m quite content with that. I’m not Greek either, but those old men in Athens taught me some wonderful things.
+But truly, even the notion of “becoming Shinto” strikes me as odd. I’m not Japanese, and I’m quite content with that. I’m not Greek either, but those old men in Athens taught me some wonderful things.
 
 And there are mountains in California, too. We have some domestic kami (logoi, if you prefer) I should probably be getting acquainted with.
 
