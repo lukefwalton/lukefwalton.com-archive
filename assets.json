@@ -4080,6 +4080,27 @@
     ]
   },
   {
+    "path": "/photos/bobson-and-luke-batiquitos-lagoon.jpg",
+    "archive": null,
+    "canonicalUrl": "https://lukefwalton.com/photos/bobson-and-luke-batiquitos-lagoon.jpg",
+    "sourcePath": "public/photos/bobson-and-luke-batiquitos-lagoon.jpg",
+    "bytes": 519411,
+    "sha256": "51fcf082519113aa5d982329bdce3e814fac1bdf2550bff5e0df2de2f89e0afb",
+    "mediaType": "image/jpeg",
+    "width": 1152,
+    "height": 1536,
+    "rights": "unknown",
+    "archivePolicy": "metadata-only",
+    "basis": "path",
+    "reason": "Conservative floor: media not reached by a registry, frontmatter rule, or override stays metadata-only.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/what-a-fool-believes",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/bobson-dugnutt-swamis.jpg",
     "archive": "photos/bobson-dugnutt-swamis.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/bobson-dugnutt-swamis.jpg",
@@ -14486,6 +14507,27 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/luke-walton-career-archive-traces.ts"
+    ]
+  },
+  {
+    "path": "/photos/what-a-fool-believes-triangle.png",
+    "archive": null,
+    "canonicalUrl": "https://lukefwalton.com/photos/what-a-fool-believes-triangle.png",
+    "sourcePath": "public/photos/what-a-fool-believes-triangle.png",
+    "bytes": 80549,
+    "sha256": "f44aa296a579b398ece63eda58a6237dd84330a5f4e43fd2836a9e5e4aabc08d",
+    "mediaType": "image/png",
+    "width": 1600,
+    "height": 1000,
+    "rights": "unknown",
+    "archivePolicy": "metadata-only",
+    "basis": "path",
+    "reason": "Conservative floor: media not reached by a registry, frontmatter rule, or override stays metadata-only.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/what-a-fool-believes",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
     ]
   },
   {

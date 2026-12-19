@@ -8,14 +8,14 @@
   "generatedAt": "2026-12-19",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "4e4204eeb1fdc0212b1096784009e5d0f4966ebe"
+    "commit": "0bd36a7742a35696f99f46dc0def6dfc4b4984b9"
   },
-  "total": 852,
+  "total": 853,
   "counts": {
     "songs": 404,
     "albums": 36,
     "writing": 5,
-    "blog": 11,
+    "blog": 12,
     "letters": 4,
     "publications": 1,
     "interviews": 30,
@@ -23,7 +23,7 @@
     "lmm-essays": 4
   },
   "records": {
-    "collections": 701,
+    "collections": 702,
     "publisherStubs": 28,
     "surfaces": 123
   },
@@ -32,7 +32,7 @@
     "html": "assets.html",
     "included": 373,
     "evidence": 271,
-    "metadataOnly": 54,
+    "metadataOnly": 56,
     "excluded": 0,
     "missing": 0,
     "bytes": 205003351

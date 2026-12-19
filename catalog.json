@@ -3722,6 +3722,34 @@
     }
   },
   {
+    "collection": "blog",
+    "slug": "what-a-fool-believes",
+    "title": "What a Fool Believes",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/what-a-fool-believes/",
+    "canonicalUrl": "https://lukefwalton.com/blog/what-a-fool-believes/",
+    "archive": {
+      "markdown": "blog/what-a-fool-believes.md",
+      "html": "blog/what-a-fool-believes.html"
+    },
+    "source": "src/content/blog/what-a-fool-believes.md",
+    "metadata": {
+      "title": "What a Fool Believes",
+      "description": "What do I owe you, my dog or an alien? And who gets the two hours we saved?",
+      "date": "2026-12-19",
+      "keywords": [
+        "Philosophy",
+        "Authorship",
+        "Answerability",
+        "Religion and heaven",
+        "AI",
+        "Capitalism and work",
+        "Surmado"
+      ]
+    }
+  },
+  {
     "collection": "interviews",
     "slug": "91x-91x-loudspeaker-top-5-for-april-2021",
     "title": "91X FM: Loudspeaker Top 5 (April 2021)",
