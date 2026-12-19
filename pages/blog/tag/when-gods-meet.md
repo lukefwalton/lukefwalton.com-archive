@@ -16,7 +16,7 @@ recordIds:
 
 _Static prose extracted from the page source; dynamic parts omitted. See the record below._
 
-<p>All blog posts</p>
+<p>All essays</p>
 
 ## Record
 

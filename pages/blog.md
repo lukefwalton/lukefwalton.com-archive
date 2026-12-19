@@ -1,5 +1,5 @@
 ---
-title: Blog
+title: Essays
 url: https://lukefwalton.com/blog/
 recordKind: surface
 source: src/pages/blog/index.astro
@@ -10,21 +10,15 @@ recordIds:
   - page:blog
 ---
 
-# Blog
-
-## Page text
-
-_Static prose extracted from the page source; dynamic parts omitted. See the record below._
-
-<h3>Blog</h3>
+# Essays
 
 ## Record
 
-### Blog
+### Essays
 
 **Summary.** Personal writing by Luke F. Walton on music, philosophy, technology, books, and life.
 
-Personal writing by Luke F. Walton, including essays and reading notes. The blog is at /blog/.
+Personal writing by Luke F. Walton, including essays and reading notes. The essays are at /blog/ in reading order, with an option to show the newest first.
 
 - Record id: page:blog
 
