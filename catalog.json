@@ -3736,6 +3736,43 @@
   },
   {
     "collection": "blog",
+    "slug": "the-spell-of-the-sensuous-v",
+    "title": "The Spell of the Sensuous, V",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-v/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-v/",
+    "archive": {
+      "markdown": "blog/the-spell-of-the-sensuous-v.md",
+      "html": "blog/the-spell-of-the-sensuous-v.html"
+    },
+    "source": "src/content/blog/the-spell-of-the-sensuous-v.md",
+    "metadata": {
+      "title": "The Spell of the Sensuous, V",
+      "description": "Merleau-Ponty on double vision, Helen Keller on Beethoven’s Ninth, and a question about where my body ends.",
+      "date": "2026-12-20",
+      "encounterDate": "2026-12-16",
+      "keywords": [
+        "When Gods Meet",
+        "Philosophy",
+        "Perception",
+        "Guitar",
+        "Music production"
+      ],
+      "novelConnection": "How different bodies might perceive and participate in the same world.",
+      "source": {
+        "author": "David Abram",
+        "title": "The Spell of the Sensuous",
+        "locator": "Audiobook, chapter two, Philosophy on the Way to Ecology, Part Two, The Mindful Life of the Body. Also Maurice Merleau-Ponty, Phenomenology of Perception, translated by Donald A. Landes, pp. 139 and 239–244",
+        "language": "en",
+        "url": "https://www.davidabram.org/books",
+        "rightsStatus": "limited-quotation",
+        "rightsBasis": "Brief excerpts for discussion and criticism from Abram, Merleau-Ponty in Donald A. Landes’s English translation (Routledge, 2012) and Helen Keller’s 1924 letter to the New York Symphony Orchestra. Each passage links to its source."
+      }
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "wash-your-bowl",
     "title": "Wash Your Bowl",
     "type": "BlogPosting",

@@ -11349,8 +11349,10 @@
     "title": "November 6, 2011 at The Village Recorder. Luke Walton, still recovering from Guillain-Barré, wearing an eyepatch. Alan Parsons was the engineer that day.",
     "registry": "musician-photos",
     "referencedBy": [
+      "blog/the-spell-of-the-sensuous-v",
       "registry:musician-photos",
-      "source:src/lib/luke-walton-career-archive-traces.ts"
+      "source:src/lib/luke-walton-career-archive-traces.ts",
+      "source:src/pages/blog/[slug].astro"
     ]
   },
   {
