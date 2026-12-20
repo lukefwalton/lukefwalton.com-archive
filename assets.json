@@ -6680,6 +6680,27 @@
     ]
   },
   {
+    "path": "/photos/double-peak-sunset-batiquitos-lagoon.jpg",
+    "archive": null,
+    "canonicalUrl": "https://lukefwalton.com/photos/double-peak-sunset-batiquitos-lagoon.jpg",
+    "sourcePath": "public/photos/double-peak-sunset-batiquitos-lagoon.jpg",
+    "bytes": 611669,
+    "sha256": "ff3a8c73f3c02973872d23a089c3397ca2285f6a90169716499c2f986a168ea8",
+    "mediaType": "image/jpeg",
+    "width": 1152,
+    "height": 1536,
+    "rights": "unknown",
+    "archivePolicy": "metadata-only",
+    "basis": "path",
+    "reason": "Conservative floor: media not reached by a registry, frontmatter rule, or override stays metadata-only.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-spell-of-the-sensuous-iv",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/exist-elsewhere-cant-fall-cover.jpg",
     "archive": null,
     "canonicalUrl": "https://lukefwalton.com/photos/exist-elsewhere-cant-fall-cover.jpg",

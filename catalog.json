@@ -3697,6 +3697,45 @@
   },
   {
     "collection": "blog",
+    "slug": "the-spell-of-the-sensuous-iv",
+    "title": "The Spell of the Sensuous, IV",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-iv/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-iv/",
+    "archive": {
+      "markdown": "blog/the-spell-of-the-sensuous-iv.md",
+      "html": "blog/the-spell-of-the-sensuous-iv.html"
+    },
+    "source": "src/content/blog/the-spell-of-the-sensuous-iv.md",
+    "metadata": {
+      "title": "The Spell of the Sensuous, IV",
+      "description": "Double Peak, the little valleys of Saint Mark, the limits of our approximations, and how the snow works its way into a song.",
+      "date": "2026-12-20",
+      "encounterDate": "2026-12-16",
+      "keywords": [
+        "When Gods Meet",
+        "Animism",
+        "Philosophy",
+        "Religion and heaven",
+        "Perception",
+        "Creativity",
+        "San Diego"
+      ],
+      "novelConnection": "Embodied perception, natural history and the spiritual significance of one's home landscape.",
+      "source": {
+        "author": "David Abram",
+        "title": "The Spell of the Sensuous",
+        "locator": "Audiobook, chapter two, Philosophy on the Way to Ecology, conclusion of Part One. Merleau-Ponty quoted in Colin Smith’s translation on p. 36 of the 1997 Vintage edition",
+        "language": "en",
+        "url": "https://www.davidabram.org/books",
+        "rightsStatus": "limited-quotation",
+        "rightsBasis": "Two short excerpts from the preface to Maurice Merleau-Ponty’s Phenomenology of Perception, translated by Colin Smith, as quoted by Abram and discussed here."
+      }
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "wash-your-bowl",
     "title": "Wash Your Bowl",
     "type": "BlogPosting",
