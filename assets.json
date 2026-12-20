@@ -1265,6 +1265,46 @@
     ]
   },
   {
+    "path": "/evidence/frank-j-walton/ordination-1983.jpg",
+    "archive": "evidence/frank-j-walton/ordination-1983.jpg",
+    "canonicalUrl": "https://lukefwalton.com/evidence/frank-j-walton/ordination-1983.jpg",
+    "sourcePath": "public/evidence/frank-j-walton/ordination-1983.jpg",
+    "bytes": 223198,
+    "sha256": "5f42ea63fa5d3ceb6a3e9772de5b95e6ea3622c8b12503baec16485399f244b9",
+    "mediaType": "image/jpeg",
+    "width": 744,
+    "height": 1104,
+    "rights": "third-party",
+    "archivePolicy": "include-as-evidence",
+    "basis": "path",
+    "reason": "Public-internet capture retained as documentary evidence; copyright stays with the source.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "registry:page-reference",
+      "source:src/lib/frank-j-walton.ts"
+    ]
+  },
+  {
+    "path": "/evidence/frank-j-walton/sacred-heart-1986.jpg",
+    "archive": "evidence/frank-j-walton/sacred-heart-1986.jpg",
+    "canonicalUrl": "https://lukefwalton.com/evidence/frank-j-walton/sacred-heart-1986.jpg",
+    "sourcePath": "public/evidence/frank-j-walton/sacred-heart-1986.jpg",
+    "bytes": 37753,
+    "sha256": "e7dec97558fbf3c0886ea5dc1efd52ff0ca4f6c1c5f050729f6fe02c13e4dd5a",
+    "mediaType": "image/jpeg",
+    "width": 470,
+    "height": 274,
+    "rights": "third-party",
+    "archivePolicy": "include-as-evidence",
+    "basis": "path",
+    "reason": "Public-internet capture retained as documentary evidence; copyright stays with the source.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "registry:page-reference",
+      "source:src/lib/frank-j-walton.ts"
+    ]
+  },
+  {
     "path": "/evidence/heart-attack-fuji-tv-contentasia-silver-2025-09-05.jpg",
     "archive": "evidence/heart-attack-fuji-tv-contentasia-silver-2025-09-05.jpg",
     "canonicalUrl": "https://lukefwalton.com/evidence/heart-attack-fuji-tv-contentasia-silver-2025-09-05.jpg",

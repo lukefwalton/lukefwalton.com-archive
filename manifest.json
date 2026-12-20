@@ -8,7 +8,7 @@
   "generatedAt": "2026-12-20",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "bc3d1af5da9d089a8e83c0552be20c8ebc9bbf53"
+    "commit": "949ea9c011d159cde77aa31fcf9322b3f05aea5c"
   },
   "total": 855,
   "counts": {
@@ -31,11 +31,11 @@
     "manifest": "assets.json",
     "html": "assets.html",
     "included": 373,
-    "evidence": 271,
+    "evidence": 273,
     "metadataOnly": 57,
     "excluded": 0,
     "missing": 0,
-    "bytes": 205003351
+    "bytes": 205264302
   },
   "linkPolicy": "Links to archived records and copied assets are relative; links to anything not in this archive point at the canonical site.",
   "catalog": "catalog.json",
