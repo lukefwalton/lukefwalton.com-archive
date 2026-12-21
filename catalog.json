@@ -3468,6 +3468,32 @@
   },
   {
     "collection": "blog",
+    "slug": "text-me",
+    "title": "Text Me",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/text-me/",
+    "canonicalUrl": "https://lukefwalton.com/blog/text-me/",
+    "archive": {
+      "markdown": "blog/text-me.md",
+      "html": "blog/text-me.html"
+    },
+    "source": "src/content/blog/text-me.md",
+    "metadata": {
+      "title": "Text Me",
+      "description": "ChatGPT guessed my next question. Then it guessed what I’d say if you asked me whose idea it was.",
+      "date": "2026-12-21",
+      "keywords": [
+        "AI",
+        "Authorship",
+        "Philosophy",
+        "Perception",
+        "Creativity"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-bent-stick",
     "title": "The Bent Stick",
     "type": "BlogPosting",
