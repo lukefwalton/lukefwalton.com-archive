@@ -65,7 +65,7 @@ The GitHub mirror is a frequently refreshed copy, regenerated on every change to
 - **interviews**: 30
 - **lmm-episodes**: 234
 - **lmm-essays**: 4
-- **pages** (identity surfaces): 123
+- **pages** (identity surfaces): 124
 - **media assets**: 373 included, 273 evidence captures, 57 metadata-only, 0 excluded (205,264,302 bytes copied)
 
 ## Citation

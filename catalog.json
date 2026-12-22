@@ -37474,6 +37474,32 @@
     }
   },
   {
+    "collection": "pages",
+    "slug": "writing/keeping-my-appointment",
+    "title": "Keeping My Appointment",
+    "type": "WebPage",
+    "recordKind": "surface",
+    "liveUrl": "https://lukefwalton.com/writing/keeping-my-appointment/",
+    "canonicalUrl": "https://lukefwalton.com/writing/keeping-my-appointment/",
+    "archive": {
+      "markdown": "pages/writing/keeping-my-appointment.md",
+      "html": "pages/writing/keeping-my-appointment.html"
+    },
+    "source": "src/pages/writing/keeping-my-appointment.astro",
+    "derivedFrom": [
+      "ask-the-archive/src/lib/legibility-records.ts",
+      "src/lib/blog.mjs"
+    ],
+    "metadata": {
+      "recordIds": [
+        "page:writing/keeping-my-appointment"
+      ],
+      "themes": [
+        "Philosophy"
+      ]
+    }
+  },
+  {
     "collection": "publications",
     "slug": "masks-monsters-and-memes",
     "title": "Masks, Monsters, and Memes",
