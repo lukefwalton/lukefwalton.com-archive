@@ -11944,6 +11944,25 @@
     ]
   },
   {
+    "path": "/photos/luke-walton-fushimi-inari-taisha.webp",
+    "archive": "photos/luke-walton-fushimi-inari-taisha.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-walton-fushimi-inari-taisha.webp",
+    "sourcePath": "public/photos/luke-walton-fushimi-inari-taisha.webp",
+    "bytes": 194992,
+    "sha256": "79aa77c4c792968cdab82b9ef39506bc8251e354c630c2a2ecc4395eb985af91",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke. Photographer unrecorded, no copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-catalpa-bow",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/luke-walton-great-grandma-convalescent-home.jpg",
     "archive": "photos/luke-walton-great-grandma-convalescent-home.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-walton-great-grandma-convalescent-home.jpg",
@@ -14711,6 +14730,25 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/beformer-label-traces.ts"
+    ]
+  },
+  {
+    "path": "/photos/yoshitoshi-susanoo-izumo-1887.webp",
+    "archive": "photos/yoshitoshi-susanoo-izumo-1887.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/yoshitoshi-susanoo-izumo-1887.webp",
+    "sourcePath": "public/photos/yoshitoshi-susanoo-izumo-1887.webp",
+    "bytes": 380886,
+    "sha256": "fea3aef5fb1758e04befcb23e8f48f4d79e0234602034148e40f6e342d0d6ee4",
+    "mediaType": "image/webp",
+    "rights": "third-party",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Public-domain triptych by Tsukioka Yoshitoshi (1839–1892), published in 1887. The post credits and links the Wikimedia Commons reproduction.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-catalpa-bow",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
     ]
   },
   {

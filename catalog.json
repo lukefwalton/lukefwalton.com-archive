@@ -3525,6 +3525,44 @@
   },
   {
     "collection": "blog",
+    "slug": "the-catalpa-bow",
+    "title": "The Catalpa Bow",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-catalpa-bow/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-catalpa-bow/",
+    "archive": {
+      "markdown": "blog/the-catalpa-bow.md",
+      "html": "blog/the-catalpa-bow.html"
+    },
+    "source": "src/content/blog/the-catalpa-bow.md",
+    "metadata": {
+      "title": "The Catalpa Bow",
+      "description": "Carmen Blacker on witchcraft in Japan. Where did we get the foxes? And whose conception of a witch am I looking for?",
+      "date": "2026-12-22",
+      "encounterDate": "2026-12-17",
+      "keywords": [
+        "When Gods Meet",
+        "Japan",
+        "Animism",
+        "Religion and heaven",
+        "Philosophy"
+      ],
+      "novelConnection": "The foxes of Izumo and the possibility that your family’s protector might be my family’s tormentor.",
+      "source": {
+        "author": "Carmen Blacker",
+        "title": "The Catalpa Bow: A Study of Shamanistic Practices in Japan",
+        "edition": "Third edition, Japan Library, 1999 (Taylor & Francis e-Library, 2005)",
+        "locator": "Original and third-edition prefaces, pp. 23, 34–48, 61–62 and 282–284",
+        "language": "en",
+        "url": "https://doi.org/10.4324/9780203347133",
+        "rightsStatus": "limited-quotation",
+        "rightsBasis": "Short extracts for criticism and commentary under the edition’s express provision for quotation in criticism. Additional brief quotations from David Abram and the Stanford Encyclopedia of Philosophy are linked in the text. The Kojiki quotation is from Basil Hall Chamberlain’s public-domain 1882 translation, section 64."
+      }
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-consolation-of-philosophy",
     "title": "The Consolation of Philosophy",
     "type": "BlogPosting",
