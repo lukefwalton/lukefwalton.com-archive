@@ -3586,6 +3586,31 @@
   },
   {
     "collection": "blog",
+    "slug": "the-other-piano",
+    "title": "The Other Piano",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-other-piano/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-other-piano/",
+    "archive": {
+      "markdown": "blog/the-other-piano.md",
+      "html": "blog/the-other-piano.html"
+    },
+    "source": "src/content/blog/the-other-piano.md",
+    "metadata": {
+      "title": "The Other Piano",
+      "description": "I once wrote, “I’ll continue making music for the rest of my life.” Was I a little conservative?",
+      "date": "2026-12-22",
+      "keywords": [
+        "Piano, synth, and keys",
+        "Death",
+        "Philosophy",
+        "Religion and heaven"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-record",
     "title": "The Record",
     "type": "BlogPosting",
