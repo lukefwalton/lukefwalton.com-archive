@@ -34218,6 +34218,7 @@
     "source": "src/pages/folklore/index.astro",
     "derivedFrom": [
       "ask-the-archive/src/lib/legibility-records.ts",
+      "src/lib/folklore.ts",
       "src/lib/fiction-sites.ts",
       "src/lib/the-signatories.ts",
       "src/lib/when-gods-meet.ts",

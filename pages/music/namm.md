@@ -43,7 +43,7 @@ Coverage
 
 **Summary.** NAMM is the National Association of Music Merchants, the trade association for music products and pro audio. Luke F. Walton worked there from 2018 to 2024. His last title was Associate Director of Marketing for The NAMM Show.
 
-NAMM is the National Association of Music Merchants, the trade association for music products and pro audio. Luke F. Walton worked there from 2018 to 2024. His last title was Associate Director of Marketing for The NAMM Show. NAMM, the National Association of Music Merchants, where Luke F. Walton worked from 2018 to 2024 First day on staff: Friday, November 2, 2018, at NAMM headquarters in Carlsbad. The lobby screen read “NAMM & MoMM welcome Luke Walton.” MoMM is the Museum of Making Music.
+NAMM is the National Association of Music Merchants, the trade association for music products and pro audio. Luke F. Walton worked there from 2018 to 2024. His last title was Associate Director of Marketing for The NAMM Show. NAMM, the National Association of Music Merchants, where Luke F. Walton worked from 2018 to 2024 First day on staff: Friday, November 2, 2018, at NAMM headquarters in Carlsbad. The lobby screen read “NAMM & MoMM welcome Luke Walton.” MoMM is the Museum of Making Music. Luke F. Walton conducted the John Storyk interview and wrote “Community Spotlight: John Storyk, Founding Partner of WSDG” for NAMM. Walton supplied both credits. NAMM’s archived Q&A carries no individual byline or publication date. Storyk discusses Jimi Hendrix and Electric Lady Studios. https://ww1.namm.org/thenammshow/2022/articles/community-spotlight-john-storyk-founding-partner
 
 - Themes: NAMM
 - Record id: page:music/namm

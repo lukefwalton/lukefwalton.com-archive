@@ -5,6 +5,7 @@ recordKind: surface
 source: src/pages/folklore/index.astro
 derivedFrom:
   - ask-the-archive/src/lib/legibility-records.ts
+  - src/lib/folklore.ts
   - src/lib/fiction-sites.ts
   - src/lib/the-signatories.ts
   - src/lib/when-gods-meet.ts
@@ -35,6 +36,8 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 Folklore at /folklore/ (formerly titled Internet Folklore): odd and funny things from Luke F. Walton's life that are true and fit nowhere else on the site. Coverage is on /press/.
 
 Getty Degas Doppelgänger (/folklore/getty-degas-doppelganger/): Documented internet artifact: Luke F. Walton beside Edgar Degas’s self-portrait at the J. Paul Getty Museum, reposted by @gettymuseum (May 6, 2016), then syndicated through Bored Panda, Greek Newsbomb, Ranker, and clickbait reposts. His original post: https://www.instagram.com/p/8817V4v1l3/ (October 17, 2014). The Getty repost: https://www.instagram.com/p/BFEpvP1RwpE/ (May 6, 2016).
+
+Nothing Fishy in the Reef (/folklore/#nothing-fishy-in-the-reef): On December 1, 2026, Roku published Luke’s aquarium screensaver. The confirmation email read, “Your Roku Channel, Test, passed all of our testing…” The channel code is iliketurtles. Links: aquarium screensaver (/nothing-fishy-in-the-reef/).
 
 Find Minjim (/folklore/find-minjim/): The proved paternal line ends at John T. Walton. The page traces the leading theory: Minjum Walton of Cumberland, probable son of George Walton, married Sally F. Mann, and John T. is a serious hypothesis for their son. A 2005 genealogy’s Maurice is an expansion of an unexplained M. in a 1997 compilation. Kerns lists Maurice and Minjum as two sons, which is his list and not a proved birth. Luke does not know whether that man is a relative. It is unproved. Links: John T. Walton (/about/walton-lineage/).
 
