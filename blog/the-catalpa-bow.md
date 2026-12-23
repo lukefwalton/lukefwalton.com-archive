@@ -158,3 +158,5 @@ For all the time I’ve spent thinking about the [Sorcerer’s Apprentice](/blog
 The priest, after threatening the fox with a portrait of Emperor Meiji (quite effective, apparently), eventually persuaded it to leave the woman’s body by offering it a place among the attendants of Inari. The fox was delighted! It promised henceforth to protect the very woman it had been sent to torment.
 
 I like that, in this particular account of witchcraft, it’s the human being from whom the fox needs to be liberated.
+
+![Luke F. Walton standing close in the vermilion torii tunnel at Fushimi Inari Taisha in Kyoto.](/photos/luke-fushimi-inari-kyoto.jpg)

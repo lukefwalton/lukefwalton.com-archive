@@ -8909,6 +8909,27 @@
     ]
   },
   {
+    "path": "/photos/luke-arashiyama-kyoto.jpg",
+    "archive": "photos/luke-arashiyama-kyoto.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-arashiyama-kyoto.jpg",
+    "sourcePath": "public/photos/luke-arashiyama-kyoto.jpg",
+    "bytes": 264136,
+    "sha256": "4c2ab7747d2efa35908bac83b542afc942a6211776fe4de604f24527be3ae1c0",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton standing in front of the bamboo grove at Arashiyama, Kyoto",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-asahidake-hike.jpg",
     "archive": "photos/luke-asahidake-hike.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-asahidake-hike.jpg",
@@ -8923,6 +8944,28 @@
     "basis": "group",
     "reason": "Luke's own press and portrait stills.",
     "title": "Luke F. Walton hiking Asahidake to Kurodake, Japan",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-asano-sake-shop-kyoto.jpg",
+    "archive": "photos/luke-asano-sake-shop-kyoto.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-asano-sake-shop-kyoto.jpg",
+    "sourcePath": "public/photos/luke-asano-sake-shop-kyoto.jpg",
+    "bytes": 379492,
+    "sha256": "7748131d9c26cbc5aed326953ba2ca4f77bb7df6036be8f85bff5fec45e53b1b",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2026-01-04",
+    "title": "Luke F. Walton raising a tasting glass at the counter of Asano Sake Shop, Kyoto",
     "registry": "musician-photos",
     "referencedBy": [
       "registry:musician-photos",
@@ -9283,6 +9326,27 @@
     ]
   },
   {
+    "path": "/photos/luke-chaos-kitchen-shibuya.jpg",
+    "archive": "photos/luke-chaos-kitchen-shibuya.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-chaos-kitchen-shibuya.jpg",
+    "sourcePath": "public/photos/luke-chaos-kitchen-shibuya.jpg",
+    "bytes": 207623,
+    "sha256": "918a59a39e7a5ae95fd3831c87101293362722471db216034a125f8922a5286e",
+    "mediaType": "image/jpeg",
+    "width": 1024,
+    "height": 768,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton smiling at a wooden table at Chaos Kitchen, Shibuya Parco, Tokyo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-crazee-burger-2022-04-02.jpg",
     "archive": "photos/luke-crazee-burger-2022-04-02.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-crazee-burger-2022-04-02.jpg",
@@ -9345,6 +9409,27 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/derek-mixedbyali-ali.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-eikando-temple.jpg",
+    "archive": "photos/luke-eikando-temple.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-eikando-temple.jpg",
+    "sourcePath": "public/photos/luke-eikando-temple.jpg",
+    "bytes": 491356,
+    "sha256": "3a6e56163e3221dff8f412343cfe491bcfc087950fa2447543b2fb5e63c4ad12",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton in front of the wooden gate at Eikando Temple, Kyoto, under red autumn maples",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
     ]
   },
   {
@@ -9412,6 +9497,73 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/luke-walton-career-archive-traces.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-fox-village-zao.jpg",
+    "archive": "photos/luke-fox-village-zao.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-fox-village-zao.jpg",
+    "sourcePath": "public/photos/luke-fox-village-zao.jpg",
+    "bytes": 254519,
+    "sha256": "061358cce6eaec9b6995fc4909ad8bf5bea54aaf0af68aa6baf02321338cf6e5",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-12-27",
+    "title": "Luke F. Walton in the snow at Fox Village, Zao, with foxes behind him",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-fushimi-inari-kyoto.jpg",
+    "archive": "photos/luke-fushimi-inari-kyoto.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-fushimi-inari-kyoto.jpg",
+    "sourcePath": "public/photos/luke-fushimi-inari-kyoto.jpg",
+    "bytes": 217083,
+    "sha256": "d116f04a74a13cb2f90fafb45dceef68caf5b03abe69f2d8ad6b34c24a6854cd",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2022-12-30",
+    "title": "Luke F. Walton standing close in the vermilion torii tunnel at Fushimi Inari Taisha, Kyoto",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "blog/the-catalpa-bow",
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
+    "path": "/photos/luke-gifu-castle.jpg",
+    "archive": "photos/luke-gifu-castle.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-gifu-castle.jpg",
+    "sourcePath": "public/photos/luke-gifu-castle.jpg",
+    "bytes": 282401,
+    "sha256": "6144ca132df0ad905d2cc1b97e06cb5b9681b3bf7f6bb0390cc1468250d25af0",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton on the stone steps below Gifu Castle",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
     ]
   },
   {
@@ -9533,6 +9685,27 @@
     ]
   },
   {
+    "path": "/photos/luke-hayabusa-shinkansen.jpg",
+    "archive": "photos/luke-hayabusa-shinkansen.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-hayabusa-shinkansen.jpg",
+    "sourcePath": "public/photos/luke-hayabusa-shinkansen.jpg",
+    "bytes": 198191,
+    "sha256": "822f8e26b09fa6e576c80ba63ba6081fad708899a3dc12c956da4b0f9e2ef335",
+    "mediaType": "image/jpeg",
+    "width": 1024,
+    "height": 768,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton on a station platform in front of Hayabusa Shinkansen trains",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-headshot.jpg",
     "archive": "photos/luke-headshot.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-headshot.jpg",
@@ -9547,6 +9720,50 @@
     "basis": "group",
     "reason": "Luke's own press and portrait stills.",
     "title": "Luke F. Walton in a suit, outdoor portrait",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-hii-river-izumo.jpg",
+    "archive": "photos/luke-hii-river-izumo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-hii-river-izumo.jpg",
+    "sourcePath": "public/photos/luke-hii-river-izumo.jpg",
+    "bytes": 363724,
+    "sha256": "776a95ae3c731987813510df2b6fccdaf08cc70285d5abd549a6a4610bc7b9cb",
+    "mediaType": "image/jpeg",
+    "width": 1600,
+    "height": 1200,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2026-12-06",
+    "title": "Luke F. Walton smiling beside the Hii River in Izumo, traditional houses behind him",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-izumo-taisha.jpg",
+    "archive": "photos/luke-izumo-taisha.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-izumo-taisha.jpg",
+    "sourcePath": "public/photos/luke-izumo-taisha.jpg",
+    "bytes": 372706,
+    "sha256": "63ff566169f02727b74e3e0cca53063368232c9f449c96102b1b24e56b5c0187",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2026-12-05",
+    "title": "Luke F. Walton standing before the great torii and stone pillar at Izumo Taisha",
     "registry": "musician-photos",
     "referencedBy": [
       "registry:musician-photos",
@@ -9618,6 +9835,28 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/luke-walton-career-archive-traces.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-jr-hakodate-main-line.jpg",
+    "archive": "photos/luke-jr-hakodate-main-line.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-jr-hakodate-main-line.jpg",
+    "sourcePath": "public/photos/luke-jr-hakodate-main-line.jpg",
+    "bytes": 132794,
+    "sha256": "220b1da82172ac7f68023f78a9edf48c15c5aeec7a169eeb3d3c29c25f066eee",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-02-12",
+    "title": "Luke F. Walton photographing a snowy shoreline from a JR Hakodate Main Line train",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
     ]
   },
   {
@@ -9734,6 +9973,27 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/justin-klunk.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-kenrokuen-kanazawa.jpg",
+    "archive": "photos/luke-kenrokuen-kanazawa.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-kenrokuen-kanazawa.jpg",
+    "sourcePath": "public/photos/luke-kenrokuen-kanazawa.jpg",
+    "bytes": 330305,
+    "sha256": "2b902b255988dfd32fe253c612dda0cd65deb757209731aa167a76fb54f4e535",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton in a beige kimono beside a pond at Kenrokuen Garden, Kanazawa",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
     ]
   },
   {
@@ -10359,6 +10619,28 @@
     ]
   },
   {
+    "path": "/photos/luke-maltheads-sapporo.jpg",
+    "archive": "photos/luke-maltheads-sapporo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-maltheads-sapporo.jpg",
+    "sourcePath": "public/photos/luke-maltheads-sapporo.jpg",
+    "bytes": 167355,
+    "sha256": "9158cfd9c3fb53d6b051c1f45cf1d3b7570b7a6e661ca8c67bd5344c15e3b0ea",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-02-11",
+    "title": "Luke F. Walton holding a pint of beer at the bar at Maltheads, Sapporo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-mana-kana-chao-tokyo-album-signing.jpg",
     "archive": "photos/luke-mana-kana-chao-tokyo-album-signing.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-mana-kana-chao-tokyo-album-signing.jpg",
@@ -10445,6 +10727,48 @@
     ]
   },
   {
+    "path": "/photos/luke-meiji-jingu-gaien.jpg",
+    "archive": "photos/luke-meiji-jingu-gaien.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-meiji-jingu-gaien.jpg",
+    "sourcePath": "public/photos/luke-meiji-jingu-gaien.jpg",
+    "bytes": 736889,
+    "sha256": "5d5272f6d4f1d707325da6bc9f36086c8b9bc35ea6163f081e667531694e8eac",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton on a ginkgo-lined path at Meiji Jingu Gaien, Tokyo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-meiji-jingu-tokyo.jpg",
+    "archive": "photos/luke-meiji-jingu-tokyo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-meiji-jingu-tokyo.jpg",
+    "sourcePath": "public/photos/luke-meiji-jingu-tokyo.jpg",
+    "bytes": 316474,
+    "sha256": "ab60b31681c405d2af2edc8678da0812546ad3a6bdbecfa3e85ffe6ea0944fab",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton standing in front of stacked sake barrels at Meiji Jingu, Tokyo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-mike-funk-disco-promo.jpg",
     "archive": "photos/luke-mike-funk-disco-promo.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-mike-funk-disco-promo.jpg",
@@ -10467,6 +10791,70 @@
     ]
   },
   {
+    "path": "/photos/luke-moon-pine-ueno-park.jpg",
+    "archive": "photos/luke-moon-pine-ueno-park.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-moon-pine-ueno-park.jpg",
+    "sourcePath": "public/photos/luke-moon-pine-ueno-park.jpg",
+    "bytes": 300602,
+    "sha256": "793a76f125974a071b9a4113a3b9bcb6057ee5fa951663c9da8c14acdb9d90a1",
+    "mediaType": "image/jpeg",
+    "width": 1024,
+    "height": 768,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton framed in the circular Moon Pine at a temple in Ueno Park, Tokyo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-mount-kinka-gifu.jpg",
+    "archive": "photos/luke-mount-kinka-gifu.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-mount-kinka-gifu.jpg",
+    "sourcePath": "public/photos/luke-mount-kinka-gifu.jpg",
+    "bytes": 164571,
+    "sha256": "165349ed04341ff81a931577bc40c52235488e521bea990fa87151ed9d33a5ee",
+    "mediaType": "image/jpeg",
+    "width": 1024,
+    "height": 768,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton at a crosswalk at the foot of Mount Kinka, Gifu",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-mt-moiwa-sapporo.jpg",
+    "archive": "photos/luke-mt-moiwa-sapporo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-mt-moiwa-sapporo.jpg",
+    "sourcePath": "public/photos/luke-mt-moiwa-sapporo.jpg",
+    "bytes": 108561,
+    "sha256": "c3ac971bbd360ab5e4c12a8a0297c02bcb1f405f4bdb9e89c353eb7fd1b4e6c2",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-02-11",
+    "title": "Luke F. Walton on the snowy summit of Mt. Moiwa, Sapporo, in a black beanie and puffer jacket",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-mt-whitney.jpg",
     "archive": "photos/luke-mt-whitney.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-mt-whitney.jpg",
@@ -10481,6 +10869,49 @@
     "basis": "group",
     "reason": "Luke's own press and portrait stills.",
     "title": "Luke F. Walton at the summit of Mount Whitney, California: 14,505 ft",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-nagano-memorial-park.jpg",
+    "archive": "photos/luke-nagano-memorial-park.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-nagano-memorial-park.jpg",
+    "sourcePath": "public/photos/luke-nagano-memorial-park.jpg",
+    "bytes": 258178,
+    "sha256": "4aef615ecea1c8520718443397f98c69d0c6ce99d7cb7b1ecd5510b000f39a22",
+    "mediaType": "image/jpeg",
+    "width": 1024,
+    "height": 768,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton raising a fist in front of the Olympic rings at Nagano Memorial Park",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-nakasu-fukuoka.jpg",
+    "archive": "photos/luke-nakasu-fukuoka.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-nakasu-fukuoka.jpg",
+    "sourcePath": "public/photos/luke-nakasu-fukuoka.jpg",
+    "bytes": 523925,
+    "sha256": "85bb82325e2854e0f1832417dab636b5d3c87630fd8711afe3df34f888d5bcc3",
+    "mediaType": "image/jpeg",
+    "width": 1600,
+    "height": 1200,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2026-12-10",
+    "title": "A Santa figure seated in a light-covered truck at a night illumination in Nakasu, Fukuoka",
     "registry": "musician-photos",
     "referencedBy": [
       "registry:musician-photos",
@@ -10596,6 +11027,92 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/luke-walton-career-archive-traces.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-odori-park-sapporo.jpg",
+    "archive": "photos/luke-odori-park-sapporo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-odori-park-sapporo.jpg",
+    "sourcePath": "public/photos/luke-odori-park-sapporo.jpg",
+    "bytes": 214181,
+    "sha256": "2e9c580043c5d1ddc3dd58d90c5d51a41753bb239f4669f16feafda9d9cb0df4",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-02-10",
+    "title": "Luke F. Walton giving a thumbs-up beside giant Sapporo Classic cans in Odori Park, Sapporo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-ohori-park-fukuoka.jpg",
+    "archive": "photos/luke-ohori-park-fukuoka.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-ohori-park-fukuoka.jpg",
+    "sourcePath": "public/photos/luke-ohori-park-fukuoka.jpg",
+    "bytes": 497494,
+    "sha256": "a775e08485d83ce3ddcde0bbe88b0841314d1d64f6fc63457771e0241c38f5a1",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2026-12-09",
+    "title": "Luke F. Walton standing on stepping stones among illuminated flowers at Ohori Park, Fukuoka, at night",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-osaka-castle.jpg",
+    "archive": "photos/luke-osaka-castle.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-osaka-castle.jpg",
+    "sourcePath": "public/photos/luke-osaka-castle.jpg",
+    "bytes": 635109,
+    "sha256": "2430999ef21ee3478f1460f8e3c1b9b852b78b2f5dc0703b8b2cfd7d0bf9b792",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton standing in front of Osaka Castle beside a yellow ginkgo tree",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-otagi-nenbutsu-ji-kyoto.jpg",
+    "archive": "photos/luke-otagi-nenbutsu-ji-kyoto.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-otagi-nenbutsu-ji-kyoto.jpg",
+    "sourcePath": "public/photos/luke-otagi-nenbutsu-ji-kyoto.jpg",
+    "bytes": 415017,
+    "sha256": "86d2eb64f60718ec1e81eb2711ab06cf45e5bc31619636d89be8b072a2dfba84",
+    "mediaType": "image/jpeg",
+    "width": 1024,
+    "height": 768,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton with hands together in front of mossy rakan statues at Otagi Nenbutsu-ji, Kyoto",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
     ]
   },
   {
@@ -10974,6 +11491,28 @@
     ]
   },
   {
+    "path": "/photos/luke-teamlab-borderless-tokyo.jpg",
+    "archive": "photos/luke-teamlab-borderless-tokyo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-teamlab-borderless-tokyo.jpg",
+    "sourcePath": "public/photos/luke-teamlab-borderless-tokyo.jpg",
+    "bytes": 324119,
+    "sha256": "c3d450a0d08b4913b1cee5fa4f0ee13c915eaa2824dbd7c0ef8e35afcf377610",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-02-09",
+    "title": "Luke F. Walton standing among mirrored hanging orbs at teamLab Borderless, Azabudai Hills, Tokyo",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
     "path": "/photos/luke-tokyo-kokoro-01.jpg",
     "archive": "photos/luke-tokyo-kokoro-01.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-tokyo-kokoro-01.jpg",
@@ -11254,6 +11793,70 @@
     "credit": "@koji_photo_moment",
     "sourceUrl": "https://www.instagram.com/koji_photo_moment/",
     "title": "Scoobert Doobert promo portrait: Luke Walton seated, long hair, photo by @koji_photo_moment",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-tokyo-station.jpg",
+    "archive": "photos/luke-tokyo-station.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-tokyo-station.jpg",
+    "sourcePath": "public/photos/luke-tokyo-station.jpg",
+    "bytes": 189992,
+    "sha256": "72b78b3d1770b187a6ba6cea0badd3f0b733ceaef2d57f41b75b5b87bbcde88e",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton standing in front of the red-brick Marunouchi building at Tokyo Station",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-tottori-sand-dunes.jpg",
+    "archive": "photos/luke-tottori-sand-dunes.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-tottori-sand-dunes.jpg",
+    "sourcePath": "public/photos/luke-tottori-sand-dunes.jpg",
+    "bytes": 215472,
+    "sha256": "cc97b8a33fb02d9c4b6926ab14c0a3357aafdade8761bb1a2c05ad383e5c1eb7",
+    "mediaType": "image/jpeg",
+    "width": 1600,
+    "height": 1200,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "title": "Luke F. Walton holding a white umbrella on the Tottori Sand Dunes under a gray sky",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-ueno-tokyo.jpg",
+    "archive": "photos/luke-ueno-tokyo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-ueno-tokyo.jpg",
+    "sourcePath": "public/photos/luke-ueno-tokyo.jpg",
+    "bytes": 350655,
+    "sha256": "7e7953da0479d7fc587f2012582ddd72dd0b30363749999a6330ee35d6489356",
+    "mediaType": "image/jpeg",
+    "width": 1200,
+    "height": 1600,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2026-12-06",
+    "title": "Luke F. Walton holding a Hoppy bottle and a mixed drink in a restaurant in Ueno, Tokyo",
     "registry": "musician-photos",
     "referencedBy": [
       "registry:musician-photos",
@@ -12410,6 +13013,28 @@
     "referencedBy": [
       "registry:musician-photos",
       "source:src/lib/luke-walton-early-archive-traces.ts"
+    ]
+  },
+  {
+    "path": "/photos/luke-yunushi-ichijo.jpg",
+    "archive": "photos/luke-yunushi-ichijo.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-yunushi-ichijo.jpg",
+    "sourcePath": "public/photos/luke-yunushi-ichijo.jpg",
+    "bytes": 197866,
+    "sha256": "bca0ad0951fd79fd24438c178c0d1cd280262c83d79dc84cc94c5da249a93990",
+    "mediaType": "image/jpeg",
+    "width": 768,
+    "height": 1024,
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "group",
+    "reason": "Luke's own press and portrait stills.",
+    "date": "2025-12-27",
+    "title": "Luke F. Walton in a dark yukata at a low table with a Japanese breakfast at Tokine no Yado Yunushi Ichijoh",
+    "registry": "musician-photos",
+    "referencedBy": [
+      "registry:musician-photos",
+      "source:src/lib/musician-photos.ts"
     ]
   },
   {
