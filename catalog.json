@@ -3915,6 +3915,30 @@
     }
   },
   {
+    "collection": "blog",
+    "slug": "what-is-philosophy",
+    "title": "What Is Philosophy?",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/what-is-philosophy/",
+    "canonicalUrl": "https://lukefwalton.com/blog/what-is-philosophy/",
+    "archive": {
+      "markdown": "blog/what-is-philosophy.md",
+      "html": "blog/what-is-philosophy.html"
+    },
+    "source": "src/content/blog/what-is-philosophy.md",
+    "metadata": {
+      "title": "What Is Philosophy?",
+      "description": "Using LLMs to discover philosophers and Eric Schwitzgebel on philosophy and fiction.",
+      "date": "2026-12-23",
+      "keywords": [
+        "Philosophy",
+        "AI",
+        "Storytelling"
+      ]
+    }
+  },
+  {
     "collection": "interviews",
     "slug": "91x-91x-loudspeaker-top-5-for-april-2021",
     "title": "91X FM: Loudspeaker Top 5 (April 2021)",
