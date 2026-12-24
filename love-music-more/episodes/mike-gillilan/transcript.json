@@ -1,0 +1,3294 @@
+{
+  "schemaVersion": "v1",
+  "slug": "mike-gillilan",
+  "title": "The Mysteries of Mastering Revealed with Mike Gillilan of Giltone Mastering",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/The-Mysteries-of-Mastering-Revealed-with-Mike-Gillilan-of-Giltone-Mastering-e2oltq3",
+  "contentStartSec": 122.064,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T00:40:09.518Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 122.064,
+      "endSec": 128.714,
+      "text": "What's good, everybody? I am Scoobert Doobert. Welcome back to Love Music More. I am joined with Mike.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 131.316,
+      "endSec": 145.066,
+      "text": "an incredible mastering engineer and recent angeleno so welcome to the pod i'm so excited to talk to you about mastering audio your musical journey what kind of led you into this and just go deep dive into it so what's up mike",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 145.366,
+      "endSec": 162.48,
+      "text": "Thanks, Gabe. Glad to be here. Yeah. You know, my journey with music goes way back to when I was a kid, really. I started playing drums at like age 10, drums and bass. Um, with",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 162.48,
+      "endSec": 162.98,
+      "text": "It's good conflict.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 162.98,
+      "endSec": 164.88,
+      "text": "Ledden. Yeah. You know, a",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 164.88,
+      "endSec": 165.17999999999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 165.17999999999998,
+      "endSec": 187.548,
+      "text": "lot of drummers play bass and vice versa. Um, and that led me to study music in college, uh, where I studied drums, uh, at the University of Miami. Um, and interestingly, I was not interested in audio engineering or really knew about it. And I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 187.548,
+      "endSec": 188.048,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 188.048,
+      "endSec": 201.948,
+      "text": "was really focused on like wanting to be a drummer. Um, and when I finished school in 2010, I moved back to Chicago, which is where I'm from.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 201.948,
+      "endSec": 202.648,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 202.648,
+      "endSec": 208.49200000000002,
+      "text": "And uh kind of dove into the music scene there um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 208.49200000000002,
+      "endSec": 209.042,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 209.042,
+      "endSec": 222.666,
+      "text": "i started working at reckless records which is sort of like uh chicago's amoeba it's like the biggest indie uh record store shout out",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 222.666,
+      "endSec": 222.916,
+      "text": "Is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 222.916,
+      "endSec": 223.11599999999999,
+      "text": "reckless records",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 223.11599999999999,
+      "endSec": 223.566,
+      "text": "it still around?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 223.566,
+      "endSec": 225.816,
+      "text": "oh yeah there's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 225.816,
+      "endSec": 225.86599999999999,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 225.86599999999999,
+      "endSec": 226.016,
+      "text": "three",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 226.016,
+      "endSec": 226.166,
+      "text": "I gotta",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 226.166,
+      "endSec": 226.216,
+      "text": "there's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 226.216,
+      "endSec": 227.666,
+      "text": "go there next time I'm in Chicago.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 227.666,
+      "endSec": 230.61599999999999,
+      "text": "three locations in chicago um so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 230.61599999999999,
+      "endSec": 231.516,
+      "text": "Got it, I'm booking it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 231.516,
+      "endSec": 245.316,
+      "text": "i worked there for like six years um in addition to playing drums and bands during that time and going on tour uh and just like soaking up",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 246.26,
+      "endSec": 255.55986301369862,
+      "text": "musical knowledge like i thought i knew a lot of music when i was in music school Yeah.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 255.55986301369862,
+      "endSec": 277.62,
+      "text": "and then and then i got to the record store and realized there's so much music uh that i just became a sponge there um and In 2017, I think it was, a good buddy of mine needed a sound engineer at a club in Chicago. And",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 277.62,
+      "endSec": 277.82,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 277.82,
+      "endSec": 278.02,
+      "text": "he said,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 278.02,
+      "endSec": 278.27,
+      "text": "so this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 278.27,
+      "endSec": 278.32,
+      "text": "hey,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 278.32,
+      "endSec": 279.66999999999996,
+      "text": "is my, to start with live sound?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 279.66999999999996,
+      "endSec": 280.41999999999996,
+      "text": "yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 280.57,
+      "endSec": 282.07,
+      "text": "yeah. Nice. Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 282.46999999999997,
+      "endSec": 292.77,
+      "text": "I mean, I had already been producing music a little for myself, like, you know, nothing, just mostly me messing around. I put out a couple of tapes.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 293.46,
+      "endSec": 307.81,
+      "text": "uh but so i had some you know the fundamentals of you know audio engineering i didn't just totally jump in blind but also in a sense i did uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 307.81,
+      "endSec": 308.65999999999997,
+      "text": "Okay. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 308.65999999999997,
+      "endSec": 317.26,
+      "text": "so in 2017 yeah i started working live sound at this uh great club called the whistler in chicago",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 318.292,
+      "endSec": 344.042,
+      "text": "um you know really good music um and that just taught me how to like since i'd already toured i'd seen it from the other end as as a drummer um and now i was the engineer and it taught me how to interact with the musicians and be professional and learn how to work under pressure kind of read the room uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 346.484,
+      "endSec": 354.38399999999996,
+      "text": "you know learn how to filter out what's not as important as to what is more important and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 354.38399999999996,
+      "endSec": 355.034,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 355.034,
+      "endSec": 378.462,
+      "text": "then like you know I really wanted it to sound great and I think people could see that and or hear that rather and it started to give me the confidence like hey I can I can do mastering, like, because that's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 378.462,
+      "endSec": 379.11199999999997,
+      "text": "i mean something that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 379.11199999999997,
+      "endSec": 379.212,
+      "text": "I've,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 379.212,
+      "endSec": 389.762,
+      "text": "a that's a big leap though like how do you go from your you know engineering live sound to being like i want to do what is considered by many the like black box of music the rarefied",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 389.762,
+      "endSec": 390.062,
+      "text": "totally.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 390.062,
+      "endSec": 396.662,
+      "text": "air this like other thing that's like i send my mix over there and it comes back and it's better now you know like how did you make that leap",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 397.062,
+      "endSec": 408.07000000000005,
+      "text": "Well, I've always been interested in mastering. It's always fascinated me. Like, you know, working at the record store, it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 408.07000000000005,
+      "endSec": 408.62,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 408.62,
+      "endSec": 414.67,
+      "text": "like I would just hear albums and records for 10 hours, you know, every",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 414.67,
+      "endSec": 414.87,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 414.87,
+      "endSec": 425.69,
+      "text": "day. hearing different versions of the same record like okay here's now we're listening to the original lp okay now this is the 90s remaster",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 425.69,
+      "endSec": 425.74,
+      "text": "Ooh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 425.74,
+      "endSec": 426.24,
+      "text": "uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 426.24,
+      "endSec": 426.78999999999996,
+      "text": "that's interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 426.78999999999996,
+      "endSec": 427.39,
+      "text": "you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 427.39,
+      "endSec": 427.89,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 427.89,
+      "endSec": 428.19,
+      "text": "know like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 428.19,
+      "endSec": 429.24,
+      "text": "a cool, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 429.39,
+      "endSec": 447.138,
+      "text": "okay now here's the 2012 remaster here's the one from the 80s whatever just like uh i think i really you know my my buddy at work was like, Mike, you really like honing in on like the sounds a",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 447.138,
+      "endSec": 447.58799999999997,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 447.58799999999997,
+      "endSec": 479.024,
+      "text": "lot. Yep. So that was one thing, like working at the shop and just hearing music constantly and being like, what makes like a record finished or sound great or not so great. And another thing that's sort of started me on my mastering journey. was my sort of, I would say, obsession with compression.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 479.774,
+      "endSec": 500.174,
+      "text": "Yeah. Yes. I've got some big news, everybody. My vinyl record is out. We didn't make a ton of these. These guys are going to sell out. And I'd love for you to get your hands on one of them because they're so dope. They're so dope. And it comes with a whole bunch of like liner notes and pictures and special stuff, the things that really went into making this record.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 500.174,
+      "endSec": 519.252,
+      "text": "And I want you to get your hands on it. So go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the show notes or the bio or wherever you're watching this to pick up your copy. You know, they're going to sell out. We really did not make very many of these and I want you to have it. It's like a collector's item.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 519.252,
+      "endSec": 526.252,
+      "text": "So thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 526.9,
+      "endSec": 531.35,
+      "text": "And that probably started in 2013 because",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 531.35,
+      "endSec": 531.8,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 531.8,
+      "endSec": 545.022,
+      "text": "I was just making music and logic and like I started to get curious like what is this tool I'm putting it on but I don't. Know what it's doing true",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 545.022,
+      "endSec": 564.672,
+      "text": "So for somebody that's listening and they're relatively, you know, outside of the music making process, how would you describe, obviously this is kind of a difficult thing to describe, but compression just as in terms of like, what did you think it was? How is your conceptualization of it evolved? Like what is its purpose? Why do people talk about it so much? Why is it so important?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 565.372,
+      "endSec": 588.768,
+      "text": "I don't really know what it was You know, one of its purposes is to reduce the dynamic range of audio, which essentially, you know, says, okay, we're going to pull down the really, really high parts so that then we can bring up.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 588.768,
+      "endSec": 602.78,
+      "text": "the overall volume by then being able to bring up the lower parts it's like by by bringing uh down the top we can then bring up up everything a little bit so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 602.78,
+      "endSec": 602.9799999999999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 602.9799999999999,
+      "endSec": 622.3900000000001,
+      "text": "uh for the music to translate to like a record or or whatever the medium is it's like a tool for you know taking audio and uh just helping it to to fit within the confines of the meat the media Um,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 622.3900000000001,
+      "endSec": 622.59,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.59,
+      "endSec": 622.74,
+      "text": "so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 622.74,
+      "endSec": 622.94,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.94,
+      "endSec": 640.3900000000001,
+      "text": "it's like, it took me probably three or four years before I could really, really hear it. And I, I thought about it a lot, like,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 640.3900000000001,
+      "endSec": 640.5400000000001,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 640.5400000000001,
+      "endSec": 640.8900000000001,
+      "text": "just",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 640.8900000000001,
+      "endSec": 641.19,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.19,
+      "endSec": 670.196,
+      "text": "trying to hear it, study it, use it. It's like, first and foremost, it's a tool. It's not like a magic box or anything like that. It's a tool that you can use. And it's also a tool that you can really easily mess up the music with if you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 670.196,
+      "endSec": 670.296,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 670.296,
+      "endSec": 672.146,
+      "text": "don't know how to use it.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 672.146,
+      "endSec": 672.646,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 673.652,
+      "endSec": 677.0020000000001,
+      "text": "Or if you can't hear what it's doing, yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 677.0020000000001,
+      "endSec": 700.552,
+      "text": "I have done that. I think everybody has, you know, you over compress, you under compress. There's a sweet spot. There's a Goldilocks zone of, you know, you suck out all of the vibe and the dynamics of something or you leave it too raw and now the record's like got too many peaks and valleys or you change the tonal, the timbral kind of essence of the thing by, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 700.552,
+      "endSec": 726.1443944636678,
+      "text": "there's a lot of you know, different parameters and it, uh, you know, the main being, being the threshold, which is like, you know, the, the peak level that you set that says, hey, if anything goes over this, uh, the compressor is going to pull it down.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 726.1443944636678,
+      "endSec": 744.0640000000001,
+      "text": "Um, and then the ratio is basically uh how hard it's going to pull it down uh like how much of that information it's going to push down uh like a lower i tend to use lower ratios especially",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 744.0640000000001,
+      "endSec": 744.5640000000001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 744.5640000000001,
+      "endSec": 758.1640000000001,
+      "text": "in mastering uh a lower ratio is going to be more transparent a higher ratio uh brings it more into what is called limiting and that",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 758.964,
+      "endSec": 790.962,
+      "text": "uh is also useful but can be less transparent um and then not all compressors have uh attack and release but Yes. that is another big part of it um and i think that part really excited me because i re i realized Oh, you can use that to the advantage of the music. Like I'm a drummer, so it's important to me that music feels good, has a great groove.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 791.1619999999999,
+      "endSec": 791.3119999999999,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.3119999999999,
+      "endSec": 791.5619999999999,
+      "text": "And",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 791.5619999999999,
+      "endSec": 791.762,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.762,
+      "endSec": 806.512,
+      "text": "I learned that, so basically for those who don't know, the attack is how quickly the compressor clamps down on the signal.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 806.512,
+      "endSec": 830.928,
+      "text": "after it passes over the threshold and then the release is you know how long it takes for it to go back to normal being uncompressed and that has a time component so if the music has a groove And your compressor hasn't attacked and a release.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 830.928,
+      "endSec": 841.428,
+      "text": "If you're listening carefully, you can set it in such a way that it works with the groove, enhances the groove.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 843.7280000000001,
+      "endSec": 852.5780000000001,
+      "text": "You can also try to make it stay transparent and just get out of the way and maybe you don't want people to hear it at all.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 852.8280000000001,
+      "endSec": 853.378,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 854.612,
+      "endSec": 865.862,
+      "text": "But it is cool in that rhythmic sense of like, oh, you can use it to take like take something that's already got a groove and enhance it more.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 866.312,
+      "endSec": 880.312,
+      "text": "Yes. And I feel like some people have heard that, especially like dance music or music that's got a really loud kick drum. I've seen on subreddits and stuff where people have been like, why does the cymbal get so quiet every time there's a kick drum?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 881.076,
+      "endSec": 906.476,
+      "text": "Sure. And yeah, that would be what's called actually like people sort of use the term side chaining loosely. People will say you've got a side chain, you know, the bass to the kick or whatever. Technically, the side chain is just whatever is whatever.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 906.476,
+      "endSec": 935.576,
+      "text": "signal is triggering the compressor to work uh usually that's the incoming audio uh so it's like working on what's coming in but in the case of dance music uh you're now telling the compressor uh i don't want it to compress uh Say the bass part,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 935.726,
+      "endSec": 958.226,
+      "text": "bass for example, that's like bass and kick are a common a common duo I don't want the compressor to compress the bass depending on what the bass is doing you want to set I want to set the input sidechain input",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 959.38,
+      "endSec": 988.43,
+      "text": "as the kick drum so now the compressor is um clamping down and opening up to the kick drum instead of the bass and that uh gives the music sort of this sense of uh almost push and pull or or you know some people say breathing if you if you really do it extreme but that technique you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 988.852,
+      "endSec": 1010.852,
+      "text": "is sort of like what really helps like edm and electronic music pop because it's like every because every time the kick hits it's sort of pulling everything else down to make room for the kick uh to hit so the kick can hit harder uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1001.9140022500001,
+      "endSec": 1009.9240022500001,
+      "text": "it's sort of pulling everything else down to make room for the kick. to hit so the kick can hit harder sure",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1009.9240022500001,
+      "endSec": 1026.77400225,
+      "text": "Mm hmm. And you can approximate this also without a compressor and just using faders. And so like you can take your fader and write it down every time a kick happens, or you can set a sidechain on the compressor, they sound slightly different because the compressor is doing different things and it has, you know, certain amount of saturation and stuff like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1026.77400225,
+      "endSec": 1035.96600225,
+      "text": "But you can literally like that this is something that, you know, some people do they'll draw in autumn volume automation is what it called is called so that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1035.96600225,
+      "endSec": 1036.11600225,
+      "text": "yeah",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1036.11600225,
+      "endSec": 1056.51600225,
+      "text": "every time a kick happens there's nothing in the way because you want to hear the full impact of that kick and kick driven music so it's punching you in the chest and you don't want another big bass part kind of in the way of that because then it all just gets muddy and and kind of less uh transparent um and so you get that you know kind of sound symbols and all that stuff it's cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1056.51600225,
+      "endSec": 1066.62600225,
+      "text": "that's what you just did with your hands is like a good is a good visualization of compression like almost almost like a you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1066.62600225,
+      "endSec": 1066.82600225,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1066.82600225,
+      "endSec": 1078.17600225,
+      "text": "know like that that's the attack and the release happening uh or like here's a signal going up and then the compressor is pulling it back down you know it's like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1080.30000225,
+      "endSec": 1080.30000225,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1080.30000225,
+      "endSec": 1080.75000225,
+      "text": "Um,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1080.75000225,
+      "endSec": 1081.00000225,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1081.00000225,
+      "endSec": 1081.15000225,
+      "text": "oh,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1081.15000225,
+      "endSec": 1087.7000022500001,
+      "text": "extension and the and I actually think that release is not talked about enough. Attack is very obvious.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1087.7000022500001,
+      "endSec": 1088.30000225,
+      "text": "let's talk, let's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1088.30000225,
+      "endSec": 1088.50000225,
+      "text": "Let's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1088.50000225,
+      "endSec": 1088.75000225,
+      "text": "talk about",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1088.75000225,
+      "endSec": 1108.51600225,
+      "text": "talk it. about release because attack is like you do something loud. I want it to react really quickly or really slowly. But then the release that that pumping nature the the return back to zero like you were calling it. I think that it's I think that it's not thought about enough, especially by a lot of bedroom producers and a lot of times they set it to auto. I actually don't even really know what Otto does.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1109.01600225,
+      "endSec": 1109.66600225,
+      "text": "Me either.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1109.81600225,
+      "endSec": 1114.21600225,
+      "text": "So I'd love to talk a little bit more about release. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1115.86600225,
+      "endSec": 1128.7960022500001,
+      "text": "Release is interesting. I mean, it's like, if you listen, if you just, I mean, okay, so In general terms,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1128.89600225,
+      "endSec": 1155.0752703888013,
+      "text": "a quick release is going to bring the signal back to uncompressed more quickly at the expense of more distortion, which means you can get a louder sound, but it's going to be more distorted. A slower release, depending on the program material, is going to...",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1155.0752703888013,
+      "endSec": 1168.82600225,
+      "text": "let the signal come back to normal in such a way that it's uh less distorted it's like because less processing has to happen less quickly i",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1168.82600225,
+      "endSec": 1169.62600225,
+      "text": "okay i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1169.62600225,
+      "endSec": 1171.57600225,
+      "text": "guess is one way you could look at it um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1171.57600225,
+      "endSec": 1182.22600225,
+      "text": "guess it like pulling out of plugins does like thinking about like how the actual hardware worked is that is that true for something like 1176 like the classic like fast uh compressor",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1182.22600225,
+      "endSec": 1192.98400225,
+      "text": "totally so if you have an 11 uh if you have an 1176 um you know and you put it it's great that's great on bass i feel like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1192.98400225,
+      "endSec": 1193.18400225,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1193.18400225,
+      "endSec": 1194.38400225,
+      "text": "once",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1194.38400225,
+      "endSec": 1195.03400225,
+      "text": "Agreed.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1195.03400225,
+      "endSec": 1204.93400225,
+      "text": "once once i sort of learned the sound of that you can hear it on so many records from the 70s it's like so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1204.93400225,
+      "endSec": 1205.48400225,
+      "text": "That's crazy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1205.48400225,
+      "endSec": 1214.20800225,
+      "text": "on that compressor when you put it to a fast attack it adds like this beautiful fuzzy distortion um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1214.20800225,
+      "endSec": 1214.65800225,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1214.65800225,
+      "endSec": 1237.85800225,
+      "text": "that's like pleasing um and that would be like that compressor is like a colorful you know aggressive compressor it's it has a the possibility to have a really quick attack and then a lot of people like to set the release",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1238.9880022500001,
+      "endSec": 1252.13800225,
+      "text": "um at the fastest possible uh which just leaves it with just yeah a nice a nice pleasing distortion that sounds",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1252.13800225,
+      "endSec": 1252.4880022500001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1252.4880022500001,
+      "endSec": 1253.18800225,
+      "text": "great",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1253.53800225,
+      "endSec": 1253.83800225,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1254.57200225,
+      "endSec": 1254.72200225,
+      "text": "Um,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1254.72200225,
+      "endSec": 1255.22200225,
+      "text": "and it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1255.22200225,
+      "endSec": 1255.42200225,
+      "text": "oh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1255.42200225,
+      "endSec": 1268.72200225,
+      "text": "funny talking about distortion is sounding great too because i feel like to some non-musicians they think like oh distortion is like a negative or it's it's like rock guitars but it's like no there's there's distortion on pretty much everything you hear it's just yeah, controlling",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1268.72200225,
+      "endSec": 1268.82200225,
+      "text": "distortion",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1268.82200225,
+      "endSec": 1269.22200225,
+      "text": "it yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1269.22200225,
+      "endSec": 1303.21200225,
+      "text": "is, can sound good or bad. And a lot of it has to do with not just like what you're running the audio through, although that does make a difference. In theory, if you are to run audio through any piece of equipment, whether it is digital or analog, if it's going in the outputs or in the inputs and out the outputs, the signal will be degraded. Some",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1303.21200225,
+      "endSec": 1303.46200225,
+      "text": "Hmm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1303.46200225,
+      "endSec": 1342.09400225,
+      "text": "way. Some people will say, you know, this is the completely transparent compressor or whatever effect, but really everything imparts a little tiny bit of distortion, which could then be thought of as like the color, a color to the sound or a sound character. And distortion like naturally has, you know, what's called harmonic overtones.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1342.09400225,
+      "endSec": 1354.79400225,
+      "text": "And these are these notes that start to happen above the fundamental note of the source.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1356.90800225,
+      "endSec": 1376.1662190332167,
+      "text": "When you have what's called second and third order harmonics, that's like a natural, you can hear that out in nature. That's like it happens naturally and it accentuates the sound and makes it sound pleasing and warmer.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1376.1662190332167,
+      "endSec": 1393.43600225,
+      "text": "And then there's distortion that might hurt your ears because it's doesn't have those same overtones or it's adds a lot of harshness in the mid-range my",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1393.43600225,
+      "endSec": 1394.0360022500001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1394.0360022500001,
+      "endSec": 1407.2860022500001,
+      "text": "ears are really sensitive to that and that's a lot of what I listen for in mastering is the mid-range and I feel like that's where",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1408.07600225,
+      "endSec": 1417.17600225,
+      "text": "human ears are most sensitive to distortion like if there's if there's like a not so good sounding distortion in the mid-range like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1417.17600225,
+      "endSec": 1417.57600225,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1417.57600225,
+      "endSec": 1422.07600225,
+      "text": "that's the kind of thing that's going to make your ears start ringing at a concert at least",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1422.07600225,
+      "endSec": 1423.57600225,
+      "text": "Yeah, right, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1423.57600225,
+      "endSec": 1427.0260022500001,
+      "text": "for me so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1427.0260022500001,
+      "endSec": 1428.2760022500001,
+      "text": "Yeah, yeah, no, I get it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1430.12600225,
+      "endSec": 1447.92400225,
+      "text": "distortion Light compression is also a tool. It's like it happens whether you want it to or not, but then it can also be used as a creative tool, whether",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1447.92400225,
+      "endSec": 1448.42400225,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1448.42400225,
+      "endSec": 1457.5240022500002,
+      "text": "it's like a fuzz box for guitar, which is like just going to distort something into oblivion or...",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1457.5240022500002,
+      "endSec": 1459.07400225,
+      "text": "Yeah. Love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1460.10800225,
+      "endSec": 1486.65800225,
+      "text": "The stuff that the processors that I'm using in mastering are way, way much more subtle. It's not making stuff sound blown out. It's just enhancing things, making it sound a little warmer, which helps it translate better to, say, a phone speaker or...",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1486.65800225,
+      "endSec": 1488.30800225,
+      "text": "Sure, right. Good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1489.03600225,
+      "endSec": 1491.43600225,
+      "text": "you know, whatever you're listening on.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1491.78600225,
+      "endSec": 1501.53600225,
+      "text": "Yeah, and that's a really, I think that's a good segue to talk a little bit about kind of your process and some of the goals that you go into mastering trying to achieve because I think that's a really interesting,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1501.63600225,
+      "endSec": 1522.1600022500002,
+      "text": "you know, modern ever moving target is what are people listening to the song on and like how do we optimize to make it sound good on that but also still on hi-fi headphones and speaker systems and stuff like that. Just curious about yeah, the goals that you set out and then kind of kind of the process that you you try and work through to be able to you'll hit those goals yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1522.1600022500002,
+      "endSec": 1536.06000225,
+      "text": "My goal is to help the music shine. Sound as good as it can. I know that that's relative, but it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1536.06000225,
+      "endSec": 1541.4600022500001,
+      "text": "it's the best kind of goal the best kind of goals are relative it's it's you know you don't want to just be a hammer looking for a nail",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1542.38000225,
+      "endSec": 1567.88000225,
+      "text": "um you know people's music is going to be listened to on all different sorts of speakers so i want to make sure that it sounds great on all of those uh granted like a crappy phone speaker isn't going to sound as good as a nice stereo setup but",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1567.88000225,
+      "endSec": 1568.38000225,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1568.38000225,
+      "endSec": 1590.3500022500002,
+      "text": "i am of the belief that if you make a good master for like if it sounds great in my studio on a full spectrum system um that's gonna sound the best on a phone like just the music is great it's gonna sound the best on whatever um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1590.3500022500002,
+      "endSec": 1591.25000225,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1591.25000225,
+      "endSec": 1604.9220022499999,
+      "text": "so if there's just one song i'm gonna take One approach, and if it's a full album, I'll take another approach,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1604.97200225,
+      "endSec": 1605.07200225,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1605.07200225,
+      "endSec": 1609.3720022500002,
+      "text": "which also is important to bring up, like,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1609.3720022500002,
+      "endSec": 1609.57200225,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1609.57200225,
+      "endSec": 1645.87600225,
+      "text": "I see a lot of tips online that are like one mastering, do this, always do this, and I think it's like really important to take that stuff with a grain of salt. And even my... My humble advice, because every song I master, I approach it differently. There's not really a one-size-fits-all approach to mastering, but I'll listen to it and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1645.87600225,
+      "endSec": 1646.47600225,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.47600225,
+      "endSec": 1671.7760022500001,
+      "text": "just really focus in. try and take note of what sounds great if there's any things that you know poke out at me as like sounding a little off and then I'll usually have a conversation with the artist kind",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1671.7760022500001,
+      "endSec": 1672.2760022500001,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1672.2760022500001,
+      "endSec": 1693.07600225,
+      "text": "of like asking what they think and setting my intention like hey I'd like to maybe work on this area a little bit I think if I say try to bring the vocals forward a little bit that will help the music translate better or",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1693.07600225,
+      "endSec": 1693.6760022500002,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1693.6760022500002,
+      "endSec": 1701.53400225,
+      "text": "I think the bass is a little out of control I might try to reign it in a hair um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1701.53400225,
+      "endSec": 1701.8840022499999,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1701.8840022499999,
+      "endSec": 1701.98400225,
+      "text": "um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1701.98400225,
+      "endSec": 1711.1340022499999,
+      "text": "are you talking about this in terms of like where you're going to have your process or kind of giving like mixed notes that it would kind of help you like with interaction",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1711.1340022499999,
+      "endSec": 1711.3840022499999,
+      "text": "that's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1711.3840022499999,
+      "endSec": 1712.28400225,
+      "text": "or a little bit of both yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1712.28400225,
+      "endSec": 1714.1340022499999,
+      "text": "what that depends on like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1714.1340022499999,
+      "endSec": 1714.3840022499999,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1714.3840022499999,
+      "endSec": 1726.56600225,
+      "text": "how like one i guess like the deadline how much time the person has uh if there's something that i think would be better fixed in the mix uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1726.56600225,
+      "endSec": 1727.01600225,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1727.01600225,
+      "endSec": 1758.3320022500002,
+      "text": "i'll have that conversation and be like if you have the time i think you know you should try to fix this thing in the mix rather than me doing it in mastering um you know i'll i'll master anything i'm not gonna say i'm sorry i i can't master this for you it's like uh cliffhanger or you know i i'd rather it not be but uh it's like sometimes",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1760.38200225,
+      "endSec": 1779.36800225,
+      "text": "i have to discern whether or not i say hey hey you should try and fix this in the mix or you know what it's probably actually going to be best if i just sort of follow my intuition and and fix fix it on my end so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1779.36800225,
+      "endSec": 1780.06800225,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1780.06800225,
+      "endSec": 1786.81800225,
+      "text": "mastering is really I think it's highly intuitive I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1786.81800225,
+      "endSec": 1787.4680022500002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1787.4680022500002,
+      "endSec": 1807.67800225,
+      "text": "think people look at it as like this really technical thing and it does have that element to it of hitting like loudness targets or you know stuff like that but i",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1808.97800225,
+      "endSec": 1828.72800225,
+      "text": "really think it's like um there's a great interview with a great mastering engineer dave kutch uh who's done um some of beyonce's records and you know he's like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1829.77200225,
+      "endSec": 1847.6220022500002,
+      "text": "I think Dave from Sada asked him, you know, how do you know when it's, what's your process? And he's like, you know, it's don't overthink it. You know, he's like, close your eyes and listen to it. And if it feels good and sounds good, then it probably is, you know.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1847.6220022500002,
+      "endSec": 1848.6720022499999,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1854.22000225,
+      "endSec": 1858.67000225,
+      "text": "Anyway, if it's a whole album, say it's like 10 songs,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1858.92000225,
+      "endSec": 1859.42000225,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1859.42000225,
+      "endSec": 1873.87000225,
+      "text": "I'm going to take those same ideas of listening through, noticing what I like, don't like, I shouldn't say don't like, but like what needs to be addressed and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1873.87000225,
+      "endSec": 1874.62000225,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1874.62000225,
+      "endSec": 1879.5200022499998,
+      "text": "then sort of note that on a song by song basis and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1879.5200022499998,
+      "endSec": 1879.92000225,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1879.92000225,
+      "endSec": 1887.42000225,
+      "text": "then um because with an album i want it to sound cohesive that's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1887.42000225,
+      "endSec": 1887.57000225,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1887.57000225,
+      "endSec": 1888.17000225,
+      "text": "really important it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1888.17000225,
+      "endSec": 1889.82000225,
+      "text": "yes uh yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1889.82000225,
+      "endSec": 1894.5200022499998,
+      "text": "like someone could have recorded three of the songs in one studio three",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1894.5200022499998,
+      "endSec": 1894.67000225,
+      "text": "good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1894.67000225,
+      "endSec": 1895.92000225,
+      "text": "in another uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1895.92000225,
+      "endSec": 1896.22000225,
+      "text": "point different",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1896.22000225,
+      "endSec": 1896.62000225,
+      "text": "different",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1896.62000225,
+      "endSec": 1899.17000225,
+      "text": "producers different mixing engineers oftentimes yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1899.17000225,
+      "endSec": 1908.9220022499999,
+      "text": "mixers all mixed um and My goal is to give it like this sense of cohesion",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1908.9220022499999,
+      "endSec": 1909.57200225,
+      "text": "Uh-huh. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.57200225,
+      "endSec": 1910.8720022500002,
+      "text": "that makes",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1910.8720022500002,
+      "endSec": 1912.3720022500002,
+      "text": "You're not because no one else will.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1912.3720022500002,
+      "endSec": 1916.6720022499999,
+      "text": "everything gel better, you know,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1916.6720022499999,
+      "endSec": 1916.72200225,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1916.72200225,
+      "endSec": 1930.5180022499999,
+      "text": "I don't want to like make things that are unique go away, it's just sort of about giving like a polish that brings everything together. um yeah",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1930.5180022499999,
+      "endSec": 1952.81800225,
+      "text": "i mean i've been in that position as a mixer is like i i'll mix two or three of the 10 song record and just pray that the mastering engineer knows what they're doing because it's like please i don't want mine to sound totally different than everyone else's or like the low end is feels completely different in the middle of the record or something like that um it's it's a little stressful from the mixing engineer perspective yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1952.81800225,
+      "endSec": 1957.67600225,
+      "text": "yeah yeah sometimes sometimes i'll start just with gain Um,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1957.67600225,
+      "endSec": 1957.87600225,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1957.87600225,
+      "endSec": 1958.62600225,
+      "text": "like,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1958.62600225,
+      "endSec": 1959.0760022499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1959.0760022499999,
+      "endSec": 1991.00000225,
+      "text": "I feel like that's such an underrated tool, maybe the most important, just turning up the volume or turning it down. It's like if you're delivered 10 mixes for 10 songs from three different mixers, like just from my personal musical taste. uh i'm gonna go through and maybe turn some of them up or down a hair uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1991.00000225,
+      "endSec": 1991.30000225,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1991.30000225,
+      "endSec": 1995.2000022500001,
+      "text": "before i even add eq or compression uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1995.2000022500001,
+      "endSec": 1996.05000225,
+      "text": "Totally makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1995.9780045,
+      "endSec": 2013.6280045,
+      "text": "so you know it's like the vocal sort of sound similar from you know they're not like just sort of bringing things making little adjustments so it sounds like everything's just more cohesive volume cohesive volume wise",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 1996.05000225,
+      "endSec": 2010.55000225,
+      "text": "just so you know it's like the vocal sort of sound similar from you know they're not like just sort of bringing things making little adjustments so it sounds like everything's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2014.9080045,
+      "endSec": 2016.8580045,
+      "text": "I think that's a great starting point.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2017.2080045,
+      "endSec": 2040.4380045,
+      "text": "I agree. And I mean, I feel the same way with mixing where it's like. before you do all the fancy stuff it's just like make sure your game staging is in like this is going into this is going into this is not all screwed up make sure that there isn't something that's blowing everybody else out make sure there isn't some rumble or weird thing in a place that is not intended to be you know just set the table for yourself before you start you know cooking or whatever make",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2040.4380045,
+      "endSec": 2040.7880045000002,
+      "text": "Yeah",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2040.7880045000002,
+      "endSec": 2049.6700045000002,
+      "text": "sure that do the easy stuff like do the do the simple foundational stuff before you end up like having to use a tool will to solve a problem you could have solved at",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2049.6700045000002,
+      "endSec": 2049.7700045,
+      "text": "Yeah.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2049.7700045,
+      "endSec": 2051.6200045,
+      "text": "the very beginning of the stream kind of thing yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2052.1200045,
+      "endSec": 2067.1793652305937,
+      "text": "It's definitely a less is more. I think less is more is important with mastering. When I started, I was probably doing more. And I think that I'd like to think that I have like a producer's ear.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2067.1793652305937,
+      "endSec": 2093.6420045,
+      "text": "I mean, I make music and You know, I love all genres of music and I'm just a huge music lover and I'd like to think that some people maybe hired me with that in mind, knowing like he might add a little bit of that producer ear to it instead",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2093.6420045,
+      "endSec": 2094.1420045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2094.1420045,
+      "endSec": 2099.5920045000003,
+      "text": "of just doing a really clinical mastering approach.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2099.6420045,
+      "endSec": 2100.1420045,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2102.0120045,
+      "endSec": 2104.6620045,
+      "text": "Now I'm more landing somewhere in the middle.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2105.4620045,
+      "endSec": 2105.8620045000002,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2105.8620045000002,
+      "endSec": 2113.2120045,
+      "text": "Like I'll take a liberty if I think that I need to, but I don't want to change the sound too much.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2113.2120045,
+      "endSec": 2113.6620045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2118.9120045,
+      "endSec": 2142.8680045,
+      "text": "So, okay, I listen through, take note of the things that I think need tweaking. And then I'll usually then pick if it's a group of songs, the first song to start on, maybe that's like the single sort of use that is a reference volume for the other tracks.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2143.0180045,
+      "endSec": 2143.5680045,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2144.7680045,
+      "endSec": 2161.2600045,
+      "text": "If I'm mastering just one single for an artist. I don't have other songs by that artist to reference by, so I'm just sort of going off of, say, trends, like, and, you know, just like genre",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2161.2600045,
+      "endSec": 2161.7100045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2161.7100045,
+      "endSec": 2163.1100045000003,
+      "text": "dependent,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2163.1100045000003,
+      "endSec": 2163.3100045,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2163.3100045,
+      "endSec": 2163.8100045,
+      "text": "you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2163.8100045,
+      "endSec": 2165.0600045,
+      "text": "genre-dependent trends, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2165.0600045,
+      "endSec": 2179.1600045,
+      "text": "know, like a hip hop track, I wouldn't want the master to be really quiet. I'm going to base the loudness of it off of other records that are already released as finished.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2179.9320045,
+      "endSec": 2180.1320045,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2180.1320045,
+      "endSec": 2208.1560045,
+      "text": "records um so i work with like a hybrid setup that's analog and digital so i will usually first do any like corrective stuff in the computer like if there's some frequencies that are popping out uh or eqing that needs to be done uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2208.1560045,
+      "endSec": 2208.6560045,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2208.6560045,
+      "endSec": 2229.2060045000003,
+      "text": "or de-essing uh which i don't always use but sometimes and for those who don't know de-essing is essentially compression for a very specific frequency range that correlates to the you know the s's and the",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2230.9720045,
+      "endSec": 2238.6720045,
+      "text": "you know different people's voices have have more of a s or not and uh that doesn't always translate",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2238.6720045,
+      "endSec": 2247.3720045,
+      "text": "squeaky acoustic guitars i just recorded a very squeaky acoustic guitar and i used ds to really tame that sucker and i'm glad",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2247.3720045,
+      "endSec": 2247.4220045,
+      "text": "yeah",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2247.4220045,
+      "endSec": 2247.6220045,
+      "text": "i did",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2247.6220045,
+      "endSec": 2257.8220045000003,
+      "text": "de-essing de-essing works well on acoustic guitars too um you can overdo it i want i've learned that the hard way from a client telling me you know like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2259.0040045,
+      "endSec": 2288.8240045000002,
+      "text": "uh my vocals sound a little weird to me um you know so it's like that's very small frequency range uh can sound bad if it's like the way that it translates to vinyl or your phone or whatever you know it'll distort in a way that's sort of like not always flattering but",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2288.8240045000002,
+      "endSec": 2289.2740045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2289.2740045,
+      "endSec": 2311.6740045,
+      "text": "then sometimes it's good to leave it in as part of this part of the singer's sound maybe they want it left in uh so i'll do like corrective things first in the computer um and then i'll send send it out to my analog",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2312.7320045,
+      "endSec": 2323.8320045,
+      "text": "chain um i want to take care of that stuff first because it's like the analog chain is what kind of makes things more flattering uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2323.8320045,
+      "endSec": 2324.0320045,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2324.0320045,
+      "endSec": 2343.4120045,
+      "text": "adds sort of like a little more depth uh maybe warmth or or a nice like sheen or polish so it's like i wouldn't want to do that and then D.S. I just",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2343.4120045,
+      "endSec": 2343.4620045,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2343.4620045,
+      "endSec": 2345.4120045,
+      "text": "want to like anything that's like anything",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2345.4120045,
+      "endSec": 2345.6120045000002,
+      "text": "that and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2345.6120045000002,
+      "endSec": 2354.4120045,
+      "text": "that's like a problematic I kind of want to just take care of Yeah, and the computer and then oh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2354.4120045,
+      "endSec": 2361.1120045000002,
+      "text": "sometimes those analog transistors and stuff can pull make those problems worse if you don't deal with them on the front end you can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2361.1120045000002,
+      "endSec": 2361.1620045,
+      "text": "Yeah",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2361.1620045,
+      "endSec": 2364.2620045000003,
+      "text": "like run something through a bit of kit and then now it's you know blown",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2364.2620045000003,
+      "endSec": 2364.6620045,
+      "text": "I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2364.6620045,
+      "endSec": 2364.7620045000003,
+      "text": "out",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2364.7620045000003,
+      "endSec": 2371.6600045,
+      "text": "mean a big part of mastering Is making tracks louder? Like, I'm not going to lie, it's like probably",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2371.6600045,
+      "endSec": 2372.1600045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2373.8600045000003,
+      "endSec": 2395.8600045000003,
+      "text": "every master that I deliver is going to be at least a little bit louder than what was sent to me. That's sort of common practice, unless it's like, you know, a genre that doesn't really need that. But there is an element of wanting things to be competitive and punch.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2396.1100045000003,
+      "endSec": 2396.5100045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2397.1160045,
+      "endSec": 2400.1160045,
+      "text": "Not sound weak next to the other tracks on a playlist.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2400.2660045000002,
+      "endSec": 2419.2160045,
+      "text": "Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot dot dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2419.2160045,
+      "endSec": 2428.1584287424243,
+      "text": "Under there it says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithm. The algorithm's all that stuff to share it out with the world.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2428.1584287424243,
+      "endSec": 2444.5700045000003,
+      "text": "I know that it's a lot to ask, but if you could please, please, please, just please just hit those three dots and a five star would really help us out and helps us, you know, get the get the word out and spread the love of music. So thank you. If you're listening on YouTube, you know what to do. Like, subscribe, all that good stuff. Thank you so much. And here's the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2444.9200045000002,
+      "endSec": 2446.6700045000002,
+      "text": "Let's see. What were we just talking So about right",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2446.6700045000002,
+      "endSec": 2446.7200045,
+      "text": "so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2446.7200045,
+      "endSec": 2447.2200045,
+      "text": "before that?",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2447.2200045,
+      "endSec": 2450.8700045,
+      "text": "we're talking about you fix the stuff in the computer, de-essing and some",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2450.8700045,
+      "endSec": 2451.4700045,
+      "text": "OK, yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2451.4700045,
+      "endSec": 2453.4200045000002,
+      "text": "of the yeah, things yeah. when you hit the go for analog.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.0440045,
+      "endSec": 2462.9440045,
+      "text": "so if you yeah say you have something like a weird frequency or something that needs to be de-essed um if",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2464.3940045,
+      "endSec": 2468.7440045000003,
+      "text": "you make it loud if you don't address that and then make the track louder like then",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2468.7440045000003,
+      "endSec": 2469.3440045,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2469.3440045,
+      "endSec": 2472.8440045,
+      "text": "you're just going to make that louder so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2473.1940045,
+      "endSec": 2473.6440045,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2474.5940045,
+      "endSec": 2488.6920045,
+      "text": "it's like an artist might not hear that that stuff uh and if i don't treated or adjusted to taste like i might give them if they want a loud master they're gonna hear it hear",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2488.6920045,
+      "endSec": 2488.9420045,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2488.9420045,
+      "endSec": 2489.2420045,
+      "text": "that",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2489.2420045,
+      "endSec": 2489.2920045,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2489.2920045,
+      "endSec": 2521.2180045,
+      "text": "that particular micro thing that maybe someone might not notice but maybe it drives them nuts that thing is going to get made louder so it's like yeah i want to take i want to take care of that before um I add the flattering stuff in analog, you know, like, which is like, you know, light saturation, compression, EQ, limiting, sometimes clipping.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2523.2180045,
+      "endSec": 2526.0680045,
+      "text": "Yeah, I'd be curious to dig deeper into clipping,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2526.0680045,
+      "endSec": 2526.1680045000003,
+      "text": "Oh,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2526.1680045000003,
+      "endSec": 2527.0680045,
+      "text": "but we can get there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2527.0680045,
+      "endSec": 2554.0516533549617,
+      "text": "yeah, yeah. I mean, for those who don't know, clipping is like, I mean, clipping is essentially just distorting something that I believe like if distortion is a range, a spectrum, so like saturation, soft saturation would be considered like light distortion.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2554.0516533549617,
+      "endSec": 2571.4940045000003,
+      "text": "And clipping could be seen as more uh of like hitting the hitting the you know more heavy distortion although there's some like soft clipping too so i shouldn't say",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2571.4940045000003,
+      "endSec": 2571.5440045,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2571.5440045,
+      "endSec": 2571.9940045000003,
+      "text": "if",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2571.9940045000003,
+      "endSec": 2572.1940045,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2572.1940045,
+      "endSec": 2572.2440045000003,
+      "text": "something's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2572.2440045000003,
+      "endSec": 2572.3440045,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2572.3440045,
+      "endSec": 2577.7940045,
+      "text": "if something's clipped it's gonna sound nasty uh but",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2579.1320045,
+      "endSec": 2579.1320045,
+      "text": "But",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2579.1320045,
+      "endSec": 2579.3320045,
+      "text": "Yeah.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2579.3320045,
+      "endSec": 2586.5320045,
+      "text": "I feel like that's that's maybe just how the most people would perceive clipping, you know, like think of clipping is like this like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.5320045,
+      "endSec": 2586.8820045,
+      "text": "If",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2586.8820045,
+      "endSec": 2589.8320045,
+      "text": "that kind of square wave looking thing just in their stereo",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2589.8320045,
+      "endSec": 2600.3140045,
+      "text": "someone sends me a mix that already has clipping, that means that there's like... I'm talking about digital clipping, like hitting the",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2600.3140045,
+      "endSec": 2600.8640045,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2600.8640045,
+      "endSec": 2611.1640045000004,
+      "text": "digital ceiling of zero dB full scale of like you're at the top of the DAW, the DAW.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2611.1640045000004,
+      "endSec": 2611.4140045000004,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2613.9140045000004,
+      "endSec": 2636.5120045000003,
+      "text": "So kind of like how I said, if there's an imperfection or something annoying, clipping could fall under that. It's like if there's... If there's clipping in the mix, that means I'm just going to amplify that. I won't have room",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2636.5120045000003,
+      "endSec": 2636.9620045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2636.9620045,
+      "endSec": 2652.3620045000002,
+      "text": "to sort of bring the level up without also amplifying this unpleasant sounding thing. And mastering...",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2652.3620045000002,
+      "endSec": 2675.5860045,
+      "text": "clipping tends to more refer to if you're if you're using i mean you can do an analog or digital but the practice was more started in analog coming back into digital of clipping your analog to digital converters",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2675.8860045,
+      "endSec": 2678.3860045,
+      "text": "Interesting. It's a converter thing. I didn't know that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2678.8120045,
+      "endSec": 2679.7620045000003,
+      "text": "Yeah, I mean, yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2679.7620045000003,
+      "endSec": 2683.0120045000003,
+      "text": "Yeah, or at least it's some of its inception. I didn't know that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2683.6120045,
+      "endSec": 2710.2640045,
+      "text": "I mean, to be honest, I don't know. I'm sure that word was probably used pre-digital. But in mastering and today, I think that's what a lot of people think of. And there's a lot of like plugins now that are sort of emulating that practice. Now, what's important to understand is that not... all converters uh are",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2710.2640045,
+      "endSec": 2710.5140045,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2710.5140045,
+      "endSec": 2710.9140045000004,
+      "text": "created",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2710.9140045000004,
+      "endSec": 2711.0140045,
+      "text": "totally,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2711.0140045,
+      "endSec": 2712.3140045,
+      "text": "equal um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2712.3140045,
+      "endSec": 2719.7140045,
+      "text": "totally. And they are expensive when you get up there. The converters are like a good exponential growth",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2719.7140045,
+      "endSec": 2720.2140045,
+      "text": "they they",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2720.2140045,
+      "endSec": 2720.4640045,
+      "text": "chart.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2720.4640045,
+      "endSec": 2738.5280045,
+      "text": "they do get expensive um and and mastering yeah clipping would be like i'm going to hit The converters on my capture. So it's like if I have the song in my computer, I'm",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2738.5280045,
+      "endSec": 2739.0780045,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2739.0780045,
+      "endSec": 2764.1000045,
+      "text": "going to send it out to analog and then recapture it back in to digital. And that's my master more or less. So the clipping would be hitting the ceiling of the analog to digital converter on the capture. And it's a genre-dependent thing.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2764.1000045,
+      "endSec": 2764.5500045,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2764.5500045,
+      "endSec": 2764.8000045,
+      "text": "And",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2764.8000045,
+      "endSec": 2765.3000045,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2765.3000045,
+      "endSec": 2789.3720045,
+      "text": "it's also, like I said, I have the converters that I use can handle it well, so I can use it more liberally without having there be like inverse effects. But most converters, if you hit the ceiling, it can sound kind of nasty, you know, you start to get some. you know so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2789.3720045,
+      "endSec": 2790.0220045,
+      "text": "Okay, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2790.0220045,
+      "endSec": 2799.3220045,
+      "text": "not not so nice sounding sounds but really it's a tool it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2799.3220045,
+      "endSec": 2799.7720045,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2799.7720045,
+      "endSec": 2816.0980045,
+      "text": "a tool a tool to get loudness to more transparently shave off peaks and add a little bit of soft saturation that just helps give a louder punchy or master i",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2816.0980045,
+      "endSec": 2816.4980045,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2816.4980045,
+      "endSec": 2817.0480045,
+      "text": "think",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2817.0480045,
+      "endSec": 2817.4480045,
+      "text": "Do you think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2817.4480045,
+      "endSec": 2817.6480045,
+      "text": "one no",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2817.6480045,
+      "endSec": 2818.8980045,
+      "text": "that this is, oh, sorry.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2818.8980045,
+      "endSec": 2820.0980045,
+      "text": "no go ahead oh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2820.0980045,
+      "endSec": 2837.0480045,
+      "text": "Do you think that this is part of the loudness wars in terms of like, was that part of what, I know that CDs were also a big part of it and the radio stuff, but do you think the clipping A to D or going from analog back to digital was a key component of kicking off those wars?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2839.9000045000003,
+      "endSec": 2841.4000045000003,
+      "text": "In the modern sense, yes.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2841.4000045000003,
+      "endSec": 2842.1500045000003,
+      "text": "Yeah, the modern",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2842.1500045000003,
+      "endSec": 2842.2000045,
+      "text": "I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2842.2000045,
+      "endSec": 2842.5000045,
+      "text": "sense. Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2842.5000045,
+      "endSec": 2842.7000045,
+      "text": "feel",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2842.7000045,
+      "endSec": 2843.0000045,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2843.0000045,
+      "endSec": 2846.7500045,
+      "text": "like loudness wars has always existed, you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2846.7500045,
+      "endSec": 2847.1500045000003,
+      "text": "That's hot",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.1500045000003,
+      "endSec": 2847.3000045,
+      "text": "know,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2847.3000045,
+      "endSec": 2847.4500045,
+      "text": "take.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.4500045,
+      "endSec": 2847.6000045,
+      "text": "because",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2847.6000045,
+      "endSec": 2848.3000045,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2848.3000045,
+      "endSec": 2868.0000045,
+      "text": "it's like if you put on if you throw on an LP like or a 45 from the 60s like like there are tracks there are masters from the 70s that like are as loud as loud modern masters, you know.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2868.0000045,
+      "endSec": 2893.1500045000003,
+      "text": "the loudness wars is about wanting to have a competitively loud master but i think that that's something that people have always wanted so it's like certain certain records that are older like the vinyl when you play it it's like gonna sound a little more distorted because they were pushing it for a louder master um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2893.1500045000003,
+      "endSec": 2893.3500045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2893.3500045,
+      "endSec": 2908.9040045,
+      "text": "but in the modern sense the loudness wars yeah it does refer to partly to clipping your converters and trying to squeeze out as much loudness as possible to keep things competitive which",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2908.9040045,
+      "endSec": 2909.4040045,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2909.4040045,
+      "endSec": 2915.3040045000002,
+      "text": "is sort of like this you know endless loop it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2915.3040045000002,
+      "endSec": 2915.6540045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2915.6540045,
+      "endSec": 2924.8540045,
+      "text": "like clipping in the loudness wars is sort of like a polarizing thing",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2925.0040045,
+      "endSec": 2925.5540045000002,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2926.5880045000004,
+      "endSec": 2945.7380045,
+      "text": "Where some, I think some engineers will say you should not clip, don't do that, that's bad practice, you're just degrading things. I think the reality is, is that it's really genre dependent and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2945.7380045,
+      "endSec": 2946.2880045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2946.2880045,
+      "endSec": 2967.4580045000002,
+      "text": "certain kinds of music, like, for example. There's something called normalizing now, which is common to sort of after the master's delivered have the streaming services adjust the volume so everything kind of sounds in the same ballpark.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2967.5580045,
+      "endSec": 2968.0080045,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2968.6580045,
+      "endSec": 2980.9080045,
+      "text": "So they're saying, you know, you should deliver your music at this level because we're going to turn it down to this level if it goes over it. But the reality is...",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2981.9480045,
+      "endSec": 2988.5980045,
+      "text": "A master that is above that level and then turned down is going to sound different than,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2988.5980045,
+      "endSec": 2989.6980045,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2990.7480045,
+      "endSec": 2998.1980045,
+      "text": "you know, one that's just sent in at the lower volume.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 2998.1980045,
+      "endSec": 2998.8480045,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2998.8980045000003,
+      "endSec": 3026.17400675,
+      "text": "So it's like clipping, clipping is a tool to achieve transparent loudness. it's it's a useful tool i don't always do it um but i have converters that handle it nicely and It has become part of my workflow, but I don't always choose to use it.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3026.47400675,
+      "endSec": 3036.83400675,
+      "text": "Yeah. And I think, I mean, that's where I think the loudness wars. ultimately kind of got us to an interesting place i know that people say they're they're done and that's not true um but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3036.83400675,
+      "endSec": 3044.83400675,
+      "text": "Oh, yeah. I mean, I mean, loudness won. It's all I think loudness is loud.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3044.83400675,
+      "endSec": 3045.03400675,
+      "text": "the door's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3045.03400675,
+      "endSec": 3045.53400675,
+      "text": "Loudness",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3045.53400675,
+      "endSec": 3045.58400675,
+      "text": "never",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3045.58400675,
+      "endSec": 3052.71800675,
+      "text": "is going always won in terms of like. popular music it",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3052.71800675,
+      "endSec": 3053.56800675,
+      "text": "It sounds good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3053.56800675,
+      "endSec": 3053.76800675,
+      "text": "sounds",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3053.76800675,
+      "endSec": 3054.66800675,
+      "text": "I like loud stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3054.66800675,
+      "endSec": 3055.06800675,
+      "text": "yeah",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3055.06800675,
+      "endSec": 3060.41800675,
+      "text": "I don't know. Come at me, audiophiles. I like loud stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3060.41800675,
+      "endSec": 3063.01800675,
+      "text": "i mean i i like dynamic masters too",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3063.01800675,
+      "endSec": 3063.21800675,
+      "text": "Me too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3063.21800675,
+      "endSec": 3063.66800675,
+      "text": "uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3063.66800675,
+      "endSec": 3063.76800675,
+      "text": "Me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3063.76800675,
+      "endSec": 3064.01800675,
+      "text": "it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3064.01800675,
+      "endSec": 3064.71800675,
+      "text": "too. But I like both.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3064.71800675,
+      "endSec": 3069.21800675,
+      "text": "all it's all good yeah it's just like you can appreciate both i",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3069.21800675,
+      "endSec": 3069.46800675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.46800675,
+      "endSec": 3069.61800675,
+      "text": "i",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3069.61800675,
+      "endSec": 3069.86800675,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.86800675,
+      "endSec": 3076.04000675,
+      "text": "don't i don't like the the idea of being like You know, you should not do this.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3076.04000675,
+      "endSec": 3077.84000675,
+      "text": "Yeah. Cardinal rules.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3077.84000675,
+      "endSec": 3086.09000675,
+      "text": "I didn't study audio engineering in school, so my approach is like more feel based than",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3086.09000675,
+      "endSec": 3086.64000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3086.64000675,
+      "endSec": 3095.59000675,
+      "text": "like, I mean, I obviously have like the audio engineering fundamentals, but I'm not.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3097.38800675,
+      "endSec": 3111.38400675,
+      "text": "trying to hit like this exact number and not go over that or anything like that it's like what sounds good and feels good is is what I'm going to send the client Um.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3111.93400675,
+      "endSec": 3128.98400675,
+      "text": "And I think that there's also the psychoacoustic element of the whole thing. What the meters read versus what it sounds like are sometimes two different things. You were talking about mid-range information and low and all these different things that are perceived differently, that are carried through on different sound systems differently.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3128.98400675,
+      "endSec": 3142.56000675,
+      "text": "It can really change the way that loudness is perceived beyond just like luffs or whatever, you know, true peak, whatever you want to do. I mean, it's just, it's a number versus a feeling, you know, I don't know. It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3142.56000675,
+      "endSec": 3142.71000675,
+      "text": "Yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3142.71000675,
+      "endSec": 3143.06000675,
+      "text": "just,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3143.06000675,
+      "endSec": 3143.2600067500002,
+      "text": "totally,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3143.2600067500002,
+      "endSec": 3144.2600067500002,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.2600067500002,
+      "endSec": 3161.99200675,
+      "text": "totally. I mean, like the metering unless is useful information, but it's not the end all be all. It's like. It's just a reference. I mean, granted, certain genres tend to fall more like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3161.99200675,
+      "endSec": 3180.69200675,
+      "text": "Okay. in certain areas, but like, you know, for a streaming service to say like, deliver your music at minus 14 less is kind of a little ridiculous to me because like that's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3181.42000675,
+      "endSec": 3181.57000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3181.57000675,
+      "endSec": 3186.47000675,
+      "text": "That's just not that might not sound right for the song",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3186.47000675,
+      "endSec": 3186.52000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3186.52000675,
+      "endSec": 3199.47000675,
+      "text": "And then they can turn it down if normalizing is turned on and then It'll be turned down, but it'll still have the characteristic that was imparted by making a ladder master",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3201.07000675,
+      "endSec": 3246.88000675,
+      "text": "You know, maybe which has more distortion which can come across as more excitement And that sort of thing. So yeah, loudness is an interesting thing. It's like things don't have to be loud. That is true in theory. In theory, no one could clip and music could be quieter. I don't know if that would necessarily be a better thing. There's advantages to it. I think like archival reasons, fear",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3246.88000675,
+      "endSec": 3247.33000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3247.33000675,
+      "endSec": 3263.4900067500002,
+      "text": "fatigue, but like a good mastering engineer that like makes a loud master. It's not going to sound like, it shouldn't sound fatiguing. Like, I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3263.4900067500002,
+      "endSec": 3264.04000675,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3264.04000675,
+      "endSec": 3279.84000675,
+      "text": "feel like the best mastering engineers, like, are going to be making something that, if they're trying to deliver a loud master, they're going to do it in a way that sounds really good. Like,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3279.84000675,
+      "endSec": 3280.09000675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3280.09000675,
+      "endSec": 3280.19000675,
+      "text": "it's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3280.19000675,
+      "endSec": 3280.7400067500002,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3280.7400067500002,
+      "endSec": 3311.59600675,
+      "text": "not like, it's not just about turning up the volume. Um, making something louder is a little harder and more complicated than just doing that. And the mastering engineer is there to, to tastefully turn, make things louder in the best way possible, uh, because as you make things louder, you do get, uh, additional things like distortion.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3311.59600675,
+      "endSec": 3324.51400675,
+      "text": "and stuff like that so it's just about doing things tastefully and like intentionally um i think like one",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3326.46400675,
+      "endSec": 3339.96400675,
+      "text": "thing i want to touch on too that is important with mastering is that it is like the mastering engineer is hearing the music for the first time so",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3340.62000675,
+      "endSec": 3347.67000675,
+      "text": "I think it's really important to hand your music off to someone to have it mastered because",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3347.67000675,
+      "endSec": 3349.52000675,
+      "text": "I agree. Very much so.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3350.37000675,
+      "endSec": 3370.75600675,
+      "text": "my listening environment is really, really accurate. I'm used to it. I know what music sounds like and it's very detailed. I can hear into the music things that other people might not hear.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3371.3560067500002,
+      "endSec": 3372.00600675,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3372.00600675,
+      "endSec": 3378.27800675,
+      "text": "And if someone's been working on a song and... for six months and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3378.27800675,
+      "endSec": 3379.47800675,
+      "text": "yeah they've great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3379.47800675,
+      "endSec": 3389.27800675,
+      "text": "been mixing it and remixing it it's really easy to to lose your perspective completely like is this even good anymore like i don't even i don't even know um",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3389.27800675,
+      "endSec": 3406.14800675,
+      "text": "it's part of the reason why i like to work fast is because i'd like to avoid that that like you've listened to the demo 52 times and now it's time to make the real now i'm going to listen to a rough mix 52 times then i'm going to do a mix you lose yourself in it you have no more objectivity you're just like i don't know if it's good i don't know if it sounds like Sounds like crap. I don't know. It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3406.14800675,
+      "endSec": 3406.44800675,
+      "text": "I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3406.44800675,
+      "endSec": 3406.5480067500002,
+      "text": "kind",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3406.5480067500002,
+      "endSec": 3407.0480067500002,
+      "text": "try it. Yeah.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3407.0480067500002,
+      "endSec": 3407.44800675,
+      "text": "of, I guess.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3407.44800675,
+      "endSec": 3411.24800675,
+      "text": "I try, I try to listen to the track probably",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3411.24800675,
+      "endSec": 3411.59800675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3411.59800675,
+      "endSec": 3413.44800675,
+      "text": "the least number of times because",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3413.44800675,
+      "endSec": 3413.7980067500002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3413.7980067500002,
+      "endSec": 3422.84800675,
+      "text": "I Right. don't, I don't, and if I feel that I'm starting to lose that sense of being objective, I'll take a break.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3424.14800675,
+      "endSec": 3424.5480067500002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3424.5480067500002,
+      "endSec": 3436.52400675,
+      "text": "But I'll hear someone's music in my studio for the first time and it's Now, easier for me, objectively, I'm not emotionally connected to the person's music.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3436.57400675,
+      "endSec": 3436.6240067500003,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3436.6240067500003,
+      "endSec": 3437.02400675,
+      "text": "I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3437.02400675,
+      "endSec": 3437.27400675,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3437.27400675,
+      "endSec": 3438.57400675,
+      "text": "think that's important to like,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3438.57400675,
+      "endSec": 3439.1240067500003,
+      "text": "agree totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3439.1240067500003,
+      "endSec": 3439.52400675,
+      "text": "you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3439.52400675,
+      "endSec": 3445.1240067500003,
+      "text": "that's important you need somebody down the chain that is able to look at it just like professionally exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3445.1240067500003,
+      "endSec": 3457.67400675,
+      "text": "know, I, I care about music greatly. I want it, I want it to sound great, but I'm not like in the band or I'm not like, you know, with the artists like.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3459.72400675,
+      "endSec": 3473.52400675,
+      "text": "So, I mean, some artists come in, but it gives objectivity, even though there's still elements obviously that are subjective, such as taste and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3473.52400675,
+      "endSec": 3473.72400675,
+      "text": "Of course.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3473.72400675,
+      "endSec": 3483.87400675,
+      "text": "such, but my really detailed listening environment coupled with hearing something for the first time.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3483.87400675,
+      "endSec": 3515.65600675,
+      "text": "um makes it you know being a room also that i'm really familiar with makes it obvious to me like straight away when i put something on like oh it sounds off like something sounds kind of off in this frequency range um you know it's just like intuitive like i'll just write that down on my notes you know um And it might not be a big tweak, like I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3515.65600675,
+      "endSec": 3516.00600675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3516.00600675,
+      "endSec": 3526.45600675,
+      "text": "try not to, I try not to make big moves like, you know, half a dB is like a good practice,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3526.45600675,
+      "endSec": 3526.65600675,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3526.65600675,
+      "endSec": 3537.40600675,
+      "text": "you know, if something needs to be cut or boosted, maybe less frequently one dB.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3537.40600675,
+      "endSec": 3563.36000675,
+      "text": "If it's a situation where I'm putting the producer hat on a little bit more because that's sort of like what's what I'm getting from the artist that they want that maybe I'll maybe I'll go above that. But if I get like a great sounding mix, I don't want to mess it up. So I'm making small, small moves.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3563.76000675,
+      "endSec": 3564.21000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3564.81200675,
+      "endSec": 3572.66200675,
+      "text": "that like subtly almost felt the music it's like",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3572.66200675,
+      "endSec": 3575.86200675,
+      "text": "tilt i like the that's a good word for it tilt the music yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3575.86200675,
+      "endSec": 3605.73000675,
+      "text": "it's like if you want your music to translate to come out of the speakers and sound like a record you know people will be like why isn't my I don't get it like why doesn't it sound like an album And sometimes it really is just like a super subtle tweak, like that helps the music over into sounding like a record, you know,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3605.73000675,
+      "endSec": 3606.23000675,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3606.23000675,
+      "endSec": 3625.83800675,
+      "text": "whether that's adding just a tiny bit of limiting or some EQ just to help. like the vocals or the important elements you know make sure they're front and center and or",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3627.08800675,
+      "endSec": 3647.88200675,
+      "text": "if it's like beat based music you know adding just a little bit of punch if it needs it um yeah it's a it's like a tilt a tilt and into the realm of like This is not quite done. I'm going to make the",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3647.88200675,
+      "endSec": 3648.38200675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3648.38200675,
+      "endSec": 3673.34600675,
+      "text": "minimum amount of adjustments necessary to make it sound done and then I'll send it to them and then, you know, they might ask me to change some things. That's like common, you know, if I'm lucky, they'll say, hey, that sounds great. You know, how do I pay you,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3673.34600675,
+      "endSec": 3673.39600675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3673.39600675,
+      "endSec": 3674.09600675,
+      "text": "you",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3674.09600675,
+      "endSec": 3674.19600675,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3674.19600675,
+      "endSec": 3706.59800675,
+      "text": "know, and I don't have to go back, but it's common to go back and make some tweaks, do some revisions, that's common, and then when it gets to a place that sounds done, it's, you know, that product will then... Translate to the streaming platforms like CDs, LPs, just better.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3707.24800675,
+      "endSec": 3720.14800675,
+      "text": "Yes, yes. And I think all of those just like tweaks and stuff help artists get that elusive sound of it sounds like a record. It sounds like it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3720.14800675,
+      "endSec": 3736.3560067500002,
+      "text": "deserves to be in the marketplace or up against my heroes that was always the hardest thing and i you know i've closed that gap a little bit um but that that's one of the hardest things is like a home producer or whatever is to get get over there and mastering engineers are invaluable um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3736.3560067500002,
+      "endSec": 3736.55600675,
+      "text": "Yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3736.55600675,
+      "endSec": 3737.00600675,
+      "text": "part of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3737.00600675,
+      "endSec": 3737.05600675,
+      "text": "I",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3737.05600675,
+      "endSec": 3737.25600675,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3737.25600675,
+      "endSec": 3737.30600675,
+      "text": "mean,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3737.30600675,
+      "endSec": 3737.70600675,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3737.70600675,
+      "endSec": 3746.18000675,
+      "text": "that's partly their expertise, but I think really a big part of it is like just having that. um more",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3746.18000675,
+      "endSec": 3746.63000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3746.63000675,
+      "endSec": 3762.68000675,
+      "text": "more neutral uh objective like like if you're a big artist um you know you're you're gonna want to you need to trust the mastering engineer that's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3762.68000675,
+      "endSec": 3763.78000675,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3763.78000675,
+      "endSec": 3776.00600675,
+      "text": "another big part of it it's like it's having a relationship of trust that i know that this person is going to do what they need to do uh Not mess it up. Hopefully make it better.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3777.25600675,
+      "endSec": 3782.05600675,
+      "text": "And I can have my faith that that's going to happen without getting all worried.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3782.90600675,
+      "endSec": 3786.18800675,
+      "text": "Yes, exactly. Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3786.18800675,
+      "endSec": 3786.73800675,
+      "text": "Oh, go ahead.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3786.78800675,
+      "endSec": 3791.13800675,
+      "text": "I just want to ask you one last question. This is usually how we kind of close the pod",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3791.13800675,
+      "endSec": 3791.28800675,
+      "text": "Oh,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3791.28800675,
+      "endSec": 3791.53800675,
+      "text": "is,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3791.53800675,
+      "endSec": 3792.03800675,
+      "text": "let's do it.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3792.03800675,
+      "endSec": 3811.63800675,
+      "text": "so the show's called Love Music More. This is Love Music Why. And it just is a moment for me to kind of ask you like, why did you choose this? Why do you continue to choose this? Why do you wake up every morning and go, I'm excited to master, I'm excited to work on music. What keeps drawing you back to it? What's the why behind what you do?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3812.26800675,
+      "endSec": 3833.5680067499998,
+      "text": "I think the why has always just been a feeling like being excited by sound, being able to express myself through sound and mastering, I think the why is because I get to help other artists bring their vision.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3833.5680067499998,
+      "endSec": 3840.70800675,
+      "text": "to a to a point where it's going to resonate with other people uh more you know connect",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3840.70800675,
+      "endSec": 3840.95800675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3840.95800675,
+      "endSec": 3864.26000675,
+      "text": "i want people to connect to the music um and i like connecting to music and it fascinates sound fascinates me but just as much so like connecting with the music on a you know um maybe a spiritual level even uh",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3864.26000675,
+      "endSec": 3864.76000675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3864.76000675,
+      "endSec": 3876.66000675,
+      "text": "is like i love music and i want to help other people uh with their music because i because i love it and i want to share that",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3878.09200675,
+      "endSec": 3893.4741723550956,
+      "text": "I love it. Me too. No, and it's a beautiful thing. I think that the thing I'm most jealous of mastering engineers is the sheer volume of music that you're able to touch and put your imprint on is remarkable to be like, hey, here's 10 songs. It's like, okay, great. I'll get on it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3893.4741723550956,
+      "endSec": 3900.59200675,
+      "text": "It's like, that's awesome to say, hey, mix 10 songs for me or produce 10 songs. It's like, oh, God, okay, you want me to like clean out the month, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3900.79200675,
+      "endSec": 3903.19200675,
+      "text": "Yeah, that sounds scary to me.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3903.19200675,
+      "endSec": 3914.50400675,
+      "text": "You know? it's really cool and and i i do think that um you get to share that that you know love of music and and make a bunch of things sound like sound like you across a bunch of different genres i think that's a really cool thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3914.50400675,
+      "endSec": 3914.70400675,
+      "text": "Yeah,",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3914.70400675,
+      "endSec": 3915.05400675,
+      "text": "and and i think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3915.05400675,
+      "endSec": 3915.15400675,
+      "text": "yeah.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3915.15400675,
+      "endSec": 3915.60400675,
+      "text": "i think admiral",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3915.60400675,
+      "endSec": 3915.80400675,
+      "text": "It's",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3915.80400675,
+      "endSec": 3916.10400675,
+      "text": "kirk is cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3916.10400675,
+      "endSec": 3917.85400675,
+      "text": "about the artist. It's not about me.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3917.85400675,
+      "endSec": 3918.60400675,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3918.60400675,
+      "endSec": 3937.66600675,
+      "text": "I just want to help make sure that the artist is coming through and that, you know, people can feel what they're trying to convey. So I'm just like a piece in their process. I'll, you know, bless the music and",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3937.66600675,
+      "endSec": 3938.21600675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3938.21600675,
+      "endSec": 3941.01600675,
+      "text": "release it, but it's not my music.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3942.5660067500003,
+      "endSec": 3957.21600675,
+      "text": "But you're part of it, you know, and I think that's a unique blend, you know, and being able to take your taste and your intuition and add that to somebody else's product is like, I don't know, that's just a really cool, cool thing to do and a cool thing for both sides.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3957.46600675,
+      "endSec": 3957.71600675,
+      "text": "Yeah.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3957.71600675,
+      "endSec": 3960.91600675,
+      "text": "How can people reach out to you? How can they book you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3961.19600675,
+      "endSec": 3970.54600675,
+      "text": "What would be the best way? You can find me on Instagram at giltone mastering. You can book me just through direct message on there.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3970.79600675,
+      "endSec": 3988.29600675,
+      "text": "Cool. My email is mike at giltone mastering.com. My website is giltone mastering.com. Yeah. Anyone, if you're interested, just reach out and I'll get back to you and we'll start the conversation.",
+      "speaker": "Mike Gillilan"
+    },
+    {
+      "startSec": 3989.96400675,
+      "endSec": 3996.96400675,
+      "text": "Love it. Awesome. I hope they do. Anyway, great, great chatting with you. That was super, super fun. Have a great rest of your day.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3997.21400675,
+      "endSec": 4000.41400675,
+      "text": "Thanks. Thanks so much for having me Scoob. Really appreciate it.",
+      "speaker": "Mike Gillilan"
+    }
+  ],
+  "correctionsApplied": []
+}

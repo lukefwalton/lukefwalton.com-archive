@@ -1,0 +1,2880 @@
+{
+  "schemaVersion": "v1",
+  "slug": "stephan-hawkes",
+  "title": "Sound Foundations: Building Better Engineers with Stephan Hawkes",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Sound-Foundations-Building-Better-Engineers-with-Stephan-Hawkes-e2slc6c",
+  "contentStartSec": 35.188,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T03:21:21.983Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 35.188,
+      "endSec": 48.05621705426357,
+      "text": "Good everybody, welcome back to Love Music More. I am Scoobert Doobert, and I'm about to be joined with Stephan Hawkes, producer, mix engineer, and mastering engineer. One of the things I love about that is he thinks about music end to end.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 48.05621705426357,
+      "endSec": 67.68,
+      "text": "Blank page to finish song, and every step of that process obviously is like a job unto itself, but talking to somebody that does the entire thing, it's just such a unique perspective, and I'm so excited to share that conversation with you because it made me love music more. More? Hopefully it'll do the same on your end. Before we do, I'd love to introduce our title sponsor, DistroKid.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 67.68,
+      "endSec": 92.336,
+      "text": "DistroKid, which I also use to distribute my music, makes music distribution fun and easy with unlimited uploads. Unlimited, like legit unlimited. I've pushed that to the limit. An artist get to keep 100% of their royalties and earnings. And you can get 30% off with our code. You can support the podcast and support your career, you know? You know, distro kid.com slash VIP slash love music more.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 92.336,
+      "endSec": 114.952,
+      "text": "A million plus artists rely on distro kid to get their music onto Spotify, Apple music, YouTube, TikTok, title, Instagram, and all the major streaming services. Now's your chance. Go to distro kid.com slash VIP slash love music more. All one word for 30% off. Enjoy the conversation. What's good, everybody? This is Scoobert Doobert. Welcome back to Love Music More.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 114.952,
+      "endSec": 118.252,
+      "text": "I am joined with Stephan Hawkes. Welcome to the podcast.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 118.80199999999999,
+      "endSec": 119.852,
+      "text": "Well, thanks for having me.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 120.05199999999999,
+      "endSec": 140.202,
+      "text": "It's my pleasure. I'm so excited, Stephan, to talk about your work as a producer, mix engineer, mastering engineer, and kind of your perspective on workflows. And the number one thing, the thing I wanted to kick off the conversation is the guitar. The kind of the ways that you treat guitars and then I want to...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 140.202,
+      "endSec": 152.0821968911917,
+      "text": "I want to learn about kind of your vision from beginning to end because I was watching one of your videos on mastering too about like simultaneously extending width and depth and punch in the middle.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 152.0821968911917,
+      "endSec": 165.24599999999998,
+      "text": "How do you set yourself up for success on the production end on kind of like the earlier parts and does your awareness of mastering kind of ever seep into the way that you are producing, arranging, or thinking about guitar tones?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 165.49599999999998,
+      "endSec": 183.466,
+      "text": "Yeah, I mean, they're definitely all related. Like, it's kind of crazy to me that some people, I mean. It's great that we have specialists and that's kind of the way this job used to be, but the fact that at all stages of the production that I kind of know how everything's going to translate and what is best to prioritize, I feel like it makes a big difference.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 183.466,
+      "endSec": 200.257825,
+      "text": "You have to make a lot of choices when making a record. And so a lot of times they seem sort of arbitrary. They become a lot less arbitrary if you know what the following steps are. So if you're deciding between two guitar tones, they're both great, but one's going to be easier to mix later.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 200.257825,
+      "endSec": 216.91799999999998,
+      "text": "If you're just an engineer, you might go for the one that's cooler or has like more harmonic top end because in the room it's cooler. But if you're the guy mixing it or the guy mixing and mastering it, you kind of know which one's going to play nice against the rest of the music or which one is more genre appropriate.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 216.91799999999998,
+      "endSec": 225.518,
+      "text": "And so those can kind of be the tiebreakers when you're having to decide between lots of great tones. You know, you have to pick eventually, you got to whittle it all down to something. So.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 225.81799999999998,
+      "endSec": 235.922,
+      "text": "That's a great answer. And I also think that that's one of the things that differentiate. differentiate somebody that's got a lot of experience versus somebody that doesn't have a ton of experience is zooming in versus zooming out.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 236.822,
+      "endSec": 265.076,
+      "text": "Yeah. yeah i say that stuff all the time it's like that's i mean it's not just with music it's kind of with everything it's like you think about the decisions you make and it's like well you can make them as a person who's like tunnel vision deep in the moment i don't know if that's usually the way i mean sometimes you got to be locked in i guess but like just you know take a second be objective think outside of yourself or or whatever just kind of think about like the big picture you know in most decisions i feel like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 264.916,
+      "endSec": 291.916,
+      "text": "feel like you know audio production is no different you know sometimes there'll be something cool about a way i'm doing a master and i'll be kind of enamored with something and if i just let myself go crazy i might take something too far too stylistic of a direction that isn't necessary because i get enamored with it but of course i constantly am checking myself going like all right well you stumbled upon something cool here now is it really appropriate or correct and usually you know you end up reining yourself in unless you've got carplonge",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 291.796,
+      "endSec": 319.496,
+      "text": "wants to just go wild which is more kind of mixing you get a little more uh leeway there but yeah definitely zooming out and understanding the whole process i think matters a lot it's not necessarily always seen in a positive light if you're a mastering engineer to do other jobs a lot of times you know people make the jump to being a mastering engineer and i do totally get that from like a convenience workflow uh and monetarily you know uh if i had just spent all the money i was spending on recording gear",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 319.572,
+      "endSec": 331.822,
+      "text": "on mastering gear sooner i probably would have gotten to the rig that i have sooner so i can understand that but to me i think the benefits outweigh the negatives because when i hear a production",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 333.332,
+      "endSec": 346.57522766570605,
+      "text": "I feel like I can see inside of the people's hopes and dreams and missed opportunities, and usually clients' feedback reflects that. They're like, oh man, we were so worried the kick drum wasn't this enough.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 346.57522766570605,
+      "endSec": 367.478,
+      "text": "And you're like, yeah, I took care of that because I've had mixes where I couldn't quite get the kick drum to be as good as the snare drum, and I didn't want you to meet that same end. So yeah, there is kind of a sympathetic. With that equality, you end up having when you're deeply involved in the other aspects of the production that definitely helps as a mastering engineer in my experience.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 367.928,
+      "endSec": 382.878,
+      "text": "I like that. And I like the finishing each other's sentences kind of stuff is like the purest sign of a good, you know, producer slash mix engineer artist fit is when it's like, I hear what you're going for. You didn't quite get there, but like, let's get there. Let's let's take it all the way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 382.878,
+      "endSec": 402.996,
+      "text": "Yeah. And you can hear, you know, every genre has different prerequisites. and different goals and different aims and different kind of edges so whatever the edges might be on a folk album are very very much more tame and different than what might be on a technical death metal record and so on and so forth so there is no just like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 403.54,
+      "endSec": 431.54,
+      "text": "people go well master you're just trying to make it sound good and you're like that doesn't mean anything like what sounds good to the average folk listener or people who listen to this genre and so it's one thing if you're a mastering engineer and you're familiar with a lot of the genres but if you actually produce and mix all of these genres inside and out it means kind of no matter what you get sent mastering wise you're like okay well i know what the very best edm records sound like and i know what you know any any kind of genre it's like if you've you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 431.284,
+      "endSec": 457.234,
+      "text": "if you've mixed it and you've done the nuts and bolts of it you're a lot better able to kind of realize like oh this is where they fell flat this is what they're looking for I've I've done this myself you know I bail myself out in mastering when I mix and master my own things so I get it I've I just can't get it in the mix you're like well luckily I have all these big expensive knobs to help myself out too not that I do that as much as maybe I do with other people's stuff because I have the foresight of being able to hear everything",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 457.396,
+      "endSec": 467.796,
+      "text": "thing through the gear but i still lean on it a lot because why make a decision that's going to ruin the mix if the if it can be better done in the master and there are lots of situations like that yeah",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 467.796,
+      "endSec": 485.346,
+      "text": "That's great. I'd love to dig into that more too. I think that's a really fascinating kind of way about thinking of process. And for those that maybe don't master just the mix engineers, I feel like that'd be really interesting to elucidate. Before we get into that, I wanted to talk about your kind of gear journey. So you're talking about, you know, how if I just would have just...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 485.346,
+      "endSec": 495.45,
+      "text": "stuck with mastering i would have had all of this this rig how did you progress how did you find like okay i've hit this problem i need a new tool to solve that problem like what what was that looking like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 495.45,
+      "endSec": 511.45,
+      "text": "i mean we don't have the time uh i mean we really i mean like we don't have the time i could probably i could probably fill you know the whole podcast with a story of like two guitar calves um you know but you know out of the 20 or so um but",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 511.796,
+      "endSec": 537.396,
+      "text": "basically that's just what i spent my whole life doing so i started out with modest gear really a buddy had some gear that and a pro tool system you know he got for christmas or something i didn't even own it was you know this is like 2001 so it's like he's got a max g4 500 megahertz and a dgo1 24 tracks and pro tools 5.2 like literally i thought like i can't believe we're living in the future you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 537.396,
+      "endSec": 537.546,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 537.546,
+      "endSec": 538.046,
+      "text": "know like it",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 538.046,
+      "endSec": 538.096,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 538.096,
+      "endSec": 558.862,
+      "text": "was a big As a guy working on a little on ADATs and then on four tracks, you know, cassettes mostly, this was just like, I mean, I didn't go to school for a week once I realized this guy had this, I just literally didn't go to school. Like I was just working on like a song. Once I discovered Pro Tools, it's my senior year of high school and I was just like, well, high school's winding down. This is the future.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 558.862,
+      "endSec": 564.812,
+      "text": "You're like, who's going to miss me in a week of high school? And nobody did because, you know, I was basically halfway out the door anyway. But but then.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 564.812,
+      "endSec": 593.1039999999999,
+      "text": "you know like you said do a project and you run up against an issue for me i'm super methodical in terms of process and not making the same mistake twice because you know it's anything can come up you make a mistake it's like it's not a big deal you made a mistake everybody does that but if you don't learn from it you make it again that one that one hurts so basically it's just been like a 24-year journey of every time i make a record i get done with the record and then i remix it and then get done with it",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 592.98,
+      "endSec": 618.9300000000001,
+      "text": "that and i take stock of all the things that were difficult and what tools i you know would have had or what is and is not working and i have some stuff that i've been using since 2002 2003 because it still works but most of the gear is not the stuff that i had back then there's only a handful of killer pieces from from the early days that have stood the test of time and so yeah you really just have to just",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 619.22,
+      "endSec": 645.77,
+      "text": "anything that causes you strife anything that gets in your way of making a record you don't need the gear that somebody else needs you don't need that gear everybody makes the mistake of trying to buy the cool channel strip or the cool thing that they see and i have a lot of that stuff but i also have had a lot of that stuff and not gotten along with it that great and really they you know it's like is it the is it the craftsman or the tools it's like it's clearly both",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 645.652,
+      "endSec": 660.202,
+      "text": "both we don't all need the same tools but you just have to be honest with yourself about how well your tools are working and so you know if you make an album and every time you make you make three albums and your guitars are kind of brittle and bright well you might need a different guitar kit",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 661.364,
+      "endSec": 688.014,
+      "text": "whatever you're using might not be good if you're using the same thing or maybe you're using the band's caps and you don't even own one and you realize that you're basically just some guys bringing in a crate blue voodoo or a Marshall MG412 or something and you're like oh I'm at the whim of whatever these people are and usually when you start out these people are about as poor as you are and so they don't have anything good and then you go okay so it kind of goes full circle you start out getting gear",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 688.148,
+      "endSec": 708.448,
+      "text": "to protect yourself from potential downsides and deficiencies and then eventually you have all of the gear you want and you know that the gear isn't stopping you from doing what you're supposed to do eventually you get so confident that it's almost more exciting to record that guy's cab",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 709.492,
+      "endSec": 729.192,
+      "text": "Because you've heard all of your calves and you know that even if someone brings in, unless it's complete trash, if it's just a different version of something you have, you know that you can engineer it to sound cool and it will be more accurate to them. So it's like you start out with nothing recording whatever people bring in and then you get the studio drum set, the studio",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 729.192,
+      "endSec": 729.5419999999999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 729.5419999999999,
+      "endSec": 729.742,
+      "text": "guitars,",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 729.742,
+      "endSec": 730.192,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 730.192,
+      "endSec": 730.342,
+      "text": "the",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 730.342,
+      "endSec": 730.5419999999999,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 730.5419999999999,
+      "endSec": 735.8608333333333,
+      "text": "studio amps and you lean on those while you're learning to get good and eventually get so good that like.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 735.8608333333333,
+      "endSec": 768.5179999999999,
+      "text": "Like you don't even care what speakers in the cab if it sounds cool at all you will make it sound cool and then it'll be more authentic to the person if authenticity to the person is the goal in that situation so it's kind of comes full circle i'm definitely way past that last part of it i i'm always looking for an excuse to like record other people's stuff i'm not trying to people be like well i don't even need to bring my guitar i go you have to bring your guitar like bring your stuff we'll start with that we'll replace what we need but just don't come in here and assume that you're going to be as comfortable on my",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 768.468,
+      "endSec": 772.918,
+      "text": "My you know gear just because it's real nice. It's like, you know, you're making your record use your stuff",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 774.164,
+      "endSec": 791.764,
+      "text": "yeah and that makes a lot of sense too for particularly like a band that's out playing live they have a certain sound they're naturally blending with each other and writing parts in a certain way that is yeah tied to that amp or tied to that guitar and it's like let's start there let's see if that's working if it's not we'll plug the holes cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.764,
+      "endSec": 802.6099999999999,
+      "text": "Yeah, and then especially then you'll know what you have that will fill the gaps So it's like if you never hear what they've got how are you going to know what thing of yours is the better version so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 802.6099999999999,
+      "endSec": 802.91,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 802.91,
+      "endSec": 824.9599999999999,
+      "text": "it's like if you never hear their sound i got 20 guitar cabs you know i got like 20 vintage guitar cabs mostly vintage ones a couple newer ones but you know 20 perfectly matched killer guitar cabs that i love so well and i even if i don't use some of them that often i could never think to sell them and same thing with guitars so it's like it would be how do i narrow it down if i never heard your thing it's like oh",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 825.588,
+      "endSec": 845.588,
+      "text": "Now that I've heard your sound, it's a little janky, you know, it's a little too crummy, but I've got an expensive version of that. And so it makes that process a lot easier because you'd have to sit there without ever hearing their cab with their head. You'd have to sit there and play through a lot more cabs to just get an idea to get in the ballpark of when they're going to be comfortable. So it definitely helps.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 845.688,
+      "endSec": 854.664,
+      "text": "That's really good wisdom. And I think, yeah, setting that baseline, understanding the problems and then assessing the solutions is a good. Good, very wise work workflow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 855.514,
+      "endSec": 881.814,
+      "text": "I always tell people like when people are going to come to make a record, I mean like listen I know you probably have a lot of anxiety like we're doing this big thing it's going to be this big endeavor I was like you'll remember it fondly but like it's not going to be like you remember climbing Mount Everest or something it's going to more like you remember like going to watch a sporting event with your buddies recordings can get difficult but they shouldn't be difficult on my account even if you don't bring everything to the table the goal of the engineer producer",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 866.3353341666667,
+      "endSec": 893.1853341666666,
+      "text": "it's not going to be like you remember climbing mount everest or something it's going to more like you remember like going to watch a sporting event with your buddies recordings can get difficult but they shouldn't be difficult on my account even if you don't bring everything to the table the goal of the engineer producer mixer master everybody is just to do everything so effortlessly that no one even knows it's getting done i haven't had a job other than this since 2005 and even then it was really just like i had like a part-time morning job and i was still working",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 892.9593341666666,
+      "endSec": 917.5593341666666,
+      "text": "still recording stuff so you know i've been doing this job since you know basically 2001 2002 if i wasn't able to smoothly do all of these things like it would reflect poorly on me you know it's like that's the whole point is like i people go like oh man you're just so good at the stuff and you do it so easy it's like imagine if you spent 60 to 80 hours a week doing something for 20 something years",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 919.2633341666667,
+      "endSec": 945.6633341666667,
+      "text": "and they go oh yeah i guess you should be pretty i'm like yeah i guess i should be pretty good at it right like you know if i wasn't wouldn't that be the sadder outcome and then they kind of go okay we're in good hands here like this guy doesn't even he doesn't even just the engineers like he breathes he's doing all the calculations and he's i'm watching a guy play guitar i'm listening to his riffs i'm listening to how comfortable he is i'm crunching numbers i'm moving things around you're just massaging the whole process to where",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 945.6633341666667,
+      "endSec": 956.7633341666667,
+      "text": "where lots of monumental things are occurring and you aren't sweating it and they have zero idea it's even going on they just know they're having a lot of fun and sounding their best so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 957.8553341666667,
+      "endSec": 968.9553341666667,
+      "text": "that intuitive level of understanding is is so important and also so difficult to transmit because i know a lot of people will hit like forums like gear space it used to be gear",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 968.9553341666667,
+      "endSec": 974.0553341666666,
+      "text": "space yes for gear i'm absolutely a gear space dude i just go nuts",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 974.5053341666667,
+      "endSec": 976.3053341666666,
+      "text": "and they will go on there and they'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 976.3053341666666,
+      "endSec": 976.3553341666667,
+      "text": "be like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 976.3553341666667,
+      "endSec": 988.6833341666667,
+      "text": "gurus teach me and they're always dissatisfied they're always disappointed because they what they hit up against is the guru that says If you have to ask you don't know you know it's like very like mountain sage",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 989.6333341666666,
+      "endSec": 1012.0053341666667,
+      "text": "yeah and it's and there are like that's the thing about a lot of this stuff you know there's somewhat like i can tell you the what I can tell you the way I mic up a cab and it is useful information. The problem is, is like there's useful information and then there's explaining to people the context of the useful information, tempering their expectations of the results versus your own.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1012.0053341666667,
+      "endSec": 1022.9053341666666,
+      "text": "Because even when I go to mix a record or even when I'm doing stuff, I don't always know what I'm going to do. You know, it's like I figure it out on the fly. How can I tell you how to solve every problem?",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1022.9053341666666,
+      "endSec": 1045.0213341666667,
+      "text": "problem if i solve every problem in the moment and it comes from a game plan of you know there's just hundreds of game plans and you just build experience points and you build experience points i mean i'll literally be working on something and i'll be having a hard time i was having a hard time nailing a bass tone on a record that had a lot of different di's and a lot of different genres it was going between like funk and rock",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1045.0213341666667,
+      "endSec": 1045.0713341666667,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1045.0713341666667,
+      "endSec": 1050.0213341666667,
+      "text": "and the di's seemed like they were done with a lot of different bases and a lot of different levels and so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1050.1433341666666,
+      "endSec": 1069.8933341666666,
+      "text": "I had consistent drums and pretty consistent guitars and vocals but like the bass was kind of all over the place and I was having a little trouble with it and I was letting it sit because I wasn't you know I was like I got to come up with this and I just rolling around in my brain that's been doing this for way too long and I just thought of something that I hadn't done in you know 10 years",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1070.9753341666667,
+      "endSec": 1099.4753341666667,
+      "text": "a plugin i wasn't even sure i had or i was like is it on subscription now i think i used to own it i mean i don't even know if i have this thing in the list you know it's it's 2022 and and i just had this idea i was like oh you know i think this might solve all my problems and it absolutely did and so that's the thing it's like you can tell someone just fix it but it's like the only reason i know how to fix stuff is because i fixed it so many times before which is why i pretty much just",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1099.4233341666666,
+      "endSec": 1119.7913341666667,
+      "text": "just you know like i said even during high school i just launched right into doing this i was making four-track recordings when i was 13 years old recording my band i just it was just like learn by doing but you can get good information from people as like a foundational starting point i mean i see clips online of people just saying real obvious stuff and you go Oh,",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1119.8413341666667,
+      "endSec": 1130.3413341666667,
+      "text": "that is a nice simplistic way to think about something that I do already. And so I think the online guru thing, people who have interned with me or.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1131.1993341666666,
+      "endSec": 1139.2993341666668,
+      "text": "I'll be like listen part of it's just that this stuff's expensive and it rules and without it you're gonna have a hard time doing it however you take that out of the out of the equation",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1139.2993341666668,
+      "endSec": 1139.3493341666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1139.3493341666667,
+      "endSec": 1154.7493341666668,
+      "text": "these are the parts that are actually useful for anyone to know when miking up a guitar cab or literally guys that were here I was tracking this week doing a bunch of crazy shoegaze guitar wall of sound awesome awesome guitar tones",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1154.7493341666668,
+      "endSec": 1154.8993341666667,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1154.8993341666667,
+      "endSec": 1186.0033341666667,
+      "text": "menagerie of wicked vibe and space and it's just so cool like 90s hum style big guitar stuff and they were asking me and i'm like all right well i don't know what cab this guy's got but i was like these are the mics i use i you know you probably don't have one of these but you've got one of these you got you know you got the dust cap you got the rest of the speaker it's going to get darker if you move a bit over it's going to get brightest in the center if you only got one sm57 just move it from the center over until it sounds good",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1186.9753341666667,
+      "endSec": 1203.3253341666666,
+      "text": "that's the best you can be able to do without me knowing more or spending any money and that's true you know but you don't hear people say that necessarily that clearly you know they're just like well you gotta have good cab and you gotta have good breeze and you gotta it's like well yeah but they already they don't so like just",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1203.3253341666666,
+      "endSec": 1203.6753341666667,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1203.6753341666667,
+      "endSec": 1206.2753341666667,
+      "text": "give them the piece of information they can use and move it along you know",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1206.2753341666667,
+      "endSec": 1214.4753341666667,
+      "text": "exactly. And but also I feel like there's incentive structures against that kind of like common sensical straightforward knowledge.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1215.3593341666667,
+      "endSec": 1217.4593341666666,
+      "text": "yeah and i don't buy into any of that anything",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1217.4593341666666,
+      "endSec": 1217.8593341666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1217.8593341666667,
+      "endSec": 1228.2093341666666,
+      "text": "anyone wants to know because at the end of the day gatekeeping and all that it's just like i mean it's just not any way to live so you know i spend a lot a large percentage of my life",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1228.8633341666666,
+      "endSec": 1256.7633341666667,
+      "text": "in the studio doing this job that i've had forever it's just basically what i do i get up every day i go get a coffee and i come here and for as long as i need to be here and then i go home or go out or whatever so the idea of like of aligning that thing that is such a huge part of your life with being stingy or withholding that isn't gonna serve i'm not saying there's not some get rich quick guys out there that have actually made way more money than i'm ever going to make doing that",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1257.5353341666666,
+      "endSec": 1276.3813341666666,
+      "text": "um and good for them but i'm not built for that idea it's just not like a fun way to live like what's a lot more fun is seeing the light bulb moment when you tell someone something that can actually help them you do that a million times that's more fun than being like wouldn't you like to know you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1276.3813341666666,
+      "endSec": 1277.0313341666667,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1277.0313341666667,
+      "endSec": 1292.3313341666667,
+      "text": "know it's like that's not fun like it's not fun it's not interactive it's not helpful and it's not positive and the ultimate reality is everyone told us that home recording was going to kill studios and I guess you know in some ways I was the young home recording guy and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1292.2233341666667,
+      "endSec": 1321.0233341666667,
+      "text": "and now i am the big studio guy and yeah did a lot of studios go away sure but there's still so much music being made and there's more music being made than ever so if i gatekeep that information that means i'm just going to get worse tracks to mix if no one knows how to do the job then they're going to throw up their hands and just pay you to mix it like they were going to anyway but the tracks are going to be worse the whole generation of people that don't know how to do anything and you're like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1320.9273341666667,
+      "endSec": 1348.4273341666667,
+      "text": "but yeah now they need me it's like they need you anyway if they only needed you because you weren't willing to give them any like fundamental information then like they probably weren't going to need you period because it doesn't matter even if you can mic up a guitar cab to sound good that doesn't mean you can mix the record let alone master a record so and i think helping people is is a lot better way to end up interacting with people you know the idea i can't tell you how many people",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1348.6073341666665,
+      "endSec": 1377.5073341666666,
+      "text": "and again it's not why i do it but it's like you help them out with something just because why not takes two seconds of your time and the next thing you know they send you the thing to master they send you the thing to mix great and then you can help when you get the tracks i'll educate people on things that were good and what i had to do and what they can do better next time and then you go well yeah but then they're just going to get so good they're not going to need you it's like maybe but did you ever consider the fact that like you could get really good at weeding but you don't going to want to weed your own yard",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1378.2073341666667,
+      "endSec": 1405.5073341666666,
+      "text": "it's like i pay people to do almost anything that isn't audio related and i pay people to do audio related things from time to time on my own records and things where i want that separation so it's like this idea that people are just going to stop paying you because you help them is stupid it's like if you help someone they're going to remember that and they're going to remember well who's the smart guy who gave me this great idea he probably has about a billion other smart things that he can use to help me and uh it's pretty much always the case so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1406.0153341666667,
+      "endSec": 1416.6653341666665,
+      "text": "yeah and also helping people that are focused on kind of their own lane doesn't necessarily mean that they're going to interact or they're going to cross over and even if they do that's cool because now you're a mentor to somebody that's coming up you know like Yeah, that's the cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1416.6653341666665,
+      "endSec": 1423.6653341666665,
+      "text": "and I've done that. I didn't even, you know, it's like I was in some Facebook groups back in the day with like younger guys that are like huge now. Yeah,",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1423.6653341666665,
+      "endSec": 1424.2153341666667,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1424.2153341666667,
+      "endSec": 1424.7653341666667,
+      "text": "great.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1424.7653341666667,
+      "endSec": 1425.1653341666665,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1425.1653341666665,
+      "endSec": 1433.1153341666668,
+      "text": "I hope, you know, a guy's more successful than you. I'm like, great. I mean, I don't know what like, I don't know what that has to do with me. Like, I don't know.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1434.4313341666666,
+      "endSec": 1450.2993341666665,
+      "text": "what that has to do with me like they did exactly what they were supposed to do like i'm happy for them i'm why what does that yeah that competitive like when people talk about like the competitive stuff i'm like i literally like sang the least you know",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1450.2993341666665,
+      "endSec": 1450.3493341666667,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1450.3493341666667,
+      "endSec": 1450.7493341666668,
+      "text": "on our",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1450.7493341666668,
+      "endSec": 1450.7993341666665,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1450.7993341666665,
+      "endSec": 1460.2993341666665,
+      "text": "my old portland studio you know with my buddy chris crummett and we we were across the hall from each other helping each other and we were technically each other's competition it's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1460.2993341666665,
+      "endSec": 1460.3993341666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1460.3993341666667,
+      "endSec": 1466.6993341666666,
+      "text": "it's to us it's a laughable idea guys doing the exact same job across the hall from each other",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1467.3593341666667,
+      "endSec": 1492.6093341666667,
+      "text": "trying to make it as easy as possible on one another bailing each other out of jams going halfsies on gear so we could get to the bottom of the gear quest going and buying guitars together and it's not a competition it's you know we're just guys trying to make records it's hard enough it's hard enough to make a record to sit there and go like oh this guy who's younger than me who i used to give advice to now he's making bigger records than me you're just like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1493.0553341666666,
+      "endSec": 1519.9053341666668,
+      "text": "great that's great like good and if they especially if they sound good i mean the only time i ever even get a little uh you know the only time i ever get a little petty about it is if i don't think the records sound good and i'm confused by why anyone likes it that rarely happens i mean it does happen but i'm not like super picky with i can usually understand why people like most things something's got to be pretty objectively bad for me to start going like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1520.4153341666665,
+      "endSec": 1546.9153341666665,
+      "text": "hmm but like it basically never happens like all these guys everybody's killing it if the record sounds good they're killing it you don't know how it got done and it doesn't matter how it got done if it's if the record sounds good you're a professional you did the job doesn't matter what it took to do it doesn't matter how many revisions it doesn't matter how much version one sucked and that you almost got fired none of that matters the record comes out it sounds good and your name's on it and your reputation is intact and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1547.1673341666667,
+      "endSec": 1563.8673341666668,
+      "text": "that's all anyone cares about and nobody has any idea what goes on behind the scenes making records none all they know is they go click on the thing and does it hit or does it not hit and you have to remember that at all times none of this stuff's precious you're just trying to get that listener right there and if you did that",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1564.8953341666665,
+      "endSec": 1570.8953341666665,
+      "text": "That frequency in your overheads that you never did quite tame probably isn't going to be the problem, you know.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1571.0953341666668,
+      "endSec": 1589.9953341666667,
+      "text": "Yeah, that emotional impact and keeping centered on that main goal, I think, is also a really great bit of wisdom because, yeah, it's so easy with so many inputs and so many different decisions to get lost on the rabbit hole of a single decision or to get lost on the technical and then lose kind of the forest for the trees.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1590.9753341666667,
+      "endSec": 1617.1753341666667,
+      "text": "yeah and like people always like another thing about that that's so funny is people always talk about how like well audio quality doesn't matter who's going to pay somebody to mix their record or master their record when everyone's just listening to it out of a phone and then you realize that a if someone's scrolling that means you have to grab their attention that's being pulled eight billion different directions you have to grab their attention in like two seconds and it has to sound good coming out of the phone",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1618.2713341666667,
+      "endSec": 1643.8213341666665,
+      "text": "so to everybody who says that like who cares everyone's just listening to spotify's algorithm out of their phone it's like it matters even more now people big big home systems of the 90s made even bad thin records sound big the loudness button on an old morance it made everything fine and go away and now you have to make like you have to hear it out of a phone when you're scrolling",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1644.7033341666665,
+      "endSec": 1675.6493341666667,
+      "text": "And it has to be good, so good immediately that someone stops and goes, damn. so if anything the bar has been raised by this weird you know sort of two second consumption culture this you know 24 hour news cycle culture is like man you have to like grab them and then you got to keep them that record better be cool and making a record sound good you you know when i was younger that was always kind of my goal i thought you know because it was hard to do uh we need to make records sound good and you realize shortly after making a record sound good that like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1676.4473341666667,
+      "endSec": 1690.2973341666666,
+      "text": "That's only going to get you so far. You have to make it sound engaging or cool or whatever that is for that genre. That's much harder to identify that. But eventually that matters more than the fundamentals. You want to get the fundamentals there.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1690.2973341666666,
+      "endSec": 1713.8113341666667,
+      "text": "but if you had to sacrifice some fundamentals for uh grabbing someone in some vibe you'd be an idiot not to and i struggle with that as a guy who you know like i struggle with that sometimes but not i don't struggle with it that much anymore i used to struggle with it more because i'd be like but yeah but this has a better frequency range and the lows go lower and it's more and it's like yes but",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1714.3353341666666,
+      "endSec": 1718.2853341666669,
+      "text": "you know you gotta you gotta pick your battles the battle is won in the mid-range",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1718.2853341666669,
+      "endSec": 1718.7353341666667,
+      "text": "generally Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.7353341666667,
+      "endSec": 1718.8353341666666,
+      "text": "when",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1718.8353341666666,
+      "endSec": 1718.9853341666667,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.9853341666667,
+      "endSec": 1740.7353341666667,
+      "text": "you go listen on fancy mastering speakers that's always the most revealing part is the mid-range that you don't hear because that's where the battle is won it's the it's the audible range where the human voice and the you know the guitar that range is kind of the battle is is one in most records and that's the thing that'll cause something to leap out if mid-range is really dialed that's the thing where people they don't know",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1762.2426683333333,
+      "endSec": 1768.2426683333333,
+      "text": "you might want to make sure you got a little of that too but ultimately if you had to pick one or the other it's it's mids all day so it",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1768.2426683333333,
+      "endSec": 1791.5126683333333,
+      "text": "Yeah, and I also like the idea of the platform-specific nature of like there are issues coming out of iPhone speakers that are not found in it's kind of like the NS10s idea of like you're mixing to this lowest common denominator making that rip but it's also going to make the hi-fi sound better because you've you've like been like hey this is pretty harsh this is pretty narrow like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1791.5126683333333,
+      "endSec": 1797.2626683333333,
+      "text": "yeah if you're if you're a mix like and this is just crazy because everybody's got a slightly different phone and phone speaker and all",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1797.2626683333333,
+      "endSec": 1797.3126683333332,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1797.3126683333332,
+      "endSec": 1798.8126683333332,
+      "text": "that but yeah it's still if",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1798.8126683333332,
+      "endSec": 1799.4626683333333,
+      "text": "got lint",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1799.4626683333333,
+      "endSec": 1811.5126683333333,
+      "text": "you're if you're mix yeah if your mix is distorting through the speaker at lower volumes than other things something's wrong",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1812.4826683333333,
+      "endSec": 1838.1326683333334,
+      "text": "like i've literally i've used that as a definite reason for fine-tuning my mastering rig over you know i've had some gear over the years converters even that i really liked and then i you notice that like consistently they're a little scratchy or through the phone you know they sound really good on a proper system or headphones but through the phone it gets scratchier sooner and you start going like oh there's something going on with",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1838.2106683333334,
+      "endSec": 1866.8606683333333,
+      "text": "filtering and that gets in a whole dorky converter rabbit hole mastering dork thing but that's the phone thing is a real consideration i'll go listen to two things out of my phone that i did when i was when i'd be testing out converters and if one of them is smooth and solid and static free at a loud volume and the other one sounds all sizzly and weird through the phone you gotta pick the other one you probably need to sell the other one and unless it's you know if it happens a few times again anytime",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1866.9146683333333,
+      "endSec": 1895.2646683333332,
+      "text": "each time could be a fluke but you know you do that a few times and you start going like i don't even need to know the science here it's just proof's in the pudding i people are going to be listening out of the phone this one's going to sound banging out of the phone i'm going to own this one and then i'll see if i can find something that's better than this but and so that's kind of again the whittling down the phone is is a hugely important part of of whittling down the process at some point these days which i never thought you know i had a gen one iphone and i never thought",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1895.9706683333334,
+      "endSec": 1908.5206683333333,
+      "text": "you know that would ever be the case back in the day you just were like oh it's just some trash that stuff you know nobody's going to listen anything out of this but the phone speakers are a lot better and they actually do serve a purpose in just making audio more stable",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1909.5386683333334,
+      "endSec": 1937.1886683333332,
+      "text": "so audio got pretty out of control there for a while i feel like uh before the phone and now people have to prioritize stability and excitement not just excitement you know you can't just crush it and make it loud that won't sound good through the phone you got to get it loud and have it be robust and smooth and and it's it's a lot higher bar which is why you see on average most stuff that comes people like to say that stuff doesn't sound as good or whatever is he",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1936.9306683333334,
+      "endSec": 1942.2806683333333,
+      "text": "or used to but it's like well you weren't hearing the the demos that people were making before",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1943.2346683333333,
+      "endSec": 1948.2846683333332,
+      "text": "you were only hearing high budget records and even some of those don't actually sound that great you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1948.2846683333332,
+      "endSec": 1948.4346683333333,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1948.4346683333333,
+      "endSec": 1954.2846683333332,
+      "text": "know by today's standards they don't have any sub lows or they just weren't very full in the mids there's no guitars on a lot of 90s",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1954.2846683333332,
+      "endSec": 1954.3346683333334,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1954.3346683333334,
+      "endSec": 1966.1346683333334,
+      "text": "records there's just like no and i love it like i'm i'm i kind of wish we could still do that but the standards things like the phone and and airpods and all that like they actually have up the need for",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1967.1706683333332,
+      "endSec": 1993.3206683333333,
+      "text": "crafting better mixes and so most stuff people know they kind of just want it to sound good out of the phone even if they don't have good monitors they still everyone's got the phone everyone's got airpods you know everyone's got you know something you know beats or whatever like everyone's got these things uh and that's not to be overlooked because now those are the most objective thing is the thing that everyone's going to listen on and luckily you know airpods and airpod pros like they don't reward",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 1993.8906683333335,
+      "endSec": 2001.5406683333333,
+      "text": "Bad habits. They reward quality mixing, spatial placement, even frequency balance.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2001.5406683333333,
+      "endSec": 2001.8406683333333,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2001.8406683333333,
+      "endSec": 2008.8906683333335,
+      "text": "They don't just make everything sound glossy and clear. Only the stuff that actually sounds expensive sounds expensive in",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2008.8906683333335,
+      "endSec": 2010.2906683333333,
+      "text": "AirPods.-hmm. Mm-hmm. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2010.2906683333333,
+      "endSec": 2018.0906683333333,
+      "text": "So it's kind of the great equalizer. It doesn't mean you can make it happen. It just means you can acknowledge whether or not it has happened.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2018.7866683333332,
+      "endSec": 2018.9866683333332,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2018.9866683333332,
+      "endSec": 2019.2866683333332,
+      "text": "So, yeah.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2019.2866683333332,
+      "endSec": 2034.8366683333334,
+      "text": "I want to dig into the, yeah, did records sound better back in the day kind of debate. Do you think that part of that is just people liking the nostalgic, like less top end, less low end? Or do you think like, could you unpack that a little bit for me? I'm just curious.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2036.2906683333333,
+      "endSec": 2062.290668333333,
+      "text": "When digital started becoming kind of the mainstay in which was around the time I started, like the Digi 01 kind of led to the revolution, you know, of home recorded audio or home studios or, you know, whatever. It wasn't as good, you know, like people who made records in the analog days and the late mid to late 90s switched to digital and all of a sudden the records didn't sound as good.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2062.290668333333,
+      "endSec": 2079.804668333333,
+      "text": "I think that's where a lot of that comes from was that transition. The example that I always like, because it's very, very, it's pretty apt is Coldplay. Coldplay albums are the best example because Coldplay made Parachutes before the digital revolution.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2079.804668333333,
+      "endSec": 2100.5246683333335,
+      "text": "and it's incredible sounding and it's exactly the definition of what a high budget analog professional album should sound like maybe outside of the song yellow which doesn't sound that great but most of the record sounds incredible anyway yellow because it's weird that it's the big hit single it kind of sounds like trash compared to the rest of them but you know that so that band",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2101.826668333333,
+      "endSec": 2121.4766683333332,
+      "text": "If you listen to their albums through the years, that to me, their album releases mirror almost exactly the digital revolution in terms of music production, you know, clocks and all those, the scientists and all that stuff, that stuff's real boring sounding, man. I mean, it's, it sounds like.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2121.4766683333332,
+      "endSec": 2141.824668333333,
+      "text": "so blah it's so much worse sounding than parachutes it's it's and again classic songs good production you can still overcome that but i mean it's pretty lame and it's the same team and you're just like how is this the same team it's like well they switch tools",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2142.5626683333335,
+      "endSec": 2170.0126683333333,
+      "text": "and they hadn't figured it out yet the whole world hadn't figured it out yet and my whole thing when I started was I was immediately trying to make digital sound analog like I didn't have any interest in it being fake and digital that was always kind of my goal but it wasn't everybody's goal and we weren't all achieving it whether we tried or not then you listen to you know the next Coldplay album x and y or whatever it is in like 2004 markedly better sounding and I remember feeling like as I was getting better gear you know I got my",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2169.922668333333,
+      "endSec": 2195.672668333333,
+      "text": "got my first like i got some livery blues in like 2004 and i remember being like oh my gosh i can get more creamy analog-y sounds that don't sound as harsh and digital and they're they're cooler and have like a a scoop to them in a way that sounds like music and then all of a sudden they come out with an album that sounds more like music and then you know you kind of follow that example and not that there aren't kind of ups and downs in the way certain coldplay albums i'm not like a huge",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2195.650668333333,
+      "endSec": 2223.3006683333333,
+      "text": "use Coldplay's fan or anything I just pay attention to music in general uh and I just found that to be a funny one because I remember in in 2015 when that uh was it Head Full of Ghosts or whatever album came out and it sounds really good like people I don't know if it's a fan favorite for Coldplay fans but I'm not listening to it from that perspective it's it's the first album where you listen to Parachutes and then you listen to that",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2224.2586683333334,
+      "endSec": 2250.2806683333333,
+      "text": "then you go we got there like now you can argue that the sonics of head full of ghosts are in many many ways superior to parachutes parachutes is still going to have that just inherent analog high budget thing but man the kicks and snares the way they punch the warmth of the mids the volume the just the movement and things it's like the tools",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2250.2806683333333,
+      "endSec": 2250.3306683333335,
+      "text": "Ah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2250.3306683333335,
+      "endSec": 2250.8806683333332,
+      "text": "took a while",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2250.8806683333332,
+      "endSec": 2251.0806683333335,
+      "text": "yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2251.0806683333335,
+      "endSec": 2270.304668333333,
+      "text": "think about how long it took that's 2015 that's you know 1998 or 99 to 2015 for for me to say that not the people didn't make good records before then in the digital realm there were plenty of good records early on but there were years and years and years of situations where stuff maybe",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2270.304668333333,
+      "endSec": 2270.4046683333336,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2270.4046683333336,
+      "endSec": 2286.1046683333334,
+      "text": "didn't sound as good it's like california cation versus blood sex sugar magic like give me a break you know it's like but again it's early digital versus high budget analog so that's that's what happens so i think that's a lot of it even in the late 90s there were a lot of pretty bad",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2287.170668333333,
+      "endSec": 2305.6206683333335,
+      "text": "analog 90s albums like a lot of albums sort of lost their teeth from the mid to late 90s on anyway it was kind of headed that direction there's a lot of like you know bands first couple albums in the early 90s that sound really huge and cool and rocking and then like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2306.594668333333,
+      "endSec": 2334.094668333333,
+      "text": "not so great so they had big budgets but they were kind of making like blah records some of the stuff's just not actually as good as we remember anyway so it's like maybe things were kind of headed that way or i don't i don't know but i feel like the big budget record thing kind of started taking a hit even before digital came around and then the digital just sort of cemented it because now you have people that weren't even doing a great job with the analog tools now they're using the digital ones and they don't even realize how much",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2333.8586683333333,
+      "endSec": 2362.1586683333335,
+      "text": "is how much worse it is so i think it collectively as a people we all had to figure out how to do that and we all we all had to identify the change there's a lot of guys that they didn't know anything about converters at all they go i'm a bored guy i've mixed it it sounds good and i rule and they didn't realize that with the crappy converters they were now using their tricks didn't work they needed to eq different ranges it wasn't all just going to fall into place anymore and some people grew with that and learned to adapt",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2362.978668333333,
+      "endSec": 2385.0286683333334,
+      "text": "and some people just kept doing it taking photos in front of their big console talking about how cool they were and those people kind of eventually didn't have as much prominence or jobs because eventually everyone went like yeah i don't know man it made a good record in like five years like well what changed you're like well the analog outputs on a stuter tape machine sound a whole lot better those guys are the ones that don't think converters matter",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2386.1466683333333,
+      "endSec": 2406.2966683333334,
+      "text": "So they fall into the trap of not realizing that they had the greatest conversion of all. No conversion. They had the thing that can't exist in the digital realm that I have tried to find and search and I've gotten as close as anybody with just neutral conversion. But there is no such thing. So they basically went from not knowing conversion was a thing.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2406.2966683333334,
+      "endSec": 2433.5026683333335,
+      "text": "and having the world's greatest conversion which is none to then thinking conversion didn't matter because they're the coolest and having the world's worst conversion because they didn't put an emphasis on it because it's all in that it's all in the it's all in the hands like i'm the guy it's like those guys that were complacent like that's not good and i've there's plenty of examples of that and i'm not gonna call anybody out but like you just hear guys work on it and never come back",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2434.0506683333333,
+      "endSec": 2454.3506683333335,
+      "text": "And part of it is because they didn't realize that they weren't in Kansas anymore. You know, it wasn't the free you just just the sound coming off a tape machine. It makes you seem so smart. I made tape machine recordings on an eight track NCI one inch and dumped them into Pro Tools like kind of early into when I started. I thought I was some kind of super genius.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2454.3506683333335,
+      "endSec": 2468.3366683333334,
+      "text": "I was the 18 year old kid prodigy who had figured out how to make records only six months in that were classics. You know like yeah tape man made that real easy tape and a board made that real easy to think that and then like the reality sets in",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2468.536668333333,
+      "endSec": 2487.236668333333,
+      "text": "I already interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot, dot, dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2487.236668333333,
+      "endSec": 2503.746668333333,
+      "text": "Under there it says rate show and you go and you click it five stars if you could do that for me That's the best way for the algorithms all that stuff to share it out with the world I know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star It would really help us out and helps us,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2503.7966683333334,
+      "endSec": 2522.652668333333,
+      "text": "you know get the get the word out and spread the love of music So thank you. If you're listening on YouTube, you know what to do like subscribe all that good stuff Thank you so much. And here's the rest of the episode. Do you think part of this is is the change in expectation for low end as well where because like low end creates such a it takes up so much space in a mix and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2522.652668333333,
+      "endSec": 2523.152668333333,
+      "text": "Yeah.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2523.152668333333,
+      "endSec": 2532.652668333333,
+      "text": "to get like the punchy modern loud low end that's pretty much cross genre at this point i feel like that's a really big paradigm and mentality shift as",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2532.652668333333,
+      "endSec": 2536.0026683333335,
+      "text": "Yeah. And the thing is, is in the 90s, your stereos had it.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2536.7066683333333,
+      "endSec": 2537.4066683333335,
+      "text": "Huh. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2537.4066683333335,
+      "endSec": 2542.2566683333334,
+      "text": "that stupid that stupid premiere stereo with the dolphin on it that's where the low end came from",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2542.2566683333334,
+      "endSec": 2542.3066683333336,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2542.3066683333336,
+      "endSec": 2565.6066683333333,
+      "text": "so in our minds those records were full range we had home systems with the loudness button and we had the eq curves and they made those records pretty balanced or a little thin but they didn't bother with that because they're stirring vegas sub in the trunk dude i mean i remember getting carted around and you know buddy's older brother's cars they'd be listening to pantera or something",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2565.4106683333334,
+      "endSec": 2594.210668333333,
+      "text": "or something and you're just like this thing's got just i mean that it was the car there's no sub low in those kick drums there's no sub low in any i mean there was a handful of things and when that started happening you took notice that's like def tones around the fur came out and i was like there's a there's sub low and in a kick drum and it's synthetically generated which i don't care how you generate it i just remember the first time i heard the song around the fur",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2595.170668333333,
+      "endSec": 2622.4706683333334,
+      "text": "i was in a car and it hit hard in a different way i was like a kid and it was like uh what's this is new like this is new and it's because it had an actual sub frequency a punchy sub frequency hitting that like you know other kick drums on albums that have incredible drums that i love like soundgarden super unknown you know stuff like that it's like dude still incredible sounds incredible recordings recordings",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2623.2380025,
+      "endSec": 2647.5380025,
+      "text": "but they don't have that you know and then that's fine and i never noticed as a kid you know you had your bass boost on your on your walk on your walkman your discman car stereo boosted it up and subs everywhere dude i had this banging stereo when i was younger that just had the coolest subs and every record i listened to sounded huge and punchy they don't sound like that on my monitors now it's not because my monitors now are lying to me",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2648.1660025,
+      "endSec": 2673.0160025,
+      "text": "it's because we just don't live in that world anymore so it's definitely an evolution of you know it's kind of a weird one because like we weren't having to work for it and now you have to work for it things things are very very very different and now low-end management again that's the thing is like being able to do the low-end thing is kind of the thing that separates you know the men from the boys and and everybody kind of knows that doesn't",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2673.0160025,
+      "endSec": 2682.3640025,
+      "text": "Uh mean you can-huh. do it So understanding how to, you know, stuff people do, you know, obviously just in order to get that, whatever you got to do to get that.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2682.3640025,
+      "endSec": 2710.3420025,
+      "text": "you got to do to get that and there's there's cheap ways to do it that we've all done we've all done the fake low-end thing sometimes you actually can carve it out correctly and make it happen for real but next best thing is cheating your way to the finish line and nobody will know the difference except you it matters whether people realize it or not and it is the hardest thing for people to get right the only caveat is that a lot of these like pre-made sounds that people use when they're",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2710.1500025,
+      "endSec": 2711.6000025000003,
+      "text": "when they're using making beats and stuff kind",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2711.6000025000003,
+      "endSec": 2711.9500025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2711.9500025,
+      "endSec": 2714.0500025,
+      "text": "of are already dialed in by somebody who knew better",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2714.0500025,
+      "endSec": 2714.7500025,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2715.3980025,
+      "endSec": 2715.3980025,
+      "text": "But",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2715.3980025,
+      "endSec": 2715.6980025000003,
+      "text": "sometimes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2715.6980025000003,
+      "endSec": 2721.1480025,
+      "text": "the second you take those people out of that arena, they realize they have no idea how to actually get it.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2721.1480025,
+      "endSec": 2721.8980025,
+      "text": "yep yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2721.8980025,
+      "endSec": 2736.1980025000003,
+      "text": "So they were getting it for free. It's like, take the tracks I get sent from some band in the Midwest or something to mix that was recorded with their local guy. You get those tracks and you tell me how much of a genius you feel like because he doesn't have any of that.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2736.1980025000003,
+      "endSec": 2742.7240025,
+      "text": "i swear i think about that all the time when i like especially the aaa list uh uh mix engineers it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2742.7240025,
+      "endSec": 2743.2240025,
+      "text": "Yeah,",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2743.2240025,
+      "endSec": 2752.4240025,
+      "text": "like y'all are mixing on easy mode you get great sounding stuff all the time like i'll be at the nam show and they'll do like a mixing walkthrough and they're like these this is the raw it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2752.4240025,
+      "endSec": 2752.6740025,
+      "text": "yeah",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2753.4140025,
+      "endSec": 2754.1140025,
+      "text": "That's ridiculous.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2754.3640025,
+      "endSec": 2770.5640025000002,
+      "text": "it's no that's no joke dude i tell people about this all the time i'm like i'm like yeah it's cool like that thing worked and like that that was the way it kind of was like not that mixing engineers didn't matter we obviously have heard stories of like the mixing engineer coming in and saving the day or",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2770.5640025000002,
+      "endSec": 2770.6640025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2770.6640025,
+      "endSec": 2770.8140025000002,
+      "text": "the",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2770.8140025000002,
+      "endSec": 2771.3140025000002,
+      "text": "certainly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2771.3140025000002,
+      "endSec": 2777.0640025000002,
+      "text": "mixes the label didn't like these mixes and then the label likes these mixes that is 100",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2778.9500025,
+      "endSec": 2806.3500025000003,
+      "text": "real it's like not even close to real and i know because i've had records where i mix most of the records that i track um you know i mix and master most of them although i can i don't mind having somebody else master if there's the right the right guy or the right budget for the right guy but i usually mix and master most of my own stuff and i've had a few situations where people were like this guy did a record 15 years ago that i really like or 20 years whatever it is",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2807.1100025,
+      "endSec": 2814.4600025,
+      "text": "and we're gonna send it to him to mix and and i'll listen to what the people did that they like and then i'll listen to what they've been doing lately",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2816.1600025000002,
+      "endSec": 2820.2100025,
+      "text": "and then i'll listen to the band that i'm working with versus the kind of stuff they usually do",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2822.0600025000003,
+      "endSec": 2837.9060025,
+      "text": "sometimes those guys are those guys still sometimes those guys were just the product of their time and the tracks were so good and that's an art in and of itself like that's like That's a hard thing in and of itself. So",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2837.9060025,
+      "endSec": 2838.0060025000002,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2838.0060025000002,
+      "endSec": 2838.3560025,
+      "text": "not to",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2838.3560025,
+      "endSec": 2838.4560025,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2838.4560025,
+      "endSec": 2846.8060025,
+      "text": "disparage that idea. That's a thing. I call that honest mixing. Like these tracks are really good. How do you make everything better?",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2846.8060025,
+      "endSec": 2872.7180025000002,
+      "text": "when it doesn't need fixing how do you elevate incredible tracks i call that like honest mixing where you're basically like it's not going to be necessarily the like solving all these problems it's just about maximizing what's there you know one of the best honest mixing guys that i think is andy wallace you know, Annie Walls is obviously most, if you listen to rock in the 90s and beyond,",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2872.8680025000003,
+      "endSec": 2878.4180025,
+      "text": "you know, it's like Annie Walls is probably your hero or he probably makes one of your top 10 favorite albums, if not eight of them.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2878.4180025,
+      "endSec": 2878.5180025,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2878.5180025,
+      "endSec": 2898.0300025,
+      "text": "When you become an adult, you realize he was getting great tracks. You know, we got these multi tracks out there and you can hear the unmixed tracks from Rage Against the Machine or the Nirvana multi tracks and Butch Vig sitting there showing you and like. oh man like they",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2898.0300025,
+      "endSec": 2898.5800025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2898.5800025,
+      "endSec": 2920.047539591988,
+      "text": "they spent time and money and and they had good gear and you know it was recorded at sound city and it sounded good right off the board and so that doesn't take away from the genius of an andy wallace at all they had a they had a job they executed it the end of the day that's the job Whatever it takes is the job.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2920.047539591988,
+      "endSec": 2938.1560025,
+      "text": "And in that situation, him doing a bunch of weird stuff and mangling it and ruining it just to show off all the things he could do, that would have been not doing the job. If you send Andy Wallace the majority of things I get sent to mix, I'm not sure you'd be thrilled.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2938.1560025,
+      "endSec": 2953.2060025,
+      "text": "friends have done the same thing where they'll record like the bedroom pop like lo-fi kind of stuff and they'll send it to an a-lister spend a bunch of money on it and they'll be like oh the one that i sent to my friend to mix for 400 sounds a lot better than the one i spent four thousand dollars on oops",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2953.2060025,
+      "endSec": 2958.7120025,
+      "text": "Yeah. Yeah. And that's, again, there's different guys. So there's the guys that can. that kept up there's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2958.7120025,
+      "endSec": 2959.3620025,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2959.3620025,
+      "endSec": 2982.3120025,
+      "text": "the guys that were concerned with the trends and then there's the guys that were good at the dexterity and all-around ability you have to really gauge the people you're going to work with not on what they've done at their best but what they are capable of doing it's like if all you've ever recorded is the world's greatest vocalist in the world's greatest studio",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 2984.3900025000003,
+      "endSec": 3006.1900025,
+      "text": "that doesn't mean you're going to be able to take an SM7 recorded home track and make the guy sound like the world's greatest singer all that means for all you know the engineer there's the guy who set it up and all they did was sit in the booth and tell you'd be surprised how easy the job can be the better the talent the easier the job the you know the better the studio the easier the job the better the engineer the easier the job so it's like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3006.7900025,
+      "endSec": 3022.0400025,
+      "text": "There are literally people that are just, and again, usually they're more tastemakers or they understand those little things or they have a guy who they mixes it the way they want. You know, there's a reason guys like Mutt Lang always set their stuff to the same guys. It's a symbiotic relationship there.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3022.0400025,
+      "endSec": 3022.9900025,
+      "text": "Exactly. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.1400025000003,
+      "endSec": 3034.8900025000003,
+      "text": "You send your tracks to that guy, maybe that guy is going to do his thing. I have heard examples where, man, that guy actually will impart his thing upon anything you send him.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3034.8900025000003,
+      "endSec": 3063.4940025,
+      "text": "i am one of those guys for sure i you know i will bend and i will i will do it i will bend anything to That's be fine i will fix everything if it can be fixed i will fix it um but i've heard big name guys that have you know i've heard guys that do that and when you hear that put the smile on my face someone paid for this guy and they got this guy and that guy was concerned with the upholding of his standards but man the thing you're talking about",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3064.2940025000003,
+      "endSec": 3083.2400025,
+      "text": "where people just get ripped off and or just mixes come back and it's just like you know that is more common it's a lot more common um i guess i do know why people are a lot of people aren't super introspective and maybe confidence is on high and uh you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3083.2400025,
+      "endSec": 3083.7900025,
+      "text": "I think part",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.7900025,
+      "endSec": 3083.9400025,
+      "text": "know they",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3083.9400025,
+      "endSec": 3088.2400025,
+      "text": "of it is saying like, oh, you should have sent me better tracks that's on you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3088.5400025,
+      "endSec": 3100.9700025,
+      "text": "and they do that mastering guys do that to people mixing guys do that to people it's the i've had this conversation with a lot of people that is the absolutely the craziest mentality I",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3100.9700025,
+      "endSec": 3101.5700025,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3101.5700025,
+      "endSec": 3121.8644269186047,
+      "text": "have ever heard it'd be like if if your plumbing uh you know burst in your house and the plumber came over and goes well should have upgraded these pipes sooner I mean they were old What good is that going to do anyone, man? It's like the house smells like shit. What good? That is not the advice.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3121.8644269186047,
+      "endSec": 3130.5260025000002,
+      "text": "The advice is whatever the good pipes are now, you install them and you make it so no one ever knows that these pipes ruptured. It's not.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3131.2060025,
+      "endSec": 3145.8060025,
+      "text": "it's over the ship has sailed on that these are the tracks and they paid for them and some guy made them and they prepped them and they sent them to you this idea like and with mastering i see that a lot with guys and i understand there is respect the product is a thing if",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3145.8060025,
+      "endSec": 3146.3560025,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3146.3560025,
+      "endSec": 3163.0480025,
+      "text": "it's a respectable product to begin with if you can't tell the difference between a world-class mix that needs the light touch the velvet glove that needs to do no harm The enhance without changing approach, which",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3163.0480025,
+      "endSec": 3163.5480025,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3163.5480025,
+      "endSec": 3182.9980025,
+      "text": "is a very mature and high level mastering approach to take. How do I make this way louder without making it any worse and actually subtly enhancing it, but without changing it? That's hard. That's high level stuff. A lot of people can't do that.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3182.9980025,
+      "endSec": 3211.4220025,
+      "text": "But the idea of taking that approach when you receive a mix that sounds like it needs a lot of help, it's professional negligence. I mean, it's fraud. I don't know how to explain it. Like, it's infuriating to me. Like, I would just someone call the Better Business Bureau. I just do not, I do not understand what people understand, what they think the job is. The people sent you the thing. to make it sound good it's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3211.4220025,
+      "endSec": 3211.9220025,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3211.9220025,
+      "endSec": 3230.6640025,
+      "text": "always to try and improve and make things sound as good as possible they didn't say if you think this can be made to sound good then we'll pay you they paid you to fix it and to make it the best it can be if that takes more out of you that's your day or turn it down if you're not willing",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3230.6640025,
+      "endSec": 3230.8140025000002,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3230.8140025000002,
+      "endSec": 3231.0640025000002,
+      "text": "to do",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3231.0640025000002,
+      "endSec": 3231.1640025,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3231.1640025,
+      "endSec": 3231.5140025,
+      "text": "the work",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3231.5140025,
+      "endSec": 3231.5640025000002,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3231.5640025000002,
+      "endSec": 3232.0140025,
+      "text": "turn",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3232.0140025,
+      "endSec": 3232.1640025,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3232.1640025,
+      "endSec": 3237.7640025,
+      "text": "it down the second i take someone's money for something that means it's on me to",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3237.7640025,
+      "endSec": 3238.2140025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3238.2140025,
+      "endSec": 3261.6620025,
+      "text": "to the farthest conceivable limit i can come up with it's on me from there and i'll gripe while i'm doing it i can sit here alone in the studio and i can be like man these ghost notes are so quiet why do they think now they're going to want to hear them in the mix even though i can't even see them on the wave I can, I can, I can bitch about it here. I can't just send them the thing back with no ghost notes.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3261.6620025,
+      "endSec": 3262.8620025,
+      "text": "Right. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3262.8620025,
+      "endSec": 3284.2620025,
+      "text": "I mean, you could, but I'm not going to. Uh, and, and a lot of times, you know, that's where the budget of the record, you know, really, which is just the time spent on the record, it goes to the things that are needed the most. So maybe most of the things are good, but some things not there. Well, you're just going to spend a lot of time fixing that one thing.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3284.2620025,
+      "endSec": 3298.7980025,
+      "text": "because the rest of it was good but you can't just go well this was an easy mix project i did it it all worked really straightforward can't hear the ghost notes at all but they should have recorded that snare a little better the guy should just go so it's harder send it off it's like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3299.3340025,
+      "endSec": 3305.5340025,
+      "text": "there's one thing wrong with it and you're not going to fix it they paid you they're probably worried about the ghost notes man they're",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3305.5340025,
+      "endSec": 3305.7340025000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3305.7340025000003,
+      "endSec": 3306.9340025,
+      "text": "not in any of the roughs the",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3306.9340025,
+      "endSec": 3307.3340025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3307.3340025,
+      "endSec": 3319.0340025,
+      "text": "guy's doing all this detailed work nothing you think he's not worried about that you think the drummer's not going oh everyone keeps telling me to wait and eventually i'll hear them what if you don't do it they're never going to hear them like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3319.6220025000002,
+      "endSec": 3336.0720025,
+      "text": "it's a crazy yeah it's a crazy concept to me and there's way too much of that and and it's you know it's the results-based business it's literally smoke and mirrors the whole job is fake sound is not even real objectively i mean it's all fake it's all",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3337.6060025,
+      "endSec": 3363.6060025,
+      "text": "the best you can do it's all cheating look when i say oh i need to move the guitars up and out of the way of the drums that is not that does not mean anything that is not a physical thing it's not real 90 of people can't even hear it or identify what you're talking about so if the whole job is just hocus pocus fantasy fluff talk anyway what were you going to take the ethical thing where everything has to be there like etched in stone it doesn't make any sense",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3363.6220025000002,
+      "endSec": 3375.9220025,
+      "text": "That's like the whole job is literally smoke and mirrors and creating, using, capturing sound waves to create art that's not even visual. And it's crazy.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3375.9220025,
+      "endSec": 3376.3220025,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3376.3220025,
+      "endSec": 3376.4220025,
+      "text": "So",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3376.4220025,
+      "endSec": 3376.6220025000002,
+      "text": "is.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3376.6220025000002,
+      "endSec": 3390.7720025,
+      "text": "you shouldn't take the approach of like, well, you know, they should have done it better if none of it's real, dude, none of it's real. So if it's all just make believe, make it the best it can be. Like if it's all just open to interpretation.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3391.9420025,
+      "endSec": 3398.7420025,
+      "text": "and could be it could be anything because it's just sound so one person hears a record and hates it one person hears a record and likes it but",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3398.7420025,
+      "endSec": 3399.2420025,
+      "text": "Mm everybody hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3399.2420025,
+      "endSec": 3401.4920025,
+      "text": "is going to notice that there's no ghost notes and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3401.4920025,
+      "endSec": 3401.5920025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3401.5920025,
+      "endSec": 3413.9700025,
+      "text": "some people might enjoy the record better without the ghost notes so i get the totality of the argument a producer saying i think the ghost notes are distracting That's a discussion to be had sure",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3413.9700025,
+      "endSec": 3415.6200025,
+      "text": "That's a decision to be made.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3416.2200025,
+      "endSec": 3436.5220025,
+      "text": "and sometimes bands have made it hey man Yep. you just they sound a little busy and you sort of just seem like you're doing them as a reflex we pump them up a little bit but like you know there's a lead vocal in the center channel as well and uh you know but you're making a musical special record where a lot of thought was put into the patterns and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3436.5220025,
+      "endSec": 3436.5720025,
+      "text": "the exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3436.5720025,
+      "endSec": 3444.0220025,
+      "text": "and it's it's delicate it's like you have to account for that stuff it's just what they paid you to do it's not optional in my opinion some",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3444.0220025,
+      "endSec": 3444.4220025,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3444.4220025,
+      "endSec": 3446.6220025000002,
+      "text": "people consider it to be highly optional yes",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3446.6220025000002,
+      "endSec": 3457.9720025,
+      "text": "yes and and like there's that difference and it's a it's a tricky line of giving your opinion and your professional like spin on it but allowing the original vision to shine through where i've had",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3457.9580025,
+      "endSec": 3474.8580025,
+      "text": "had i've had ones where yeah my drummer is playing really intricate really cool patterns you get it back snare sound replaced kick sound sound replaced and the detail level of the sound replace was not narrow enough to capture any of the ghost notes so it's like completely different drum part just different sounds different",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3474.8580025,
+      "endSec": 3475.1080025,
+      "text": "and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3475.1080025,
+      "endSec": 3475.5580025,
+      "text": "vibes it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3475.5580025,
+      "endSec": 3477.2580025,
+      "text": "less than the thing you're used to hearing if",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3477.2580025,
+      "endSec": 3478.4580025,
+      "text": "exactly and i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3478.4580025,
+      "endSec": 3487.8060025,
+      "text": "it's in the rough and they're used to hearing it that's the other thing is like people just like ah the roughs you know i'm gonna do my do my thing and they disregard the roughs you might want to listen to those roughs man like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3487.8060025,
+      "endSec": 3488.2560025000002,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3488.2560025000002,
+      "endSec": 3488.3560025,
+      "text": "that's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3488.3560025,
+      "endSec": 3488.8560025,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3488.8560025,
+      "endSec": 3493.7560025000002,
+      "text": "literally all the band has been listening to since the tracking got done is",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3493.7560025000002,
+      "endSec": 3504.8153366666666,
+      "text": "yeah yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3504.8153366666666,
+      "endSec": 3530.9413366666668,
+      "text": "if it's if it's 80 percent different and only 20 percent better. take don't send that to them take a second think about it you know yeah maybe you went a little too far here you changed some things and you're not like you're gonna have to start over but you're gonna need to at least consider a pivot to the rough to what was good about the rough",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3531.5613366666666,
+      "endSec": 3537.9613366666667,
+      "text": "you know yeah i went through and i scooped out all these frequencies that they told me on the tutorial it's like that may not have needed done man if",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3537.9613366666667,
+      "endSec": 3538.5613366666666,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3538.5613366666666,
+      "endSec": 3557.1993366666666,
+      "text": "you scoop out the low mids on a bunch of tracks over and over and over again and you listen to the roughs and they sound kind of nice you probably didn't need to do that you're just going to end up getting notes say this thing's cold and it's edgy and it's harsh and the charm is gone because again where is the charm the mid-range it's all it's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3557.1993366666666,
+      "endSec": 3557.5493366666665,
+      "text": "It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3557.5493366666665,
+      "endSec": 3557.649336666667,
+      "text": "in the",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3557.649336666667,
+      "endSec": 3557.6993366666666,
+      "text": "good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3557.6993366666666,
+      "endSec": 3558.4493366666666,
+      "text": "mid-range it's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3558.4493366666666,
+      "endSec": 3558.5993366666667,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3558.5993366666667,
+      "endSec": 3559.4993366666667,
+      "text": "all right. in the mid-range people",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3559.4993366666667,
+      "endSec": 3559.7993366666665,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3559.7993366666665,
+      "endSec": 3582.2993366666665,
+      "text": "do that all the time they look at a guitar and they go oh i gotta open up a fab filter and i gotta do all this stuff and i gotta and you have to you can't have any guitars can't have any frequencies below 100 hertz and then you have to find yeah it's like that's not all just true it's true sometimes sometimes guitars just sound really nice and just need a little bit of eq",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3582.7293366666668,
+      "endSec": 3598.5293366666665,
+      "text": "to tonally sit them in the mix and they don't need wide cuts and high passes and low passes things just nothing always needs the same thing is that idea that you just have to do this stuff is is preposterous and can't be true objectively",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3599.0793366666667,
+      "endSec": 3611.0293366666665,
+      "text": "I've got some big news everybody my vinyl record is out we didn't make a ton of these these guys are going to sell out and I'd love for you to get your hands on one of them because they're so dope they're so dope",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3611.689336666667,
+      "endSec": 3630.3893366666666,
+      "text": "And it comes with a whole bunch of like liner notes and pictures and special stuff, the things that really went into making this record. And I want you to get your hands on it. So go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the show notes or the bio or wherever you're watching this to pick up your copy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3630.3893366666666,
+      "endSec": 3644.151336666667,
+      "text": "You know, they're going to sell out. We really did not make very many of these and I want you to have it. It's like a collector's item. So. Thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3644.151336666667,
+      "endSec": 3672.705336666667,
+      "text": "yeah and that's i feel like that's the nugget of this whole conversation is you're applying tools to the inputs into the problems that you're facing rather than seeing like like a template rather than applying the same tool just because i always do i've got a workflow i watch this mixing tutorial which mixing tutorials can be very weird to me because it's like that's this song like how like i don't know sometimes you can get things out of it because you see what people the way people think about audio that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3672.553336666667,
+      "endSec": 3679.553336666667,
+      "text": "that's that's the important part to take Yeah out of it though rather than like oh great like copy down the frequencies that he shifted and i'll do that to my guitars you know yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3679.553336666667,
+      "endSec": 3684.9533366666665,
+      "text": "Yeah, you know, that's what I'm saying. It's the why not the what so it's like I'll separate the why and the what",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3685.6733366666667,
+      "endSec": 3694.6733366666667,
+      "text": "from people a lot i'll hear what they're saying and it's like okay so this is their general vibe these are the things that they like and then you go well this is the thing that they're doing and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3694.6733366666667,
+      "endSec": 3695.2233366666665,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3695.2233366666665,
+      "endSec": 3711.8733366666665,
+      "text": "there's usually a disconnect between the things that they say and the things that they do with everybody very few people are just uniformly everything checks out it's like no you know the guy's like i like this and you're like well that's your genre of stuff doesn't do that do you really want me to do that do you want to make a indie record with a metal kick drum you know like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3711.977336666667,
+      "endSec": 3740.1273366666665,
+      "text": "you don't want that you know i could do that but you don't really probably want that you might but you probably don't and so even when somebody says something like that it's not about doing just doing oh well put a metal kick drum in there and i did my job it's like no what is it about metal kick drums people like how could the idea of a metal kick drum be useful in an indie production maybe they just want it a little punchier than your average indie album",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3741.2253366666664,
+      "endSec": 3751.7253366666664,
+      "text": "You can get you can go for punchier you don't have to go for completely flat and again There's nothing wrong with that a lot of indie records have purposefully thin and flat kick drums because it's not about the kick drum",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3752.4753366666664,
+      "endSec": 3772.7785886147185,
+      "text": "But they might want a little more of that thing so even when somebody says something you go that's he's talking about Gojira and he's making any just listen to him Think about what he means by it and what how you can use that information and I'm literally just like I'm like a supercomputer just collecting this data from people all day long.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3772.7785886147185,
+      "endSec": 3780.4313366666665,
+      "text": "If you meet people and you listen to them, you don't have to ruin their record by doing strictly what they said.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3780.4313366666665,
+      "endSec": 3807.705336666667,
+      "text": "trying to be some kind of too smart you know too smart for your own good yeah it's our any record but it sounds like a metal record and it's like well that was just the drummer talking about kick drums did you think what did the singer say did he also say i want to sound like a metal band you know it's like so you just you kind of have to get all of this stuff and infer all of these details from people and then when you go to make make the version one which again i'm mostly most mixing on records i do attend in mixing with people",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3807.7533366666667,
+      "endSec": 3836.7533366666667,
+      "text": "people for sure and i love doing that or mix with a producer i mean that's great being the tool being the guy who shows the producer the options or doing a remote session and being like i can do this a b and c way and then getting real-time feedback i love that the reality is the majority of the records i've made in my life the band left the studio or left town or flew home or whatever and then whenever i was in the mood whenever the mood struck me which hopefully wasn't too long from when they left",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3837.6093366666664,
+      "endSec": 3861.8593366666664,
+      "text": "um i made this entire crazy album with only the stuff that we talked about and the and the tracks in front of me i've got the tracks what the tracks say i've got what the people said i've got all the common sense in between and the next thing i send people because again i mix and master my own records i send people a version one and it's called the old v1",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3862.7293366666668,
+      "endSec": 3883.129336666667,
+      "text": "mix master production this could be your album not that i don't want your notes because i definitely want your notes and your feedback but if the hard drive crashed tomorrow or the world ended tomorrow or maybe if you guys just all didn't have any notes this could just be released and i i'm doing eight",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3883.689336666667,
+      "endSec": 3901.3893366666666,
+      "text": "billion things in there to make it to i'm making so many decisions about vocal wetness and front to back depth the roominess of the drums all these decisions i'm making alone i'm sitting in a room alone drinking a coffee fielding text messages",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3902.7933366666666,
+      "endSec": 3922.6933366666667,
+      "text": "sitting there and getting into the zone and you can get into the zone and waste a whole day i mean i don't do it so much anymore but it'll always you know you you get in the zone usually it's good that's the thing about getting better at the job there's less wasted days it's a straighter path on",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3922.6933366666667,
+      "endSec": 3923.2933366666666,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3923.2933366666666,
+      "endSec": 3924.1933366666667,
+      "text": "most projects",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3924.1933366666667,
+      "endSec": 3924.7433366666664,
+      "text": "Good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3924.7433366666664,
+      "endSec": 3924.9433366666667,
+      "text": "um",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3924.9433366666667,
+      "endSec": 3925.5433366666666,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3925.5433366666666,
+      "endSec": 3949.647336666667,
+      "text": "the analogy that i always heard in uh that i heard in like stand-up comedy was like Any comedian can bomb, but it's like Russian roulette. You just get more chambers in the gun and you're less likely to eat the bullet, which isn't the most politically correct way to say it. I feel like that really applies. I mean, it definitely applies to stand-up comedy, but it really also applies to mixing and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3949.647336666667,
+      "endSec": 3949.7973366666665,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3949.7973366666665,
+      "endSec": 3950.147336666667,
+      "text": "mastering.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3950.147336666667,
+      "endSec": 3950.7973366666665,
+      "text": "-hmm. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3950.9473366666666,
+      "endSec": 3961.7973366666665,
+      "text": "Getting, being able to mix a record good once, that is an achievement, but it's not as much of an achievement as that person who does it for the first time thinks it is. Because usually that means the next one isn't good.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3962.5473366666665,
+      "endSec": 3972.4253366666667,
+      "text": "So if you can mix a hundred records in a row and get minimal feedbacks and notes from bands, no overhauls. no",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3972.4253366666667,
+      "endSec": 3972.8253366666668,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3972.8253366666668,
+      "endSec": 3991.6753366666667,
+      "text": "baby man this really missed the mark or we're really not happy with it you can do that 100 times in a row that's professionalism like that's high that's the goal the goal is to never get anything other than just general kind of notes creative stuff that's in their mind",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3991.6753366666667,
+      "endSec": 3991.7753366666666,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3991.7753366666666,
+      "endSec": 3992.4753366666664,
+      "text": "that you know great",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3992.4753366666664,
+      "endSec": 3992.7253366666664,
+      "text": "yep totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3992.7253366666664,
+      "endSec": 3998.0253366666666,
+      "text": "give me your feedback it's your band like i did all this stuff you feel free to have some ideas you know i'm",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 3998.0253366666666,
+      "endSec": 3998.6253366666665,
+      "text": "totally yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3998.6253366666665,
+      "endSec": 4000.8753366666665,
+      "text": "excited for your input ideas you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4000.8753366666665,
+      "endSec": 4001.2253366666664,
+      "text": "or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4001.2253366666664,
+      "endSec": 4001.4253366666667,
+      "text": "know yeah",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4001.4253366666667,
+      "endSec": 4009.7253366666664,
+      "text": "like or like like you're saying like a very creative idea of hey like this vocal sounds great but i'm just not feeling like as much reverb on this thing i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4009.7253366666664,
+      "endSec": 4010.0253366666666,
+      "text": "great",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4010.0253366666666,
+      "endSec": 4010.3253366666668,
+      "text": "want more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4010.3253366666668,
+      "endSec": 4010.3753366666665,
+      "text": "i",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4010.3753366666665,
+      "endSec": 4010.8753366666665,
+      "text": "delay cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4010.8753366666665,
+      "endSec": 4021.803336666667,
+      "text": "i'll you know so anything so when i'm setting up a mix i i always i mean that's the other thing that i think a lot of people don't don't like i set up a mix with sort of multiple fallback plans so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4021.803336666667,
+      "endSec": 4022.303336666667,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4022.303336666667,
+      "endSec": 4023.3533366666666,
+      "text": "i",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4023.3533366666666,
+      "endSec": 4023.6033366666666,
+      "text": "Cool idea.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4023.6033366666666,
+      "endSec": 4042.7033366666665,
+      "text": "it's not like i have three mixes set up but i have treated some of the i've spent enough time with some of the primary tracks and treated them a couple different ways so that when the notes come back i probably already have a solution",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4043.6253366666665,
+      "endSec": 4043.6753366666667,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4043.6753366666667,
+      "endSec": 4066.5753366666668,
+      "text": "to get us there and i can overhaul i can overhaul a v1 like not only to like a ridiculous degree but ridiculously fast like and i'll tell people i go listen if i miss something if i miss the point on v1 if just tell me",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4067.2413366666665,
+      "endSec": 4083.8913366666666,
+      "text": "Because I probably did I was dick in between this wet and that wet I was dick between you know Maybe I got a little too crazy and was having a little too creative with the vocal effects And then I sent you guys the most extreme version where I was testing the edges if you think I can't pull that stuff down like that",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4085.2573366666666,
+      "endSec": 4099.157336666667,
+      "text": "and like just say just just literally in plain english just say what it is you don't like and what it is you would like it to be and there's like a real good chance that i'm literally 20 minutes of adjusting Yeah, literally",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4099.157336666667,
+      "endSec": 4099.707336666666,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4099.707336666666,
+      "endSec": 4121.171336666666,
+      "text": "like A couple mastering EQ knobs in the mid-range, bringing down some vocal reverb 3dB, switching out a vocal compressor to be something that's a little more whatever, less intimate, more intimate, something, you know, less in your face, more in your face, switching out to a different kick drum sample underneath the real sample so that they, so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4121.171336666666,
+      "endSec": 4121.4713366666665,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4121.4713366666665,
+      "endSec": 4122.421336666666,
+      "text": "because it was too clicky.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4122.421336666666,
+      "endSec": 4122.771336666667,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4122.771336666667,
+      "endSec": 4133.731336666667,
+      "text": "Adjusting a few EQs, you send over version two. Oh my God, you fixed it. Yeah. because i was always going to fix it but they'll they might think it was like some huge endeavor and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4133.731336666667,
+      "endSec": 4133.981336666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4133.981336666667,
+      "endSec": 4152.381336666666,
+      "text": "it's like no i already envisioned this record a few ways and if i don't have a game plan to fix it my life's the one that's going to be destroyed not yours like you're just going like we want this you send off an email and you go back to your life like that email determines how nice my tuesday is so",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4152.381336666666,
+      "endSec": 4152.9313366666665,
+      "text": "Yeah. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4152.9313366666665,
+      "endSec": 4155.381336666666,
+      "text": "like my ability to solve that email",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4155.481336666667,
+      "endSec": 4155.9313366666665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4156.649336666666,
+      "endSec": 4158.499336666667,
+      "text": "is my quality of life it's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4158.499336666667,
+      "endSec": 4158.849336666666,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4158.849336666666,
+      "endSec": 4181.299336666667,
+      "text": "the difference between getting out of the studio at seven o'clock and going to a nice dinner and having a nice evening with my wife and dog as opposed to i'm going to be at the studio till 10 30 banging my head against the wall so like that's the other thing you realize is that like this gear isn't a shopping addiction at least not in my case not to say that i don't have some of that but it's",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4181.897336666667,
+      "endSec": 4209.147336666667,
+      "text": "it the gear having the right gear gets you home sooner which keeps your mental health better which keeps your your your morale people don't people in bands especially some people realize it but people in bands if you've been in a band like i was i'm a band guy to this day definitely a born and read born born and raised band guy and if if you're a smart band guy you realize that the band rises or falls based on morale morale",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4211.369336666667,
+      "endSec": 4215.219336666667,
+      "text": "We got this good show we're looking forward to. The recording is going well.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4215.219336666667,
+      "endSec": 4215.719336666667,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4215.719336666667,
+      "endSec": 4232.109336666666,
+      "text": "We're doing a music video. We might be getting to open up for so-and-so. The same thing applies to being a producer engineer. If things are going well, you'll do better work. You're more confident.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4232.259336666667,
+      "endSec": 4232.409336666667,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4232.409336666667,
+      "endSec": 4232.659336666667,
+      "text": "You",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4232.659336666667,
+      "endSec": 4232.859336666666,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4232.859336666666,
+      "endSec": 4255.155336666667,
+      "text": "don't have any of that imposter syndrome that everyone always has. And there's a reason every podcast ever about this job talks about imposter syndrome. It's because to some degree, most people have some degree of it. The imposter syndrome for me comes from when I'm running into the same problems over and over again and I'm not. solving them Mm the",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4255.155336666667,
+      "endSec": 4256.205336666667,
+      "text": "hmm. Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4256.205336666667,
+      "endSec": 4261.705336666667,
+      "text": "gear doing what i needed to do kind of indemnifies you against that and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4261.705336666667,
+      "endSec": 4262.1053366666665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4262.1053366666665,
+      "endSec": 4270.555336666666,
+      "text": "so i started i i figured this out because i had no work-life balance you know no work-life balance when i was younger just",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4271.625336666667,
+      "endSec": 4296.475336666666,
+      "text": "just destroying myself working 14 to 19 hour days bands in town other records not mixed with everything took forever was pure passion and ability like i wasn't like i don't think these records that i made when i was younger they're they're good people like them and i still think they sound really cool but what it took out of me how hard it was to do the mountains i had to move and the hours i had to work you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4296.617336666666,
+      "endSec": 4306.367336666666,
+      "text": "like i could do that again i have i'll do it if that's the project and whatever if that's the project and that's the budget i'm still built for that studio grind but",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4306.367336666666,
+      "endSec": 4306.817336666667,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4308.233336666666,
+      "endSec": 4321.533336666666,
+      "text": "Right around 2013-2014, I realized that if you want to at least have a chance of having a semblance of a normal life, you've got to nail work-life balance. Well, what works there? Well, if the records go smoothly, you'll",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4321.533336666666,
+      "endSec": 4321.633336666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4321.633336666667,
+      "endSec": 4322.633336666667,
+      "text": "get work-life balance.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4322.783336666666,
+      "endSec": 4322.833336666667,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4322.833336666667,
+      "endSec": 4326.933336666667,
+      "text": "Okay? Well, anything that's making the records not go smoothly, you need to get rid of.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4326.933336666667,
+      "endSec": 4327.633336666667,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4327.633336666667,
+      "endSec": 4332.883336666667,
+      "text": "And the fundamental stuff, the infrastructure-related studio stuff.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4333.609336666666,
+      "endSec": 4334.059336666667,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4334.259336666667,
+      "endSec": 4343.359336666666,
+      "text": "It needs to be upgraded in the right way, not just spent more money on. You need to find the monitor controller that works for your system. You",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4343.359336666666,
+      "endSec": 4343.609336666666,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4343.609336666666,
+      "endSec": 4349.409336666667,
+      "text": "need to find the headphone routing and the cable routing and the mastering compressor or the whatever it is.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4349.809336666667,
+      "endSec": 4349.959336666667,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4349.959336666667,
+      "endSec": 4350.159336666667,
+      "text": "And",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4350.159336666667,
+      "endSec": 4350.359336666666,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4350.359336666666,
+      "endSec": 4357.509336666667,
+      "text": "you only identify what that is through having problems and things not going well. And you don't want it to be six months.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4358.249336666667,
+      "endSec": 4372.599336666666,
+      "text": "I mean, I've had six months of my life ruined by pieces of gear or something stupid that you bought or that you stopped doing or started doing. You want to get that time down to like a couple days.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4373.149336666666,
+      "endSec": 4373.249336666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4373.249336666667,
+      "endSec": 4383.056670833334,
+      "text": "When I buy equipment now, i buy equipment now it's not about the possibility of what it could be it's like this thing better not disrupt this awesome thing i've got going on",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4374.849336666666,
+      "endSec": 4403.484670833333,
+      "text": "it's not about the possibility of what it could be. And it better actually improve things like I don't even get excited, you know, I've had some insanely expensive landmark mastering gear purchases and the excitement I'm not excited until I've proven I'm better off for having it.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4403.784670833334,
+      "endSec": 4403.884670833333,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4403.884670833333,
+      "endSec": 4404.334670833333,
+      "text": "The",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4404.334670833333,
+      "endSec": 4404.534670833334,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4404.534670833334,
+      "endSec": 4410.734670833333,
+      "text": "excitement really only comes when I'm doing the work and everything is going faster and better for",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4410.734670833333,
+      "endSec": 4410.834670833333,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4410.834670833333,
+      "endSec": 4412.684670833333,
+      "text": "a six week period, then",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4412.684670833333,
+      "endSec": 4413.034670833334,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4413.034670833334,
+      "endSec": 4421.766670833334,
+      "text": "I start to get excited. but like sooner than six weeks you don't know really like usually for me",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4421.766670833334,
+      "endSec": 4421.966670833333,
+      "text": "now Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4421.966670833333,
+      "endSec": 4442.092670833334,
+      "text": "it's about six weeks of something like i'll know for sure doesn't mean there aren't things where i know right away it's good But you might be surprised, like, give it six weeks and you'll really find out if you're paying attention. A lot of people don't pay attention or don't know how to test stuff or don't consider things.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4442.092670833334,
+      "endSec": 4448.642670833333,
+      "text": "And so they get better. They're spending more money, but now they've entered a field of thing that they are familiar with.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4448.642670833333,
+      "endSec": 4449.292670833333,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4449.292670833333,
+      "endSec": 4450.192670833333,
+      "text": "I did",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4450.192670833333,
+      "endSec": 4450.242670833333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4450.242670833333,
+      "endSec": 4456.542670833333,
+      "text": "that. I bought some really expensive mastering equipment and it was all great, but some of it didn't play nice with each other.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4457.580670833333,
+      "endSec": 4457.580670833333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4457.580670833333,
+      "endSec": 4465.2306708333335,
+      "text": "And all of a sudden I spent I spent tens of thousands of dollars on top level dream gear and I'm running into these problems and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4465.2306708333335,
+      "endSec": 4465.830670833333,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4465.830670833333,
+      "endSec": 4475.880670833333,
+      "text": "it's I've got them plugged in in the wrong order. You do that, you take a piece of equipment that rules and realize that you've just got it plugged in in an order that doesn't sound its best.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4475.880670833333,
+      "endSec": 4490.624670833333,
+      "text": "or some piece of gear has an homage impedance that's different than some other piece of gear and you contact both manufacturers to find out that those two pieces of gear should not be plugged into each other under any circumstances and you've been doing that for six months you",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4490.624670833333,
+      "endSec": 4491.924670833333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4491.924670833333,
+      "endSec": 4498.274670833333,
+      "text": "do that i've done all that that's a real example you do that and you stop being that excited about gear",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4499.084670833333,
+      "endSec": 4518.134670833333,
+      "text": "every time if i buy something if it's a duplicate i go well when it gets here i'm going to compare it to my other one and if it's not as good i'm have to sell it and do this all over again that's not fun you know someone who has a clothing addiction or shopping addiction they don't look at it that way this these are tools they have to perform they have to work and i take like",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4518.700670833333,
+      "endSec": 4523.650670833334,
+      "text": "little to no joy in buying equipment it's a it's a task now it's a proving",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4523.650670833334,
+      "endSec": 4524.150670833334,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4524.150670833334,
+      "endSec": 4547.4226708333335,
+      "text": "i have to prove it Right. great i gotta sit here and i gotta pull up test files and i gotta do ab's and i i gotta take things home and i gotta listen and i gotta i gotta be real introspective about all this six grand i just spent on something you know it's a weird mentality to have but the other way just leads to you ruining your tracks with new equipment because you're excited you I did it. People do it.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4547.4226708333335,
+      "endSec": 4549.022670833333,
+      "text": "It's really good advice. So",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4549.022670833333,
+      "endSec": 4549.322670833333,
+      "text": "Yeah.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4549.322670833333,
+      "endSec": 4551.722670833333,
+      "text": "I want to ask you one final question. The",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4551.722670833333,
+      "endSec": 4551.972670833333,
+      "text": "Yeah.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4551.972670833333,
+      "endSec": 4564.072670833333,
+      "text": "show is called Love Music More. This segment is called Love Music Why? This is just a chance for you to talk about just at the highest level, why do you love music? Why do you still feel passionate about this? Why have you been doing it for so long and why do you want to keep doing it for so long?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4566.372670833333,
+      "endSec": 4571.622670833333,
+      "text": "I think it's a good, it's a really, really, really good question. The answer is going to be a lot, but.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4572.844670833333,
+      "endSec": 4599.844670833333,
+      "text": "I think people underestimate the degree to which we are inherently compulst to do certain things. I find the idea of human free will to be kind of laughable. It's like we're not just going to wake up and make any choice every day. We make one of like two or three. Now you could do anything. That's the idea of free will. Yeah, I don't know, man. Not really.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4599.844670833333,
+      "endSec": 4625.324670833334,
+      "text": "we're not in some ways human beings are incredible and and special and in some ways we're just like a little bit more sentient than dogs you know dogs just don't know how to tell us that they're full of shit so like you know everyone thinks they're gonna you know oh the human mind and i think there's like a handful of those people on planet earth that ever advance the human cause the rest of us are getting up",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4625.900670833334,
+      "endSec": 4651.400670833334,
+      "text": "And we're just instinctually more like honeybees than, you know, geniuses. We just are compulsed to do things. That's why we still, that's why even with the music industry not being as lucrative, we still have infinite number of people writing songs and paying hard money to make albums. You cannot count out the idea of human will to do the things that make you happy.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4651.400670833334,
+      "endSec": 4679.706670833333,
+      "text": "not even if they don't make you happy just to do the things that you do you literally are doing it it doesn't matter what you say about yourself what you think none of that really matters at the end of the day you are the things that you spend time doing and so you know i don't know why music is so built in to me i don't know why",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4680.620670833333,
+      "endSec": 4702.070670833333,
+      "text": "um it doesn't really matter why because it is true and i do think you know i'm definitely as we kind of discussed i like to get into a thing and burrow to the end of it i like to i'm a completist in a lot of ways i you know it's like well guitar tone huh",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4702.8286708333335,
+      "endSec": 4726.128670833334,
+      "text": "20 years later you have this wall of amps and and you've listened to every speaker ever and you spent you know so it's like i'm kind of that way in general and there is something boring about just being like yeah i'm good at the thing it's like if you could get so good at shooting three pointers that you never missed that'd be boring right it's the chance that you might miss that makes things exciting and",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4727.564670833333,
+      "endSec": 4752.164670833333,
+      "text": "upping the degree of difficulty in things makes life more interesting so i think part of the reason that music appeals to me is that i am fully aware i can never be the best and even the guys that are the best aren't the best all the time it's a never-ending journey end up with physical proof of what you were capable of at the time",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4753.932670833333,
+      "endSec": 4781.932670833333,
+      "text": "there aren't a lot of endeavors that are like that there just aren't a lot of things that people do with their time or they do for a career are you know i just did this stuff and then i'm gonna have to do it again tomorrow um and when i'm done with it you know as long as i do it nobody's gonna get mad at me or something this is not that kind of job this is the job where you're gonna spend a whole lifetime ups and downs yings and you're gonna go back and forth and you can never truly",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4783.052670833333,
+      "endSec": 4792.352670833333,
+      "text": "be perfect at it you can always be improving and that's exciting like if i'm on if i'm going down a rabbit hole and i'm trying to figure out how to solve some problem",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4793.068670833333,
+      "endSec": 4815.568670833333,
+      "text": "that's exciting like my brain is more the synapses are firing my brain is active i wake up without an alarm if i got stuff going on i'm just i mean it's crazy man i don't i'm like a machine if there's stuff going on if there's a thing to solve and and and stuff you know keeps you engaged and keeps you active there aren't a lot of other things that are like that where you can",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4816.332670833333,
+      "endSec": 4824.732670833333,
+      "text": "Just be constantly proving yourself and you know and on any given day you literally might be the best person for these specific job",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4825.532670833333,
+      "endSec": 4842.932670833333,
+      "text": "In music you'll never necessarily know that but if the thing comes out incredible and there's the proof So in some ways it's you can just leave a legacy of the things and people do notice I mean I have people hit me up and they're talking about records that I made 8 10 12 15 years ago",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4843.4046708333335,
+      "endSec": 4866.304670833333,
+      "text": "that I'm still very very proud of and they'll say things to you about yourself and you'll go oh I'm they're right even they just listed albums over a 10 or 15 year span and on all of those records regardless of where I was in my life which studio I was at what gear I used I was compelled to bend that audio to",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4867.308670833333,
+      "endSec": 4882.758670833333,
+      "text": "place the audio to crack it out i had a thing and i was compulsed to do it across the years across the decades because that's who i am and that's pretty wild like that's a pretty wild concept",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4883.948670833333,
+      "endSec": 4903.998670833333,
+      "text": "it's not something I think about daily because then you just be like living in the past or something but I think about it more than most people because it's kind of the answer to your question it's like I'm trying to become the better version of myself there is no perfect there's just the best I can do and then giving people their art",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4904.780670833333,
+      "endSec": 4932.4806708333335,
+      "text": "in a way they can be proud of is an extremely gratifying feeling you know when you send someone a final mix or a final master and you know they tell you they broke down in tears because they could they're so it's probably the relief of the thing coming out good but also the pride a lot of it's the relief i don't care what it is you take somebody who puts in all this sweat equity and all this work and all this time for the thing they're compulsed to do",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4933.388670833333,
+      "endSec": 4959.688670833333,
+      "text": "and the thing that you're compulst to do causes them a true human emotion or a moment not to mention the other people that are going to listen to it you know that's that's crazy that goes just beyond me as like a music fan growing up in the 90s listening to nirvana and you know like that's cool and all for me that's my musical journey and and you know i love there's plenty of stuff that i love that's personal to me",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4960.428670833333,
+      "endSec": 4982.8286708333335,
+      "text": "and that's great but that's a separate thing nobody nobody cares when they hire you to make a record how much you like nirvana or something it doesn't matter you know how much you like nirvana when you were eight nine years old that's not that's not going to come up can you make their dreams come true their artistic subjective budget limited usually dreams come true",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 4983.916670833333,
+      "endSec": 5007.866670833333,
+      "text": "like what on a daily basis my entire job is taking someone's hard-earned they had to get a practice space or write it and get an interface and demo it and track it again and sing it with their chest and their body all the work and sweat equity that goes into making a thing and every single day when i come in it's my job to validate that entire process i don't know",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5008.652670833333,
+      "endSec": 5037.052670833333,
+      "text": "Other than, you know, I mean, I don't know a lot of jobs where it's that level of gratification is even possible in a creative field. It's very, I don't know, I'd probably be open to those jobs. I'd probably be open to other jobs like that, but that's just what's compulsed in me. Those are the things that make me happy. And obviously that's what I want to do because that's literally what I'm doing.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5037.052670833333,
+      "endSec": 5045.448133519901,
+      "text": "So you just take a bunch of people's compulsions you use your compulsion and then we're all just compulse to make the Yeah. best thing we can make It's pretty good feeling man.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5045.448133519901,
+      "endSec": 5070.536670833333,
+      "text": "I have hanging out with killer dudes who all like music for some similar reason that you do sending off files and emails and getting fucking high five emails back it's there's a lot worse ways to live a life i'm quite sure there are more lucrative ways to live a life uh for some people i'm sure i could be doing this in a way probably that made me more money if i was concerned with with that ultimately uh not that i'm not concerned with it to any degree but",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5071.084670833333,
+      "endSec": 5097.384670833333,
+      "text": "i don't i'm not really i've never really been willing to just do things that that i don't want that aren't me to do it or do things that are disingenuous to do it i'd rather be a very happy fulfilled person getting those emails and making high fives instead of being like yeah i'm the guy who told everybody you had to do this and this and this to mix a record and it was easy and now i've got you know millions of dollars it's like again",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5098.0606708333335,
+      "endSec": 5119.760670833333,
+      "text": "I don't knock the hustle and there's lots of good information out there from that stuff that I've gotten. So that was what they were compulsed to do. So for them, maybe the music wasn't really the passion. It was the vehicle for the other thing. Great. We're all compulsed to do different things. So I don't knock anybody for taking a different path.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5119.760670833333,
+      "endSec": 5133.496670833333,
+      "text": "But at the end of the day, if I wanted to be doing something else, I probably would have I'd probably be doing something else. I just seem to keep doing the same thing over and over and over again and really enjoying myself. So, yeah,",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5134.246670833333,
+      "endSec": 5140.896670833334,
+      "text": "I guess it's just based in familiarity and just the passion for it is the rewards of the thing itself at the end of the day.",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5141.0966708333335,
+      "endSec": 5144.246670833333,
+      "text": "Great answer. So where can people get in touch with you? Where can they hire you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 5144.716670833333,
+      "endSec": 5163.986670833333,
+      "text": "Yeah, you know, so I have my website, stefanhawks.com. There's an inquiry thing on there and a bunch of, you know, you know. blur probably blurbs on there that's not a whole hell of a lot a lot like whatever i just told you stefanhawks.com it's stefanhawks at instagram on instagram and tiktok it's not a common name so i was able to get you know stefan",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5163.986670833333,
+      "endSec": 5164.286670833333,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 5164.286670833333,
+      "endSec": 5177.736670833333,
+      "text": "hawks at gmail for instance uh i was able to get them all so uh because my name is is uh not common and you know i'm a computer savvy guy so i made sure to hop on some of those early but they still some of them i didn't and they weren't taken",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5178.156670833333,
+      "endSec": 5201.006670833333,
+      "text": "um so yeah basically that and and just and it really is anything audio related it's just anything it's like whatever just whatever there's no no part of the thing i can't do and don't do on a regular basis it doesn't have to all be if you're having a problem you're just making an album that you love and you want somebody to put a love and touch on it in whatever way you need um",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5202.188670833333,
+      "endSec": 5218.488670833333,
+      "text": "i will i won't stop until i do that i just won't i mean historically i just never have so i don't think i'm going to start with you you know it's like i would think about that what if you do just give up like trying super hard to like it's like yeah i don't know man it's like yeah i i don't know i don't know how",
+      "speaker": "Stephan Hawkes"
+    },
+    {
+      "startSec": 5218.488670833333,
+      "endSec": 5222.688670833333,
+      "text": "Really appreciate you hopping on. This is a great conversation. No reason we can't do it again.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 5223.188670833333,
+      "endSec": 5224.088670833333,
+      "text": "yeah it'd be great man",
+      "speaker": "Stephan Hawkes"
+    }
+  ],
+  "correctionsApplied": []
+}

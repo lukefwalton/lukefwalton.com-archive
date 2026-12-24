@@ -1,0 +1,3054 @@
+{
+  "schemaVersion": "v1",
+  "slug": "justin-kohler",
+  "title": "Force Multiplying the Music in Loveland with Justin Kohler",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Force-Multiplying-the-Music-in-Loveland-with-Justin-Kohler-e2oeqfb",
+  "contentStartSec": 131.188,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T23:19:17.326Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 131.188,
+      "endSec": 157.738,
+      "text": "Scoobert Doobert with love music more i am joined with my good new friend justin kohler um who runs a recording studio out in loveland colorado uh with a Fox and Robyn Recording we're going to talk about all things studio youtube uh developing things and also i see you've got some like lighting on your instagram bio so we've got a whole bunch of really fun stuff to talk about all around music production and and staging and stuff so welcome to the pod",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 158.676,
+      "endSec": 161.77599999999998,
+      "text": "Oh, it's good to be here. Yeah, it's my first time, so I'm really excited.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 162.176,
+      "endSec": 178.576,
+      "text": "Yeah, awesome. So what I like to talk about is just to kind of set the scene is what got you into like loving a studio? Like what made it be like, I want to have my own, I want to build my own. What was the turning point, the impetus for jumping into this?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 179.444,
+      "endSec": 185.994,
+      "text": "uh the basically basically the the motivation here was like i've always worked in some studios here and there and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 185.994,
+      "endSec": 186.344,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 186.344,
+      "endSec": 197.04399999999998,
+      "text": "i really love just creating music i wanted a space to do do that myself and to help others to kind of create and it kind of just snowballed from there",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 198.42,
+      "endSec": 201.42,
+      "text": "Yeah, talk about snowballing. Now you have a whole space.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 201.42,
+      "endSec": 225.86999999999998,
+      "text": "oh yeah no yeah it uh it started out basically i was in my bedroom uh it was like my bed and my desk were all in one room uh that's kind of how i how i started in the beginning and it kind of went from i had a laptop and a pair of speakers to i now have a laptop pair of speakers and you know a little bit better recording interface to",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 225.972,
+      "endSec": 232.972,
+      "text": "to a bigger desk to okay now i can't have it in the bedroom because we don't fit in the bedroom anymore to",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 232.972,
+      "endSec": 233.422,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 233.422,
+      "endSec": 252.622,
+      "text": "buying drum kits and guitars and uh it kind of just it kept going from there you get to a point where there's just you have to find your own space and actually for a while uh while i was building the room that i'm in right now we were in the kitchen of my house so um my girlfriend was very",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 252.884,
+      "endSec": 281.734,
+      "text": "gracious to let me have it upstairs in the in the living room slash kitchen for a while while i built an actual room because we've always been in weird spaces kitchens and uh bedrooms hallways living rooms just rooms that aren't really meant for recording and we thought you know it'd be probably a good idea to build an actual space and and get into something like that but that's kind of how it snowballed is it just went from one piece of gear to the next to the next thing to the next",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 281.588,
+      "endSec": 285.63800000000003,
+      "text": "next band okay now we don't have enough space to record bands we need we",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 285.63800000000003,
+      "endSec": 286.088,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 286.088,
+      "endSec": 299.218,
+      "text": "need more space or now we've got you know 10 piece orchestra that we got to do we got to figure out how to do that kind of just keeps snowballing from there and it continues it hasn't stopped So.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 299.568,
+      "endSec": 311.568,
+      "text": "I like that how each kind of like new challenge is like, okay, well, we got to upgrade that or okay, we got to rethink that. We've got a bigger, we need a bigger space so we can record more people like I see how all of that can just kind of daisy chain.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 312.308,
+      "endSec": 319.20799999999997,
+      "text": "Yeah, it all kind of just snowballs. Then you get to the point where you're like, okay, now I've completely finished my entire basement into a recording facility.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 319.658,
+      "endSec": 320.20799999999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 321.008,
+      "endSec": 337.058,
+      "text": "How do I make that work on a daily basis? So there's always a new challenge coming down the road. And we've started, you can see above me, I've got some speakers here that are for our current adventure of the Dolby Atmos immersive mixing.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 337.158,
+      "endSec": 337.858,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 337.858,
+      "endSec": 343.816,
+      "text": "So. That's another interesting challenge because things don't always work the way that you want them to.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 344.01599999999996,
+      "endSec": 354.616,
+      "text": "Cool. Tell me a little bit about that. What are some of the challenges that you're running into? Because I've talked with some people about Dolby Atmos and kind of immersive audio and all that kind of stuff. I'm just curious on the ground, what's it look like?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 355.21599999999995,
+      "endSec": 365.592,
+      "text": "So kind of on the ground, you've got multiple speakers around you. You've got up to nine actually. I can't remember how many there. I think there's up to like 11 speakers total that kind of surround you.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 366.592,
+      "endSec": 386.092,
+      "text": "And various setups have various amounts of speakers, but ours will have nine, I believe, total when we're done. But it's just kind of challenge of, okay, do we have everything spaced correctly? Okay, it's not quite spaced correctly. Or the room that when the room was built, we weren't thinking of Atmos. So we're",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 386.092,
+      "endSec": 386.242,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 386.242,
+      "endSec": 400.59999999999997,
+      "text": "kind of dealing with. And with those challenges, but a lot of it's hanging speakers and making sure that they're the right distance from your ear to the speaker and also from each wall and each other, each speaker.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 401.172,
+      "endSec": 408.52200000000005,
+      "text": "Interesting. Yeah, if I'm not mistaken, I think Atmos is a 9.1.2 top system or whatever,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 408.52200000000005,
+      "endSec": 408.672,
+      "text": "it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 408.672,
+      "endSec": 410.072,
+      "text": "and you can always scale down or whatever.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 410.072,
+      "endSec": 428.00800000000004,
+      "text": "right yeah it can be but you can build kind of the general setup is seven dot seven dot one dot four so that's kind of the the gen but like there's so many different it's kind of like uh like a surround sound but on steroids",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 428.00800000000004,
+      "endSec": 428.55800000000005,
+      "text": "steroids yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 428.55800000000005,
+      "endSec": 429.05800000000005,
+      "text": "and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 429.05800000000005,
+      "endSec": 429.55800000000005,
+      "text": "yeah yeah that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 429.55800000000005,
+      "endSec": 433.358,
+      "text": "um you can have multiple different configurations so it's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 433.358,
+      "endSec": 433.708,
+      "text": "pretty cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 433.708,
+      "endSec": 437.158,
+      "text": "kind of neat how that all kind of folds down into stereo",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 437.30800000000005,
+      "endSec": 453.00800000000004,
+      "text": "yeah absolutely and i find it i find it fascinating just to think about like how is this actually hitting you know the the studio world or the home studio world because like it's one thing to be like okay capital like wants to put in an Atmos system it's like whatever they hire the riggers and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 452.98,
+      "endSec": 463.73,
+      "text": "and it's all like union labor and just to spec and it's done versus like hey i gotta hang up how am i gonna hang up a super heavy speaker above me and not have it crash down in an earthquake or something yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 463.73,
+      "endSec": 478.63,
+      "text": "we we actually thought that through quite a bit and we went with we tried to find the lightest speakers we could humanly possibly get and still have the atom speakers that we have hung those little guys they're only five inch five inch speaker cones i think and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 478.63,
+      "endSec": 479.08000000000004,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 479.08000000000004,
+      "endSec": 482.13,
+      "text": "they're very they're very lightweight you can hang them with one hand actually",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 482.13,
+      "endSec": 482.23,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 482.23,
+      "endSec": 487.43,
+      "text": "i i actually hung them with one i put one hand underneath the speaker while i ran the bolt through the mounting point",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 487.73,
+      "endSec": 488.18,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 489.076,
+      "endSec": 491.776,
+      "text": "because they have adjustable mounts for those right",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 491.776,
+      "endSec": 507.576,
+      "text": "that's really smart that's really cool um and that's a good point too i i don't know if everybody like thinks about it especially you put in a home theater system it's like kind of whatever but when you're doing professional music recording you don't want to have phasing going on between the speakers you want them to be hitting each ear at the right time there's like there's some math",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 507.576,
+      "endSec": 507.776,
+      "text": "right",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 507.776,
+      "endSec": 509.526,
+      "text": "involved cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 509.526,
+      "endSec": 517.076,
+      "text": "yeah and there's some software that can help with that but if you try to get it as humanly close as possible before you you dip into the",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 517.396,
+      "endSec": 517.396,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 517.396,
+      "endSec": 517.746,
+      "text": "The",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 517.746,
+      "endSec": 517.846,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 517.846,
+      "endSec": 518.746,
+      "text": "software side of things.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 519.636,
+      "endSec": 525.486,
+      "text": "yeah that makes a lot of sense do you use stuff like sonar works or any of the kind of corrective software to sweet",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 525.486,
+      "endSec": 548.586,
+      "text": "yes we do we actually uh i'm an affiliate for sonar works so yeah then we've got um the stereo version i bought that years before i became an affiliate i bought it and then it was like hey i really like this i wonder if i could be an affiliate for it and they're like yeah sure why not like there was zero process it was just like yeah sure give us your give us your information you can be an affiliate i was like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 548.34,
+      "endSec": 555.69,
+      "text": "awesome uh we have been dabbling they make a a surround version of their software that",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 555.69,
+      "endSec": 556.19,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 556.19,
+      "endSec": 578.738,
+      "text": "we don't don't currently own but we've been uh we've been running trials of it to see how it works and it's it's really neat how it kind of adapts every speaker but it takes the multi-channel version takes forever and i can't put that in any more better terms it does feel like it takes forever because you have to analyze analyze each speaker individually yeah",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 578.738,
+      "endSec": 589.4380000000001,
+      "text": "interesting so how does how does sonar works just for somebody that might just like hearing us throw out there's software that makes your room sound better like how does like what exactly is entailed yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 589.4380000000001,
+      "endSec": 607.272,
+      "text": "well the great thing about their software is it walks you through every step like there's like do this and then now you can do this and it has readouts and stuff but basically you have a microphone that you hook into your recording interface or whatever you use to get audio into your to your computer and then it runs this",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 608.436,
+      "endSec": 634.486,
+      "text": "nasty tone you don't really want to listen to the tone it runs for very long because it's not very beautiful but it measures the the distance of the speaker from the microphone to the speaker and then it somehow magically measures the distance from each speaker when it runs that tone and that's kind of what it does and then it it uh after you've measured you do that in multiple spots like it tells you stand here okay now take two feet and go over here",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 634.772,
+      "endSec": 662.068,
+      "text": "Now go two feet the opposite direction, go over here, and you kind of just keep doing that as you go around the room. And it kind of just analyzes the room and sets EQ points for your speakers to make them sound the flattest they can sound. With the multi-channel one, it also adds an extra step into making sure every speaker, if it needs a little bit delay for some reason, it'll calculate that and add it in. So",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 662.068,
+      "endSec": 662.418,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 662.418,
+      "endSec": 665.1179999999999,
+      "text": "everything arrives at the same time to your head.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 665.518,
+      "endSec": 676.518,
+      "text": "Hey everybody, Scoobert Doobert here. I'm excited to announce my new record, I, as in the letter I, it is available on all streaming platforms now as well as on Bandcamp with high res.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 676.518,
+      "endSec": 704.3439999999999,
+      "text": "dot wave files so usually you hear the compressed mp3s or thanks to the streaming services these dot wave files they sound the best they absolutely do it is science i'm actually going to be posting a blog article about why waves sound better than mp3s and that leads me to my next topic i started a blog and we are pressing vinyl so whoever is subscribed to the blog is going to get first dibs on the limited edition vinyls that we're talking like some super super limited edition i think they're only doing like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 704.18,
+      "endSec": 730.0799999999999,
+      "text": "doing like 10 or 15 of the you know top shelf stuff and then there will be other really cool colorways as well but the whole vinyl run is not that big because i'm not that big you know hopefully someday we'll be able to press more but until then you gotta you gotta jump on it now so join the blog join that mailing list it's all free and then you'll be able to get first dibs on that vinyl of i as it's being pressed and on that blog we're also going to be doing stuff for like show notes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 730.26,
+      "endSec": 755.61,
+      "text": "and other musical topics that require a little bit more visual component so for example i just did a pod not too long ago on musical notation throughout the history be kind of cool to see like what it actually looks like throughout history right and that's that's what the blog's here for it'll hit your emails just like every tuesday morning is kind of what we're looking at and it'll just be a nice extra little way to love music more expand the understanding from the podcast",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 756.02,
+      "endSec": 775.42,
+      "text": "And also hook you up with some exclusive perks like first dibs on vinyl records. So anyway, check out the new music. Hopefully subscribe to that sub stack. You'll find the link in my show notes or you could go to lovemusicmore.substack.com to sign up today and we'll send you some emails.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 775.42,
+      "endSec": 789.3299999999999,
+      "text": "uh interesting thing just with audio in general you know the speed of light is super fast but the speed Right. of sound is not that fast really like i i think it's something like if if the drummer is you know 80 feet that way you guys might not be playing in time with each other anymore",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 789.3299999999999,
+      "endSec": 798.28,
+      "text": "Right. Yeah, it's crazy. I actually read a thing about orchestras, how orchestras have that problem because there's an 80 person orchestra.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 798.4799999999999,
+      "endSec": 798.53,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 798.53,
+      "endSec": 814.1239999999999,
+      "text": "So you're hearing the the cello that's across. The way, he's got 100 to 150 feet away from you, and you might be a violin that's playing third chair, you're hearing that at a separate time than your own instrument.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 814.7239999999999,
+      "endSec": 814.774,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 814.774,
+      "endSec": 821.6239999999999,
+      "text": "So I've actually heard orchestras have problems with that because musicians are so far away from each other.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 822.356,
+      "endSec": 828.856,
+      "text": "Yes. And that makes a lot of sense too why it's like, okay, we need a conductor. We need somebody to like dial this all in.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 828.856,
+      "endSec": 840.356,
+      "text": "Yeah, that's kind of what the conductor's doing. He's standing in the middle. He's hearing everything all at once, whereas the percussion's not even hearing what's happening at the front of the stage because they're in the back.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 840.656,
+      "endSec": 842.306,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 842.306,
+      "endSec": 852.114,
+      "text": "So it's someone to keep it in time. And that's, I guess it's kind of what a music producer does in a sense too. They're kind of conducting. the recording, you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 852.114,
+      "endSec": 852.964,
+      "text": "Yeah, for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 852.964,
+      "endSec": 853.614,
+      "text": "know, to an extent.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 853.614,
+      "endSec": 878.3140000000001,
+      "text": "sure. I mean, music production is so fascinating because you can gum it up so quickly in that same way where it's like, okay, you added one too many reverbs or like this pre-delay, little off. Now the whole thing is kind of like swampy and weird. There's a fragility in music that I don't know if people fully like grasp just like how easy it is to break this thing in the production process.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 879.188,
+      "endSec": 899.688,
+      "text": "yeah it's it's really easy to break and it's it's also really easy like fix it too because it's like oh just do it again just do it again you know you'll be fine uh but some people especially if you're kind of new to the whole thing nerves kind of kick in and you're like i don't know if i can do it again yeah sure try it again if you can you can if not we'll we'll work with what we got",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 899.888,
+      "endSec": 917.646,
+      "text": "yeah that's actually a good question like bedside manner uh for recording engineers how have you developed that to like try to get the get the best you know performance out of the musician or whatever and make them feel safe if yeah if it's their first time recording or second time recording like hey like don't get too intimidated as i'm pointing this microphone like right at your head",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 919.2866645,
+      "endSec": 943.2486645,
+      "text": "uh one being kind of having a home type environment even though it's we're kind of in a semi-professional space right now it's it's still very much homey there's there's stuff everywhere and um but uh creating that comfortable space is like the first step um and i've worked with a lot of engineers throughout that i don't know how long i can't even remember how long but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 943.2486645,
+      "endSec": 943.7986645000001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 943.7986645000001,
+      "endSec": 962.6986645000001,
+      "text": "uh through the years i've worked with other engineers and i've worked with guys who are very humble and just kind of like yeah just you know get comfortable to whatever and then i've worked with guys who are kind of steamrolling everything and kind of and those guys if you steamroll it it doesn't go well musicians get tense and they kind of just",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 963.1906645,
+      "endSec": 976.0406645,
+      "text": "don't end up doing what you need them to do or even what they want to do um but i've also worked with engineers where you might want to you know like hey i want you to do this i have this sound in my head and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 976.0406645,
+      "endSec": 976.4406645,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 976.4406645,
+      "endSec": 1006.4566645,
+      "text": "the most successful things i've seen even in my own uh experiences is that if you just kind of let them do what they need to do or what they want to do what they've envisioned things just kind of go smoother it's like yeah okay that's cool now what if we added you know a cello to your your bass guitar track you know just to add an extra texture and they're like oh yeah that might be cool and we try it and it doesn't work then you just kind of delete it which is nice in today's age you can just",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1007.0626645,
+      "endSec": 1008.9626645000001,
+      "text": "just hit delete and everything's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1008.9626645000001,
+      "endSec": 1009.3626645,
+      "text": "It's gone.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1009.3626645,
+      "endSec": 1015.4126645,
+      "text": "good yeah if it didn't work it didn't work but um yeah just kind of keeping your cool helps helps a lot",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1015.4126645,
+      "endSec": 1015.5126645,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1015.5126645,
+      "endSec": 1034.1126645,
+      "text": "not getting too frustrated or um most of the time bands get frustrated with themselves and they kind of take it out on the engineer a little bit and then that can also make your engineer a little a little grumpy or a little frustrated with what's going on so that's kind of it kind of goes both ways it's a give and take",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1034.1126645,
+      "endSec": 1058.5546645,
+      "text": "Yeah. Yeah, I agree with that. And it's funny too how a producer can come in and change the vibe. Like I did a recording session and It was probably my least favorite recording session I've ever done. Not because the band got into fights or whatever. I've been in those too. But the producer came in. It was a really good vibe. Everyone was all set up. Everyone was rehearsed and whatever.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1058.5546645,
+      "endSec": 1069.5546645,
+      "text": "The producer came in like a steamroll. Like, I am the best. Like, you're all lucky to have me energy. And then forced everyone to play the song on loop with no breaks like 50 times.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1069.5546645,
+      "endSec": 1091.3306645,
+      "text": "we all were basically injured by the end of the session because there was just this like feeling of like keep going keep going keep going no and then he didn't end up using then he he treated everything except for the drums of scratch track and so we all did 50 takes of something that he just threw away and it's just this weird thing of like one personality can really spoil the pot in a studio",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1091.3306645,
+      "endSec": 1091.5806645,
+      "text": "Absolutely.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1091.5806645,
+      "endSec": 1092.6806645000001,
+      "text": "environment it's amazing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1093.5906645,
+      "endSec": 1106.2406645,
+      "text": "yeah it's amazing how one person can can completely just destroy the vibe of what's going on so and yeah i don't try to if i'm going to track something we're going to we're going to use it or we're going to try to use it and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1106.2406645,
+      "endSec": 1106.6406645,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1106.6406645,
+      "endSec": 1123.8986645,
+      "text": "i get it i get a lot of bands or even a lot of artists that are like why did we record that i don't want that i'm like oh you don't want that take it sounded great they're like no i want i want to do it i want to do it without my guitar i just wanted to record guitar but i'm not used to recording my guitar without without me singing so i was like wow you sang great you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1123.8986645,
+      "endSec": 1124.0986645,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1124.0986645,
+      "endSec": 1126.1986645,
+      "text": "know you might as",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1126.1986645,
+      "endSec": 1126.2486645000001,
+      "text": "Love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1126.2486645000001,
+      "endSec": 1134.8986645,
+      "text": "well keep it so and then there's a few artists were like we did that and like that's great cool we're done hour hour later we're out the door so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1134.8986645,
+      "endSec": 1141.0486645,
+      "text": "Yeah. And it's it's there's a there's a really funny thing and I think it is a early like first recording.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1141.0486645,
+      "endSec": 1166.3320290621182,
+      "text": "my mentality of i'm gonna do it the traditional the real way the studio way do the drums and the bass and the guitar and like layer everything on top of each other and really focus super hard on my vocals um but especially if you're like a band and you play live you can lose the essential nature of like what makes you you like i i read about some some of the recording sessions that the pixies did and how they Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1166.3320290621182,
+      "endSec": 1181.5006645,
+      "text": "tried to keep things as live as humanly possible because they're a live live band and like you want to put the band on the recording and then you add stuff or you you can punch in or you can whatever but like at the core of it maybe just try and capture what you do you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1182.2626645,
+      "endSec": 1186.2126645,
+      "text": "see if you like it and if you don't then just delete it do it the other way you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1186.7126645,
+      "endSec": 1200.8126645,
+      "text": "Right. And that's how most recordings were done prior to kind of the digital world when everything was on analog tape. It was like the Beatles did the same thing. They played live in the room and then",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1200.8126645,
+      "endSec": 1200.8626645,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1200.8626645,
+      "endSec": 1200.9626645,
+      "text": "that",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1200.9626645,
+      "endSec": 1201.2126645,
+      "text": "then they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.2126645,
+      "endSec": 1201.2626645,
+      "text": "did was",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1201.2626645,
+      "endSec": 1201.3126645,
+      "text": "punch",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.3126645,
+      "endSec": 1201.4626645,
+      "text": "it.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1201.4626645,
+      "endSec": 1206.0126645,
+      "text": "-ins then they would they would you know do some overdubs if you want to and you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1206.0126645,
+      "endSec": 1212.3126645,
+      "text": "The majority of the track was done. on a console to tape and then that was that was the mix that was",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1212.3126645,
+      "endSec": 1212.4126645000001,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1212.4126645000001,
+      "endSec": 1235.0626645,
+      "text": "it we were done then we moved on to like okay we all maybe we need to add grand piano to that okay cool add grand piano to that you know maybe we need to add this but the majority of tracking along everybody that was kind of the way it was done you know or it was done with one microphone which was even crazier um if you think about how we do things today it's like really one microphone and we",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1235.1906645,
+      "endSec": 1237.7906645,
+      "text": "recorded the entire band so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1237.7906645,
+      "endSec": 1249.9406645,
+      "text": "yeah it's so cool because then like in those in those days the um recording engineers were like physicists like it's like okay how far does this have to be from the one microphone and yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1251.1906645,
+      "endSec": 1261.6906645,
+      "text": "yeah it was crazy i'll wear lab coats and they looked like uh they looked like something out of like oppenheimer where everybody's like gonna nuke a bomb or something so right",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1261.6906645,
+      "endSec": 1268.8906645,
+      "text": "It's why they call us engineers. The term stuck even though we lost the lab coats and maybe some of the skill.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1270.0406645,
+      "endSec": 1286.6106645,
+      "text": "i i feel like some of the skill might still be there and some of the older guys but um i've tried to keep some of the skill alive in my my own own life just because owning a recording studio a lot of the time you're doing the the electrical or",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1286.6106645,
+      "endSec": 1286.6606645000002,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1286.6606645000002,
+      "endSec": 1287.3106645,
+      "text": "whatever yourself and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1287.3106645,
+      "endSec": 1288.1106645,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1288.1106645,
+      "endSec": 1288.2606645,
+      "text": "you kind",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1288.2606645,
+      "endSec": 1288.4606645000001,
+      "text": "real.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1288.4606645000001,
+      "endSec": 1289.0106645,
+      "text": "of know",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1290.1986645000002,
+      "endSec": 1290.4986645000001,
+      "text": "it's like this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1290.4986645000001,
+      "endSec": 1290.6486645,
+      "text": "Yeah,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1290.6486645,
+      "endSec": 1291.6986645000002,
+      "text": "is engineering right here",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1291.6986645000002,
+      "endSec": 1300.5986645,
+      "text": "yeah, you got to make sure you don't electrocute yourself or blow up like I got to replace the tube in this guitar amp I probably should make sure I don't blow the amp up",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1300.5986645,
+      "endSec": 1315.5486645,
+      "text": "that's always scared me have you done have you i've i've done i haven't like i i just don't touch amps that much i'll chain i'll do tubes um but like the power stuff in the amplifier scares the crap out of me any",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1315.5486645,
+      "endSec": 1316.1486645,
+      "text": "Yeah, I",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1316.1486645,
+      "endSec": 1316.1986645000002,
+      "text": "tips",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1316.1986645000002,
+      "endSec": 1319.5106645,
+      "text": "do most I do most of my own electrical work and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1319.5106645,
+      "endSec": 1319.8606645,
+      "text": "Any tips",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1319.8606645,
+      "endSec": 1320.3606645,
+      "text": "it's,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1320.3606645,
+      "endSec": 1320.8606645,
+      "text": "any tips",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1320.8606645,
+      "endSec": 1321.0106645,
+      "text": "yeah.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1321.0106645,
+      "endSec": 1326.7606645,
+      "text": "on resources or like ways to learn that because it seems like there's there's a learning curve but you don't want to screw up",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1327.2866645,
+      "endSec": 1330.3866645,
+      "text": "well yeah the first the first ones always make sure it's unplugged because i've learned",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1330.3866645,
+      "endSec": 1330.4866645,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1330.4866645,
+      "endSec": 1351.4286645,
+      "text": "that's the bad way um there's not a not a good way to learn how to unplug something before you start diving into it um but always always take pictures like take a before picture before you start unsoldering cables and stuff because i've done that where i'm like okay now where do these two cables come from and i",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1351.4286645,
+      "endSec": 1351.5286645,
+      "text": "have Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1351.5286645,
+      "endSec": 1375.7746645,
+      "text": "nothing to resource because they're old vintage amps and no one wrote anything down so or it's an amp i bought used and it didn't come with any documentation and there's not much on the internet saying this is how this amp specific amp is wired or anything um but i've done that i had a console that i had in the studio here for mixing and it was from 1950s it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1375.7746645,
+      "endSec": 1376.2246645,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1376.2246645,
+      "endSec": 1385.9746645,
+      "text": "was cool it was massive it was like eight channels but it was huge um and that one i had to rewire it when i bought it and that was a fun experience",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1386.2746645,
+      "endSec": 1406.6206645,
+      "text": "Yes, definitely. I mean. That's the real engineering. In terms of music scene and finding bands, so you're along the front range, right? Yep. Kind of near Fort Collins and stuff. I know there's a ton of music in Fort Collins and Denver. How do you find people to record? How do you kind of integrate yourself into the music scene?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1407.6066645,
+      "endSec": 1409.8066645,
+      "text": "uh i go to quite a bit of shows um",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1409.8066645,
+      "endSec": 1410.2066645,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1410.2066645,
+      "endSec": 1426.0066645000002,
+      "text": "when i when i can i was supposed to go see a show this week this past weekend and i got i got kind of sick so i ended up not going so i should probably i probably could have gone and been okay but i was just like yeah i don't want to i don't want to chance it by any means so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1426.0066645000002,
+      "endSec": 1426.6066645,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1426.6066645,
+      "endSec": 1436.3106645,
+      "text": "um there's quite a bit of live venues around here and that is one one thing i do myself is is i uh i do live sound reinforcement for for",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1436.3106645,
+      "endSec": 1436.4106645000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1436.4106645000002,
+      "endSec": 1439.1106645,
+      "text": "bands i provide them the pas and stuff so um",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1439.1106645,
+      "endSec": 1439.4606645,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1439.4606645,
+      "endSec": 1448.9106645000002,
+      "text": "but a lot of the bands that i meet are usually in casual passing it's not even like at a show i'll go to a we've got a ton of breweries",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1448.9106645000002,
+      "endSec": 1449.0106645,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1449.0106645,
+      "endSec": 1449.3606645,
+      "text": "here probably",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1449.3606645,
+      "endSec": 1449.6606645000002,
+      "text": "you do.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1449.6606645000002,
+      "endSec": 1450.0606645,
+      "text": "more",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1450.0606645,
+      "endSec": 1451.3606645,
+      "text": "Get some good breweries up there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1451.7666645,
+      "endSec": 1454.0666645000001,
+      "text": "probably more than any any state in",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1454.0666645000001,
+      "endSec": 1454.7166645000002,
+      "text": "definitely per",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1454.7166645000002,
+      "endSec": 1455.2166645000002,
+      "text": "in capita the nation oh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1455.2166645000002,
+      "endSec": 1457.4666645000002,
+      "text": "in terms of your population y'all uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1457.4666645000002,
+      "endSec": 1457.6166645,
+      "text": "yeah",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1457.6166645,
+      "endSec": 1459.6666645,
+      "text": "swing way heavier than you're yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1459.6666645,
+      "endSec": 1464.7166645000002,
+      "text": "i i feel like i feel like i feel like we have breweries like some places have starbucks um",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1464.7166645000002,
+      "endSec": 1465.6666645,
+      "text": "totally it's so true",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1465.6666645,
+      "endSec": 1465.7666645,
+      "text": "there's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1465.7666645,
+      "endSec": 1465.9666645000002,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1465.9666645000002,
+      "endSec": 1466.2166645000002,
+      "text": "one on",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1466.2166645000002,
+      "endSec": 1466.3166645000001,
+      "text": "so true",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.3166645000001,
+      "endSec": 1478.3266644999999,
+      "text": "every corner um but uh sometimes i'll go hang out a brew with some some buddies and and we'll i'll be talking to somebody while we're waiting for drinks and it comes to find out they're in a band and then",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1478.3266644999999,
+      "endSec": 1478.3766645,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1478.3766645,
+      "endSec": 1492.9866645000002,
+      "text": "they need somewhere to record or they need someone to give them live sound and sometimes i'll give someone live sound and then later on down the road they're like hey we know you do live sound but by chance do you happen to do any recording and i",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1492.9866645000002,
+      "endSec": 1493.0366645,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1493.0366645,
+      "endSec": 1512.3366645,
+      "text": "say yes i do a lot of recording and then they come in and they they record a track a single or a couple couple singles maybe you know to kind of throw out there this time of the year we start getting a lot of bands coming in to do kind of like demos for venues to hear for",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1512.3366645,
+      "endSec": 1512.5866645,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1512.5866645,
+      "endSec": 1529.1446645,
+      "text": "us it's not really a demo like we produce it like a full-on on track but they want it basically just so they can uh go and give it to venues to hear um what they sound like especially when they're trying to get new venues that haven't heard them before or",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1529.1446645,
+      "endSec": 1529.1946645,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1529.1946645,
+      "endSec": 1530.8446645,
+      "text": "they're a very new band so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1530.8446645,
+      "endSec": 1531.1946645,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1531.1946645,
+      "endSec": 1547.8366645,
+      "text": "um i get quite a bit of that this time of the year which is fun because they you know we give them like the full track and then we kind of give them 30 and 60 second snippets because some venues don't have time to listen to a full track it's like They just want to hear the best 30 or 60 seconds.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1548.1366645,
+      "endSec": 1559.0366645,
+      "text": "Interesting. And do you do any of the, I know there's like some festivals and stuff out there. I know that Fort Collins has a big one. Do you do any of the sound reinforcement for any of the festivals around?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1559.6066645,
+      "endSec": 1570.6566645,
+      "text": "uh sometimes uh just depends on the year i have uh we definitely go to the festival we'll go it's a two we have a two-day one that comes up pretty quickly here i believe in april and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1570.6566645,
+      "endSec": 1576.9566645,
+      "text": "I'm meaning to go. I got one of my best friends bought a place in Fort Collins. So I really want to go to that festival.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1576.9566645,
+      "endSec": 1585.5066645000002,
+      "text": "it's it's a kick it's like every every venue bar outside stage that exists in fort collins is loaded with music for like two days",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1585.6726644999999,
+      "endSec": 1585.9226644999999,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1585.9226644999999,
+      "endSec": 1602.4626644999998,
+      "text": "um it's a blast uh and we'll go to that and just kind of hit up bands that we like or and we have i have friends who play in bands too that helps too because they'll be like hey we played with this other band last week and they need someone to help them out with their stuff so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1602.4626644999998,
+      "endSec": 1616.2126644999998,
+      "text": "cool yeah i love that and then in terms of um the recordings that you do do you feel like um you kind of keep those relationships with those bands so like you'll do the singles or whatever and then they'll come back for an album later is that is that kind of how it usually panned",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1616.2126644999998,
+      "endSec": 1616.2626645,
+      "text": "it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1616.2626645,
+      "endSec": 1616.5626645,
+      "text": "out or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1616.5626645,
+      "endSec": 1626.7126644999998,
+      "text": "used to be that way um nowadays with the spot with spotify and all the streaming services that are out there um bands are kind of they're doing this",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1627.4786645,
+      "endSec": 1638.5786645,
+      "text": "a bunch of singles at a time and then like at the end of the year releasing at least in my experience releasing an album off all the singles they created throughout the year so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1638.5786645,
+      "endSec": 1660.6046645000001,
+      "text": "do you think that the like because i i kind of do that too but it's i don't i really try not to think of it as a compilation of singles i try to like make an album with strong enough songs that i can release them one by one um do you think that like the art of making a collection is going away or like how do you think that's going?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1661.6546645,
+      "endSec": 1672.1426645000001,
+      "text": "I think it will never completely go away just because there are people out there that want to listen. in a a full sense they want to hear everything that's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1672.1426645000001,
+      "endSec": 1672.3426645,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1672.3426645,
+      "endSec": 1687.3486645,
+      "text": "going on in an album i still like to sit down from time to time and put on a vinyl record and and listen to the whole thing because vinyl's kind of making a comeback uh little by little but uh it's i know record labels like it because people can't steal it as easily",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1687.3486645,
+      "endSec": 1687.3986645,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1687.3986645,
+      "endSec": 1708.0486645,
+      "text": "as they can an mp3 uh but there's a lot of that's kind of coming back and i do like to sometimes in the afternoon just put on an album and just sit back and relax and listen to it all the way through um but i do think with with streaming as it's kind of becoming more and more evident to do streaming uh singles are kind of the way to go because you can release",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1708.9826645,
+      "endSec": 1733.7326645,
+      "text": "you could basically release a song every other month you know um and then do a full-on like album release later or um as long as when you're doing all that you're kind of thinking of as a collective as like okay these all these songs are gonna equal one and i've worked with bands where we did that and then three of the singles they released ended up not on that album because they didn't mix well",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1735.1586645,
+      "endSec": 1743.1086645,
+      "text": "I think that's smart. And I think that's a great way to do it. I mean, Beatles did it, you know, not necessarily the same intention. They were trying to do singles so people buy the singles and albums so people buy the albums.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1743.1586645,
+      "endSec": 1743.2086645,
+      "text": "Yep.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1743.2086645,
+      "endSec": 1765.3046645,
+      "text": "But like, I think the idea of like, hey, this single was from this album cycle, but isn't necessarily on the album is a good idea, like a good idea for the strength of the collection. Yeah. Do you approach things differently if you know, like say, for example, you have a band, they've done two or three songs and they're going, hey, I actually want to do like a 10 song record. I want to include these three songs.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1765.3046645,
+      "endSec": 1775.4546645,
+      "text": "Do you start recording things a certain way to kind of keep it within like a sonic palette or do you approach each song as kind of what that individual song is looking for?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1775.9046645,
+      "endSec": 1787.9166645,
+      "text": "Um, I don't... On a whole, it's kind of everything is approached as the same, like there's not really like we're going to record this differently than we recorded this other song, but we are going to record.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1790.8706645000002,
+      "endSec": 1794.9706645,
+      "text": "you know we might have less tracks in one song because there's no toms or something or they",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1794.9706645,
+      "endSec": 1795.3206645,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1795.3206645,
+      "endSec": 1798.7206645,
+      "text": "didn't they wanted that last song to just be acoustic you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1798.7206645,
+      "endSec": 1798.7706645,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1798.7706645,
+      "endSec": 1799.2706645,
+      "text": "know uh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1799.2706645,
+      "endSec": 1799.7206645,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1799.7206645,
+      "endSec": 1819.3286645,
+      "text": "we'll do stuff like that but when it comes to technique of recording everything else it's all done exactly the same the sonic palette's all the same we use all the same microphones um i have i have a drum kit that lives here in the studio that i try to have have bands use all the time just because it's it's always tuned up the heads are always changed they",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1819.3286645,
+      "endSec": 1819.8786645,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1819.8786645,
+      "endSec": 1834.2286645,
+      "text": "might bring in their own cymbals they might bring in their own snare but on the kind of whole there's enough stuff around me and around here that they can just kind of plug in and get good tones and and kind of go from there",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1834.7786645,
+      "endSec": 1849.547329,
+      "text": "Toms are so crazy. there's so because you can have a tom that's like the drummer likes and it sounds good and you put it on microphone just like or you have a house kit and it's like no no these toms work like trust me these are good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1849.547329,
+      "endSec": 1850.6473290000001,
+      "text": "They sound great, yeah.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1850.6473290000001,
+      "endSec": 1860.797329,
+      "text": "yeah sometimes even like mismatched toms like this toms from this drum kit that toms from that drum kit is like oh that's the thing it needed but um they're i think that they're one of the hardest things to record in the world",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1861.937329,
+      "endSec": 1863.287329,
+      "text": "they can be but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1863.287329,
+      "endSec": 1863.3873290000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1863.3873290000001,
+      "endSec": 1887.787329,
+      "text": "i also kind of find like we recorded a track it's probably been a month ago but the guy was like hey can you mind if i detune this this floor tom like i just want it lower than what it is now i'm like it's it's already kind of pretty low but sure and he hit it and it just sounded kind of like paper like he hit it and i was like that sounds awful that sounds awful in the room here and then we recorded it and i'm like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1887.729329,
+      "endSec": 1904.379329,
+      "text": "like that sounds fantastic Yes. like i what is going on here i don't understand the physics behind why this microphone is picking up this the way it is but in the room it sounds terrible you think in the room the microphone would just pick up the way it sounds in the room and it doesn't always do that",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1905.745329,
+      "endSec": 1922.745329,
+      "text": "and I mean it's it that can go to everything I mean that like one of the things that I thought helped me to become a better vocalist is understanding like mic technique and then also putting my dang headphones on because I would always you know I'd be the vocalist like this I want to hear myself or whatever it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1923.633329,
+      "endSec": 1932.133329,
+      "text": "the microphone's picking you up in a certain way you want to change the way you're singing slightly to highlight the microphone the preamps and all that kind of stuff like you're supposed to be part of that instrument rather",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1932.133329,
+      "endSec": 1932.333329,
+      "text": "Right.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1932.333329,
+      "endSec": 1946.133329,
+      "text": "than just like oh the microphone's just an ear that you're throwing there it's like no there's a lot of color there's a lot of stuff going on proximity effect like how close you are gets bassier than the farther away it gets more room like all those little little things they add up in a big big way",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1947.153329,
+      "endSec": 1955.7033290000002,
+      "text": "absolutely they do and everything that we use you know all the equipment the drums the microphones the preamps those are all just they're instruments in themselves that",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1955.7033290000002,
+      "endSec": 1955.853329,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1955.853329,
+      "endSec": 1956.153329,
+      "text": "kind",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1956.153329,
+      "endSec": 1956.4533290000002,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1956.4533290000002,
+      "endSec": 1960.053329,
+      "text": "of help facilitate what you're what's in your head that's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1960.053329,
+      "endSec": 1960.403329,
+      "text": "I like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1960.403329,
+      "endSec": 1974.2533290000001,
+      "text": "that's all it. basically is doing i've got lots of analog equipment i've got some that sits in front of me here some that sits behind me along with drums and mics and stuff and they all just do different things and i've had people ask me like well what why did you pull that microphone out i'm like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1974.129329,
+      "endSec": 1985.3293290000001,
+      "text": "You know, it's because I like that way it sounds when people sing into it or I like it when it does this certain thing and it's just a it's just a sonic tool like paintbrush essentially.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 1985.429329,
+      "endSec": 2000.0193290000002,
+      "text": "Yeah. I like that. And I like that kind of mentality because a lot of people just go like, oh, I need to copy so-and-so's vocal chain or like I need to get the most expensive microphone so that I can put that on everything where instead",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2000.0193290000002,
+      "endSec": 2000.2693290000002,
+      "text": "Right.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2000.2693290000002,
+      "endSec": 2012.219329,
+      "text": "viewing it like a color, a palette, a part of your instrument, then you know then it's easier to be like situational about like when you pull those things rather than just being like I use this on everything. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2012.219329,
+      "endSec": 2014.8193290000002,
+      "text": "And I've had weird microphones.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2015.219329,
+      "endSec": 2015.5693290000002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2015.4733290000001,
+      "endSec": 2019.323329,
+      "text": "yeah stuff that they're supposed to do like specific things and i hardly ever use them it's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2019.323329,
+      "endSec": 2019.373329,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2019.373329,
+      "endSec": 2038.369329,
+      "text": "always the stuff that's like this is a sonic thing and i like the what it does to everything that it's on which is kind of you get kind of the generic stuff in that way but it's always kind of nice to have some of the odd stuff it's like having paint you have your yellow your green your blue but then you also have like turquoise like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2038.369329,
+      "endSec": 2038.969329,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2038.969329,
+      "endSec": 2042.869329,
+      "text": "what do you use turquoise for i don't know but it could be fun for something you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2042.869329,
+      "endSec": 2043.269329,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2043.269329,
+      "endSec": 2043.469329,
+      "text": "know",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2043.869329,
+      "endSec": 2059.019329,
+      "text": "Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.019329,
+      "endSec": 2085.467329,
+      "text": "a screen right you click on the dot dot dot on spotify under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all that stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star it would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2085.777329,
+      "endSec": 2106.327329,
+      "text": "Thank you so much. And here's the rest of the episode. In terms of integrating new gear, like do you kind of like go, oh, I need this because I have a gap here or am I into a situation where I needed a more colorful preamp or something? How do you budget and plan like the next thing that you want to buy or the next acquisition to grow that cabinet?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2106.801329,
+      "endSec": 2111.251329,
+      "text": "right some of it is um i'm a huge warm audio fan all",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2111.251329,
+      "endSec": 2111.751329,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2111.751329,
+      "endSec": 2135.701329,
+      "text": "their all their equipment so sometimes they'll come out with something and i was like that's exactly what i've been looking for they came out with their wa1b compressor last year and it was one of those things like i've always wanted one and i like the way they sound and the data vocals and because they're they're tube driven everything is tube inside them uh so i was like i really like what they do to vocals but i've all i've all",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2135.505329,
+      "endSec": 2146.105329,
+      "text": "i've only ever been able to use the plug-in um in my own studio i've worked in other studios that have had the real uh cl1b compressors and stuff like that and i was like man i really wish someone would make one of those and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2146.105329,
+      "endSec": 2146.505329,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2146.505329,
+      "endSec": 2166.321329,
+      "text": "they came out with one and i literally called sweetwater the day they announced i was like hey i want to order one right now they're like cool we have like three in stock we'll send it to you right now um so there's there's moments like that um sometimes like Pretty much a lot of my sonic palette here is transformer-based,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2166.321329,
+      "endSec": 2166.4213290000002,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2166.4213290000002,
+      "endSec": 2180.771329,
+      "text": "lots of big transformers because that kind of colors the sound differently than, say, a tube or just your generic solid-state stuff. And a lot of the vintage stuff that we love, that we hear, a lot of it's that transformer that's in them.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2181.1713290000002,
+      "endSec": 2188.599329,
+      "text": "So say, say for example, if somebody doesn't know what. Those words mean transformer versus tube versus solid state.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2188.599329,
+      "endSec": 2211.999329,
+      "text": "right so vacuum tube is essentially it's a glass light bulb that's essentially what it is it's got a filament and it's glass and there's air pressure inside it and as it kind of heats up it changes tonality um which is why you always want to leave your tube stuff on at least you know 10 to 15 minutes before you start doing anything because it allows them to warm up and they do have like a",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2212.5933290000003,
+      "endSec": 2217.893329,
+      "text": "it's kind of funny with tube gears you have a like a peak of where they they're perfect and then",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2217.893329,
+      "endSec": 2217.943329,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2217.943329,
+      "endSec": 2220.3433290000003,
+      "text": "they either will wane or they'll just kind of stay there it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2220.3433290000003,
+      "endSec": 2220.493329,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2220.493329,
+      "endSec": 2221.443329,
+      "text": "just depends on on",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2221.443329,
+      "endSec": 2221.8433290000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2221.8433290000003,
+      "endSec": 2231.143329,
+      "text": "the equipment and how old it is a transformer basically is doing exactly that it's transforming a certain type of voltage into another type of voltage",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2232.643329,
+      "endSec": 2239.393329,
+      "text": "and it will color the sound a little bit depending on their size and what they're what kind of metal they're made out of and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2239.6333290000002,
+      "endSec": 2239.6333290000002,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2239.6333290000002,
+      "endSec": 2239.8833290000002,
+      "text": "there's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2239.8833290000002,
+      "endSec": 2240.1333290000002,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2240.1333290000002,
+      "endSec": 2245.233329,
+      "text": "magnets in them there's a lot more that goes into a transformer and i haven't even delved",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2245.233329,
+      "endSec": 2245.783329,
+      "text": "That's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2245.783329,
+      "endSec": 2246.8833290000002,
+      "text": "into the science of that myself",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2246.8833290000002,
+      "endSec": 2247.733329,
+      "text": "Great overview. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2247.983329,
+      "endSec": 2256.3833290000002,
+      "text": "um and then you know everything else that we have is basically a solid state that we have it's like our phones and our you know kind of that technology",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2257.297329,
+      "endSec": 2271.747329,
+      "text": "Yeah, that's a great overview. Thank you for that. And I think that it's interesting too, because, you know, what's it called? True Iron. I don't know if you've seen the Kazrog plugin, but it's like a transformer. It's basically all it does is it's supposed to give you more of the sound of transformers. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2271.747329,
+      "endSec": 2274.847329,
+      "text": "Yep. Yeah, and I've got everything I've got's got transformers in it.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2274.847329,
+      "endSec": 2274.897329,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2274.897329,
+      "endSec": 2278.597329,
+      "text": "Every piece of, even my microphones have transformers in them.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2278.597329,
+      "endSec": 2278.897329,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2278.897329,
+      "endSec": 2279.397329,
+      "text": "So it's.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2279.397329,
+      "endSec": 2279.797329,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2280.7853290000003,
+      "endSec": 2304.335329,
+      "text": "I like that sound and I think it does kind of take away the sterility that, you know, our DAWs can have our recording software. They can they can kind of give you this like bass sound. But what we what we love and what we miss is that that transformer, that analog type of and there's plug ins that do it pretty well nowadays. There was a point in time where that wasn't the case.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2304.335329,
+      "endSec": 2315.581329,
+      "text": "Yes. No, totally. Yeah, it's gotten better and better. the the craziest thing though is you know a lot of times in in adulto you will reach for something to be like saturate it but in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2315.581329,
+      "endSec": 2315.8813290000003,
+      "text": "Yeah,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2315.8813290000003,
+      "endSec": 2333.031329,
+      "text": "normal like what you're doing you're saturating it at every stage it's a multi you're not like throwing on a whole bunch of saturation necessarily you can but um it's like it's additive you have all these little things that are adding additional types of saturation to create this nice warm final product",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2333.031329,
+      "endSec": 2333.681329,
+      "text": "right yeah",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2333.681329,
+      "endSec": 2334.031329,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2334.031329,
+      "endSec": 2334.981329,
+      "text": "no and i've got a i've",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2334.981329,
+      "endSec": 2335.381329,
+      "text": "that way go",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2335.381329,
+      "endSec": 2336.981329,
+      "text": "got super clean uh super clean",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2336.981329,
+      "endSec": 2337.081329,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2337.081329,
+      "endSec": 2362.481329,
+      "text": "preamps so i can i can take away the saturation if i want but we just like when we do hip-hop tracks here it's like they want things super clean that's that's the style of hip-hop so we'll take some of that away we could just press a button and it goes away um but a lot of times like if i'm doing drums i want all sorts of crazy saturation on drums i want guitars that guitars are saturation that's essentially your overdrive",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2362.385329,
+      "endSec": 2362.735329,
+      "text": "drive um",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2362.735329,
+      "endSec": 2363.135329,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2363.135329,
+      "endSec": 2370.235329,
+      "text": "they they are saturated from the amplifier to your from your fingers to to the speakers that there's some form of",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2371.601329,
+      "endSec": 2376.301329,
+      "text": "harmonic or distortion that's in there that's that's kind of giving you that that feel oh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2376.301329,
+      "endSec": 2394.751329,
+      "text": "that's what made it so hard for me to play line-in guitar for the longest time just you know like no amp just hey just plug right into the box and you know not even having amps them or anything like that was so so difficult for me for the longest time because i just it felt like it wasn't the same instrument because there was no there's nothing going on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2394.751329,
+      "endSec": 2397.929329,
+      "text": "i absolutely agree i play a fender under tele telecaster",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2397.929329,
+      "endSec": 2398.479329,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2398.479329,
+      "endSec": 2403.629329,
+      "text": "and it's uh you play it straight in for me it feels it feels bad it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2403.629329,
+      "endSec": 2404.229329,
+      "text": "It doesn't does.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2404.229329,
+      "endSec": 2404.429329,
+      "text": "doesn't",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2404.429329,
+      "endSec": 2405.229329,
+      "text": "It feels bad.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2405.229329,
+      "endSec": 2413.679329,
+      "text": "feel good it just doesn't feel good at all but if you you plug it into an amplifier even if the amplifier is clean it still is like oh that's better or",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2413.679329,
+      "endSec": 2414.129329,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2414.129329,
+      "endSec": 2431.625329,
+      "text": "or i or i plug it into like you know something like quad cortex the an amp a modeler of some kind it's like oh that's it's still it's still not it's still not the amplifier but it's it's better than just plugging into a direct box and and going clean um although",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2431.625329,
+      "endSec": 2431.975329,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2431.975329,
+      "endSec": 2436.125329,
+      "text": "the interface that i use does have uh transformer-based uh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2436.125329,
+      "endSec": 2436.175329,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2436.175329,
+      "endSec": 2436.725329,
+      "text": "inputs for",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2436.725329,
+      "endSec": 2436.925329,
+      "text": "okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2436.925329,
+      "endSec": 2443.675329,
+      "text": "for guitars which is really cool and you can just plug straight into the end and it does help a little bit but you're still kind of like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2444.529329,
+      "endSec": 2452.029329,
+      "text": "I still don't feel like like it's playing through something like an amplifier or an effects box and then going in.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2452.329329,
+      "endSec": 2455.2293290000002,
+      "text": "Yes, yes. And it changes your performance too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2455.6293290000003,
+      "endSec": 2456.529329,
+      "text": "Oh, absolutely.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2457.079329,
+      "endSec": 2470.7293290000002,
+      "text": "Yeah, I've come to like it in its own bizarre way, but it's only for certain things, especially if I then like run it through a cassette tape emulation or something like that or sketch cassette, then it then it gives it this kind of like weird thin.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2470.7293290000002,
+      "endSec": 2483.333329,
+      "text": "but can poke out of a mix in like a very vocal warbly lo-fi way i like that but um it takes out a different performance you don't feel that like connection with the instrument uh without the amplifier i don't know what it is oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2483.333329,
+      "endSec": 2487.433329,
+      "text": "yeah yeah absolutely and there's times where we'll record them in and then re-amp later and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2487.433329,
+      "endSec": 2488.033329,
+      "text": "for sure totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2488.033329,
+      "endSec": 2491.983329,
+      "text": "that that helps that's like okay if i know i'm doing that then i can kind of get around it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2491.983329,
+      "endSec": 2492.033329,
+      "text": "actually",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2492.033329,
+      "endSec": 2492.3833290000002,
+      "text": "and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2492.3833290000002,
+      "endSec": 2495.783329,
+      "text": "can you explain re-amping that would that's a really interesting concept",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2496.305329,
+      "endSec": 2503.805329,
+      "text": "Absolutely. It's something that I've been playing with over the last probably decade just because I've never found a super good way to do it.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2503.805329,
+      "endSec": 2504.355329,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2504.355329,
+      "endSec": 2520.555329,
+      "text": "But the current way that I've got it set up is I've got an interface that has a it's an Orion by Antelope and it's got a certain set of outputs that are just for ramping and basically we're taking your guitar signal out of the out of the computer.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2520.555329,
+      "endSec": 2544.507329,
+      "text": "running it in through an amplifier or a distortion pedal or something along those lines and then dumping it back in with either picking it back up with a microphone or some kind of line-in device just to kind of get what an amplifier would sound like without basically messing with the original signal.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2545.157329,
+      "endSec": 2552.503329,
+      "text": "Yeah. It's such a weird feeling as a guitarist, too, to hear your playing get reamped. Like the ghost version of yourself playing through",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2552.503329,
+      "endSec": 2552.6533289999998,
+      "text": "Right.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2552.6533289999998,
+      "endSec": 2553.353329,
+      "text": "an amp is bizarre.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2553.353329,
+      "endSec": 2569.3033290000003,
+      "text": "Yeah, I generally try not to do it if I have people here because it's kind of bizarre for them the first couple times they're like, I don't like the way I sound. I'm like, well, you have to give it a couple minutes because I need to dial the amplifier in for what you're doing, you know.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2571.057329,
+      "endSec": 2575.707329,
+      "text": "so and then there's times where we just you know we're in a hurry and we'll throw some kind of amp",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2575.707329,
+      "endSec": 2576.257329,
+      "text": "yeah sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2576.257329,
+      "endSec": 2582.257329,
+      "text": "simulator from whoever there's so many great ones out there just kind of pick one and go with it oh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2582.257329,
+      "endSec": 2592.707329,
+      "text": "yeah totally it's all you know genre dependent and vibe dependent and time dependent but yeah reamping is really cool especially with all what guitar pedals can do now i mean yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2592.707329,
+      "endSec": 2593.007329,
+      "text": "absolutely",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2593.007329,
+      "endSec": 2599.525329,
+      "text": "it's it's so cool to be able to think of a guitar pedal basically as an outboard piece of gear yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2599.525329,
+      "endSec": 2605.675329,
+      "text": "we've i've always kind of used guitar pedals as outboard gear because i've always wanted a ton of outboard gear and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2605.675329,
+      "endSec": 2605.975329,
+      "text": "super",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2605.975329,
+      "endSec": 2607.925329,
+      "text": "outboard gear is really expensive um",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2607.925329,
+      "endSec": 2609.225329,
+      "text": "expensive guitar pedals",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2609.225329,
+      "endSec": 2609.475329,
+      "text": "but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2609.475329,
+      "endSec": 2609.525329,
+      "text": "not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2609.525329,
+      "endSec": 2610.0753290000002,
+      "text": "guitar yeah",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2610.0753290000002,
+      "endSec": 2610.625329,
+      "text": "not too expensive yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2610.625329,
+      "endSec": 2621.875329,
+      "text": "a couple hundred bucks and i've got i've got a really cool overdrive or i got a really cool reverb or um the reverbs i used for the longest time were essentially just guitar pedals",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2623.313329,
+      "endSec": 2623.913329,
+      "text": "yeah awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2623.913329,
+      "endSec": 2633.463329,
+      "text": "um and we'd run we'd essentially re-amp vocals that way we'd send vocals out re-amp them and throw them through all various things and kind of blend it back in no",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2633.463329,
+      "endSec": 2648.113329,
+      "text": "that's so cool i mean and there's no rules you can do that you don't need to grab a vst like a super sterile whatever algorithmic reverb it's like hey you know we've got this weird spring reverb in this amp why don't we run the vocal in there see what happens",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2648.7633290000003,
+      "endSec": 2653.989329,
+      "text": "right and there's times where we've we've ran even like take a speaker and go put it out in the garage and",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2653.989329,
+      "endSec": 2654.189329,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2654.189329,
+      "endSec": 2654.639329,
+      "text": "redo it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2654.639329,
+      "endSec": 2655.139329,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2655.139329,
+      "endSec": 2665.187329,
+      "text": "that way and kind of play with it but sometimes you're you've got a little bit of time restraint so you can't quite do that but It's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2665.187329,
+      "endSec": 2665.587329,
+      "text": "Well, I love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2665.587329,
+      "endSec": 2665.687329,
+      "text": "interesting.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2665.687329,
+      "endSec": 2681.3166247746476,
+      "text": "the adventure of it, you know, when you can, or at least in pockets, to add that little element of like, let's try something we've never done before or yeah, let's use a garage as an echo chamber. It's like that adds a certain energy to the whole process that I think can be infectious.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2681.3166247746476,
+      "endSec": 2694.217329,
+      "text": "So like you're playing the part and then you're thinking about like, oh, what could we do next? How could we, I think that kind of experimental nature is what gets you, you know. revolver or um you know rubber",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2694.217329,
+      "endSec": 2694.717329,
+      "text": "something something",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2694.717329,
+      "endSec": 2695.117329,
+      "text": "soul you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2695.117329,
+      "endSec": 2695.467329,
+      "text": "weird yeah",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2695.467329,
+      "endSec": 2696.317329,
+      "text": "know yeah okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2696.317329,
+      "endSec": 2720.317329,
+      "text": "i did i did some vocals here a couple weeks ago and we have a set of stairs that you walk down from the kitchen down to the basement where the studio is and it's a little corridor that you walk down and there's a landing and then you turn into the studio and we had a vocalist who decided he wanted to shut that door and record in that hallway his his vocal and i was like i don't know how well that's going to sound it is kind of treated",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2720.369329,
+      "endSec": 2720.719329,
+      "text": "treated we've",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2720.719329,
+      "endSec": 2721.069329,
+      "text": "Huh?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2721.069329,
+      "endSec": 2743.219329,
+      "text": "got some sound panels kind of to dampen the the the stairwell but it was fantastic it was like some some of the best things i've heard but we we took and we put a mic on him and then we put one at the top of the stairs so it was kind of that that almost he's singing direct and that's picking him up singing far away",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2743.985329,
+      "endSec": 2744.585329,
+      "text": "hmm oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2744.585329,
+      "endSec": 2749.335329,
+      "text": "it was really interesting which is essentially what reverb does it kind of gives you that 3d effect no",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2749.335329,
+      "endSec": 2756.085329,
+      "text": "yeah yeah for sure and it's in your actual space so it's like nobody else has that reverb just nobody has that reverb yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2756.1719935000006,
+      "endSec": 2760.7719935000005,
+      "text": "yeah there's there's things like that that people can do even in their own homes like yeah go microwave bathroom you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2760.7719935000005,
+      "endSec": 2761.2219935000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2761.2219935000003,
+      "endSec": 2765.5219935000005,
+      "text": "know or or put a mic in your i've put mics in ovens before you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2765.5219935000005,
+      "endSec": 2765.8219935,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2765.8219935,
+      "endSec": 2766.3219935,
+      "text": "can't just open",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2766.3219935,
+      "endSec": 2766.5219935000005,
+      "text": "Not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2766.5219935000005,
+      "endSec": 2766.7719935000005,
+      "text": "up just",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2766.7719935000005,
+      "endSec": 2766.8719935000004,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2766.8719935000004,
+      "endSec": 2766.9219935000006,
+      "text": "open",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2766.9219935000006,
+      "endSec": 2767.0719935,
+      "text": "way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2767.0719935,
+      "endSec": 2767.6719935000006,
+      "text": "up the oven just",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2767.6719935000006,
+      "endSec": 2768.1719935000006,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2768.1719935000006,
+      "endSec": 2775.1219935000004,
+      "text": "open up an oven put the mic in it and see what it sounds like it's either going to sound really cool or really bad there's no in between there but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2775.1219935000004,
+      "endSec": 2776.5719935,
+      "text": "Yes. No in between.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2777.2219935000003,
+      "endSec": 2790.1339935000005,
+      "text": "yeah not with the oven it's it's a big metal box so it could work really well or it could not work at all it's just It just depends, but you just got to try things. You got to kind of poke the space and see what comes back at you.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2790.3839935000005,
+      "endSec": 2809.4339935000003,
+      "text": "I like that. And then that ends up creating the sonic signature of your space. Like that's, it's part of your bag of tricks. It's something that just like your drum kit can become part of the region's sound. So if enough bands come through your space and they track in these certain ways, now it becomes like, oh yeah, stuff that comes from the front range, it kind of has this thing. I don't know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2809.4339935000003,
+      "endSec": 2819.4299935000004,
+      "text": "quite what it is but like i gotta go out there and record with some of these bands and they find out oh it's because this recording engineer built a really cool space and he's using it to the fullest potential",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2820.3639935,
+      "endSec": 2847.7639935,
+      "text": "yeah that's that's kind of the way it was back in the you know when studios kind of started becoming big you've got Marshall Schultz and Abbey Road they all had a sound even the stuff in LA had had a sound and today we've kind of gotten away from that a little bit but it could come back around you know and who knows it all kind of comes it's all cyclical it all comes back around as long as you know disco doesn't kind of come back but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2848.4599935000006,
+      "endSec": 2864.3599935,
+      "text": "uh you know all these genres kind of keep coming back and around and i hear i'll be listening to a song on the radio and i'll hear they sampled some song from like the 80s i was like am i listening to that song or am i listening to something different because then they'll like yeah they'll do some kind of hip-hop thing over it",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2864.3599935,
+      "endSec": 2864.4099935000004,
+      "text": "and yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2864.4099935000004,
+      "endSec": 2868.5099935000003,
+      "text": "i was like oh okay that is not what i thought that was but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2869.7399935000003,
+      "endSec": 2878.7399935000003,
+      "text": "Well, I mean, there's a I think that I think that the styles are also connected to the types of musicians. So,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2878.7399935000003,
+      "endSec": 2878.8899935000004,
+      "text": "Mm",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2878.8899935000004,
+      "endSec": 2879.1399935000004,
+      "text": "for example,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2879.1399935000004,
+      "endSec": 2879.3399935,
+      "text": "hmm.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2879.3399935,
+      "endSec": 2898.0462635964636,
+      "text": "like a solo artist, I think lends itself a little bit more to those drier, I don't know where I am kind of sounds in most respects and then bands are kind of the exact opposite. Like I want to hear the band, I want to hear the individuals and their quirks and their imperfections and just like who they are.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2898.0462635964636,
+      "endSec": 2911.6834729577786,
+      "text": "And versus like studio musicians it's like no you're framing the vocalist like let the vocalist be super loud and everyone kind of be back here but filling in the foundation and then the band is like i want to hear every every personality and i think that Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2911.6834729577786,
+      "endSec": 2920.4799935000005,
+      "text": "in a band sense having a distinctive personality of the space um is almost a must because you have to meet the personality with personality otherwise it just feels flat",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2921.2919935000004,
+      "endSec": 2924.3919935000004,
+      "text": "Oh, absolutely. Yeah, you got it. You kind of fit everything together.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2924.5419935000004,
+      "endSec": 2924.6919935000005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2924.6919935000005,
+      "endSec": 2928.6919935000005,
+      "text": "Otherwise, it doesn't it doesn't work. It sounds odd or off or,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2928.6919935000005,
+      "endSec": 2928.7919935000004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2928.7919935000004,
+      "endSec": 2932.0419935000004,
+      "text": "you know, whatever you might hear is just doesn't work.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2932.4419935000005,
+      "endSec": 2947.9919935000003,
+      "text": "Yeah. It loses some of that chemistry. And I like it. It's just like everybody is trying to bring their best artistic self having the engineer doing that as well. It's not only the right thing to do, but it's also fun. It makes your job entertaining. Bane again.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2947.9919935000003,
+      "endSec": 2953.5419935000004,
+      "text": "well the engineer's always kind of been the the unofficial member of the band uh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2953.5419935000004,
+      "endSec": 2954.0419935000004,
+      "text": "Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2954.0419935000004,
+      "endSec": 2974.2919935000004,
+      "text": "he's always and it's been that it's even more so with live live sound than with recording but uh live sound i've always all the bands i work with they always treat me like i'm one of the one of the band members they they put me on their bar tab they you know or whatever they've got for food and um yeah they just even though they're paying me to do you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 2974.3479935000005,
+      "endSec": 3002.3479935000005,
+      "text": "work for them but uh even in the studio it's it's kind of like oh yeah that he's just the the unsung guy that nobody nobody's gonna really know because unless you know they become famous or something but we've got local radio here like college radio and i'll hear bands on that that are that are new i'm like i wonder who did that like where did they do that at or or did they do it in their basement on their own or did they have an engineer did and it's it's kind of just uh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3003.6919935000005,
+      "endSec": 3009.6419935000004,
+      "text": "Kind of a fun adventure to kind of go down to figure out who did what and where and how.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3011.6419935000004,
+      "endSec": 3022.7919935000004,
+      "text": "Love that. Before I get to the last question, I want to ask you, is there anything that you'd like to talk about like your YouTube channel or anything else that you're working on?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.6279935000002,
+      "endSec": 3042.5279935000003,
+      "text": "um our youtube channel is an ongoing thing i can talk about that a little bit um it's it kind of sprawled out of pre-covid like we kind of started it and then covid hit and then i kind of quit um because we got so busy with bands because nobody could go anywhere so everybody was recording and recording",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3042.5279935000003,
+      "endSec": 3042.9779935000006,
+      "text": "Recording",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3042.9779935000006,
+      "endSec": 3064.6859935,
+      "text": "recording and recording it's like every day there's a different band coming through um i was like this would be great could we just keep this going but it didn't unfortunately um which is kind of nice because it gives you breathing room if you have time for that uh but the youtube channel kind of was one of those things like well maybe i'll start you know talking about music and then i thought well",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3065.8999935,
+      "endSec": 3072.3999935,
+      "text": "i talk about music but who's gonna watch it and i was like well i can sprinkle in some some gear reviews and stuff like that throughout",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3072.3999935,
+      "endSec": 3072.4999935000005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3072.4999935000005,
+      "endSec": 3072.8999935,
+      "text": "the years",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3072.8999935,
+      "endSec": 3073.0999935000004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3073.0999935000004,
+      "endSec": 3090.2499935000005,
+      "text": "and um last year we we were sitting down i was talking with my myself and i've got a an engineer that kind of works with me here a little bit and i was talking about youtube and i was like what should i what should i do to kind of get the youtube like off the ground a little bit better and he's like well why don't you just do a video a week",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3090.7639935,
+      "endSec": 3090.7639935,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3090.7639935,
+      "endSec": 3114.4639935000005,
+      "text": "like every week just release a video i'm like that's a lot of work he's like yeah but what else are you gonna do i'm like that's a good point um i can't argue that point i really can't there's like what else you're gonna do i'm like i don't know i'll figure it out um so we kind of started doing a lot of gear reviews a lot of like just music rants like kind of just hey this is you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3114.7639935,
+      "endSec": 3118.3639935,
+      "text": "where i think this thing's going or this is what i've experienced or",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3118.3639935,
+      "endSec": 3118.4639935000005,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3118.4639935000005,
+      "endSec": 3139.1539935000005,
+      "text": "i had a bad experience at guitar center today you know kind of talk about that a little bit and we just kind of kept going and it keeps it keeps going it's kind of like like what we're doing here is just but I'm sitting and I'm not talking to another person I'm talking to a camera and other people are watching it however we have started to get into like some local studio tours our",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3139.1539935000005,
+      "endSec": 3140.2039935000003,
+      "text": "cool cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3140.2039935000003,
+      "endSec": 3140.5039935000004,
+      "text": "first",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3140.5039935000004,
+      "endSec": 3140.7539935000004,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3140.7539935000004,
+      "endSec": 3143.5539935,
+      "text": "one dropped yesterday I believe where",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3143.5539935,
+      "endSec": 3143.8039935,
+      "text": "i think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3143.8039935,
+      "endSec": 3143.8539935000003,
+      "text": "we",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3143.8539935000003,
+      "endSec": 3144.0039935000004,
+      "text": "i saw",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.0039935000004,
+      "endSec": 3144.1039935000003,
+      "text": "went",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3144.1039935000003,
+      "endSec": 3144.2539935000004,
+      "text": "that video",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.2539935000004,
+      "endSec": 3144.4039935000005,
+      "text": "to",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3144.4039935000005,
+      "endSec": 3146.1539935000005,
+      "text": "come through yeah i'll watch it i'm sure yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3146.1539935000005,
+      "endSec": 3158.1259935000003,
+      "text": "yeah it's our longest video to date it's like an hour long I didn't realize how long it was until I finished it I was like huh that's longer than I thought it was going to be I thought it was going to be like like half an hour tops is",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3158.1259935000003,
+      "endSec": 3158.2759935000004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3158.2759935000004,
+      "endSec": 3162.7259935,
+      "text": "like an hour long it's like oh well that's the first of of those so uh",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3162.7259935,
+      "endSec": 3163.2759935000004,
+      "text": "Yeah, those watchers.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3163.2759935000004,
+      "endSec": 3179.4259935000005,
+      "text": "we're trying to do trying to do more yeah definitely trying to do more of the uh the local studio tours like that around here people who who are doing some cool stuff that maybe go and talk to them and i like doing them because i get an idea about like oh hey i should totally do do that like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3179.4259935000005,
+      "endSec": 3179.5259935000004,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3179.5259935000004,
+      "endSec": 3186.9839935000005,
+      "text": "that's not what i'm doing but that's what i should totally be doing um And I've done that watching like people's tours that are on YouTube, but",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3186.9839935000005,
+      "endSec": 3187.2839935,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3187.2839935,
+      "endSec": 3187.4339935000003,
+      "text": "going",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3187.4339935000003,
+      "endSec": 3187.5839935000004,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3187.5839935000004,
+      "endSec": 3201.860055276062,
+      "text": "and meeting people, it's fun. And, and sometimes you go and you meet someone and they, they end up like, Oh, Hey, I've got like six bands I need to record and I don't have time to do all six. Could you take four, you know, or three or something like that?",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3201.860055276062,
+      "endSec": 3211.3339935000004,
+      "text": "Um, sometimes that happens, sometimes it doesn't, but it's always fun and it's always encouraging to meet other people who are doing kind of the same thing that you're doing.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3211.5319935,
+      "endSec": 3211.8819935,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3211.8819935,
+      "endSec": 3216.7819935,
+      "text": "so you don't because the whole music sometimes can just it can get a little lonely you",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3216.7819935,
+      "endSec": 3217.1319935,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3217.1319935,
+      "endSec": 3225.9819935000005,
+      "text": "know even if you're just you know you're making your own music you're not recording a studio or anything you're just making your own music and it's like it's a little lonely like",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3225.9819935000005,
+      "endSec": 3226.0319935,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3226.0319935,
+      "endSec": 3233.4319935000003,
+      "text": "i don't have anybody to bounce stuff off of or i don't you know i don't feel like anybody's doing what i'm doing so",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3234.3479935000005,
+      "endSec": 3235.3979935,
+      "text": "I very much feel that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3236.2479935,
+      "endSec": 3260.6979935000004,
+      "text": "yeah i i feel that way every other week and then i and then i end up meeting somebody's like oh yeah i do exactly that same thing like really um with the exception of the Atmos stuff it's like i still kind of feel like i'm a little bit out there um but you know even you're making music there's always going to be times where you're you're by yourself or you're you're the only one doing that one thing because",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3261.3879935000004,
+      "endSec": 3264.2379935000004,
+      "text": "You don't realize that you're kind of a trailblazer.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3264.3879935000004,
+      "endSec": 3287.3879935000004,
+      "text": "Yep, totally. I mean, the road less traveled kind of thing. And also, I feel like all creative pursuits require a very large chunk of solitude, like creative focus, even like no matter what you're doing, even if it's a very collaborative thing, like making a movie, I think that like a director needs the time or a writer needs the time to just like be.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3287.3879935000004,
+      "endSec": 3311.5039935000004,
+      "text": "be alone with the work so that when they go to the next collaborative meeting or whatever they have something to add to it they've wrapped their head around it i think that people that don't maybe don't engage as much in like creative or in editing or whatever don't realize just just how much time you spend either staring at a computer or staring at the stars and like thinking of what's next",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3312.0439935000004,
+      "endSec": 3321.0939935,
+      "text": "Oh, absolutely. Yeah. It's, it's why, why am I alone all the time? Oh, it's because I'm mixing, I'm mixing this, this, this album or something. But,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3321.0939935,
+      "endSec": 3321.6939935,
+      "text": "No albums,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3321.6939935,
+      "endSec": 3322.1439935000003,
+      "text": "but the nice",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3322.1439935000003,
+      "endSec": 3322.2439935,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3322.2439935,
+      "endSec": 3338.1939935,
+      "text": "thing is, yeah, like if you're doing an album, you're gonna spend a lot of time by yourself. However, you know, if you can find people that are kind of like minded, like, like you are, you can kind of bounce ideas off of them. Or I've even thought in",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3339.3719935000004,
+      "endSec": 3347.1719935,
+      "text": "in this coming year doing some kind of like coffee hour at one of the local coffee bars and just like hey let's all meet and talk audio or maybe",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3347.1719935,
+      "endSec": 3347.5719935000006,
+      "text": "Love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3347.5719935000006,
+      "endSec": 3349.3219935000006,
+      "text": "not talk audio you know there's",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3349.3219935000006,
+      "endSec": 3349.4719935000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3349.4719935000003,
+      "endSec": 3357.7719935000005,
+      "text": "other things we can talk about too but just kind of gets like-minded people in the same room and they don't feel quite so alone or or quite so singled out",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3358.3219935000006,
+      "endSec": 3368.6219935000004,
+      "text": "Yeah. I really like that. I think that that community music scene kind of vibe is lacking and needed and will result in better music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3369.3219935000006,
+      "endSec": 3385.1859935,
+      "text": "Oh, absolutely it will. The better music you can get, the better everything else will be. um along the way because you'll find out oh i'm making this music and then he's like oh yeah i do that exact same thing and then you guys end up collaborating and you get something even even better out of it than what you originally started out with right",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3385.1859935,
+      "endSec": 3411.3379935000003,
+      "text": "Yeah, yeah. Music is a conversation, even though a lot of it's lonely. Yeah, at its core is a collaborative art. So I want to ask you the final question that I usually ask every guest. So the show is called Love Music More. And this segment is called Love Music Why. This is just an opportunity for you to talk about why you wake up every morning and choose to do this again. What keeps you coming back?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3411.3379935000003,
+      "endSec": 3416.4379935000006,
+      "text": "Why do you love it? Why do you sacrifice for it? Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3417.2599935000003,
+      "endSec": 3438.8599935,
+      "text": "Um, for me, I'm, I'm an artist at heart. I was actually a muralist at one point, um, painting murals and stuff. I've always loved creating things and, and, you know, painting or clay or anything. And, and music is kind of my current form of, of artwork. It's, it's okay.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3438.8599935,
+      "endSec": 3445.0820325243903,
+      "text": "This is how I make a painting. I'm taking the drum kit and I'm making some kind of sonic palette out of that.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3445.0820325243903,
+      "endSec": 3468.1779935000004,
+      "text": "and i'm making this thing do this and this thing do that and it just kind of molds into a song or it molds into something that you didn't expect there's songs where i've set out to make something i might make this genre of music and it's going to be this thing and then by the time i'm done it's like This is not even close to what I set out to. It's cool, but this isn't what we set out to do.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3468.1779935000004,
+      "endSec": 3477.7279935000006,
+      "text": "I like it. It's just not what I expected. So there's a little bit of the excitement and kind of journey that you can go down.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3478.8779935000002,
+      "endSec": 3484.1779935000004,
+      "text": "It's also one of those things like it's very expressive. So if you're feeling sad, you know, you can kind of.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3484.1779935000004,
+      "endSec": 3509.1339935000005,
+      "text": "express it in a musical way or frustrated you know take your you can take your your emotional beatings out on a drum kit you know or something like that it's it's just I don't know music has always been somewhere for me in the background even when I did more artwork there was always music playing of some kind and it's always it's always spurred some kind of emotional response",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3510.7639935,
+      "endSec": 3531.7079935,
+      "text": "I like that. And I like the making art. while listening to music i think that that is so pervasive across all different art forms music is like a force multiplier like takes you it can take you to that extra place where you're like oh now i feel expressive in whatever other art form whatever else i'm doing that's really cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3531.7079935,
+      "endSec": 3550.0919935,
+      "text": "it's kind of like a book for the ears like you can you can listen to a piece of music and just completely get lost and on on a journey of of what's going on in the song and Kind of like you do with a book you read a book and it takes you on a journey and you get lost and you realize hours have gone by",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3551.4919935000003,
+      "endSec": 3559.2759935000004,
+      "text": "Love it Well, next time I'm in your neck of the woods, let's grab a beer or something or coffee or both. That",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3559.2759935000004,
+      "endSec": 3559.6259935000003,
+      "text": "Oh,",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3559.6259935000003,
+      "endSec": 3559.6759935000005,
+      "text": "sounds",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3559.6759935000005,
+      "endSec": 3559.8759935000003,
+      "text": "absolutely.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3559.8759935000003,
+      "endSec": 3570.1259935000003,
+      "text": "like fun. You guys do have some world-class beers. I'm in San Diego, so I like to think we've got a little friendly rivalry between our beer scenes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3570.1259935000003,
+      "endSec": 3580.0739935,
+      "text": "A little bit. I've been to San Diego. It's not quite as large as the Northern Colorado scene, but it's close. It's pretty close. Yeah.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3580.7239935000002,
+      "endSec": 3585.9239935000005,
+      "text": "Yeah, maybe I can bring a few of my faves. We can shoot them out. Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3585.9239935000005,
+      "endSec": 3586.2739935000004,
+      "text": "Awesome.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3586.2739935000004,
+      "endSec": 3593.3239935,
+      "text": "Well, really appreciate you taking the time. This is a great conversation and wish you best of luck with the studio and the Atmos build and all that good stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3593.9959935000006,
+      "endSec": 3599.3459935000005,
+      "text": "Well, thank you kindly. And I've really enjoyed our time here and can't wait to see what else you guys do.",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3599.4459935000004,
+      "endSec": 3602.2959935000003,
+      "text": "Thank you. Oh, and where can people find you in terms",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3602.2959935000003,
+      "endSec": 3602.9459935000004,
+      "text": "Oh, they",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3602.9459935000004,
+      "endSec": 3603.0459935000003,
+      "text": "of places?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3603.0459935000003,
+      "endSec": 3630.8559935000003,
+      "text": "can find me in multiple places. We have our social media Instagram that's Fox and Robyn. It's R-O-B-Y-N. People misspell it all the time and then they can't find me. But it's Fox and Robyn Rec. That's pretty much all of our social media handles. spike so if you go to twitter or if you go to i guess it's not twitter anymore um you get you go to x or you go to uh what's the other ones that are the uh threads",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3630.8559935000003,
+      "endSec": 3631.1059935000003,
+      "text": "Instagram.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3631.1059935000003,
+      "endSec": 3643.6059935000003,
+      "text": "or instagram facebook it'll pretty much pull up everywhere um we also have a website that's foxandrobynrec.com that has some of the stuff that we worked on and kind of",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3644.5239935000004,
+      "endSec": 3656.4239935000005,
+      "text": "what our space i guess it doesn't look like that anymore you just have pictures of what the space looks like if you want pictures what the space looks like go to instagram that's where we actually spend a lot of our time interacting with people anyways awesome",
+      "speaker": "Justin Kohler"
+    },
+    {
+      "startSec": 3656.4239935000005,
+      "endSec": 3663.9739935000002,
+      "text": "Awesome. Well definitely everybody hit him up and hopefully we talk again soon. Take care.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3663.9739935000002,
+      "endSec": 3665.1239935000003,
+      "text": "yeah you too",
+      "speaker": "Justin Kohler"
+    }
+  ],
+  "correctionsApplied": []
+}

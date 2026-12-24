@@ -1,0 +1,1187 @@
+{
+  "schemaVersion": "v1",
+  "slug": "virtual-reality-vr-and-the-metaverse-with-max-horwich-live-from-the-void-pt-1",
+  "title": "Virtual Reality (VR) and the Metaverse With Max Horwich (Live from the Void, Pt. 1)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Virtual-Reality-VR-and-the-Metaverse-With-Max-Horwich-Live-from-the-Void--Pt--1-e1bj0rg",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T03:56:12.483Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0.148,
+      "endSec": 13.998,
+      "text": "All right. And welcome back to Music 101. I am joined here with my dear friend Max, and we're going to take a little bit of a detour this week and also do this video podcast, which we're pretty excited about because it's our first one, to talk about music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 13.998,
+      "endSec": 41.36,
+      "text": "virtual reality 3d rendering and kind of the evolution of what a performance is evolution of video and just kind of talk about like the future of music in a lot of different mediums and how it might like relate to like the actual making of music too so super loose conversation but max is an awesome guy and i i figure you guys would have fun maybe just being a fly on the wall as we talk like we do every single week so welcome max",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 41.908,
+      "endSec": 43.158,
+      "text": "Thank you. It's good to be here.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 44.108000000000004,
+      "endSec": 53.108000000000004,
+      "text": "yeah man um do you want to give a little maybe short background about yourself where you're living where your life is like um kind of that kind of stuff yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 53.108000000000004,
+      "endSec": 64.408,
+      "text": "So I am based in Brooklyn right now. I've been here for a little over a decade. I do sort of a bunch of different stuff, kind of like various intersection,",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 64.408,
+      "endSec": 64.658,
+      "text": "you do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 64.658,
+      "endSec": 90.584,
+      "text": "music, tech and education, basically. And like various permutations of those things um i like sort of come from music and i've been playing for most of my life and i got my own projects and dj and all that bullshit um then i also um like i do a lot of web stuff and a lot of design stuff um",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 91.668,
+      "endSec": 105.018,
+      "text": "I've been teaching a lot lately mostly with like sort of early education younger kids doing like an after-school program teaching kids how to make video games right now which is like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 105.018,
+      "endSec": 106.11800000000001,
+      "text": "Cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 106.11800000000001,
+      "endSec": 119.36800000000001,
+      "text": "it's like weird kids kids are like kids are always weird but like ever like everyone is like kind of insane right now and kids are already insane",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 119.36800000000001,
+      "endSec": 119.61800000000001,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 119.61800000000001,
+      "endSec": 141.51,
+      "text": "so they're like extra special insane so that's like a fun energy to vibe off of um but yeah i've got um like scoob and i sort of got hooked up uh i guess it was like a year and a little almost a year and a half ago now it was like right around when master monsters came out you um and",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 141.51,
+      "endSec": 163.084,
+      "text": "Yes. sam who uh you know is sort of the head of the the label that's putting out your stuff um like sent me your record said check this out i think i want to work with this dude um i listened to it like i think four times that night or something like that like watch",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 163.084,
+      "endSec": 163.284,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 163.284,
+      "endSec": 163.88400000000001,
+      "text": "the video twice",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 163.88400000000001,
+      "endSec": 164.484,
+      "text": "That's so nuts.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 164.484,
+      "endSec": 185.428,
+      "text": "uh the next day i'm just like just get me on a just get me in on this like i love this i don't i don't know how i can help but i need to be involved um and we've sort of been working together since then i've done some like kind of designy shit i like put together a website um Right.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 185.428,
+      "endSec": 186.078,
+      "text": "right scooby",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 186.078,
+      "endSec": 186.828,
+      "text": "Animated Scooby",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 186.828,
+      "endSec": 188.128,
+      "text": "-doober.da pizza scooby",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 188.128,
+      "endSec": 188.228,
+      "text": "-Doo da",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 188.228,
+      "endSec": 188.428,
+      "text": "-doober.da",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 188.428,
+      "endSec": 188.628,
+      "text": "-Doo pizza.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 188.628,
+      "endSec": 193.978,
+      "text": "pizza that was that was max's idea by the way just got to give him give him props there it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 193.978,
+      "endSec": 195.678,
+      "text": "They're slept on.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 195.678,
+      "endSec": 197.228,
+      "text": "classic they are man",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 197.228,
+      "endSec": 208.778,
+      "text": "And, you know, animated the artwork and Spotify canvases and this and that sort of thing. And about, God, when did we start working on this Live from the Void?",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 210.196,
+      "endSec": 215.296,
+      "text": "That was about a year ago. Yeah, it's been most of this year,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 215.396,
+      "endSec": 228.484,
+      "text": "right? yeah like i guess it was last winter that we were sort of starting to like storyboard it out and then you know it was like kind of through the summer we were developing shooting and developing it um and",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 228.484,
+      "endSec": 238.834,
+      "text": "Mm-hmm. now it's this thing that exists um and we you know we've we've put out um like what this one song from it which i guess is sort of what we're talking",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 238.834,
+      "endSec": 250.63400000000001,
+      "text": "Yeah. about today um i'm i'm like so stoked about how it's turned out um it's it's been an insanely fun project to work on",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 251.444,
+      "endSec": 260.144,
+      "text": "And to give the listeners like a little bit of insight into what this is, this is like a 3D rendered world where you're seeing a live concert.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 260.144,
+      "endSec": 283.25199999999995,
+      "text": "with like quotation marks around live because everything is performed live to tape but there's a series of me plus bravo bugs who's an incredible drummer and then we all played the green screen and then gave it to max and then max built this world that we inhabit um and it is it feels like i'm in like an n64 game but the most futuristic version of it and i i love it so much",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 283.80199999999996,
+      "endSec": 314.654,
+      "text": "um is an absolute joy to work on um and not really something I ever quite done before because I'm not sure anyone's ever really done anything quite like it before it's like it you know there are like definitely points of reference that land but I don't really like I've never really seen this combination of like composite parts sort of all put together quite this way before",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 315.636,
+      "endSec": 331.286,
+      "text": "um yeah it was i mean it sort of grew out of this idea that like you know at at some point there's gonna be like you we were just sort of talking about how like you've never really like there's never been a Scoobert Doobert concert yet at",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 331.286,
+      "endSec": 347.808,
+      "text": "Yeah, no, least not yet um and no this is sort of a it sort of grew out of this way to like well we want sort of to build a kind of a taste of what that would and will look like when that is you know actualized when you're you",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 347.808,
+      "endSec": 348.20799999999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 348.20799999999997,
+      "endSec": 371.808,
+      "text": "know actually out there on stages around the road or whatever um and it's been a really fascinating project to sort of try to envision that with because it's you know we started working on this together like you know in the middle of lockdown and it's just grown and grown and grown since then and like it's really you",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 372.244,
+      "endSec": 376.744,
+      "text": "I'm still kind of blown away by how much it snowballed over the course of just one year.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 377.444,
+      "endSec": 396.444,
+      "text": "oh totally totally i mean and this this video snowballed too which was fun because like kind of the original concept a lot of ways was it was a lot more static it was like there were going to be a bunch of tv screens and there were going to be a bunch of me and bravo on these tv screens and it was going to be in a virtual space that was about it but then it's turned into this thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 397.62,
+      "endSec": 418.22,
+      "text": "yeah it it sort of grew from there as a way to like because we wanted to sort of you know one of the things that we as we were first testing it out we would like watch back some basic stuff like on our phones because that's where everyone's watching everything now apparently and be like none of this",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 418.22,
+      "endSec": 429.002,
+      "text": "none Yeah, right. of this reads like you're this big and like the tvs are this big and it's just like it doesn't It just doesn't scan. So we need",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 429.002,
+      "endSec": 449.834,
+      "text": "Yeah. something that like feels more dynamic, but that is still using the same compa like, you know, it's still just a wide shot of you playing bass and then a wide shot of you playing playing guitar and then Bravo in his room and you know, however many others. Um,",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 449.834,
+      "endSec": 469.134,
+      "text": "Yes. but what else can we do with this? And like, how can we turn this into something that's like, um, you know, dynamic and engaging and like, you know, we'll, we'll still look interesting even on a screen this big, but also like.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 469.134,
+      "endSec": 478.632,
+      "text": "dessert you know that stands on its own enough to like you can throw it on the projector and that's gonna be a rewarding experience too and",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 478.632,
+      "endSec": 485.382,
+      "text": "Yes, exactly. We wanted that short form and long form thing of you can scale it up, you can scale it down, it's still going to be satisfying.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 487.532,
+      "endSec": 511.55,
+      "text": "what we ended up doing with that was So I mentioned earlier that I've been doing a lot of like sort of video game stuff and like teaching and this and that. One of the things that I've been using a lot is this game engine called Unity, which is one of those things like if you're not sort of in, it's one of those things that you.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 511.55,
+      "endSec": 530.572,
+      "text": "oh most people i'm gonna say probably haven't heard of i don't really know i'm not most people so i have no real perspective um but then it's once you sort of know what it is and you start looking for it it's like everywhere like you'll see the little made with unity at the beginning of like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 532.34,
+      "endSec": 559.24,
+      "text": "many many many many games it's sort of just the one of the industry standard default like 2d or 3d rendering engines and you can design interactivity and do it and there's a lot of coding but there's also just sort of you know drag-and-drop shit in and like there's sort of a built-in asset store where you can download 3d models of whatever or",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 560.148,
+      "endSec": 566.148,
+      "text": "you know particle systems that will make it look like the room is on fire or you",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 566.148,
+      "endSec": 566.648,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 566.648,
+      "endSec": 587.748,
+      "text": "know whatever um and it's fucking amazing it's a i think it's free if you make less than like a quarter million dollars off of your game so like it's so cool um and it's sort of been more and more like people have sort of been",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 588.5,
+      "endSec": 592.8,
+      "text": "getting more and more into using it for filmmaking lately like over the last handful",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 592.8,
+      "endSec": 593,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 593,
+      "endSec": 593.25,
+      "text": "of years",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 593.25,
+      "endSec": 593.45,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 593.45,
+      "endSec": 615.55,
+      "text": "um i think that um i'm blanking on his name and i should probably just google it but who's the guy who directed district nine by neil blomkamp yeah that guy um they gave him and his uh studio like a copy of the software and said just like just fucking make us something with this just like do like a proof of concept to like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 616.116,
+      "endSec": 644.1659999999999,
+      "text": "see that this can be a tool for filmmaking um and they delivered this um sort of three-part sci-fi series called adam that i really recommend checking out if you haven't seen it's really fucking cool um just like spooky robot wizards in the future dystopian crazy beautiful it's it's awesome it's like super cool um but it's something that like you know they they",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 645.78,
+      "endSec": 659.63,
+      "text": "sort of they're talking them in the process of talking about it after they made it they're like this is like if we wanted to redo this is so much easier than just like filmmaking for so many reasons like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 659.63,
+      "endSec": 669.38,
+      "text": "Yeah. if you know we shot this whole scene with like the sun at like 5 p.m and then we decided that like we didn't like the way the lens flare looked",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 670.356,
+      "endSec": 683.306,
+      "text": "in like these shots so we just moved the sun in the sky to around noon and then just reprinted the whole scene and then it looked great and like that's just you can just fucking do that like if so we",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 683.306,
+      "endSec": 695.756,
+      "text": "crazy wanted to do like a christmas version of this we could just like drop a santa hat onto like the little prefab of all the robots and then reprint it like that and it would take 20 minutes plus however long it takes to render",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 696.98,
+      "endSec": 723.23,
+      "text": "part of what i i love about the way this turned out is because it does have this like sort of insane futuristic like what the fuck am i even looking at kind of like like it looks i don't know it it has this quality of being this big blockbuster production but it's still got that like indie scrappiness to it",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 723.86,
+      "endSec": 745.21,
+      "text": "Totally. um and it's got this sort of like looseness and like all of the i don't know i i mean i think you know i think i like spent maybe like 40 bucks on assets or something like that like to get the green screen to work i bought like a plug-in for that and i was like this is easier than trying to write the code myself um",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 745.21,
+      "endSec": 759.0980000000001,
+      "text": "Totally. but like other than that this is all just like you know i fucking found a free pack of like 3d models of old tvs and it's like well shit here's",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 759.0980000000001,
+      "endSec": 776.548,
+      "text": "Mm-hmm. like a whole concept for a thing now and then like you know go through and go through the stock video website and grab a bunch of weird stuff and then like but if you throw sort of enough of it all together",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 778.132,
+      "endSec": 802.9119999999999,
+      "text": "Like, all of the sort of individual components are like kind of weird and absurd and ridiculous on their own, but sort of all like in consort together they form this kind of bigger than any bigger than the sum of its parts kind of idea. um",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 802.9119999999999,
+      "endSec": 802.962,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 802.962,
+      "endSec": 809.862,
+      "text": "that i think like really i don't know it it fits the vibe of like the Scoobert Doobert project",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 810.612,
+      "endSec": 828.6619999999999,
+      "text": "100%. That's exactly what I'm going for with just from the music on up. And it's so cool to see like this visual representation. And it also makes me think of things like, do you remember when like newspapers were just ported to the internet and it was basically like they just basically have a scan of the newspaper with like image mapped links?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 828.6619999999999,
+      "endSec": 856.178,
+      "text": "it was terrible it was like no user interface whatsoever it was like we're just going to take this physical medium and put it into this format and i feel like that's the that's the go-to with like vr or 3d rendered stuff for concerts it's like we're going to take what it feels like to sit at the concert and we're going to put it on your headset and i like that this has been like a reimagining even through the lens of absurdism um in the same way that i'm trying to do with the music where it's like hey you don't have to just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 856.052,
+      "endSec": 859.452,
+      "text": "Just take the physical and just print it onto the digital.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 865.4471,
+      "endSec": 878.2451,
+      "text": "I did a lot of work with VR when I was like in grad school. and sort of like right in 2017 right when it was sort of getting the last like right at the peak of the last hype cycle",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 878.2451,
+      "endSec": 894.7951,
+      "text": "Mm and -hmm. now we're sort of like coming out of the trowel of disillusionment and i think it's kind of coming back and like you know i guess facebook's like really trying to double down on it now you know circle back on that because that's a whole conversation um but as",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 897.4271,
+      "endSec": 925.4271,
+      "text": "you know as i've seen more and more like what people are doing with it with music um and especially when it's like a live concert thing it's just it doesn't really work because like if you're trying to get the like like the verisimilitude or whatever the word is where it's like we're just trying to get it like as close to the experience of actually just like being in the space like it's always going to fail",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 926.0991,
+      "endSec": 946.9491,
+      "text": "because you're not Mm in -hmm. the space and like the more you're trying to make it feel like you are the more you're feeling the more you feel the gap between like what they want you to feel which is like what it was like to be in a room with all those people and what you actually feel which is like i'm sitting alone at home on my couch",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 948.0831000000001,
+      "endSec": 960.7831,
+      "text": "And quick aside, I feel the same way with spatial audio. Totally. Like the more that you're trying to make it be like, oh, the guitar is over there or whatever. It's like, I feel like you're missing the point of like, hey, this is a technological revolution.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 961.5831000000001,
+      "endSec": 971.7831,
+      "text": "Use it for what it is rather than trying to like replicate actually teleporting. I don't know. Mixed emotions there.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 971.7831,
+      "endSec": 986.8091000000001,
+      "text": "Yeah, I think that's exactly it. It's like this. You know, it's trying to try to apply like the sort of the language of an old medium to a new medium and it like it's",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 986.8091000000001,
+      "endSec": 1019.2911,
+      "text": "Mm-hmm what you do for a while, but eventually. yeah like one one of the sort of points of reference that we got a lot when when i was studying this stuff a lot was um like the period of time between like when the you know the luminary brothers like train pulls into the station it's like this is the first you know there is a moving image projected on a wall and that's fucking crazy and just like the shock value of that alone is enough and then it was like what a quarter century before they",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1020.5631000000001,
+      "endSec": 1035.0331,
+      "text": "the western the train robbery or whatever the fuck it was called um where they sort of like you know they started it's like oh wait we can like cut between multiple cameras going at once And we",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1035.0331,
+      "endSec": 1047.4831,
+      "text": "Hmm. can show a close-up on someone's face, and if we show what it looks like outside the building first, then we show inside the building, and then people understand where we are, and this sort",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1047.4831,
+      "endSec": 1060.5911,
+      "text": "Yeah. of like the language of this new medium sort of starts to emerge. And the point that we're at right now is sort of the point between... basically between the two terrain movies we're like you",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1060.5911,
+      "endSec": 1073.1071,
+      "text": "Cool. know we've got the tech we've got the technology down and it's just no one's figured out what the fuck to do with it yet so we're still just like pointing cameras at this stage and acting out a play Um.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1073.1071,
+      "endSec": 1099.7071,
+      "text": "exactly and and there's that there's that sense of like exclusivity too which i think is fascinating to be in a medium again where it's like not everybody's got a headset where early on not everybody had access to go to a movie theater and i think that's that's an interesting wrinkle here right is it's like we've been so used to democratize technological change that's like hey there's youtube now it's like oh my god like i readily accessible hey you have phones now you have youtube we're gone",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1099.8271,
+      "endSec": 1118.7271,
+      "text": "God, we're gone. We got Vine. We're going to perfect content creation by the masses. And this VR thing feels still like super arm's reach. That's why I'm so excited that we're doing it because we have zero dollars and we're making something that most people think is inaccessible with zero dollars. And I think that's kind of cool.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1118.7271,
+      "endSec": 1131.7471,
+      "text": "Yeah, no, totally. And that's like really, I don't know, I think there's a lot of value in that. And like, you know, there's like kind of, you know, there's like the Google. little cardboard or daydream or i guess called the daydream now",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1131.7471,
+      "endSec": 1154.6971,
+      "text": "Mm where -hmm. you like put your phone in and it's like you know it's okay it's fine um you can like kind of you can experience like most of the basic stuff on there and some some of it's pretty good and most of it isn't but like you know it's sort of a first entry point um but like i don't know another big part of it for me is just to like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1155.7951,
+      "endSec": 1167.4951,
+      "text": "you know to just to experience any of the content like no matter how good or whatever it is like you need to strap a computer to your face and block out everything that",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1167.4951,
+      "endSec": 1194.0771,
+      "text": "Yeah. is happening around you and that's like a huge fucking buy-in for a piece of media um especially if they were used to like again just looking down at our phones like almost reflexively you just sort of look at it when between thoughts And then there is like just an infinite and endless stream of content. Like you consume media without even realizing you're doing it.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1194.0771,
+      "endSec": 1202.6771,
+      "text": "And so to then be put into this position where you have to be so proactive about it, it's like you as",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1202.6771,
+      "endSec": 1227.2042560102302,
+      "text": "Good point. a person making something for this medium, you need to really fucking deliver. Because otherwise, because a lot of the time people are experiencing this for the first time and like you need to come at them with like you need fucking firework and you need a wow factor or else they're going to say like yeah I tried VR it was whatever.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1227.2042560102302,
+      "endSec": 1241.3291,
+      "text": "Um, and I think that, you know, I don't know if we like, I like to think we delivered that I haven't like watched it in the headset yet, but that's sort of, you know, that's the project for the, that's our next iteration, you know?",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1242.1791,
+      "endSec": 1253.5791,
+      "text": "exactly exactly well i think that's a beautiful thing about what we're trying to do here is we're trying to like do two things at once and i think that we're like going to accomplish both goals of",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1254.7071,
+      "endSec": 1280.4071,
+      "text": "this is a flattened 2d experience with a virtual camera and so essentially what what you're doing is you're flying around the perspective around the room so that somebody can snap in looking at the bass player you know sorry i'm calling it weird third person but they can watch me playing bass and then zoom over watch me singing zoom over watch me playing guitar who's a guitar whatever and then go see bravo so it's like it's this moving kinetic where you're",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1280.4671,
+      "endSec": 1286.6671000000001,
+      "text": "taking the eye and it just happens that I'm doing pods on recording engineering and mixing right now",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1287.2831,
+      "endSec": 1313.7331,
+      "text": "which and i keep using the like the the sense of being a filmmaker where you're pointing the audience in one direction or the other and trying to like make a complex thing more tangible when you're going to drop them in the room with the vr that's going to be such a fascinating change of experience and i think that it's going to be actually more positive we've gotten some reps with it in the 2d space like these youtube videos and then go into the 3d space i think that'll be really",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1313.6511,
+      "endSec": 1317.2511,
+      "text": "really positive and I'm excited for that kind of rollout and I hope people enjoy that too.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1317.2511,
+      "endSec": 1324.6511,
+      "text": "Yeah, same. And I think it'll be interesting to see sort of how it translates to that space because it is to",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1324.6511,
+      "endSec": 1340.4511,
+      "text": "Yeah. an extent designed for that. And like there is sort of the way the space is arranged is it's really like you are in a room and there is stuff going on all around you and the camera sort of tells you where to look at any given time. um but",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1340.4511,
+      "endSec": 1368.9931000000001,
+      "text": "Yes. like one of the things that they're really still sort of in from what i have seen of you know from what relatively little i've seen of the medium so far like one of the things that i think they're still kind of trying to figure out in vr is like how to do that because you can't like you can't do a tracking shot really you can't like Cuts between shots look kind of awkward.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1369.3931,
+      "endSec": 1385.1931,
+      "text": "and they can make you vomit have Exactly. you have you experienced that so i i did um it was fascinating i did a thing with my work where yes i have a job too we went and of course like after having been apart forever they decided team building we're going to go to a vr",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1385.9071,
+      "endSec": 1411.2071,
+      "text": "gaming area so we all put on the headsets and we're all doing it together it was amazing watching people it's particularly older people for some reason i don't understand why this would have any factor with age but they were dropping like flies like ready to vomit after after like the slightest little juju of a spaceship you know like the feelings of like gravity shifting under you It's interesting.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1411.2071,
+      "endSec": 1433.8071,
+      "text": "There's like a physical. One of my professors dropped this theory on me that I really, really like, and I haven't like seen it corroborated anywhere else, but I just sort of repeat it as fact because I think it's awesome, is that like one of the reasons that that happens is, or one of the reasons they think that happens is like when your field of vision is moving, but you feel that your body is not moving.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1433.8071,
+      "endSec": 1444.4951,
+      "text": "It basically tells your brain just immediately goes, something is very, very, very wrong. I can only assume that I've been poisoned.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1445.7451,
+      "endSec": 1460.6451,
+      "text": "Whoa, Like, cool. I I love it. must I love have like it. eaten a bad mushroom or like that meat in the back of the fridge, something, something is fucked, but I need to get whatever did this to me out of my system immediately.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1462.0991,
+      "endSec": 1468.1491,
+      "text": "Amazing. I I like that a lot. I like that a lot. It reads like, you Great know, theory.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1468.1491,
+      "endSec": 1500.5391,
+      "text": "I don't know if Yeah, it's like totally. correct, but I accept it as fact. um one quick anecdote because on the the thing of poison we there was one of the one of the games was like a virtual escape room and so you had to like make potions to be able to like like generate powers to get out of the escape room one of the potions makes made you translucent like you looked down your hands and you could see through them and stuff like that and i go i can walk through walls and the escape room guy got so mad he's like no you can't no you can't",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1500.5631,
+      "endSec": 1508.1131,
+      "text": "Yeah, Ha with ha ha ha ha! the tone in his voice, like certainly someone actually thought they could walk through walls just plowed right into one.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1509.2671,
+      "endSec": 1510.0671,
+      "text": "Yeah, it",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1510.0671,
+      "endSec": 1533.6171,
+      "text": "it's funny it tricks your head it's good stuff and it's fun it's fun to see like where the intersections are with music because like the same thing with spatial audio to me these like 3d rendered spaces um it's like more it's easier for me to picture somebody having like footsteps walking behind me with spatial audio than like a guitar like going around my head that's kind of it just feels like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1534.2171,
+      "endSec": 1542.7571,
+      "text": "just it Right. There might be, there will be musical uses for this technology.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1543.1071000000002,
+      "endSec": 1554.9571,
+      "text": "I'm doing some of it in this Koan record, this next year's record, but it's not like, oh, the drums are going here. Yeah, listen to that first track, Think About It. Think about it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1554.9571,
+      "endSec": 1567.5630999999998,
+      "text": "um listen to the beginning i do some stuff it's like more like sound effects i have like little chimes and things that kind of go behind your head and it goes and then the whole band hits in and then it's like a normal stereo field um like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1568.1791,
+      "endSec": 1592.3291,
+      "text": "i like pink floyd already kind of got it like of like you use the effects and things like that to draw your attention over your head and into the stage and into the space and then it goes all around you but like i was talking to derek ali who mixes for kendrick lamar about it because i was so i was so interested about hip-hop and the like use of spatial audio he's like all it is is it gives me like another dimension to",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1593.2350999999999,
+      "endSec": 1599.9351000000001,
+      "text": "create separation from a vocal and i was like there you go that you're using it right yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1599.9351000000001,
+      "endSec": 1615.7350999999999,
+      "text": "yeah like day and if like that's that's all you need at the and like at some point i'm sure you know someone is going to come along you know i i mean you know i think there there are certain artists",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1617.0111000000002,
+      "endSec": 1623.5611,
+      "text": "sort of especially kind of like at the fringes of electronic music doing the like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1623.5611,
+      "endSec": 1643.0651,
+      "text": "Yeah. real you know object or fucking whoever like that you know i want to see what people like that do with this tech but if it's just like we're You know, we're remastering the Beatles albums of fucking again, but this time they're mixed for this. Like, that's not,",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1643.0651,
+      "endSec": 1645.8651,
+      "text": "yeah like, exactly that sounded good in mono. We don't need to keep building especially",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1645.8651,
+      "endSec": 1668.4111,
+      "text": "the wheel, you know? the ones before 1968 it's like come on guys Right. yeah i know it's like even i feel like beatle stereo is a perfect example of like this it sounds like the band didn't have input because they didn't In a lot of these where it's like a sergeant peppers, but in stereo it's like this is ridiculous. This is",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1669.5230999999999,
+      "endSec": 1676.3231,
+      "text": "it's goofy it's like it's like why did you put the guitar over there like like i don't know just these weird things like that didn't need to go there",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1676.4731000000002,
+      "endSec": 1701.5111000000002,
+      "text": "and the dude who mixed him the first time around was like you know he's a knight now because those mixes sounded so good that like the queen decided that this brought glory to the nation and you know just like he got all those eqs just right so it all sounds good coming out of one speaker Like we're not you know",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1701.5611000000001,
+      "endSec": 1717.3611,
+      "text": "And you would EQ it differently if you were mixing it in stereo. You just would. Like the primary thing of stereo is the exact same thing that Derek Ali was saying about spatial audio. It's creating room.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1717.9071,
+      "endSec": 1733.2071,
+      "text": "you can create room through stereo you can create room through 360 stereo it's like it's not the like here comes the comes the helicopter over your head it's like that can be cool in the right context but like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1735.2422000000001,
+      "endSec": 1750.9422,
+      "text": "there's a different way of being artistic and like if you apply that old to that new it like it's the same thing i think that we keep getting at there's like a certain it's like uncanny valley doesn't quite get it it's something else of like this there's that newspaper on the internet sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1750.9422,
+      "endSec": 1751.2922,
+      "text": "Right.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1751.2922,
+      "endSec": 1751.7422000000001,
+      "text": "of humor maybe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1751.7422000000001,
+      "endSec": 1764.5842,
+      "text": "Yeah. There must be a term for that because it's a concept that I like think about a lot and then I think we've sort of been trying to like. you know dance around um like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1764.5842,
+      "endSec": 1765.1842000000001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1765.1842000000001,
+      "endSec": 1768.6842000000001,
+      "text": "as we've approached this um which",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1768.6842000000001,
+      "endSec": 1769.2842,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1769.2842,
+      "endSec": 1775.9842,
+      "text": "is like i don't know it just kind of feels like a waste of technology or like uh some",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1775.9842,
+      "endSec": 1776.3842,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1776.3842,
+      "endSec": 1786.4342000000001,
+      "text": "sort of i don't know it it's thinking in the right i don't know it's like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1787.5302000000001,
+      "endSec": 1812.0802,
+      "text": "you use the word actualized about the live show i think it's the same word it's like not fully actualized it's like it's like hey like the the fish can come out of the water because it has legs now but it like can't stay there it has to go back to the water to breathe you know it's like it's like that it's like that evolution of things where it's like hey you don't have to keep going back to the water to breathe you can let this thing be its own thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1812.1302,
+      "endSec": 1833.6562000000001,
+      "text": "Right, exactly. um and i think a lot of that is just like it's you know it's just about sort of developing those conventions and finding that story to tell um and like what you know what figure out something to figure out something to say and something to show people that is",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1834.6342,
+      "endSec": 1843.9842,
+      "text": "worth that buy-in of like the computer on your face that like gets hot the longer you wear it and like makes you feel sick if Yeah it moves too much like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1845.3542,
+      "endSec": 1872.2062,
+      "text": "I know one of the things and forgive me if I've I may have gone on this spiel with you before because it's it's kind of one of my spiels but I definitely haven't gone on it on this podcast so it's all good like I think a lot about a VR sort of interim I think about it alongside like when the printing press first became a thing um and",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1872.2062,
+      "endSec": 1898.8062,
+      "text": "Wow. like like the 1500s or whenever though you know um and for the most this giant leap forward in communications technology and for the most part you know books back it was like this fucking big and it was like wrapped in you know leather and the pages weren't bound and it was like insanely cumbersome",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1899.4982,
+      "endSec": 1921.4982,
+      "text": "and preventively expensive for like 99.9 percent of earth's population um but it was all sort of propagated to tell this one story you know like everyone just wanted to tell this like the bible is this one story that we came up with or that whoever came up with that sort of it's got",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1922.3462,
+      "endSec": 1957.8382000000001,
+      "text": "all of our history and all of our moral code and all of this is just everything that society thinks is important in one story so we have this one like the big the greatest story ever told we have it all in one place we're gonna make it work it's worth that is worth the buy-in so like you know i mean Is somebody going to come up with the Bible in VR? And if so, is it available for both Oculus and Vive?",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 1959.4382,
+      "endSec": 1973.4882,
+      "text": "well that that that brings us to the that brings us to the the zuckerberg elephant in the room is like he he thinks he's about to that's like i really think that that's what that keynote was throwing down the gauntlet was hey facebook's gonna deliver",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1974.8582000000001,
+      "endSec": 1990.7582,
+      "text": "the story or the place that is going to take this technology from from like you know that valley despair that fringe early adopter kind of fun novelty and turn it into something that you're willing to do eight hours a day five days a week",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1990.8082,
+      "endSec": 2005.8022,
+      "text": "Which, like, I mean, to say nothing of, like, whether or not it's, like... good for you as an individual or us as a society to spend eight hours a day if i you know like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2005.8022,
+      "endSec": 2014.8022,
+      "text": "That's a separate podcast entirely. that that shit makes your brain i've spent some time in vr and that shit makes my brain feel weird um",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2015.8502,
+      "endSec": 2022.7502,
+      "text": "After two hours, you kind of feel like jet lag. yeah totally There's like kind of an element of like you like you traveled or something. I don't know. It's kind of yeah,",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2022.7502,
+      "endSec": 2034.7002,
+      "text": "there I know. there's like warnings in the you know you've bought an oculus quest like a year and change ago and there's a lot of stuff in the literature that they send you it's like do not wear this for more than 30 minutes at a time like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2034.7002,
+      "endSec": 2060.2082,
+      "text": "Whoa, be really? sure to Oh, take breaks I've totally broken that. oh i mean same but it's like I mean, I assume that's like, you know, their lawyers made them put that in or whatever. But yeah, like you gotta, you gotta take some breaks or you feel fucking weird. But yeah, I mean, like, I don't know. I do, to be honest, I haven't like.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2060.2082,
+      "endSec": 2068.6662,
+      "text": "really been paying that close attention to all the like facebook meta news because like every time i see So it's",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2068.6662,
+      "endSec": 2070.8162,
+      "text": "much of it is secret anyway.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2070.8162,
+      "endSec": 2085.3162,
+      "text": "all just like this fucking asshole again like i don't know man like i've you know what is it i signed up for i'm 35 um my school got added to facebook",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2086.6022000000003,
+      "endSec": 2103.3122000000003,
+      "text": "I started college in 2004 and I remember the summer before college like going over my high school best one of my best friends in high school and being like yo check out this website that I just found it's called the Facebook. like there's only like a handful of",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2103.3122000000003,
+      "endSec": 2103.5122,
+      "text": "man",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2103.5122,
+      "endSec": 2103.7622,
+      "text": "schools fucking",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2103.7622,
+      "endSec": 2109.2122,
+      "text": "you had the the in it you had the the in it dang you're og man i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2109.2122,
+      "endSec": 2110.4622,
+      "text": "g so so",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2110.4622,
+      "endSec": 2113.4622,
+      "text": "i didn't even know about the the until i watched the movie sorry continue",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2114.3622,
+      "endSec": 2125.9622,
+      "text": "my my buddy was like going to u chicago and he's like i signed up for this profile it's like u chicago is on here and there's like you know nine other sort of u chicago tier schools that are on there",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2126.7622,
+      "endSec": 2153.9622,
+      "text": "and then like my college was added like two you know he like showed me around I was like oh check out like I don't know this this cute girl likes modest mouse or whatever it's like oh fun whatever um and then like you know two or three weeks later they added the college that I was about to go to so I like I signed up for an account and like met a made a handful of friends like before I went to school and that was nice and then like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2154.7302,
+      "endSec": 2174.1802,
+      "text": "You know, over the course of my first year of college, they added it like, I don't know, most of the rest of the schools. And then when I was like a junior, they added high school. And then when I was a little bit after school, they opened it up to everyone and then my mom was on it. And, you know, it's sort of like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2174.1802,
+      "endSec": 2206.6522,
+      "text": "Yep. for a while it was like growing sort of slowly and tastefully. And then at a certain point, it just sort of wasn't anymore. Like, you know, by the time, you know, 2016, 12 years later, they are, you know, swaying the events of global politics. Um, which is like not really something they set out to do, I don't think.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2206.9522,
+      "endSec": 2215.3542,
+      "text": "I don't think so. I really think that that's an unintended consequence of growth in a lot of ways, but just because it's unintended doesn't mean that you're not responsible. But all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2215.3542,
+      "endSec": 2216.8542,
+      "text": "low battery flashing",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2216.8542,
+      "endSec": 2226.5542,
+      "text": "thing on the recorder right so i think i think that means we gotta kind of wrap it up We'll talk we'll talk more about facebook meta the metaverse all that kind of stuff because it's fascinating",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2226.9542,
+      "endSec": 2231.3042,
+      "text": "well one thing that i was sort of just getting around to saying was um like Yeah",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2231.3042,
+      "endSec": 2239.3042,
+      "text": "i have at this point so i was 18 and i'm 35 now i've been on facebook for just under half my life",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2240.4262,
+      "endSec": 2259.4762,
+      "text": "um and there is an absurd amount of data that they like you can download all your shit from facebook like you can if you like go around the back and you know dig through their api a little bit like you can download everything they know about you and everything you've ever posted and it's like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2260.2022,
+      "endSec": 2279.0522,
+      "text": "fucking a lot like they have a lot of data points about me um but the amazing thing is you can also see like everyone who is paying to advertise to you and i looked through my list and it's mostly like there's a lot of like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2279.5622000000003,
+      "endSec": 2295.8622,
+      "text": "car dealerships in st louis like i have never been to st louis and i am not interested in buying a car and with all of the fucking data in the fucking world like that's still the best they got you know like",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2295.8622,
+      "endSec": 2296.7122,
+      "text": "Oh yeah.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2297.2902,
+      "endSec": 2314.4902,
+      "text": "no i mean one of my buddies works in ad sales at google and he says the same thing he's like we know remarkably more than you think that we would know about you but have like way less actionable data about you than the conspiracy theorists would have you believe um one yeah sorry go on don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2314.4902,
+      "endSec": 2314.5402,
+      "text": "I",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2314.5402,
+      "endSec": 2314.9402,
+      "text": "want to cut you off",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2314.9402,
+      "endSec": 2346.1442,
+      "text": "mean, the absolute vanguard of machine learning that we see is like. you buy a dishwasher from amazon and then everything on the internet tries to sell you another dishwasher for two years it's like the one thing you fucking know i don't need um so yeah there's like there's a really weird sort of double-edged sword of like yes the tech is uh very impressive and very intimidating",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2347.0822,
+      "endSec": 2371.5922,
+      "text": "but um nobody knows what to fucking do with it still like it's you know in the right hands um all of that data would be fucking terrifying for you know this is like a lot you can do with that but it's just like it's a sword that's too big for anyone to lift so just sort of sitting there collecting rust um and",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2371.5922,
+      "endSec": 2385.6682,
+      "text": "Yeah. we don't you know it's sort of it you know it's back to the issues back to spatial audio and vr again it's like we have these tools what we don't have is a use for them yet so",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2385.6682,
+      "endSec": 2411.4682000000003,
+      "text": "Yeah. like you know and hopefully what comes out of like i you know the the place where i learned how to do all this shit was like i went to a like an art school for computer people or computer school for artists or something like that and so it's all just like what can we do with this this creative like we don't you know it's all got like scary there's scary ass implications too",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2411.5302,
+      "endSec": 2433.4802,
+      "text": "do all of it and like let's try to like not be bad actors about it but like it's out there like what can we do that's like fun and creative and different before like it's all before facebook owns it all like how do we sort of undermine some of that and like keep the scrappiness and keep the fun and the like magic about it",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2435.0302,
+      "endSec": 2440.1802,
+      "text": "yeah which is like to kind of put a bow on this conversation because i know your battery is about to die um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2441.0982,
+      "endSec": 2463.4482,
+      "text": "i think it's so ironic and kind of beautiful that they're naming their company meta because we've like talked about the concept of meta modern the post post modern where it all loops back on itself where the absurd becomes the dominant art form and the like institutions that we've like established are fake come back around to be like reinvented and so it's like this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2464.1382000000003,
+      "endSec": 2491.4382,
+      "text": "everything that we're talking about technology facebook all of this is like the best and worst of humanity all at the exact same time and all plastered in you know high 4k resolution for you to see you see everything good and everything bad and good and bad exists within every individual person and every individual technology and like i one of one of the one of the songs that i'm writing for this the koan one i think i think you liked it the keep calm atomic bomb",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2493.1622,
+      "endSec": 2511.5622000000003,
+      "text": "that'll come out next year but one of the lyrics in it is sort of Damocles above my nursery because it's like talking about like you have these nuclear bombs that are just they're just there there's mutually assured destruction that doesn't just mean like two nations it means like humanity and but I like the idea of like a rusted sort of Damocles",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2512.0622000000003,
+      "endSec": 2520.2122,
+      "text": "Yeah, I mean, what's funny, to bring it back again, the first VR headset ever designed was called the Sword of Damocles.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2521.5142,
+      "endSec": 2546.8582,
+      "text": "You're kidding no they um it's You're like kidding no me. you can look it up online it was like 1966 or some bullshit they called it that because it was you know it was like a 1960s computer it was the size of your fucking desk and they had to suspend it from the ceiling on a fucking chain and like the only thing it could show you was like a wire frame of a room But",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2546.8582,
+      "endSec": 2551.6082,
+      "text": "oh my that was gosh like crazy that was like the first VR headset and they called it the seed dazzles.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2551.6082,
+      "endSec": 2556.0582,
+      "text": "crazy Yeah, this that's awesome well with",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2556.0582,
+      "endSec": 2562.1082,
+      "text": "that that's our that's our first episode of void talk with max we'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2562.2082,
+      "endSec": 2564.1582,
+      "text": "was fun much i think that was fun",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2564.8582,
+      "endSec": 2569.8582,
+      "text": "do another we'll talk we'll talk more for these videos we gotta do this there's way more to talk about like who are we kidding",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2569.9582,
+      "endSec": 2574.5082,
+      "text": "more to talk about here. This is very exciting. I'm stoked to keep this conversation going",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2575.4342,
+      "endSec": 2594.1842,
+      "text": "Me too, me too. And as always, if you guys want to see more, go to scoobertdoobert.pizza. You can see the Void videos there. You can connect with the performer there. You can get all my links and keep this thing growing and hopefully in a beautiful and bizarre direction. We'll do that together.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2594.6342,
+      "endSec": 2595.1842,
+      "text": "Hell yeah.",
+      "speaker": "Max Horwich"
+    },
+    {
+      "startSec": 2596.2342,
+      "endSec": 2597.8342000000002,
+      "text": "Thanks a lot, Max. Really appreciate you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2597.8342000000002,
+      "endSec": 2599.2342,
+      "text": "Thanks for having me. It's been a pleasure.",
+      "speaker": "Max Horwich"
+    }
+  ],
+  "correctionsApplied": []
+}

@@ -1,0 +1,3342 @@
+{
+  "schemaVersion": "v1",
+  "slug": "kyle-pulley",
+  "title": "The Whole Bulb with Kyle Pulley (Alex G, Dr. Dog, Mo Lowda & the Humble)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/The-Whole-Bulb-with-Kyle-Pulley-Alex-G--Dr--Dog--Mo-Lowda--the-Humble-e36e9bc",
+  "contentStartSec": 31.444,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T23:40:58.352Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 31.444,
+      "endSec": 50.693999999999996,
+      "text": "What's good, everybody? Welcome back to Love Music More. Really excited for you to hear this conversation with my guest, Kyle Pulley. Kyle's a music producer, audio engineer, and bassist based in Philadelphia. We had a great conversation about being like two hours away from the music hub, me in San Diego, him in Philadelphia with New York, and also just kind of everything that goes into...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 50.693999999999996,
+      "endSec": 69.022,
+      "text": "Riding the wave of being a musician, really interesting life from a 7,000 square foot warehouse in his youth to building a studio, getting kicked out of the studio, building another studio, developing these great relationships with community around him and business partners,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 69.122,
+      "endSec": 91.4,
+      "text": "and then also his strategies for mixing and really great tips for younger bands or bands that are trying to figure out how to get into recording. This is a great episode for you to check out. Before we get into that, I'd like to introduce our title sponsor, DistroKid. DistroKid makes music distribution fun and easy with unlimited uploads and artists get to keep 100% of royalties and earnings.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 91.4,
+      "endSec": 119.192,
+      "text": "And I use it because that's true. I get to keep 100%. You can also get in on this deal for 30% off, throwing a lot of percentages out there, but 30% off with our special code at Go to distrokid.com slash VIP slash love music more and get started today. A million plus artists rely upon DistroKid to get their music onto Spotify, Apple Music, YouTube, TikTok, Tidal, Instagram, and all of the major streaming services.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 119.192,
+      "endSec": 130.30093982808023,
+      "text": "One of the reasons why I love it is I'm able to do all of this on an app. I can upload music even on the app if I want to. I can cash out to my bank account all of that 100% royalties that I'm able to maintain.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 130.30093982808023,
+      "endSec": 158.584,
+      "text": "People to maintain on there so definitely check that out at districid.com slash vip slash love music more and enjoy this episode with kyle what's good everybody welcome back to love music more i am Scoobert Doobert and i am joined with kyle pulley kyle welcome to the show dude",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 158.584,
+      "endSec": 160.534,
+      "text": "What's up, Scuba? Glad to be here.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 161.134,
+      "endSec": 164.98399999999998,
+      "text": "i we were just having a great conversation so we got to just jump right back into it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 164.98399999999998,
+      "endSec": 165.084,
+      "text": "That's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 165.084,
+      "endSec": 165.48399999999998,
+      "text": "um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 165.48399999999998,
+      "endSec": 165.684,
+      "text": "fucking sick.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 165.684,
+      "endSec": 171.684,
+      "text": "tell me the story about your uh your feature length feature length debut with a song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 171.684,
+      "endSec": 171.784,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 171.784,
+      "endSec": 172.634,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 172.634,
+      "endSec": 178.684,
+      "text": "So, yeah, I mean, a little backstory of it was I got a song in a movie, which is really sick.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 178.684,
+      "endSec": 204.88000000000002,
+      "text": "sick I recorded it with my friend Francis who sings in this band Hop Along and we were working on some music together and then Alex G is buddies with Francis and was like hey I'm doing a soundtrack for a movie do you want to you know contribute a song so Francis chatted with the director turns out the director was like a fan of this old song that Francis put out when they were like 18 and so they hit it off and so we got to do this song",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 205.012,
+      "endSec": 216.362,
+      "text": "and have it in the movie and we finished it like right in between me moving out of my old studio because we got kicked out of it maybe a story for later but the building got sold and so then",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 216.362,
+      "endSec": 216.412,
+      "text": "i Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 216.412,
+      "endSec": 216.762,
+      "text": "moved into",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 216.762,
+      "endSec": 216.812,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 216.812,
+      "endSec": 241.918,
+      "text": "this new studio and like the first thing i had to do was fucking make this song with francis and then it always takes longer than you think so i was like coming in mornings and like finishing it while i had this band from chicago and so finally like you probably have had this experience with movies like there's just so many freaking moving parts that your song is like the last thing they're worried about like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 241.918,
+      "endSec": 264.29200000000003,
+      "text": "Totally. you turn it in and then you're just like is this even happening am i getting punked like i haven't been paid like what the fuck is happening and so every so often something would come through and be like it is real it is happening what's happening no one's playing a joke on you and so like a year or two later it actually uh it was in this movie called i saw the tv glow and it it was in like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 264.884,
+      "endSec": 286.284,
+      "text": "most theaters which is fucking sick and so i got to go see it in a movie theater and uh you know in uh center city philadelphia with my buddies with francis and my my wife and some friends the song is the first song in the credit so the the credits done and then the song plays and it was just this like fucking awesome feeling to hear",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 287.188,
+      "endSec": 296.038,
+      "text": "That song that I had like just drove myself crazy and stressed out just like blasting over the speakers in this movie theater. It was really cool.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 296.038,
+      "endSec": 324.96999999999997,
+      "text": "and then there was just like the reality check there was literally this dude behind me i saw him walk in with like a huge pounder of beer and uh and he was just like literally snoring through like the end of the movie through my song and i was like okay well like you know it's just background noise to some people bunch of people were talking and just like blah blah what'd you think and like i don't know um uh i think uh i think it was just like one of those goofy things where i was like so excited i like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 324.82,
+      "endSec": 351.96999999999997,
+      "text": "i like told the person next to me like i i wrote this song and she was just like oh the one with like phoebe bridgers in it or like the one in the movie i was like no not that one you know this one so but it was cool to me and you know you don't make music for i mean you make it for other people but ultimately you have to make it for yourself so i had fun it was nice for me to listen to it i'm sure some other people enjoyed it too so and the movie was cool",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 352.628,
+      "endSec": 361.228,
+      "text": "I love that. I totally resonate because I've had the same experience only one time. I flew specifically to Japan so I could go see the movie in theaters because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 361.228,
+      "endSec": 361.328,
+      "text": "Oh,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 361.328,
+      "endSec": 361.678,
+      "text": "it was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 361.678,
+      "endSec": 362.628,
+      "text": "that is sick.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 362.628,
+      "endSec": 363.078,
+      "text": "sick.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 363.078,
+      "endSec": 366.27799999999996,
+      "text": "That's so sick. And how long did you spend in Japan?",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 366.628,
+      "endSec": 370.178,
+      "text": "That time I spent 27 days. I was there for a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 370.178,
+      "endSec": 370.27799999999996,
+      "text": "Oh,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 370.27799999999996,
+      "endSec": 370.428,
+      "text": "while.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 370.428,
+      "endSec": 370.628,
+      "text": "hell yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 370.628,
+      "endSec": 373.77799999999996,
+      "text": "Yeah, my wife was like, bro, where are you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 374.078,
+      "endSec": 375.828,
+      "text": "You didn't take your wife with you?",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 375.828,
+      "endSec": 377.128,
+      "text": "No, I wish. I wish.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 377.128,
+      "endSec": 381.222,
+      "text": "Ah, damn. Yeah. I've only done a layover in Japan.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 381.222,
+      "endSec": 381.722,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 381.922,
+      "endSec": 382.972,
+      "text": "Seems really cool.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 383.122,
+      "endSec": 383.172,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 383.172,
+      "endSec": 383.572,
+      "text": "My wife's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 383.572,
+      "endSec": 383.822,
+      "text": "is.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 383.822,
+      "endSec": 385.622,
+      "text": "family's from Taiwan, so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 385.622,
+      "endSec": 385.672,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 385.672,
+      "endSec": 386.072,
+      "text": "I've spent a little",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 386.072,
+      "endSec": 386.172,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 386.172,
+      "endSec": 386.572,
+      "text": "bit of time",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 386.572,
+      "endSec": 387.022,
+      "text": "Taiwan",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 387.022,
+      "endSec": 387.072,
+      "text": "there.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 387.072,
+      "endSec": 387.372,
+      "text": "seems awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 387.372,
+      "endSec": 400.348,
+      "text": "Taiwan is like, Taiwan feels like, you know, if, so. uh so philadelphia has this like inferiority complex i don't know if you follow football at all Yes, but like you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 400.348,
+      "endSec": 400.498,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 400.498,
+      "endSec": 401.848,
+      "text": "know like the way the eagles feel",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 401.848,
+      "endSec": 402.048,
+      "text": "Former",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 402.048,
+      "endSec": 402.198,
+      "text": "and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 402.198,
+      "endSec": 403.698,
+      "text": "Chargers fan, San Diego,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 403.698,
+      "endSec": 403.89799999999997,
+      "text": "okay yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 403.89799999999997,
+      "endSec": 404.14799999999997,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 404.14799999999997,
+      "endSec": 404.248,
+      "text": "okay",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 404.248,
+      "endSec": 404.748,
+      "text": "that's where I'm from.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 404.748,
+      "endSec": 420.348,
+      "text": "so like the way eagles fans feels how like it's kind of like permeated through philadelphia like everybody is just you know every there's like this inferiority complex so you know everybody in philadelphia if you ask someone about philadelphia",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 420.628,
+      "endSec": 421.128,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 421.27799999999996,
+      "endSec": 425.828,
+      "text": "it's like blah blah philly blah blah blah philly blah blah new york but blah blah philly you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 425.828,
+      "endSec": 425.878,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 425.878,
+      "endSec": 434.328,
+      "text": "know it's like you're always comparing you know so i feel like taiwan is the if tokyo is new york taipei is philly it like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 434.328,
+      "endSec": 434.52799999999996,
+      "text": "I like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 434.52799999999996,
+      "endSec": 434.828,
+      "text": "it's like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 434.828,
+      "endSec": 435.02799999999996,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 435.02799999999996,
+      "endSec": 447.328,
+      "text": "it's like same it's like a similar vibe but like taipei is just like a little more fucked up it's like some reason like it's a little dirtier i don't know why i think it's because they just get a lot of rain and weather and stuff like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 447.328,
+      "endSec": 447.718,
+      "text": "Yeah. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 447.718,
+      "endSec": 447.818,
+      "text": "they",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 447.818,
+      "endSec": 448.118,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 448.118,
+      "endSec": 471.468,
+      "text": "make their buildings out of like these tile blocks and then they just like they're just covered in like their buildings kind of look like the interior of like a frat house shower like there's just like all this like mildew kind of like on the buildings you're like i see you sweeping the street like just power wash this building bro but taiwan sick i don't know i'm gonna go on a lot of tangents so just like reel me in",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 471.668,
+      "endSec": 475,
+      "text": "It's perfect. No, it actually bridges to something I really wanted to talk about. about because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 475,
+      "endSec": 475.2,
+      "text": "Oh,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 475.2,
+      "endSec": 475.54999999999995,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 475.54999999999995,
+      "endSec": 475.7,
+      "text": "okay.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 475.7,
+      "endSec": 499.458,
+      "text": "philly obviously people i've had so many people probably 90 la they gotta go to la if i didn't go to la i wouldn't have a career what's it like being in philly having a successful career how did you build it how did you do it what other what advice would you have to people that maybe aren't in or la or new york to be able to like Build a network and get work.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 499.608,
+      "endSec": 523.558,
+      "text": "When I was growing up in South Jersey, I loved like punk and hardcore and to me like Philly was like the center of the universe when I was 16, 17 because like, you know, the bands that I love to like paint it black or Kid Dynamite or just like a bunch or horror show or like all these punk bands that like I fucking loved.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 523.558,
+      "endSec": 534.862,
+      "text": "they were in philly that's where cool shows are happening so it just like drew me there and i just always felt like philly's a place where like you know enough people have cared to stick around to like build something you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 534.862,
+      "endSec": 535.112,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 535.112,
+      "endSec": 535.512,
+      "text": "know and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 535.512,
+      "endSec": 535.562,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 535.562,
+      "endSec": 550.614,
+      "text": "so my gripe now that i'm older now that i've been here for you know however many years it would be nice if there was like a little more industry like it would be nice if i like went to a coffee shop and like what do you know i just like ran into some guy who does anr or some guy manages this band or that under that band that",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 550.614,
+      "endSec": 551.314,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 551.314,
+      "endSec": 579.114,
+      "text": "being said there is like a tremendous amount of community in philly you would go to just like some random show at like the 200 cap club and there's a bunch of people there and some of those people are just like playing in little bands and some or you know you know bands that are coming up some people are just there and then you'll also have like people who are playing in like like the heavy hitting bands of like a national scene but like the philly",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 578.868,
+      "endSec": 605.918,
+      "text": "the philly scene for sure and you know it's just like not this weird like competitive thing it's like yeah like the singer of the men singers wants to come out and see his friend's band play for like 50 people and there's not like this weird competitive thing that is what i have always appreciated about philly in fact i just had an artist come from la to work here in the beginning of february and and you know it's like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 606.26,
+      "endSec": 631.76,
+      "text": "it's this artist jay som that's you know melina and then her friend mal who plays guitar in the band they both came from la and you know i'm like introducing them to like the assistants and like interns and different people and they're like like wow everyone here is so nice i'm like what do you i'm like what do you mean of course they're nice like we're all here in a studio if they were a dick they wouldn't be here but they're like you'd be surprised",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 632.596,
+      "endSec": 650.146,
+      "text": "But so, yeah, I mean, I think in regards to finding work and stuff like that, you know, I think K-pop was a very like important thing for me coming up. I read a lot of that and Larry Crane would always talk about like, you know, it's really important to.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 650.146,
+      "endSec": 667.724,
+      "text": "to build a community around what you're doing in the arts and and you know and now that people you know now with algorithmic discovery and blah blah and all this stuff i mean you know artists are always talking about like trying to build their you know a community of fans as well so so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 667.724,
+      "endSec": 668.0740000000001,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 668.0740000000001,
+      "endSec": 696.182,
+      "text": "i started you know i went to drexel uh just because i didn't know what the fuck else to do they had like a music program i did that i ran into a few friends of mine that's where i met my business partner joe who played in this band algernon cadwallader and at first in class i was just like who the fuck is this guy he's got some dumb ass lip ring and at the time i had this like i had long hair but then i had cut it into a mullet",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 697.14,
+      "endSec": 697.14,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 697.14,
+      "endSec": 697.54,
+      "text": "i thought",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 697.54,
+      "endSec": 697.59,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 697.59,
+      "endSec": 714.09,
+      "text": "it looked i thought it looked kind of cool i thought it kind of looked like redhead sting but like nobody you know i don't know but i don't know if that's cool either but we we hit it off because we were at the same like basement show and it was like oh you're actually cool and you actually care about music we're really inspired by wilco they Cool. have the loft",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 714.09,
+      "endSec": 714.34,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 714.34,
+      "endSec": 714.54,
+      "text": "in",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 714.54,
+      "endSec": 714.84,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 714.84,
+      "endSec": 725.79,
+      "text": "chicago so we're like that's what we want we want a huge ass fucking warehouse just like loaded with gear and so from like age maybe 23 or 24 to like age",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 725.78,
+      "endSec": 751.88,
+      "text": "age 30 i lived in this 7 000 square foot warehouse with like Cool. 10 other people we had this other we had one room that was like a jam room that we're like collecting gear and you know we always left let bands like stay over like i remember one time there was this like 15 piece like ska band or something that played somewhere and a friend of ours was like booking the venue and they're like hey this band really needs a place to stay where can a fifth",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 751.732,
+      "endSec": 754.67,
+      "text": "A 15-piece ska band. stay at",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 754.67,
+      "endSec": 754.87,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 754.87,
+      "endSec": 758.27,
+      "text": "short notice and so it's just like yeah sure like come yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 758.27,
+      "endSec": 758.67,
+      "text": "over.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 758.67,
+      "endSec": 782.9699999999999,
+      "text": "i mean we would literally like there would be like a show around the corner sometimes and we would literally just be like everybody who's here can come over our house because it was just like that big you know sometimes you would like go to sleep and you wake up at 2 a.m to use the bathroom and you'd have to like get in line for the bathroom so um so yeah so it was a wacky place and it you know uh attracted a lot of weirdos",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 783.092,
+      "endSec": 807.792,
+      "text": "there's a lot of bands and so I met just like a ton of like-minded people and just Joe had been doing it for a little while longer than me when we both moved in but you know he's uh Joe's like a couple years older than me and just has had a little more experience so he kind of like spearheaded the acquisition of gear he was working at a pharmaceutical company doing AV for uh and making like a decent salary but also living like like a total bum like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 807.792,
+      "endSec": 807.8919999999999,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 807.8919999999999,
+      "endSec": 814.386,
+      "text": "me like paying like $300 in rent so he was just like constantly on craigslist just like picking up used gear",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 814.386,
+      "endSec": 814.486,
+      "text": "So",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 814.486,
+      "endSec": 814.836,
+      "text": "so yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 814.836,
+      "endSec": 815.886,
+      "text": "smart. So smart.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 815.886,
+      "endSec": 816.086,
+      "text": "so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 816.086,
+      "endSec": 816.236,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 816.236,
+      "endSec": 840.364,
+      "text": "i mean we just collected a bunch of gear and recorded our friends and recorded our own bands and just like developed and just yeah built it up from there is the is the short answer and so i think it's interesting because i i feel like when i was like you know i'm i just turned 40 so i'm a little older now but when i was like 17 18 i feel like there was like like fucking punk shows that",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 840.364,
+      "endSec": 840.5640000000001,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 840.5640000000001,
+      "endSec": 865.614,
+      "text": "happened in random ass towns in new jersey and there was like there was music that there was like a local scene like people would scrape out like a musical community kind of like anywhere and i wonder it'd be interesting someone should do some research about it or something but i wonder with the advent of social media there's just this increased FOMO where you have where you feel like you you have to go to these places in order to do stuff like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 865.876,
+      "endSec": 877.476,
+      "text": "You know, all these people, tons of people move from other places to Philly because of the music scene. And it's like, well, yeah, but I mean, you know, Richmond, Baltimore, you name it, like it could have that too if more people just.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 878.228,
+      "endSec": 882.728,
+      "text": "stayed and i mean they do have music scenes too but i mean i'm just saying a lot of people move from this city",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 882.728,
+      "endSec": 883.228,
+      "text": "i i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 883.228,
+      "endSec": 883.2779999999999,
+      "text": "so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 883.2779999999999,
+      "endSec": 905.8779999999999,
+      "text": "know what you mean too of just also like the ways that scenes evolve and kind of like the the vibe of live music in the united states right now is super different than a lot of other countries too i think just in part because social media part because like it's hard to live like rent is super expensive like all those things and um having creative spaces like a 7 000 foot warehouse where everybody can crash",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 906.164,
+      "endSec": 910.164,
+      "text": "that unlocks all of this incredible potential because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 910.164,
+      "endSec": 910.364,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 910.364,
+      "endSec": 917.014,
+      "text": "now you're not like worried about all that overhead and those that do have the day jobs are subsidizing the gear addiction yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 916.985,
+      "endSec": 922.235,
+      "text": "Yeah, exactly. Just made stuff and kind of just kept doing it. So yes,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 922.235,
+      "endSec": 925.085,
+      "text": "Are you still working with Joe as a business partner today?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 925.935,
+      "endSec": 925.985,
+      "text": "I",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 925.985,
+      "endSec": 926.235,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 926.235,
+      "endSec": 926.485,
+      "text": "am. Yep.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 926.485,
+      "endSec": 928.385,
+      "text": "How does that relationship evolve?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 928.609,
+      "endSec": 939.423,
+      "text": "I'm assuming that's spanned over a decade now. I mean, we've been friends for... After almost two decades, we've been playing best",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 939.423,
+      "endSec": 959.923,
+      "text": "Wow. buds for like 18 years and we've done the studio for like 15. And now we have a third partner too. We have someone named Mark Water, who's an excellent producer engineer who is a co-owner of the studio. You know, we're all creative people and we all want to do things the way we want to do them. So I think in doing any sort of artistic collaboration, you need to just understand like.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 959.923,
+      "endSec": 984.721,
+      "text": "what the rules are what the boundaries are and so for us it was always like you do the records you want i'll do my records the way i want we both did separate records but like the space itself like the studio and the business and the brand and everything that was like the thing we collaborated on and so it's much easier to be like yeah you do records however the hell you want you work with whoever you want like whatever but like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 985.537,
+      "endSec": 1001.987,
+      "text": "we're gonna we're gonna come together and like agree on how what is the best thing to do with regards to the studio and i'll give him a lot of credit and me a lot of credit and i mean i'm sure you know from playing in bands like it's best when people know like what their strengths are and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1001.987,
+      "endSec": 1009.561,
+      "text": "Yes then just like let someone like my strength was always like more of the organizational stuff um",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1009.561,
+      "endSec": 1033.3609999999999,
+      "text": "Okay. as you know with regards to like organizing interns or like doing social media or just like some of the business stuff and then joe is just like a total gearhead and you know and like we're all gearheads but like he just loves to like peruse facebook marketplace or craigslist or whatever just for fun he's always like picking up deals so he does a ton of research",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1034.241,
+      "endSec": 1039.441,
+      "text": "i don't care to do research chances are if he says it's good i'm gonna agree i Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1039.441,
+      "endSec": 1060.191,
+      "text": "i i kind of will make it work with like whatever's in front of me and i just like i don't know like to me it's like not worth reading all about this fucking guitar this microphone i don't have because i don't have it so i'm just gonna use the thing that's right in front of me so joe's done an excellent job in like curating the gear that we have and uh i i think i've done a good job and just uh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1060.673,
+      "endSec": 1085.273,
+      "text": "you know, making sure it all works and is organized. So, yeah, Well, I feel like that's probably part of the secret to the longevity and the success when you kind of know what you're doing and know how you relate to each other. I feel like that cleans it up, especially when you maybe get into some sort of stressful situation like when you had the studio sold out from under you and you had to move spaces. Maybe you can talk a little bit about that. That sounds chaotic.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1085.273,
+      "endSec": 1093.677,
+      "text": "I assume maybe your studio is in your. The same place that you live Yes. or whatever so But imagine your studio is not right.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1093.677,
+      "endSec": 1115.177,
+      "text": "Yes. So imagine it's a different place and you go there all the time and you just weathered a global pandemic and you're like, damn, glad that's behind us. That was crazy. And it was one of those rare times where like there wasn't anything going on in the studio and both Joe and I were like there at the same time.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1115.177,
+      "endSec": 1135.181,
+      "text": "Okay. I think I was mixing something and then he was there to pick something up. and so we see these guys uh the studio was in this like big old uh factory the thing about you know the east coast philadelphia in particular everything is old as fuck and so isn't this old like five story brick old factory building you know 120 something years old",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1136.161,
+      "endSec": 1152.8609999999999,
+      "text": "so uh it was full of like different artist studios so it was you know you'd see people walking around with like a crazy mustache or splattered in paint or just like you know um there's a fashion designer you know fashion photography so there'd be like very like attractive people with like cool clothes you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1152.8609999999999,
+      "endSec": 1162.1109999999999,
+      "text": "Cool. know just walking around so then we see these guys in like tucked in polo shirts and fucking khakis and we're in clipboards and we're just like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1162.753,
+      "endSec": 1185.353,
+      "text": "we're just like who are you guys like you're clearly not here for and they're like oh we're architects and we're like that's bad and so we called our called our landlord and he was like yeah you know i mean that's a whole other story he was like such a piece of work but yeah so he so he was like well you know i'm trying to sell it but who knows what's gonna happen it was like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1185.857,
+      "endSec": 1203.057,
+      "text": "you know and then six months later we were out of there so it Yeah. was kind of an insane time because i you know people still need me to make their records i'd be working on music and then i'd have a moment i'd be like what the fuck am i doing what the fuck am i gonna do like you know just like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1203.777,
+      "endSec": 1222.7269999999999,
+      "text": "wow who even fucking cares about this record like i mean i could have a studio and so um i just have these freak out moments but joe had this like every so often joe has these fucking moments of genius and he's like yo uh dr dog who's like a pretty established band from philadelphia they've been around i",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1222.7269999999999,
+      "endSec": 1239.829,
+      "text": "Yes. don't know if you're familiar but they've been around for a while and he's like they have a studio that they've had for a while and they just played they're like you like kind of farewell tour like i think they're just not as active as they used to be and i was like damn that is fucking smart and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1239.829,
+      "endSec": 1247.029,
+      "text": "Yeah. so um we're old friends with uh the drummer eric um didn't know the other guys as well",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1248.033,
+      "endSec": 1256.883,
+      "text": "but funny enough i did do one of my very first records i ever was an intern or like hung out or my very first like actual album credit was like a doctor dog",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1256.883,
+      "endSec": 1274.583,
+      "text": "No way. credit from like 15 years ago which is another story i i interned for this guy bill moriarty for a while i he did eventually fire me but i did have um but i did i did get a credit on their record uh fate so they kind of knew about me and and and hop along had toured with",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1274.465,
+      "endSec": 1283.415,
+      "text": "with with dr dog like a few times so joe was like had spent some time on the road with them so yeah we connected and they were just like yeah this seems like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1284.065,
+      "endSec": 1297.465,
+      "text": "it makes a lot of sense we have this studio with like no gear because uh a few of the people had moved away and brought a lot brought a lot of their gear with them and we're like yeah we have a student we have all this gear and no studio so it's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1297.465,
+      "endSec": 1310.915,
+      "text": "Peanut butter been yeah and jelly, it's yep. been great and i mean i've always been joe and i've always been huge fans of dr dog so it's just cool to like get to be in this space and get to hang out with them and you know it's funny like when i was a kid and working on that record",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1311.041,
+      "endSec": 1324.741,
+      "text": "i was like holy shit these guys are like fucking rock stars and now that it's like i don't know 18 years later or whatever i'm like these guys are just older versions of my dumb ass friends you know what i",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1324.741,
+      "endSec": 1324.791,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1324.791,
+      "endSec": 1324.941,
+      "text": "mean so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1324.941,
+      "endSec": 1325.591,
+      "text": "yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1325.591,
+      "endSec": 1334.691,
+      "text": "it's like it's it's and in a lot of ways it's like i feel like it's come full circle to the being in the like 7 000 square foot warehouse you know what i mean it's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1334.691,
+      "endSec": 1334.891,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1334.891,
+      "endSec": 1345.885,
+      "text": "like no one's living here but like a lot of those you A lot of the rules apply of how you get along in a creative space and, you know, give people latitude and ask for favors and and,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1345.9850000000001,
+      "endSec": 1364.335,
+      "text": "you know, push and pull and just like make sure everybody's getting the most out of the space that they can respecting people's autonomy. And so I feel like that experience of like living there helped me know how to like negotiate like the politics of moving into this place like this creative space that these guys have been in for.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1364.335,
+      "endSec": 1390.2350000000001,
+      "text": "for 10 years or you know 12 years or whatever and have it feel like our space but also like let them still feel like they're very much a part of it and so it's been awesome and it's been great to make uh new friends and i got to work on their latest record which was really sick because of that so those six months it was terrible just having no idea like what was going to happen and then i'll tell you what man",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1390.945,
+      "endSec": 1410.529,
+      "text": "Moving is the worst, but moving a recording studio is way worse. And like... we have a upright piano and that wasn't even the worst thing to move we had this like 36 channel neotech console uh it had originally been like custom ordered by jackson brown so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1410.529,
+      "endSec": 1429.403,
+      "text": "Wow and somehow just like through the years like came to us but this thing was like so so big it it took like five or six people to like barely move it and i feel like it almost killed us but but we did it and we're here and so now we're and now we're looking you know now i feel like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1429.403,
+      "endSec": 1449.7069999999999,
+      "text": "Mm i'm traumatized -hmm. from that um from you know just Naturally. like fucking nerds coming in tell me telling me to get out ever since then we've been saving money and we've been trying to find a building that we can buy so that no nobody kicks us out and then we can just focus on making records and that's been a whole it's been a whole thing It's stressful,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1449.857,
+      "endSec": 1457.993,
+      "text": "but I don't know. It's just like, I mean, you know, it's just like anything else. You're just like, how the hell am I going to? get a get a song in japan or",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1457.993,
+      "endSec": 1461.5929999999998,
+      "text": "Yeah, how the hell totally am i gonna book a tour how the hell am i gonna you know you just",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1461.5929999999998,
+      "endSec": 1467.643,
+      "text": "Brick by brick yeah exactly so yeah we're we're trying to buy we're trying to buy a bunch of bricks yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1467.643,
+      "endSec": 1483.243,
+      "text": "Yeah, yeah exactly try to throw some bricks at windows yeah yeah so we found this incredible studio last summer and it like took over my life for a month just like trying to figure out how to buy it was like a it was literally a million dollars",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1483.393,
+      "endSec": 1505.643,
+      "text": "and just like all these different people just came along because there was already a studio built on the third floor looked fucking amazing and so every so often you know we just like talk to so many people who are like thinking like oh maybe this would be cool to like partner with you guys and buy it and it just kept falling through it just it's still it's still on the market but i i just yeah it haunts me so so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1506.0810000000001,
+      "endSec": 1507.281,
+      "text": "But hopefully we'll find something.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1507.531,
+      "endSec": 1519.531,
+      "text": "I've got some big news everybody. My vinyl record is out. We didn't make a ton of these so these guys are going to sell out and I'd love for you to get your hands on one of them because they're so dope. They're so dope.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1519.531,
+      "endSec": 1535.031,
+      "text": "And it comes with a whole bunch of like liner notes and pictures and special stuff. The things that really went into making this record and I want you to get your hands on it. So go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1534.7849999999999,
+      "endSec": 1552.585,
+      "text": "in the show notes or the bio or wherever you're watching this to pick up your copy you know they're going to sell out we really did not make very many of these and i want you to have it it's it's like a collector's item so thank you thank you for supporting my music and i can't wait for you to hear it actually on physical vinyl enjoy the rest of the episode",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1553.409,
+      "endSec": 1558.2089999999998,
+      "text": "So I want to switch gears a little bit and ask you kind of a technical question a little bit. When",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1558.2089999999998,
+      "endSec": 1573.409,
+      "text": "Rip you're working on a record, like an album, and you're not mixing the whole thing, you're just doing like a track, how do you approach that? Do you know kind of the context in which you're working or are you just trying to make that track hit as hard as you possibly can?",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1573.609,
+      "endSec": 1585.3629999999998,
+      "text": "That's a good question because I actually have been doing a little bit more of that I mean I on some level I think it's important in record record production to like know your role and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1585.3629999999998,
+      "endSec": 1607.913,
+      "text": "Okay. know where you are and so you know if they're hiring me to mix a song it means they want me to do my thing with this song so i'm gonna rip it as best as i can and i have to trust like the artist who is like the de facto executive producer or i have to trust the you know whoever's producing it or whatever to to keep those things in mind and if there's other things i need to listen to like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1607.969,
+      "endSec": 1613.869,
+      "text": "you know i will i i did a friend's record and he had like a different engineer and producer work on every song",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1613.869,
+      "endSec": 1636.051,
+      "text": "Wow. i've i've no yeah and uh it sounds awesome um and everything sounds a little different but i think that's what he wanted um i'm i'm mixing a record right now and i'm maybe only mixing half of it but yeah i don't know but i but i think the artist has a really clear idea of what she wants so i'm just gonna if she's happy then probably it's fine so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1636.051,
+      "endSec": 1651.6509999999998,
+      "text": "totally i'm always just so curious about that just um because i i've done some stuff but it ends up sounding kind of compilation-y because it's never really known like you're kind of you're doing a single and then it kind of makes a record but it's the same thing it doesn't really get remastered it's kind of not ideal but i'm just curious",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1651.6509999999998,
+      "endSec": 1670.005,
+      "text": "yeah your moral it's it's not i mean i i feel like you know if you're making an album or like you know i think it like it makes sense to have different people produce but i think I think it makes sense to have just, I mean, obviously one person master, but hopefully one person mixed all of it too.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1670.005,
+      "endSec": 1689.8049999999998,
+      "text": "i would agree yeah i get it i feel like that's also just kind of part of the way that uh like modern music has evolved where it's been so like single focused higher output all this kind of stuff and then packaging later um but you know like doing your best to like make it all work just always curious about like those kind of workflows and ways that you're",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1689.633,
+      "endSec": 1695.033,
+      "text": "Yeah. you're putting yourself in the right headspace right No, that's a good question. I had to think about it for a second.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1695.333,
+      "endSec": 1715.7330000000002,
+      "text": "on um in terms of uh working with different partners uh i know a lot of people that that mix but a lot of it will be they'll be mixing their friends they'll be mixing their own music what's it like working with label partners with different labels how how does that kind of change the workflow and change like like we were talking about the movie story like does this happen",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1715.649,
+      "endSec": 1715.649,
+      "text": "happening",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1715.649,
+      "endSec": 1715.949,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1715.949,
+      "endSec": 1721.5990000000002,
+      "text": "or do I need to CC this person on the mix? Whose notes do I listen to? Just curious about your experience.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1721.5990000000002,
+      "endSec": 1730.3490000000002,
+      "text": "Yeah, you know, the thing is every label and every manager is different. I try to like take the temperature and just like if somebody is if someone is sort of",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1731.105,
+      "endSec": 1755.255,
+      "text": "feels like they want to micromanage a little bit i try to make sure i like communicate as much as i can with them while respecting the artist like i wouldn't want to send a mix that the artist isn't approving but i try to keep them in the loop as as much as possible that that's really the only thing that's i think different you know just because ultimately they're kind of your boss too so you want to communicate as well as they can that's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1755.841,
+      "endSec": 1774.077,
+      "text": "i think that's really all that it it changes the only the only other thing is like with labels is they always want stems so you just gotta make sure you include that in your bid i've learned that the hard way and they're like great and now the stems and you're like no that's like it's like day or two of work",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1774.077,
+      "endSec": 1774.2269999999999,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1774.2269999999999,
+      "endSec": 1774.327,
+      "text": "that",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1774.327,
+      "endSec": 1774.4270000000001,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1774.4270000000001,
+      "endSec": 1775.1770000000001,
+      "text": "i fucking forgot",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1775.1770000000001,
+      "endSec": 1775.4270000000001,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1775.4270000000001,
+      "endSec": 1775.577,
+      "text": "about",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1775.577,
+      "endSec": 1775.777,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1775.777,
+      "endSec": 1776.827,
+      "text": "so yeah yeah yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1776.827,
+      "endSec": 1777.077,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1777.077,
+      "endSec": 1784.127,
+      "text": "and No, it's so funny, too, because artists' labels, a lot of times, it's just a little throw-in, like, oh, yeah, just hit the stem button.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1784.327,
+      "endSec": 1810.675,
+      "text": "by the yeah i know yeah someone someone um yeah uh someone asked me for stems the other day and i was like okay so I know it sounds like it's easy, but like, you know, there's tons of like parallel processing and two bus processing and blah, blah, blah, blah, blah. And I know you don't know what any of that means, but just trust me when I say it will take me like 10 to 15 hours to make sure the stems are right.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1810.675,
+      "endSec": 1816.375,
+      "text": "Yeah, they're organized. They're, yeah. Yeah. Yep. Let's talk about parallel processing. For",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1816.375,
+      "endSec": 1822.153,
+      "text": "Oh, people yeah. that don't know what that is, maybe just a quick primer. And then for those that do. what's your approach to",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1822.153,
+      "endSec": 1843.52,
+      "text": "i'll it? i'll rip it so i mean parallel processing is basically i mean most a lot of people probably do it without realizing it like a lot of parallel you know like a really basic example of parallel processing is reverb having a reverb send you know you have your dry signal and then you send it to your aux return and that has reverb on it and so you have",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1843.494,
+      "endSec": 1860.7939999999999,
+      "text": "you have like you know you have these two faders and one is wet and one is dry well you can do that with you could do that with reverb you do that with delay obviously you do it with time-based effects but you can also do with compression you can use do it with distortion i don't know if you could do it with eq i guess you kind of can some people split things up yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1860.7939999999999,
+      "endSec": 1861.744,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1861.744,
+      "endSec": 1874.756,
+      "text": "you could do it there's probably a way to do it but um but basically that same idea so you know when it's reverb people just call it reverb but whenever you know if you're sending stuff the stuff to a bus and you're compressing it distorting it etc etc people usually call it parallel processing uh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1874.756,
+      "endSec": 1887.106,
+      "text": "No, and what does that unlock for you when you're mixing? Like instead of trying to dial like one track in to be the blend, you instead kind of have like a more extreme version and a drier version you're blending them. What does that unlock for you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1887.306,
+      "endSec": 1898.09,
+      "text": "you know what i'm my friends have a joke my friends and family all have a joke sorry my internet is not always okay referring to my approach to things as being like style which",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1898.09,
+      "endSec": 1898.44,
+      "text": "Kyle style.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1898.44,
+      "endSec": 1899.49,
+      "text": "is just like you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1899.49,
+      "endSec": 1899.99,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1899.99,
+      "endSec": 1924.8899999999999,
+      "text": "know turning it up to 10 so yeah so if i'm cooking if it calls for like a few cloves of garlic i'm going i'm doing the whole bulb you know what i mean like if it's it calls for something like i'm doing it like and that's kind of my approach sometimes to music or mixing where i'm just like oh this thing sounds cool you know just like 10 anything i pull up like the first thing i do is just like what does it sound like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1924.966,
+      "endSec": 1953.766,
+      "text": "all the way up and so parallel processing is like once i learned about that i was like oh that approach is actually like usable instead of me just like making everything just sound like completely untransient list like mushy bricks blocked out whatever i uh my friend ryan schwab who masters a lot of the stuff he's also a software developer he calls it the inner detail which i i think is a really great way to put it but like if you take a vocal or drum",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1953.67,
+      "endSec": 1967.97,
+      "text": "drums and you send it to something else and you just like absolutely just like clip it or um you know crush it or whatever when you blend it back in with that dry signal you're actually what you're effectively doing is you're actually kind of turning up like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1968.71,
+      "endSec": 1994.51,
+      "text": "the valleys in addition to the peaks you're actually like sort of filling in the valleys you're bringing up the quiet parts uh but you're but since there's still that like dry stuff you're still retaining that that transient response so i mean um i do yeah i do tons of parallel distortion and tons of uh parallel compression i just find that it makes things sound like really full uh present exciting um while also",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1994.854,
+      "endSec": 1998.154,
+      "text": "you know retaining some of that like just natural detail yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 1998.154,
+      "endSec": 2004.654,
+      "text": "Totally. I love the way that it turns a mix from a bunch of different distinct parts into a song.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2005.204,
+      "endSec": 2025.05,
+      "text": "yeah yeah yeah it's all moving stuff together you know but yeah i'll do like i do a parallel just like a parallel compression like on all my electric guitars i do parallel compression on on drums obviously i do a lot of different parallel compressions on drums but anytime you watch those like mix with the masters Masters, those guys just use tons and tons of parallel compression.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2025.05,
+      "endSec": 2030.45,
+      "text": "Actually, I booked a mixed critique session with, are you familiar with Craig Bauer?",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2030.7,
+      "endSec": 2031.7,
+      "text": "Yes. Yep. Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2031.7,
+      "endSec": 2031.85,
+      "text": "Yeah,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2031.85,
+      "endSec": 2031.95,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2031.95,
+      "endSec": 2036.25,
+      "text": "yeah, yeah. So I booked a mixed critique session with him on Tuesday.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2036.45,
+      "endSec": 2036.5,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2036.5,
+      "endSec": 2047.3319999999999,
+      "text": "So see if he thinks it... see what he thinks about my all my parallel stuff and he'll be like dude you gotta chill out bro what are you doing so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2047.3319999999999,
+      "endSec": 2047.982,
+      "text": "yes 100",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2047.982,
+      "endSec": 2048.582,
+      "text": "we'll",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2048.582,
+      "endSec": 2048.732,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2048.732,
+      "endSec": 2049.732,
+      "text": "see how that goes yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2049.732,
+      "endSec": 2051.632,
+      "text": "what they'd say to me too I'm sure right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2051.632,
+      "endSec": 2053.982,
+      "text": "yeah i know chill out",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2054.282,
+      "endSec": 2073.276,
+      "text": "Since you have a mastering engineer that you typically work with and send mixes to, I'm really curious about that relationship. Do you deliver mixes as is? Do you remove limiters? do you deliver things like with more flexibility on the mastering stage less flexibility on the mastering stage does it go back and forth what's that look like oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2073.276,
+      "endSec": 2086.526,
+      "text": "i mostly pull off just the limiter like i just throw a limiter on at the end just like everybody else so i'll pull that off um and send it over to him my my friend ryan uh developed this plug-in called gold clip so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2086.526,
+      "endSec": 2086.876,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2086.876,
+      "endSec": 2087.276,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2087.276,
+      "endSec": 2087.726,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2087.726,
+      "endSec": 2087.876,
+      "text": "so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2087.876,
+      "endSec": 2088.026,
+      "text": "super",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2088.026,
+      "endSec": 2088.226,
+      "text": "i",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2088.226,
+      "endSec": 2088.376,
+      "text": "famous",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2088.376,
+      "endSec": 2088.626,
+      "text": "so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2088.626,
+      "endSec": 2088.726,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2088.726,
+      "endSec": 2102.0119999999997,
+      "text": "i i have uh yeah yeah so i so i have gold clip so he he developed that because that was like part of his mastering chain it was like the one piece of hardware that he couldn't replace with a plug-in he's like i'll fucking make",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2102.0119999999997,
+      "endSec": 2102.312,
+      "text": "There",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2102.312,
+      "endSec": 2102.412,
+      "text": "so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2102.412,
+      "endSec": 2102.7619999999997,
+      "text": "you go. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2102.7619999999997,
+      "endSec": 2119.912,
+      "text": "so i have that always on my bus too and then like depending on the genre like he always uses it for mastering so sometimes if stuff is supposed to be a little gentler i'll take the gold clip off too because i feel like sometimes when it double dips on the gold clip things just get like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2120.198,
+      "endSec": 2120.198,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2120.198,
+      "endSec": 2142.448,
+      "text": "really like maybe just like too modern sounding or too like aggressive but for the most part a lot of the stuff i mix is like loud rock or pop stuff so that's not often i know a lot of people master themselves but i just always felt like it's like having an editor or having a spell check or something just someone who had a really great listening room really great ears and could just like you know",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2143.11,
+      "endSec": 2146.66,
+      "text": "Help me look help me sound a little better than maybe I actually am you know",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2146.7599999999998,
+      "endSec": 2170.11,
+      "text": "What's good, guys? Scoobert Doobert here for the Love Music More podcast, and I want to let you in on a little secret. One of my favorite new things, Minuendo lossless earplugs. So these are really, really, really cool. I've got two of them here. It comes in this awesome sweet box, but it comes with a bunch of little goodies like carrying case, tether, cleaning tools, but the real tech.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2170.11,
+      "endSec": 2179.62,
+      "text": "Is in these little tiny lossless earplugs. My favorite thing about it is one you can swap out any of the included tips So depending on the size of your ear canal,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2179.77,
+      "endSec": 2196.42,
+      "text": "we're all built different you can get a nice comfortable fit but there's also this little lever on these adjustable versions that can go from 7 to 25 decibels of cutting so depending on if you're listening to New metal or jazz you can just hit the little lever and adjust in real time And I think that's really really cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2196.8379999999997,
+      "endSec": 2203.988,
+      "text": "You know, for the longest time I was listening in those awful foam earplugs and it makes the music sound like that. It just cuts off all of those high frequencies.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2205.038,
+      "endSec": 2222.288,
+      "text": "And so I was always tempted to sneak them out a little bit. Oh, it's my favorite song. No earplugs. And you get hearing damage. You have tinnitus after the show and then you come back, you want to work in the studio. And guess what? Your ears aren't right. And that's why I love Minuendo because you can just pop these in and have full, full, full fidelity.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2222.288,
+      "endSec": 2240.426,
+      "text": "with these lossless earplugs. There are two different versions. One is adjustable with a little lever and then this one is fixed at 17 decibels. So check out minueendo.com where you can search them on Amazon and find minueendo earplugs today. Get cracking.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2240.966,
+      "endSec": 2260.616,
+      "text": "Totally. And, you know, I think if you find some specialization within what you do, I mean, I think from a business sense, it makes sense to have other people do things because I send Ryan mastering clients all the time. And because of that, he sends me mixing and production clients because he doesn't want to do that and I don't want to master.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2260.616,
+      "endSec": 2271.2219999999998,
+      "text": "So, you know, people always talk about finding your niche from a genre standpoint, but I think it's also. good to find it from a uh you know a service standpoint or whatever yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2271.2219999999998,
+      "endSec": 2291.4719999999998,
+      "text": "it's a really good point yeah there's so many people that want to take it all in house and very understandable but if you have somebody that you trust like you're saying that's that final buffer of gut check of like hey man i know you had a cold recently your ears might be a little plugged up the highs are all screwed up like go again you know take some pseudofed and give",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2291.4719999999998,
+      "endSec": 2292.022,
+      "text": "yeah yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2292.022,
+      "endSec": 2292.4719999999998,
+      "text": "it a shot",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2292.4719999999998,
+      "endSec": 2293.632,
+      "text": "exactly yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2293.632,
+      "endSec": 2317.982,
+      "text": "yeah we're all human actually that that's a question i wanted to ask um revisiting mixes do you have like a process say say for example you're doing mix one you haven't sent it to the artist yet you're just kind of like combing through getting all the gain staging everything all set up do you take a break and like come back to it listen to it and then send it to the artist how do you structure that that transition from like mix in progress to delivered mix any steps steps",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2318.032,
+      "endSec": 2333.0860000000002,
+      "text": "oh my god yeah it's kind of funny that it took me this long this long to like come up with this but i had just like everybody else like when you're starting out like you have this like inherent maybe not everybody but have this sort of like insecurity you know and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2333.0860000000002,
+      "endSec": 2348.986,
+      "text": "Yeah, so oh when yeah i would i would always just when i when i started mixing i would always think like man those guys in the 70s they were just like on a console they would work all day and like that was it you know and like i really in the beginning i was you know a dr dog fan and i was like oh my god i'm gonna do this i'm gonna do this i'm gonna do this",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2348.8379999999997,
+      "endSec": 2354.5879999999997,
+      "text": "like an aspiring like analog nerd i can never go full analog because it just it never sounded good enough but",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2348.986,
+      "endSec": 2349.0860000000002,
+      "text": "i'm gonna",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2354.5879999999997,
+      "endSec": 2355.638,
+      "text": "You never go full analog.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2355.638,
+      "endSec": 2375.046,
+      "text": "um but yeah i'd be like ah you know they didn't have that they just like fucking sent it so that's what i'll do and then stupid and yeah after a while and and i used to have clients would always want to attend mixing so you know they would be there and i would be like you know checking like the gate or like leveling the compressor like like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2375.046,
+      "endSec": 2375.096,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2375.096,
+      "endSec": 2400.196,
+      "text": "automating vocals and they're talking about like baseball or like i don't know or like dinosaur junior's first record or whatever the fuck and then also i would charge hourly so i just felt like i gotta fucking move it i have to respect this band is like just uh pulled their money together like they only have this much of a budget like i gotta mix three songs today and so i would just like blast through mixes",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2401.0299999999997,
+      "endSec": 2412.38,
+      "text": "And they always sounded bad and it would always take like a lot of, you know, going back to it to like get it to sound good until finally I was just like.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2412.38,
+      "endSec": 2441.89,
+      "text": "it coincided with me just going like completely digital too because like for a while i was mixing hybrid because i just felt like the dynamics like a waves of 1176 just like did not slap like i just needed to have i had like a couple compressors i used to mix hybrid with a hd system and i always had my bass going through a bae 1066d just because i felt like that transformer just like imparted something to the bass that like i just",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2441.798,
+      "endSec": 2470.548,
+      "text": "just couldn't replace with the plugins i had and i always had like a couple distressors going for like parallels on drums and again like i just couldn't find a compressor a plugin that was like good enough at doing that until i joe got bought some uad stuff and i feel like the uad stuff they like for whatever reason they finally like cracked the code and they they were able to get the dynamics to actually be like pretty sound pretty good and so once i was able to just go like entirely in the box i was like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2470.406,
+      "endSec": 2480.256,
+      "text": "i was like okay no more bands attending mixes no more sending bands mixes like at the end of the day when you're like in love with yourself you know and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2480.256,
+      "endSec": 2482.1059999999998,
+      "text": "Your ears are all cooked and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2482.1059999999998,
+      "endSec": 2499.206,
+      "text": "ears are all cooked you're like i'm a fucking genius like then you you know like here you go so yeah i i just i was like you know this is like why am i comparing myself to dudes in the 70s they they probably would have killed to have this technology and so i really just like kind of pick a",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2499.11,
+      "endSec": 2522.86,
+      "text": "pick away at mixes i'll pull it up i'll mix it i'll like walk into the common room i'll talk to the whatever band is tracking in the main room or shoot the shit with whoever's here just you know i try to take breaks and i'll and even if i finish a song like i'll i i will try to wait at least like a day or two before i send it to the artist you always catch stuff i try to listen to stuff at home in the stereo but i'll try to listen on my phone",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2523.686,
+      "endSec": 2528.036,
+      "text": "but mostly it's just like you just need some perspective like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2528.036,
+      "endSec": 2528.286,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2528.286,
+      "endSec": 2551.372,
+      "text": "what you know and you send that first mix and then you listen to the next day you're like wow the snare is really loud and now and then you've just blown your credibility you know they're like why did you send me this the snare is crazy loud didn't you notice that and you're like oh my god ear fatigue you know so it just i mean it's it sounds so stupid uh but A joke.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2551.372,
+      "endSec": 2562.372,
+      "text": "I always joke that on our tombstones, it'll say he learned the hard way because that's pretty much like seemingly the only way I learn is doing it wrong the first time.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2562.822,
+      "endSec": 2576.872,
+      "text": "Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2576.872,
+      "endSec": 2602.756,
+      "text": "this you go onto the podcast screen right you click on the dot dot dot on spotify under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all this stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star it would really help us out and it helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2602.886,
+      "endSec": 2607.0860000000002,
+      "text": "Like, subscribe, all that good stuff. Thank you so much, and here's the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2607.1859999999997,
+      "endSec": 2630.0860000000002,
+      "text": "so yeah last five or six last like seven eight years that's kind of been the way i've been doing it it's it's gone a lot better and then you spend some time you really listen to it listen to a bunch of places you take some space away from it you come back to it a day or two later and now i send mixes to people and i get like you know just these amazing compliments like people like being brought to tears that just like makes you feel so great so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2630.118,
+      "endSec": 2630.568,
+      "text": "So, yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2630.568,
+      "endSec": 2646.368,
+      "text": "I agree. No, it's so much better when you bake it a little bit more, even though it puts yourself out there a little bit. Like if you send it halfway, then the artist can be like, oh, no, no, we're going to steer it over this other direction. But when you fully bake it, you're like, hey, this is where I think this song should go. This is what's moving me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2646.368,
+      "endSec": 2659.054,
+      "text": "And then the other thing that always gets me is mixing is such a process of zooming in, zooming out, zooming in, zooming out. I try not to solo things too often, but just that process of like. like fine detail broad perspective that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2659.054,
+      "endSec": 2659.354,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2659.354,
+      "endSec": 2677.104,
+      "text": "like it that boggles my brain i only have so much in the tank to do that kind of work i do a whole bunch of other work like tracking or whatever like go late into the night linear problem solving whatever but the in out in out my my uh i only have so so much that i can i can pull off in a day yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2677.104,
+      "endSec": 2684.0699999999997,
+      "text": "Yeah. I have this like sort of duality where I can sit there and do that like detailed work for a while and it doesn't bother me. for me",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2684.0699999999997,
+      "endSec": 2684.12,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2684.12,
+      "endSec": 2688.77,
+      "text": "but if i'm like vibing i don't want to go through and like check all the triggers of",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2688.77,
+      "endSec": 2689.0699999999997,
+      "text": "I know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2689.0699999999997,
+      "endSec": 2689.47,
+      "text": "the sampler",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2689.47,
+      "endSec": 2689.8199999999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2689.8199999999997,
+      "endSec": 2710.17,
+      "text": "i don't want to go through and check all the gates i don't want to like organize the folders i don't want to so what i learned to do is just like have a separate time where i'm like i'm going to put it in the template i'm going to go through and auto align everything i'm going to organize it in the folder i'm going to like have a very organized template and just have it so that once i'm",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2710.726,
+      "endSec": 2713.926,
+      "text": "And just like get it set up so that once I'm ready to go like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2714.63,
+      "endSec": 2714.63,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2714.63,
+      "endSec": 2724.08,
+      "text": "i'm moving a little bit because i i realized that too where i would work so quickly and turn everything up to 10 because i was just like so impatient to like hear the song all together but",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2724.08,
+      "endSec": 2724.48,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2724.48,
+      "endSec": 2724.63,
+      "text": "um",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2724.63,
+      "endSec": 2724.93,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2724.93,
+      "endSec": 2727.83,
+      "text": "yeah so kind of separating those like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2727.83,
+      "endSec": 2728.23,
+      "text": "Smart.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2728.23,
+      "endSec": 2737.7799999999997,
+      "text": "um that process like i i have like an older laptop uh that can do like some of that stuff and so i'll do it like when i'm on the plane or just like you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2737.7799999999997,
+      "endSec": 2738.18,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2738.18,
+      "endSec": 2742.2,
+      "text": "know at home like then my next purchase is to get get a more tricked out laptop that i can",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2742.2,
+      "endSec": 2742.25,
+      "text": "Cool.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2751.205,
+      "endSec": 2751.705,
+      "text": "yeah that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2751.705,
+      "endSec": 2752.705,
+      "text": "the dream yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2752.705,
+      "endSec": 2759.725,
+      "text": "is the dream and i totally agree yeah creating that little bit of assembly line work work in your head can free up all that room um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2759.725,
+      "endSec": 2760.1249999999995,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2760.1249999999995,
+      "endSec": 2771.225,
+      "text": "it's hard though like when you it you know working with bands all different kind of tiers and uh some people have got really good producers some people just went to like the local studio and they didn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2771.9469999999997,
+      "endSec": 2775.647,
+      "text": "time correct anything and they wanted to sound like a modern pop song it's like well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2775.647,
+      "endSec": 2775.7969999999996,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2775.7969999999996,
+      "endSec": 2780.5969999999998,
+      "text": "the drummer's all over the place it's like here's hours of you going all right let's find everything yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2780.5969999999998,
+      "endSec": 2783.147,
+      "text": "I actually did a record where I had the opposite,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2783.247,
+      "endSec": 2783.2969999999996,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2783.2969999999996,
+      "endSec": 2799.2749999999996,
+      "text": "where somebody where someone this this band had recorded. uh with a producer somewhere in the midwest they're like a chicago ish area band like you know pop punk emo sort of thing and they're just like there's just something that doesn't feel right",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2799.2749999999996,
+      "endSec": 2799.3749999999995,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2799.3749999999995,
+      "endSec": 2799.9249999999997,
+      "text": "about",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2799.9249999999997,
+      "endSec": 2800.0249999999996,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2800.0249999999996,
+      "endSec": 2800.475,
+      "text": "this",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2800.475,
+      "endSec": 2800.5249999999996,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2800.5249999999996,
+      "endSec": 2816.7749999999996,
+      "text": "mix like it just feels we don't have the words for it but it's just like it just like our drummer keeps complaining about it it just i don't know what he does to the drums after we record it but it just doesn't like sound like us and i was like i have some ideas and so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2816.7789999999995,
+      "endSec": 2844.629,
+      "text": "so they i ended up getting the sessions and the dude had just like taken every single drum hit just put it right on the grid and then just got like uh like what was the drummer from foo fighters taylor steve taylor hawkins right just like loaded up some taylor hawkins like sample packs or something and you're just like and it was just like symbols and just like smashed like samples and i was like yeah no wonder you guys aren't happy this",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2844.5229999999997,
+      "endSec": 2846.673,
+      "text": "this doesn't this literally isn't you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2846.673,
+      "endSec": 2846.823,
+      "text": "Is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2846.823,
+      "endSec": 2847.173,
+      "text": "and so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2847.173,
+      "endSec": 2847.323,
+      "text": "it you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.323,
+      "endSec": 2847.573,
+      "text": "so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2847.573,
+      "endSec": 2847.823,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.823,
+      "endSec": 2857.229,
+      "text": "i went through and just like the drums did need some editing but i feel like the whole point of editing Or I worked, I",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2857.229,
+      "endSec": 2867.3289999999997,
+      "text": "Yeah. studied under a producer, interned apprentice with a producer, and he said the whole point of editing drums or tuning vocals is to make it sound like you didn't do that.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2867.3289999999997,
+      "endSec": 2872.129,
+      "text": "Yeah. And I was just like, oh yeah, of course, like any idiot can slam it to the grid.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2872.129,
+      "endSec": 2879.379,
+      "text": "Yeah. Any idiot can just go and put it like right on the piano roll, really listening to it and being like, okay, how can I make this sound like intentional but",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2879.379,
+      "endSec": 2879.629,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2879.629,
+      "endSec": 2880.1789999999996,
+      "text": "human, you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2880.1789999999996,
+      "endSec": 2880.629,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2880.629,
+      "endSec": 2880.879,
+      "text": "know?",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2880.879,
+      "endSec": 2889.687,
+      "text": "That's why this band, they didn't understand how long I spent on it. they thought i just like put it in the computer and clicked quantize it's like no this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2889.687,
+      "endSec": 2890.3869999999997,
+      "text": "yeah yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2890.3869999999997,
+      "endSec": 2890.437,
+      "text": "is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2890.437,
+      "endSec": 2890.5869999999995,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2890.5869999999995,
+      "endSec": 2890.687,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2890.687,
+      "endSec": 2891.0869999999995,
+      "text": "oh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2891.0869999999995,
+      "endSec": 2893.937,
+      "text": "like this is a five and a half minute long song and i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2893.937,
+      "endSec": 2893.9869999999996,
+      "text": "god",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2893.9869999999996,
+      "endSec": 2894.3369999999995,
+      "text": "everything",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2894.3369999999995,
+      "endSec": 2894.6369999999997,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2894.6369999999997,
+      "endSec": 2909.187,
+      "text": "was just you know especially because the entire band recorded live to that drum that drum part i was cool with just like leaving it i was like this is cool and they're like no no we really want it to like sound modern and locked and like who boy this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2909.187,
+      "endSec": 2912.153,
+      "text": "we're like you guys didn't yeah you guys guys did the opposite",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2912.153,
+      "endSec": 2912.403,
+      "text": "they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2912.403,
+      "endSec": 2912.7029999999995,
+      "text": "they",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2912.7029999999995,
+      "endSec": 2914.4529999999995,
+      "text": "get they did that they didn't know they're they're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2914.4529999999995,
+      "endSec": 2914.6029999999996,
+      "text": "didn't",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2914.6029999999996,
+      "endSec": 2914.7529999999997,
+      "text": "they're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2914.7529999999997,
+      "endSec": 2915.0029999999997,
+      "text": "know yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2915.0029999999997,
+      "endSec": 2915.1029999999996,
+      "text": "they're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2915.1029999999996,
+      "endSec": 2915.2529999999997,
+      "text": "of",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2915.2529999999997,
+      "endSec": 2915.803,
+      "text": "new course they're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2915.803,
+      "endSec": 2916.0029999999997,
+      "text": "yes",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2916.0029999999997,
+      "endSec": 2923.153,
+      "text": "young that's what i'm here for to like help them out and then next time they got some advice so next time right chart the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2923.153,
+      "endSec": 2923.2529999999997,
+      "text": "and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2923.2529999999997,
+      "endSec": 2923.553,
+      "text": "course yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2923.553,
+      "endSec": 2923.653,
+      "text": "that",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2923.653,
+      "endSec": 2923.7029999999995,
+      "text": "yo",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2923.7029999999995,
+      "endSec": 2927.7029999999995,
+      "text": "that learn yeah and the the learning curve in the studio like you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2927.7029999999995,
+      "endSec": 2927.803,
+      "text": "dude",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2927.803,
+      "endSec": 2941.571939759036,
+      "text": "you forget you forget about that you know i just remember being in high school and my punk band talking to the you know recording in the local studio and being like like can we i heard the misfits recorded live is that a thing we could Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2941.571939759036,
+      "endSec": 2963.7589999999996,
+      "text": "do and the guys like yeah totally and i was like cool i guess that's what we'll do if the misfits did it because those records sound great because those aren't sight fucking uh exemplary performances so you know that what my frame of reference was it was like those records are so sloppy but they you know they sound great yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2963.7589999999996,
+      "endSec": 2965.359,
+      "text": "You have moment in time, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2965.359,
+      "endSec": 2965.459,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2965.459,
+      "endSec": 2965.959,
+      "text": "Moment in time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2965.959,
+      "endSec": 2987.401,
+      "text": "exactly it's almost uh torturing myself but like i i listen to uh there's this other podcast called like life of the record and so every so often they'll do some records i'm like oh shit like you know i would like to know how that was made Yeah. so one one of the bands uh one of the records was like foolish by super chunk and that was made in like 94 and then the other one was american football which",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2987.401,
+      "endSec": 2987.9509999999996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2987.9509999999996,
+      "endSec": 2997.7009999999996,
+      "text": "was made in like 99 and so you know that's still like digital but most studios did not have digital or if they did have digital it was that tape which is like the worst of both worlds",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2997.7009999999996,
+      "endSec": 2997.901,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2997.901,
+      "endSec": 2998.2009999999996,
+      "text": "and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2998.2009999999996,
+      "endSec": 2998.401,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2998.401,
+      "endSec": 2999.299,
+      "text": "so so So, but,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 2999.299,
+      "endSec": 2999.499,
+      "text": "brutal",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2999.499,
+      "endSec": 3004.299,
+      "text": "you know, you listen to those records and you're like, holy shit, that is just the drummer.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3004.299,
+      "endSec": 3005.549,
+      "text": "cool yeah right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3005.549,
+      "endSec": 3009.4489999999996,
+      "text": "You know, they just practiced a lot, you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3009.4489999999996,
+      "endSec": 3010.149,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3010.149,
+      "endSec": 3010.5989999999997,
+      "text": "know,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3010.5989999999997,
+      "endSec": 3010.649,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3010.649,
+      "endSec": 3017.799,
+      "text": "crazy. But when you and you listen to it, you're like, damn, those like 22 year old kids fucking ripped,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3017.799,
+      "endSec": 3018.0989999999997,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3018.0989999999997,
+      "endSec": 3018.3489999999997,
+      "text": "you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3018.3489999999997,
+      "endSec": 3018.799,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3018.799,
+      "endSec": 3018.9489999999996,
+      "text": "know.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3018.9489999999996,
+      "endSec": 3037.113,
+      "text": "well the thing that i this is what i ended up communicating to this band was You know, I spent six hours or something doing this. Could you have spent six hours recording a bunch of takes of the drums? Because I bet you I could comp, because you're a good drummer, if you could play this thing 20 times, I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3037.113,
+      "endSec": 3037.4629999999997,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3037.4629999999997,
+      "endSec": 3039.613,
+      "text": "bet you I could comp something that sounds even better than what I did.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3040.0109999999995,
+      "endSec": 3040.8109999999997,
+      "text": "Yeah, exactly.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3040.961,
+      "endSec": 3041.0109999999995,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3041.0109999999995,
+      "endSec": 3041.711,
+      "text": "Yeah, I mean, you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3041.711,
+      "endSec": 3041.7609999999995,
+      "text": "Party",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3041.7609999999995,
+      "endSec": 3042.0109999999995,
+      "text": "know, and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3042.0109999999995,
+      "endSec": 3042.1609999999996,
+      "text": "process.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3042.1609999999996,
+      "endSec": 3047.861,
+      "text": "I've been I've started actually making like a little TikTok series on our social media just",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3047.861,
+      "endSec": 3048.0609999999997,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3048.0609999999997,
+      "endSec": 3065.4109999999996,
+      "text": "like talking about pre-production because, you know, for for bands that are starting out, there's just so many, you know, there's just I mean, there's just a record is the sum total of like a million little decisions, you know what I mean? And so and not all of them apply and sometimes they do and sometimes they don't and blah, blah, blah. But.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3065.4109999999996,
+      "endSec": 3077.8889999999997,
+      "text": "yeah there's i mean that's i mean that's why we do it because it's just like fun to keep figuring it out but uh yeah you kind of forget that like oh yeah we're in we're recording all the time and and you know some people do it like once a year so yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3077.8889999999997,
+      "endSec": 3082.2389999999996,
+      "text": "some bands it's like yeah this is like my third song i've ever recorded it's like okay great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3082.2389999999996,
+      "endSec": 3082.4889999999996,
+      "text": "totally",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3082.4889999999996,
+      "endSec": 3082.7389999999996,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3082.7389999999996,
+      "endSec": 3083.2389999999996,
+      "text": "yeah yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3083.2389999999996,
+      "endSec": 3085.189,
+      "text": "puts me in a different place like yeah let's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3085.189,
+      "endSec": 3085.5389999999998,
+      "text": "yeah totally",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3085.5389999999998,
+      "endSec": 3086.4889999999996,
+      "text": "do this together yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3086.4889999999996,
+      "endSec": 3095.3589999999995,
+      "text": "but i i but i love having i feel like we get a lot of bands it's like a decent amount of like their first record ever kinds of",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3095.3589999999995,
+      "endSec": 3113.959,
+      "text": "Good, bands and good. you know i take pride and i don't take it for granted that uh i get to be like i try to treat that with respect like i try to make sure people have like a good first experience because some people have because sometimes i'm their second or third and sometimes people have some bad experiences and i'm like oh that's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3113.959,
+      "endSec": 3128.8849999999998,
+      "text": "Yeah, such right. that's such a bummer one time this band told me about how a producer they worked with like took someone's part and converted it to MIDI and turned it into like MIDI clarinet and he was like check this out and they're like what are",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3128.8849999999998,
+      "endSec": 3138.8849999999998,
+      "text": "Oh, you my God. what are you like are like I was just like that's insane that's an insane thing to do",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3139.883,
+      "endSec": 3148.783,
+      "text": "i mean i'm sure for there's a world in which like yo that's a cool guitar part i'm gonna turn it to midi clarinet we're gonna like throw it through this like crazy distortion",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3148.783,
+      "endSec": 3148.8329999999996,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3148.8329999999996,
+      "endSec": 3149.283,
+      "text": "peddler",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3149.283,
+      "endSec": 3149.433,
+      "text": "there's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3149.433,
+      "endSec": 3152.3329999999996,
+      "text": "whatever like i could totally see a world in which like that",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3152.3329999999996,
+      "endSec": 3152.4829999999997,
+      "text": "got to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3152.4829999999997,
+      "endSec": 3152.533,
+      "text": "is",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3152.533,
+      "endSec": 3152.8329999999996,
+      "text": "be a few more.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3152.8329999999996,
+      "endSec": 3160.183,
+      "text": "like yeah yeah i could totally see a world in which like that is fucking sick but yeah not not in this instance so",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3161.5789999999997,
+      "endSec": 3163.8289999999997,
+      "text": "let alone MIDI clarinet that is it that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3163.8289999999997,
+      "endSec": 3163.879,
+      "text": "oh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3163.879,
+      "endSec": 3164.229,
+      "text": "is a particular",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3164.229,
+      "endSec": 3164.9289999999996,
+      "text": "yeah oh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3164.9289999999996,
+      "endSec": 3167.1789999999996,
+      "text": "uh cringe level",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3167.1789999999996,
+      "endSec": 3167.879,
+      "text": "god yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3167.879,
+      "endSec": 3178.0789999999997,
+      "text": "I but I can I can picture it now I can see I can I can visualize a signal effects chain at which at the end the MIDI clarinet is at least funny by",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3178.0789999999997,
+      "endSec": 3180.629,
+      "text": "right yeah well you know sometimes sometimes",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3180.629,
+      "endSec": 3180.979,
+      "text": "being funny",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3180.979,
+      "endSec": 3185.0789999999997,
+      "text": "you know sometimes when things sound bad that's what makes them cool",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3185.0789999999997,
+      "endSec": 3199.0849999999996,
+      "text": "oh totally totally like I like Caro Caro Benito and they're um um like a lot of what they do is this incredible precipice walk of is this a joke or is this one of the coolest things i've ever heard",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3199.0849999999996,
+      "endSec": 3199.3849999999998,
+      "text": "Right.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3199.3849999999998,
+      "endSec": 3199.7349999999997,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3199.7349999999997,
+      "endSec": 3199.9349999999995,
+      "text": "Yeah,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3199.9349999999995,
+      "endSec": 3200.1349999999998,
+      "text": "they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3200.1349999999998,
+      "endSec": 3200.3849999999998,
+      "text": "yeah, yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3200.3849999999998,
+      "endSec": 3203.535,
+      "text": "have a very bizarre fan base because of this you know but it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3203.535,
+      "endSec": 3203.8349999999996,
+      "text": "Right.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3203.8349999999996,
+      "endSec": 3203.9849999999997,
+      "text": "a cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3203.9849999999997,
+      "endSec": 3204.2349999999997,
+      "text": "A strange",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3204.2349999999997,
+      "endSec": 3204.4349999999995,
+      "text": "career",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3204.4349999999995,
+      "endSec": 3205.5849999999996,
+      "text": "cross-section of us.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3205.5849999999996,
+      "endSec": 3205.8349999999996,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3205.8349999999996,
+      "endSec": 3205.8849999999998,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3205.8849999999998,
+      "endSec": 3212.8849999999998,
+      "text": "so um i don't want to take too much of your time so i'm going to hit you with the question that i always close with and take as much",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3212.8849999999998,
+      "endSec": 3213.035,
+      "text": "Okay.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3213.035,
+      "endSec": 3217.4649999999997,
+      "text": "on this one as you want because it's a The simple question, but also a difficult one.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3217.615,
+      "endSec": 3222.665,
+      "text": "All right. I'll try to make it. I feel like you've probably only asked me like three questions.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3222.665,
+      "endSec": 3222.8149999999996,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3222.8149999999996,
+      "endSec": 3223.3149999999996,
+      "text": "I've had some",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3223.3149999999996,
+      "endSec": 3223.615,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3223.615,
+      "endSec": 3224.915,
+      "text": "really long answers. So I,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3224.915,
+      "endSec": 3225.115,
+      "text": "It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3225.115,
+      "endSec": 3225.365,
+      "text": "okay,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3225.365,
+      "endSec": 3226.3149999999996,
+      "text": "good. Makes my job easy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3226.3149999999996,
+      "endSec": 3229.615,
+      "text": "well, that's good. As long as it's not making it harder.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3229.615,
+      "endSec": 3236.765,
+      "text": "So this show is called Love Music More. This segment is called Love Music. Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3238.571,
+      "endSec": 3264.9709999999995,
+      "text": "wow damn that should not be this hard to answer um i really think music is like it's kind of like magic you know like it's really crazy that air can vibrate and it makes everybody feel a certain way it's crazy that you can vibrate air and make people feel better music has the ability to heal people heal their trauma uh it can make people feel less alone so it just it it has this like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3265.8349999999996,
+      "endSec": 3292.8349999999996,
+      "text": "quality that a lot of other mediums maybe don't have it brings people together and you know I love listening to music and there's certain songs that bring me right back to like a certain place you know if I listen to Rancid I immediately think of like drinking coca-cola and like skateboarding if I listen to like the Dirty Projectors or Grizzly Bear I think about like sleeping on a fucked up mattress like on the floor of the warehouse if I listen to",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3293.0989999999997,
+      "endSec": 3301.1989999999996,
+      "text": "to Orion Sun, like I immediately think of lockdown and the pandemic and just like, you know, spending Friday nights with my wife listening to R&B.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3301.1989999999996,
+      "endSec": 3321.8989999999994,
+      "text": "So I think it's like amazing that it like short circuits this place in your brain. And the other thing I love about music, particularly recording music and working music, you know, every it's like this, it's this common denominator that it just allows people to to talk and converse like I'm 40 years old and there's like really not a lot.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3321.8989999999994,
+      "endSec": 3348.7529999999997,
+      "text": "lot i have to say to like a 22 year old that they're interested in hearing probably uh and but because we you know because of music like i'm able to connect with people you know who are different ages than me different backgrounds you know and and that's what's kind of cool about doing stuff with like the guy who's helping us with the loan for the for trying to buy this building is the bass player of this band we've recorded like six times",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3349.4829999999997,
+      "endSec": 3368.633,
+      "text": "You know what I mean? Our real estate agent is this dude who I think Joe has recorded two or three times as like an old friend. Music is this beautiful cross-section of life and, you know, and it just like allows me this sort of like connection with all different kinds of people.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3368.7829999999994,
+      "endSec": 3369.8329999999996,
+      "text": "That's beautiful music",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3369.8329999999996,
+      "endSec": 3370.933,
+      "text": "So music rocks.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3371.633,
+      "endSec": 3371.883,
+      "text": "does",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3372.5869999999995,
+      "endSec": 3378.687,
+      "text": "music rocks and we're talking because of music so that's sick and you and you live in la is that are",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3378.687,
+      "endSec": 3379.2369999999996,
+      "text": "I live in San Diego,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3379.2369999999996,
+      "endSec": 3379.5869999999995,
+      "text": "you still oh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3379.5869999999995,
+      "endSec": 3379.9869999999996,
+      "text": "which is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3379.9869999999996,
+      "endSec": 3380.3369999999995,
+      "text": "you're in kind san",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3380.3369999999995,
+      "endSec": 3380.437,
+      "text": "of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3380.437,
+      "endSec": 3380.4869999999996,
+      "text": "diego",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3380.4869999999996,
+      "endSec": 3388.687,
+      "text": "weird. I moved back. I was in LA and then kind of around the pandemic, moved back to San Diego and love it here. Making it work.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3388.687,
+      "endSec": 3388.787,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3388.787,
+      "endSec": 3391.3369999999995,
+      "text": "It probably would be easier if I was in LA, but it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3391.3369999999995,
+      "endSec": 3391.4869999999996,
+      "text": "right",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3391.4869999999996,
+      "endSec": 3391.8369999999995,
+      "text": "not that far.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3391.8369999999995,
+      "endSec": 3395.537,
+      "text": "i mean it it would be in it like it would be and it wouldn't",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3395.537,
+      "endSec": 3395.687,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3395.687,
+      "endSec": 3396.0869999999995,
+      "text": "be you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3396.0869999999995,
+      "endSec": 3396.3369999999995,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3396.3369999999995,
+      "endSec": 3418.9889999999996,
+      "text": "know what i mean so i mean yeah it's like philly's the same deal it's like philly's two hours from new york there's not a lot of people who like sing the praises of i mean somebody actually i some people really do love la and some people really do love new york but sometimes i feel like it's a little bit of like a like a badge of honor like You know like I I did it, you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3418.9889999999996,
+      "endSec": 3420.0389999999998,
+      "text": "Yeah. And like,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3420.0389999999998,
+      "endSec": 3420.189,
+      "text": "know",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3420.7889999999998,
+      "endSec": 3443.689,
+      "text": "to be fair, they did like entertainment capitals. That's super impressive. But yet there's something there's something to the two hour away city, especially for things like deep work or finding something that's more like personal on your own. Like I've always thought that if I lived in New York City, I'd be a completely different person just because of the energy and the temptation all around me to always be out.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3443.689,
+      "endSec": 3449.9109999999996,
+      "text": "always be doing where I most of my best stuff is in this alone you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3449.9109999999996,
+      "endSec": 3450.361,
+      "text": "Yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3450.361,
+      "endSec": 3450.711,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3450.711,
+      "endSec": 3457.461,
+      "text": "Yeah. I mean, New York in particular, like I had this, I had this like lukewarm take.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3458.2509999999997,
+      "endSec": 3471.5509999999995,
+      "text": "uh recently because my wife my wife does podcasting and so she got asked to speak somewhere and they put her up in a nice hotel and so i got to go and also be in this like nice hotel tribeca and",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3471.5509999999995,
+      "endSec": 3472.151,
+      "text": "Rebecca.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3472.151,
+      "endSec": 3475.901,
+      "text": "i was just like yo new york is awesome except",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3475.901,
+      "endSec": 3476.3009999999995,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3476.3009999999995,
+      "endSec": 3499.643,
+      "text": "that you need to be like a millionaire in order to like live like even with the most most like basic human decent like comfort you know like obviously it's awesome but it's just like yeah you have to live in a fucking i mean and people i i couldn't imagine like having to like have my studio in like a new york bedroom that'd be fucking but",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3499.643,
+      "endSec": 3510.8149999999996,
+      "text": "yeah people totally do they do it really well and i think it's totally it's personality dependent but i i just know the person that i would be Would not be nearly as productive. I'd be more fun. I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3510.8149999999996,
+      "endSec": 3510.9649999999997,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3510.9649999999997,
+      "endSec": 3511.3149999999996,
+      "text": "might be more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3511.3149999999996,
+      "endSec": 3511.415,
+      "text": "i",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3511.415,
+      "endSec": 3511.8149999999996,
+      "text": "interesting",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3511.8149999999996,
+      "endSec": 3532.765,
+      "text": "think my one weakness is that i i really am bad at doing stuff i i don't want to do like i'm bad at like sucking it up and i just in some ways i like would have rather recorded like the fucking punk band than recorded like try to record some i don't know anything else i think now that i'm like older and more mature i'm just like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3533.3869999999997,
+      "endSec": 3541.187,
+      "text": "You know, there's somebody I went to school with who's like Taylor Swift's like engineer or whatever. And I'm just like, damn, that is actually kind of cool.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3542.7949999999996,
+      "endSec": 3553.845,
+      "text": "also i don't know that if i would have been able to like do this stuff that would have like gotten me to that point like if i got to skip the steps like maybe that would be cool but like i just you",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3553.845,
+      "endSec": 3555.495,
+      "text": "Oh, it's a great point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3555.495,
+      "endSec": 3555.5449999999996,
+      "text": "know",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3555.5449999999996,
+      "endSec": 3558.595,
+      "text": "It's a great point about paths and cities and that all ties in.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3558.595,
+      "endSec": 3560.245,
+      "text": "yeah yeah yeah oh",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3560.245,
+      "endSec": 3567.1949999999997,
+      "text": "Well, Kyle, thank you so much for the great wisdom. I love chatting, love hearing more about your story and it was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3567.1949999999997,
+      "endSec": 3567.3949999999995,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3567.3949999999995,
+      "endSec": 3567.495,
+      "text": "an absolute",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3567.495,
+      "endSec": 3567.8949999999995,
+      "text": "dude it",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3567.8949999999995,
+      "endSec": 3568.1949999999997,
+      "text": "pleasure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3568.1949999999997,
+      "endSec": 3574.009,
+      "text": "was great to meet you thanks for thanks for hitting me up and uh I'll let you know next time I'm on the West Coast,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3574.009,
+      "endSec": 3577.6589999999997,
+      "text": "Yes, you know, please. maybe we can maybe we can rip a burrito or a Hell tuna yeah.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3577.6589999999997,
+      "endSec": 3579.959,
+      "text": "or whatever. You know, I, Do you you know. ever do you ever tour?",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3580.5869999999995,
+      "endSec": 3588.787,
+      "text": "i do sometimes yeah they're usually more like little mini tours like little kind of spot date things i did a little mini japan tour in october uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3588.787,
+      "endSec": 3589.287,
+      "text": "hell yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3589.287,
+      "endSec": 3589.3869999999997,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3589.3869999999997,
+      "endSec": 3589.537,
+      "text": "definitely",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3589.537,
+      "endSec": 3592.687,
+      "text": "was sick that's a total dream come true but yeah i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3592.687,
+      "endSec": 3592.8369999999995,
+      "text": "yeah",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3592.8369999999995,
+      "endSec": 3593.187,
+      "text": "can relate",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3593.187,
+      "endSec": 3593.537,
+      "text": "that is",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3593.537,
+      "endSec": 3593.6369999999997,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3593.6369999999997,
+      "endSec": 3596.3369999999995,
+      "text": "like that is the dream it's",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3596.3369999999995,
+      "endSec": 3597.3869999999997,
+      "text": "so it was so sick i can't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3597.3869999999997,
+      "endSec": 3597.437,
+      "text": "like",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3597.437,
+      "endSec": 3599.1369999999997,
+      "text": "i really want to do it again it was yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3599.1369999999997,
+      "endSec": 3603.037,
+      "text": "that's amazing um do you ever make it out to the west or um east coast",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3603.037,
+      "endSec": 3615.009,
+      "text": "i've played new york a few times but as this project that's the only east coast states i've done i've done but i i want to i like you know i'll definitely let you know if like plans start bubbling or something like that i'd Yeah, love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3615.009,
+      "endSec": 3615.3089999999997,
+      "text": "yeah,",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3615.3089999999997,
+      "endSec": 3615.4089999999997,
+      "text": "to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3615.4089999999997,
+      "endSec": 3615.759,
+      "text": "hit talk me up.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3615.759,
+      "endSec": 3620.459,
+      "text": "and uh where can people find more about you listen to some of the art that you've worked on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3621.359,
+      "endSec": 3638.977,
+      "text": "You know, I'm on Instagram and TikTok, Headroom Philadelphia. You can find my website, kylepulley.net, headroom.studio. Um, yeah, and, or, you know, just send me a message and I'll send you something.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3639.227,
+      "endSec": 3644.8269999999998,
+      "text": "Sweet. Well, Kyle, I hope you have a great one and I can't wait for everybody to listen to this great conversation.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3645.1269999999995,
+      "endSec": 3647.5269999999996,
+      "text": "Oh, hell yeah. Same to you, Scooby.",
+      "speaker": "Kyle Pulley"
+    },
+    {
+      "startSec": 3647.7769999999996,
+      "endSec": 3648.6269999999995,
+      "text": "All right. Until next time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3648.977,
+      "endSec": 3649.5269999999996,
+      "text": "Bye, everybody.",
+      "speaker": "Kyle Pulley"
+    }
+  ],
+  "correctionsApplied": []
+}

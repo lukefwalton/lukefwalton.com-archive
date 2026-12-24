@@ -1,0 +1,5129 @@
+{
+  "schemaVersion": "v1",
+  "slug": "tommaso",
+  "title": "Go-To Patterns with TOMMASO",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Go-To-Patterns-with-TOMMASO-e3npeil",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-09-07T20:25:26.342Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0.116,
+      "endSec": 13.266,
+      "text": "you know everything is just muscle memory so it's like to a kid it sounds like a lot of times i'm like okay now go home and play this like a hundred times but like a hundred times is really like nothing you know Yeah. like you can do that in like 20 minutes and like you'll never have a problem with it ever again",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 13.266,
+      "endSec": 35.627390887290176,
+      "text": "What's good, everybody? Just had a great conversation with Tommaso, incredible producer, songwriter, artist, drummer, mix engineer, guitarist, all of the things, and most importantly, a great friend collaborator. I really love his music. I'd recommend actually take a little listen to his music before we hop into this conversation so you can catch the vibes at Tommaso, T-O-M-M-A-S-O.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 35.627390887290176,
+      "endSec": 50.33820613860671,
+      "text": "Before we get into the podcast, I also want to introduce our title sponsor, DistroKid. DistroKid makes music distribution fun and easy with unlimited uploads and artists get to keep 100% of their royalties and earnings. A million plus artists rely on DistroKid to get their music onto Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 50.33820613860671,
+      "endSec": 85.27799999999999,
+      "text": "On the Spotify, Apple Music, YouTube, TikTok, Tidal, Instagram, and all of the major streaming services, you can sign up today with our code for 30% off if you go to DistroKid.com slash VIP slash love music more, all one word, to get started today. Hope you enjoy the episode. What's good, everybody? Welcome back to Love Music More. I am Scoobert Doobert and I am joined with my good friend Tommaso. What's up, man?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 85.628,
+      "endSec": 86.378,
+      "text": "How's it going?",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 87.092,
+      "endSec": 87.092,
+      "text": "So,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 87.092,
+      "endSec": 87.442,
+      "text": "Happy",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 87.442,
+      "endSec": 87.642,
+      "text": "dude,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 87.642,
+      "endSec": 87.742,
+      "text": "to be",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 87.742,
+      "endSec": 87.842,
+      "text": "we've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 87.842,
+      "endSec": 88.542,
+      "text": "here at",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 88.542,
+      "endSec": 92.192,
+      "text": "been, how long have we known each other? It's been at least three or four years, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 92.592,
+      "endSec": 95.292,
+      "text": "least 2022 maybe something",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 95.292,
+      "endSec": 96.592,
+      "text": "Yeah, yeah, yeah, that sounds about right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 96.592,
+      "endSec": 97.792,
+      "text": "like that maybe before",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 98.292,
+      "endSec": 119.536,
+      "text": "Yeah. So Tommaso makes incredible music, very much in the same genre as the music that I make. And we've worked together on collaborations, mixing things, just been buddies hung out in Chicago. And so I'm so excited to have you on the pod and talk about your production, your drumming, your music career, your solo project.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 119.786,
+      "endSec": 125.76,
+      "text": "Thanks so much. Thanks for the kind words, man. I'm a big fan of your work as well. So no,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 125.76,
+      "endSec": 142.61,
+      "text": "So let's dive into it. So I'm super curious about how your journey informs your productions. So as a drummer and then moving into the production world and moving into the mixing world, do you feel like all of this is kind of connected or do you feel like they're different hats?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 144.46,
+      "endSec": 160.298,
+      "text": "they're definitely informed. greatly and they're they're all very related I think the reason why I like producing is because for the longest time as a drummer I didn't get a say into like what the music was you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 160.298,
+      "endSec": 160.448,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 160.448,
+      "endSec": 175.448,
+      "text": "like i got i got a say in like the energy maybe just knew like oh i like this song but i don't like this song as much during like my gigs or my bands you know and like and so with producing and now that i've learned other instruments as well because this was like way back when in like high school and like early college days",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 176.18,
+      "endSec": 200.88,
+      "text": "uh when i pretty much only knew how to play drums and i knew very little like music theory but i think that i come from it from like a yeah kind of from like an energy standpoint and i think about like how is the song moving forward yeah i don't know if that answers the question so it's drumming production and mixing yeah too all all kind of mixing and production are kind of like a blurred line for me at this point i would say that coming from a drumming background background",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 200.948,
+      "endSec": 205.74800000000002,
+      "text": "definitely influences my production and I'm grateful for it.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 205.898,
+      "endSec": 216.24800000000002,
+      "text": "Yeah, yeah, I'm really interested by that because there have been a lot of great drummers turned producers, and I have a few theories, so that's one of them.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 216.628,
+      "endSec": 216.628,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 216.628,
+      "endSec": 241.82799999999997,
+      "text": "is that I think the drummers are great at understanding like energy and the movement and the groove of the song and like everything like a compressor like the way that the you know audio is is hitting something and the dynamics are pulsing feels like a drummer can have a really good intuition about like how to make that work but I also think that there's something about drums just being such a wide frequency instrument",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 242.612,
+      "endSec": 243.112,
+      "text": "Hmm.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 243.262,
+      "endSec": 252.012,
+      "text": "you're like you're the whole spectrum and so i feel like i feel like that's a special thing when you know guitarists were kind of like in our own little space but to get a great drum",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 252.012,
+      "endSec": 252.112,
+      "text": "Sure.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 252.112,
+      "endSec": 254.612,
+      "text": "sound you got to really think top to bottom",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 254.712,
+      "endSec": 268.512,
+      "text": "Yeah, I remember in high school, I was the drummer of like my band, which was just me and my friends basically, because I remember specifically feeling like I know how the snare drum needed to be hit.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 268.756,
+      "endSec": 269.006,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 269.006,
+      "endSec": 295.306,
+      "text": "and I didn't trust anyone else to hit it in that way you know and I think I like identified that like the snare is so important and just like the feeling and like the nuance was so important that I just didn't trust anyone else to like to do it you know I've had these moments so many times even like more recently where even in recent shows I'm just like I have these moments where I'm like I am such a drummer like this is totally my instrument even though I love producing and like I can fake guitar pretty well or",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 295.38,
+      "endSec": 311.53,
+      "text": "you know in the at least a little bit and like uh producing but when it comes to like shows and stuff I just love I understand I feel like the what I'm what I'm doing you know I don't think I could do any other instrument as well as I can that one if that makes sense",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 311.53,
+      "endSec": 327.39,
+      "text": "yeah totally makes sense it totally makes sense and it's a funny thing too like yeah The details of drums, like yeah swapping out a snare drum the way you hit the snare drum the heads the mic placement There's just so many decisions that yeah go in to make that sound good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 328.14,
+      "endSec": 342.23999999999995,
+      "text": "yeah and i'm really big into like kick pattern you know so like yeah it comes down to like what is the most obvious thing sometimes you know and this is kind of drumming but also it's the same brain for me it's like what's the most obvious",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 342.26,
+      "endSec": 367,
+      "text": "obvious part to make it kind of like the most pop and I say that in like quotations because it's not like Ariana Grande pop but like kind of just like for the masses you know like what is the best sort of like not showy and like for the song kind of part yeah but no for sure I I love I love Thinking about the kick pattern and like how the the snare how to hit the snare and yeah all that kind of stuff",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 367.3,
+      "endSec": 378.1,
+      "text": "Yeah. Well, I think it's really interesting, too. And I don't know how many people know the ways that drum parts get written in terms of all the things that you're listening to. Like, I know a lot of drummers will.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 379.156,
+      "endSec": 384.406,
+      "text": "plan a lot of their kick pattern based on like the melody and then the bass will fit in there too how do you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 384.406,
+      "endSec": 384.50600000000003,
+      "text": "go okay",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 384.50600000000003,
+      "endSec": 387.50600000000003,
+      "text": "about that or do you like kind of like thinking of a groove and you write to the groove",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 387.50600000000003,
+      "endSec": 402.356,
+      "text": "no i don't usually write to the groove necessarily but so i do like a fair amount of drum sessions too and what i do if i do it at home session i feel comfortable i can like take my time what my strategy is is i just play the song like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 403.956,
+      "endSec": 411.856,
+      "text": "too many times like a ton of times like 20 times record all of them but then I comp between the last like two or three takes you know because like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 411.856,
+      "endSec": 412.156,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 412.156,
+      "endSec": 419.406,
+      "text": "every time I understand the song just like a little bit more and in the first couple takes I might not even know like what the structure is exactly I just like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 420.436,
+      "endSec": 432.986,
+      "text": "and then maybe I'll stop and like listen back to like a certain fill or something but I really just like every take it's more and more like calculated and precise for better for worse you know like sometimes it's nice to just kind of wing it and there's some magic in there but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 432.986,
+      "endSec": 433.186,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 433.186,
+      "endSec": 445.536,
+      "text": "yeah I think usually my approach is like I guess depends on the genre but usually it's kind of like indie or like singer-songwriter-y or like rock stuff sort of like some pop sensibilities to them and so like it's usually pretty",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 445.492,
+      "endSec": 457.04200000000003,
+      "text": "pretty calculated even the fill like it'll be the it'll end up being the simplest fill in the world but like I'm always like there is like the best fill you know that could do in this moment and it's usually some kind of like Ringo-y like thing",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 457.04200000000003,
+      "endSec": 457.242,
+      "text": "Ha",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 457.242,
+      "endSec": 471.06,
+      "text": "but uh you know what I mean that's kind of how I approach like drum sessions and kind of writing drum parts yeah I don't have much else to say about about that I kind of just wing it you know I don't really like have a specific Thing that I do all the time,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 471.15999999999997,
+      "endSec": 496.26,
+      "text": "yeah well i think that what you're saying there is actually really cool about the recording as you learn the song i think that that's one of the like sneaky unlocks of digital recording and not caring too much about hard drive space and all that kind of stuff anymore is that you can and you can do that across a whole bunch of songs and then you can capture on the fly swampier just kind of figuring out the edges and then the very",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 496.18,
+      "endSec": 520.53,
+      "text": "very precise you can count between them but the other thing that I think is really cool is it also kind of forces you to be under the microscope like I always play my best when I'm recording but like have settled in a little bit or if I'm playing live and like you have to kind of raise your game and you are more focused than aware of it rather than kind of going through the motions and like kind of figuring it out pressing record having the red light I think can help you yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 520.53,
+      "endSec": 525.2139999999999,
+      "text": "Yeah, right, right. yeah i think it also ties into like arranging you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 525.2139999999999,
+      "endSec": 525.364,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 525.364,
+      "endSec": 536.2139999999999,
+      "text": "know like a lot of the times when i'm producing for someone i uh we spend a lot of time on just like arrangement so like instead of like adding a bunch of layers for like the chorus for example just having everything",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 537.428,
+      "endSec": 552.328,
+      "text": "change maybe like the guitar we add just like one string like before it was just like the bottom three strings or the top three strings and now we're just kind of having a more full sound or like a right and a left maybe they're doing something kind of more unison in the verse and then they kind of like open up in the chorus but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 552.328,
+      "endSec": 552.828,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 552.828,
+      "endSec": 556.828,
+      "text": "i always try to get away with as few elements or as few layers as possible",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 556.828,
+      "endSec": 557.028,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 557.028,
+      "endSec": 564.948,
+      "text": "i think that's where this whole kind of like um under a microscope arrangement sort of and that i think is informed performed by my drumming um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 564.948,
+      "endSec": 565.748,
+      "text": "cool yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 565.748,
+      "endSec": 565.8480000000001,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 565.8480000000001,
+      "endSec": 566.148,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 566.148,
+      "endSec": 569.548,
+      "text": "don't know why or how exactly but i think it is yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 569.548,
+      "endSec": 576.148,
+      "text": "yeah i mean even just like the idea of like panning and stuff i mean drums are a wide instrument like there's just so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 576.148,
+      "endSec": 576.198,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 576.198,
+      "endSec": 583.948,
+      "text": "much about drums that make it it's the focal point it's like the hardest and best thing of mixing anything is just getting the drum sound dialed and pushing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 583.948,
+      "endSec": 584.798,
+      "text": "i'll spend",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 584.798,
+      "endSec": 584.998,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 584.998,
+      "endSec": 585.0980000000001,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 585.0980000000001,
+      "endSec": 585.698,
+      "text": "limiter yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 585.698,
+      "endSec": 589.898,
+      "text": "i'll spend so much time on just the drums like when i'm producing or mixing you know and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 589.898,
+      "endSec": 590.0980000000001,
+      "text": "have to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 590.0980000000001,
+      "endSec": 592.192,
+      "text": "then like and like the rest of the song i just like unmute and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 592.192,
+      "endSec": 592.392,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 592.392,
+      "endSec": 592.542,
+      "text": "then just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 592.542,
+      "endSec": 592.642,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 592.642,
+      "endSec": 595.342,
+      "text": "like level it and it's like pretty good you know yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 595.342,
+      "endSec": 596.092,
+      "text": "well i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 596.092,
+      "endSec": 596.192,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 596.192,
+      "endSec": 604.592,
+      "text": "mean like i don't know i have a theory of pop songs that if you can't just listen to the vocal and the drums and feel like pretty satisfied it's not done",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 605.342,
+      "endSec": 612.4920000000001,
+      "text": "totally uh i have a friend a mixing engineer friend caleb harris who shout out caleb um he",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 613.524,
+      "endSec": 622.474,
+      "text": "he told me something so long ago that was just like all the Drake fans or whatever what are they listening to they're listening to like how his vocals were and if the drums were slapping or not you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 622.474,
+      "endSec": 622.824,
+      "text": "that's Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.824,
+      "endSec": 623.424,
+      "text": "like all people",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 623.424,
+      "endSec": 623.674,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 623.674,
+      "endSec": 640.43,
+      "text": "like care about if they don't know like they're not nerdy like us or whatever they don't know like what goes into making a song they're just like are the drums sick and like what was he saying and like how did he say it you know that's all that really Those are the most like primal things in",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 640.43,
+      "endSec": 640.5799999999999,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 640.5799999999999,
+      "endSec": 640.88,
+      "text": "like in",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 640.88,
+      "endSec": 641.5799999999999,
+      "text": "for sure totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.5799999999999,
+      "endSec": 642.93,
+      "text": "music I feel like you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 642.93,
+      "endSec": 657.0799999999999,
+      "text": "no and it's like it's no no shame it is it is what it is we're humans like we like cool grooves and we like the human voice and everything else is either like window dressing or taking the role of the human voice for a little bit like a guitar solo",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 657.94,
+      "endSec": 661.2900000000001,
+      "text": "right right yeah usually if i make the i have this theory also where i'm like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 661.2900000000001,
+      "endSec": 661.3900000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 661.3900000000001,
+      "endSec": 666.59,
+      "text": "if the snare drum is a little bit brighter a little bit darker like it kind of changes the record whereas",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 666.59,
+      "endSec": 666.99,
+      "text": "Ooh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 666.99,
+      "endSec": 670.44,
+      "text": "like if the guitar is a little brighter or darker it",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 670.44,
+      "endSec": 670.84,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 670.84,
+      "endSec": 672.6400000000001,
+      "text": "doesn't change very much you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 672.6400000000001,
+      "endSec": 672.69,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 672.69,
+      "endSec": 673.0400000000001,
+      "text": "know or",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 673.0400000000001,
+      "endSec": 673.24,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 673.24,
+      "endSec": 675.59,
+      "text": "it's like a yeah it's such a small piece of it",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 676.084,
+      "endSec": 676.084,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 676.084,
+      "endSec": 676.334,
+      "text": "uh",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 676.334,
+      "endSec": 676.4839999999999,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 676.4839999999999,
+      "endSec": 676.534,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 676.534,
+      "endSec": 677.684,
+      "text": "agree i agree yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 677.684,
+      "endSec": 694.684,
+      "text": "so i think that's kind of like and i've i've felt that my whole life or whatever and so i'm just like as a musician we're uh you know focusing on the drums like even as a kid like that's what i was just drawn to going back to like why i wanted to hit a drum a certain way or like tune in a certain way you know i was just like this really matters a lot guys i'm telling you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 695.184,
+      "endSec": 702.804,
+      "text": "yes so i'm embarrassed because i don't actually know how to say their name um i've just always read it uh krungabin kron do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 702.804,
+      "endSec": 703.2539999999999,
+      "text": "like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 703.2539999999999,
+      "endSec": 703.304,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 703.304,
+      "endSec": 703.5039999999999,
+      "text": "crongbin",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 703.5039999999999,
+      "endSec": 703.954,
+      "text": "know how crunk",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 703.954,
+      "endSec": 704.5039999999999,
+      "text": "or something crongbin",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 704.5039999999999,
+      "endSec": 705.0039999999999,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 705.0039999999999,
+      "endSec": 705.054,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 705.054,
+      "endSec": 707.1039999999999,
+      "text": "i'm embarrassed i've only read",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 707.1039999999999,
+      "endSec": 707.154,
+      "text": "airplane",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 707.154,
+      "endSec": 707.904,
+      "text": "it but like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 707.904,
+      "endSec": 708.6039999999999,
+      "text": "i think that's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 708.6039999999999,
+      "endSec": 709.554,
+      "text": "magic oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 709.554,
+      "endSec": 710.2539999999999,
+      "text": "what it means i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 710.2539999999999,
+      "endSec": 711.454,
+      "text": "is that what it means what language",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 711.454,
+      "endSec": 712.154,
+      "text": "think it means airplane i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 712.154,
+      "endSec": 712.954,
+      "text": "in a language",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 712.954,
+      "endSec": 715.0039999999999,
+      "text": "in a language yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 715.0039999999999,
+      "endSec": 726.2539999999999,
+      "text": "listeners comment what the hell how you say it and what i mean um but anyway i've listened to a bunch of that music but like it's the drums it's the drums like you change the drums you change",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 726.26,
+      "endSec": 751.51,
+      "text": "range it would not be a modern thing anymore it's like wolf pack it's the drums like you don't i don't know you can you could basically leave everything else that's going on and put in like a cheesy drum completely shifts it to like elevator music and not hip have the drums that they have everybody locked into it and it's modern and it slaps and it's exciting not to hate on the other things i'm a guitarist",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 751.51,
+      "endSec": 754.66,
+      "text": "No, of course not. No, you... you right they you need both um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 754.66,
+      "endSec": 755.26,
+      "text": "yeah but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 755.26,
+      "endSec": 756.01,
+      "text": "but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 756.01,
+      "endSec": 756.06,
+      "text": "one",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 756.06,
+      "endSec": 756.16,
+      "text": "um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 756.16,
+      "endSec": 758.41,
+      "text": "has more power what i'm saying is one has more power like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 758.41,
+      "endSec": 759.01,
+      "text": "yeah yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 759.01,
+      "endSec": 767.9599999999999,
+      "text": "that the snare drum of the airplane is uh yeah it shifts the decade like completely from what i'm listening to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 767.9599999999999,
+      "endSec": 768.01,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 768.01,
+      "endSec": 769.16,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 769.16,
+      "endSec": 769.51,
+      "text": "man",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 769.51,
+      "endSec": 770.16,
+      "text": "between the whole thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 771.284,
+      "endSec": 775.884,
+      "text": "that's interesting then also you know there's like the whole like james brown thing where like everyone is a drum you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 775.884,
+      "endSec": 776.184,
+      "text": "Yeah, yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 776.184,
+      "endSec": 776.434,
+      "text": "know so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 776.434,
+      "endSec": 776.884,
+      "text": "yeah, yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 776.884,
+      "endSec": 791.484,
+      "text": "you know yeah you'd go to like his like saxophone players like what do you play he's like a saxophone it's like no you play a drum or whatever and then same with the bass player and everyone he was like in that one movie or whatever he's getting like super mad and throwing chairs around because yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 792.34,
+      "endSec": 798.7900000000001,
+      "text": "and then the trumpet player who was scared he was just like i play the drums and he's just like exactly i'm really particular with like touch too so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 798.7900000000001,
+      "endSec": 798.84,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 798.84,
+      "endSec": 813.09,
+      "text": "like if a guitar player does a really good take or you know does a fine take sometimes i'll like be i'll kind of like weigh in and be like hey can you you know touch it a little bit more like you know more percussive or just more like laid back or it's too spiky or it's you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 813.09,
+      "endSec": 813.34,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 813.34,
+      "endSec": 822.36,
+      "text": "know i think that's all kind of like in alignment with being a drummer and well not just me but just you know instruments in general yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 822.36,
+      "endSec": 833.86,
+      "text": "yeah totally thinking about that articulation yeah and like one of the things that i thought unlocked my guitar playing was learning hand percussion because like what is strumming but egg shaker and tambourine and stuff so it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 833.91,
+      "endSec": 834.31,
+      "text": "totally",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 835.124,
+      "endSec": 847.474,
+      "text": "and then it then it unlocks your left hand because then you realize hey if your right hand is funky enough you don't really need to play anything you could play one note you get the whole thing could be muted and it still is fun to listen to so then now you don't need to play as much yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 847.474,
+      "endSec": 860.3240000000001,
+      "text": "right yeah i still do that because uh i was saying i like fake guitar or whatever but uh sometimes when i'm playing something a little too like intricate i'll like mute certain strings with like i don't know a piece of fabric or something that i have like around",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 860.724,
+      "endSec": 860.724,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 860.724,
+      "endSec": 871.1740000000001,
+      "text": "so i can just like really like funk it up and like not have to worry about my left hand kind of like muting the right strings exactly the right way they're just like dead they just don't exist you know um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 871.1740000000001,
+      "endSec": 873.974,
+      "text": "totally i do that on bass sometimes like the yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 873.974,
+      "endSec": 875.9240000000001,
+      "text": "oh really you like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 875.9240000000001,
+      "endSec": 875.974,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 875.974,
+      "endSec": 877.874,
+      "text": "mute some of the strings with with",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 877.874,
+      "endSec": 886.244,
+      "text": "like i have a it's like it's like a little um so i'll do two things you can put a bit of um like foam near the bridge",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 886.244,
+      "endSec": 886.744,
+      "text": "or Right.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 886.744,
+      "endSec": 896.994,
+      "text": "you could the carol k thing or you can grab uh I have like it's like a felt almost like a capo but it's like a felt capo you can wrap around kind of the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 896.994,
+      "endSec": 897.894,
+      "text": "Oh, yeah, yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 897.894,
+      "endSec": 898.594,
+      "text": "neck of the bass",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 899.407737,
+      "endSec": 901.807737,
+      "text": "But does that mute the strings fully or does it",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 901.807737,
+      "endSec": 901.857737,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 901.857737,
+      "endSec": 902.157737,
+      "text": "just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 902.157737,
+      "endSec": 902.657737,
+      "text": "doesn't meet a full doesn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 902.657737,
+      "endSec": 903.507737,
+      "text": "kind of right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 903.507737,
+      "endSec": 922.057737,
+      "text": "meet a full you can still play an open string but it just right doesn't have as much sustain and like frankly on bass like i don't play open strings that much so i'm just because i don't think they sound as good so it's like i i've been working on my technique to be able to do all of the muting stuff with my right hand but it's not great it's not a lot great at it so having a crutch could be nice it can be part of the sound",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 923.055737,
+      "endSec": 928.0057370000001,
+      "text": "no i'll just take a i'll take like a piece of um like i made my my own like acoustic panels and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 928.0057370000001,
+      "endSec": 928.405737,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 928.405737,
+      "endSec": 928.555737,
+      "text": "i have",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 928.555737,
+      "endSec": 928.6057370000001,
+      "text": "okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 928.6057370000001,
+      "endSec": 932.555737,
+      "text": "still like these like this like this what is it just fabric that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 932.555737,
+      "endSec": 932.805737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 932.805737,
+      "endSec": 933.405737,
+      "text": "i wrapped it around",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 933.405737,
+      "endSec": 933.7557370000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 933.7557370000001,
+      "endSec": 937.855737,
+      "text": "and i just have extra so i'll take some of those and like sometimes tie it around like the strings so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 937.855737,
+      "endSec": 938.555737,
+      "text": "Cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 938.555737,
+      "endSec": 940.155737,
+      "text": "they're just like completely muted",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 940.155737,
+      "endSec": 940.6057370000001,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 940.6057370000001,
+      "endSec": 940.955737,
+      "text": "entirely",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 940.955737,
+      "endSec": 941.455737,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 941.455737,
+      "endSec": 941.955737,
+      "text": "it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 941.955737,
+      "endSec": 942.405737,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 942.405737,
+      "endSec": 942.555737,
+      "text": "only like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 942.555737,
+      "endSec": 942.705737,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 942.705737,
+      "endSec": 945.205737,
+      "text": "the three middle strings of the guitar work or whatever",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 945.205737,
+      "endSec": 945.405737,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 945.405737,
+      "endSec": 945.555737,
+      "text": "and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 945.555737,
+      "endSec": 945.805737,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 945.805737,
+      "endSec": 946.205737,
+      "text": "uh and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 946.205737,
+      "endSec": 946.855737,
+      "text": "That's cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 946.855737,
+      "endSec": 948.055737,
+      "text": "that's how i'll play it yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 948.055737,
+      "endSec": 948.305737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 948.559737,
+      "endSec": 952.4097370000001,
+      "text": "So I can like really dig in and again just because I didn't grow up. I don't have like the",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 953.103737,
+      "endSec": 958.203737,
+      "text": "the fingers or like especially the left hand that can like really do it for some songs you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 958.203737,
+      "endSec": 958.353737,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 958.353737,
+      "endSec": 958.5537370000001,
+      "text": "know it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 958.5537370000001,
+      "endSec": 958.753737,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 958.753737,
+      "endSec": 958.903737,
+      "text": "a it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 958.903737,
+      "endSec": 959.403737,
+      "text": "for sure totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 959.403737,
+      "endSec": 962.653737,
+      "text": "an occasional thing but it makes me sound way better for sure yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 962.653737,
+      "endSec": 965.403737,
+      "text": "yeah and that's like the studio magic right like it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 965.403737,
+      "endSec": 968.353737,
+      "text": "it's totally cheating but it is what it is it",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 968.353737,
+      "endSec": 968.903737,
+      "text": "is what it is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 968.903737,
+      "endSec": 971.753737,
+      "text": "sounds good if it sounds better than it is better you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 972.103737,
+      "endSec": 979.179737,
+      "text": "100 100 and like some of those things are very like they have to You have to have so much muscle memory.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 979.887737,
+      "endSec": 992.487737,
+      "text": "built up like you almost don't want you don't want to be thinking about what you're doing you just want to be able to do it for something like that and those are really hard things to learn really hard things to teach because it's kind of like yeah just like do it for 10 more years and then you'll get yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 992.487737,
+      "endSec": 1005.887737,
+      "text": "yeah right right do it yeah exactly that's exactly it everything is muscle memory i i teach on the side especially drums or not even on the side i've been teaching for a long time i've always kind of enjoyed teaching the drums you know everything is just muscle memory so it's like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1006.3517370000001,
+      "endSec": 1013.251737,
+      "text": "you know to a kid it sounds like a lot of times i'm like okay now go home and play this like a hundred times but like a hundred times is really like nothing you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1013.251737,
+      "endSec": 1013.351737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1013.351737,
+      "endSec": 1033.8962549856114,
+      "text": "like you can do that in like 20 minutes and like you'll never have a problem with it ever again so like yeah if i have to learn something new that's really complicated um or just difficult for me i'll just repeat it at like half speed for like 15 minutes and then it's like not an issue you know ever again just because it's It's all muscle memory.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1033.8962549856114,
+      "endSec": 1045.851737,
+      "text": "It's like your brain is like a hundred times smarter than your body, you know or like your body just like it needs to be explained slowly a hundred times like what to do and then it's like oh okay now i get it and i can do it you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1045.851737,
+      "endSec": 1046.1517370000001,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1046.1517370000001,
+      "endSec": 1046.301737,
+      "text": "know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1046.301737,
+      "endSec": 1058.301737,
+      "text": "totally and drums is like the most extreme version of that where you can like feel your neurons like fighting you and then you could go take a nap or wake up the next morning you're like oh i'm way better at that now i just needed",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1058.301737,
+      "endSec": 1058.451737,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1058.451737,
+      "endSec": 1058.701737,
+      "text": "to you sleep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1058.701737,
+      "endSec": 1070.9797370000001,
+      "text": "think that's a i've always wondered that just because you know i like i do teach drums and like that's obviously the instrument sort of practice the most by a mile do you find that it's like it is the most sort of like intense version of that way where",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1070.9797370000001,
+      "endSec": 1092.399737,
+      "text": "more than like guitar a guitar that exists too where like i you know really complicated passage or whatever go literally i'll do a heavy practice like say say i'm cramming i got you know 10 songs to learn there's a rehearsal next week just got or i'm subbing for somebody or whatever and i'll practice something i'll go take a nap i'll come back I'm not going to be a lot better at it and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1092.399737,
+      "endSec": 1092.649737,
+      "text": "right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1092.649737,
+      "endSec": 1097.549737,
+      "text": "that's just on guitar for drums I feel like I need a whole night's sleep like my brain",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1097.549737,
+      "endSec": 1097.699737,
+      "text": "just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1097.699737,
+      "endSec": 1097.749737,
+      "text": "needs",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1097.749737,
+      "endSec": 1097.899737,
+      "text": "all",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1097.899737,
+      "endSec": 1097.999737,
+      "text": "to reverse",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1097.999737,
+      "endSec": 1100.249737,
+      "text": "the neurons yeah working overtime",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1100.249737,
+      "endSec": 1110.399737,
+      "text": "exactly and it's almost like practice is me telling my brain like hey when next time I sleep like really shed this cute yeah do this in my dreams haunt me with this drum beat",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1110.599737,
+      "endSec": 1117.213737,
+      "text": "yeah yeah yeah i don't really i don't really practice that much anymore i feel like i practice things that i need need to know like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1117.213737,
+      "endSec": 1117.713737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1117.713737,
+      "endSec": 1118.963737,
+      "text": "next week or",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1118.963737,
+      "endSec": 1119.163737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1119.163737,
+      "endSec": 1119.963737,
+      "text": "like tomorrow and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1119.963737,
+      "endSec": 1120.513737,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1120.513737,
+      "endSec": 1128.963737,
+      "text": "that's it which is usually like learning a song or like writing a song part or a drum part or whatever um sometimes a lot of the times i'm practicing in the studio if",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1128.963737,
+      "endSec": 1129.313737,
+      "text": "Same.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1129.313737,
+      "endSec": 1141.1697370000002,
+      "text": "again if i'm in my own studio and we have like time and stuff like that if i'm getting hired at somebody else's studio then i'll practice the song beforehand and stuff but yeah Some point I'm just like I'm not just gonna learn random rudiments, even",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1141.1697370000002,
+      "endSec": 1141.4197370000002,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1141.4197370000002,
+      "endSec": 1141.519737,
+      "text": "though",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1141.519737,
+      "endSec": 1141.619737,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1141.619737,
+      "endSec": 1143.719737,
+      "text": "I want to but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1143.719737,
+      "endSec": 1143.969737,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1143.969737,
+      "endSec": 1146.519737,
+      "text": "there's only so many things you can do in one day",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1146.819737,
+      "endSec": 1157.319737,
+      "text": "Yeah. And also what I feel like at the professional level, the practice should be more like what's holding me back or what can't I do or what does the gig need me to do when you're practicing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1157.319737,
+      "endSec": 1184.563737,
+      "text": "when you're just kind of a student or something like that that's the time to just be like all right what's interesting to me yeah because i also think that there's no better practice than actually being under the microscope and being in the studio so like i always think after i do an album i have grown so much more than if i went and just practiced for a year just because it's so much more intense and like i'm evaluating myself over a long period of time punching things in redoing something",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1184.783737,
+      "endSec": 1187.783737,
+      "text": "thing um thinking holistically just like all of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1187.783737,
+      "endSec": 1187.883737,
+      "text": "Right.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1187.883737,
+      "endSec": 1193.383737,
+      "text": "the musical stuff not just like shedding not just like technical ability choice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1193.383737,
+      "endSec": 1195.633737,
+      "text": "Yeah, it's more like choice and like,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1195.633737,
+      "endSec": 1195.683737,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1195.683737,
+      "endSec": 1196.383737,
+      "text": "yeah,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1196.383737,
+      "endSec": 1196.733737,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1196.733737,
+      "endSec": 1198.933737,
+      "text": "practicing choice essentially is what that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1198.933737,
+      "endSec": 1199.033737,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1199.033737,
+      "endSec": 1199.483737,
+      "text": "is almost,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1199.483737,
+      "endSec": 1199.683737,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1199.683737,
+      "endSec": 1200.133737,
+      "text": "you know? Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1200.133737,
+      "endSec": 1200.933737,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.233737,
+      "endSec": 1211.027737,
+      "text": "And it's funny because I do in so many of the sessions that I do I have these like go-to go-to uh fills or maybe like patterns that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1211.027737,
+      "endSec": 1211.527737,
+      "text": "Mmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1211.527737,
+      "endSec": 1217.027737,
+      "text": "just like I'm not kidding like work a hundred percent almost a hundred percent of the time",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1217.027737,
+      "endSec": 1217.177737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1217.177737,
+      "endSec": 1223.377737,
+      "text": "I did one like on this this past week I was at my buddy's studio for like his his client or whatever",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1224.207737,
+      "endSec": 1233.007737,
+      "text": "and they're like oh that fill you did at the end of the song was like so perfect and it's just like I've done it on every song I've ever done in the studio um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1233.007737,
+      "endSec": 1233.557737,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1233.557737,
+      "endSec": 1238.957737,
+      "text": "yeah there's just some patterns that just sound good you know and I'm never I've never been so much of like a",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1240.047737,
+      "endSec": 1248.347737,
+      "text": "like a flashy drummer like sure like i love like maybe if i play a show like i love having like my one moment with like you know just ripping like some bottom licks or whatever but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1248.347737,
+      "endSec": 1248.847737,
+      "text": "Uh-huh, uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1248.847737,
+      "endSec": 1261.769737,
+      "text": "other than that like you know as long as the fills are tasteful like um yeah like here's a hot take i think meg white it's a sick drummer i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1261.769737,
+      "endSec": 1262.019737,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1262.019737,
+      "endSec": 1284.069737,
+      "text": "think the way she her feel and like her choices being so like childlike and so like obvious going back to being like doing what's the most obvious thing to do just made that like the white stripes specifically like so legendary right because you know you have like jack white who's obviously like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1284.815737,
+      "endSec": 1305.615737,
+      "text": "a savant and can do anything and then meg white who's almost like the opposite but in such a like because it's the drums maybe it's uh it's kind of like the ringo thing you know where he can barely play like a double stroke roll like at you know whatever 100 beats per minute or whatever but he's like yeah i can't go any faster than this or whatever on this like drum drum thing that i saw",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1306.255737,
+      "endSec": 1313.105737,
+      "text": "And, but if you never need to, then whatever. He also played 300 like perfect drum parts, you know.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1313.105737,
+      "endSec": 1327.405737,
+      "text": "yeah i feel like that like that's kind of the best example ringo of what we were just talking about of like yeah you can practice rudiments you can do all these things forever but also you can just be one of the greatest drummers of all time and just be the song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1328.175737,
+      "endSec": 1328.175737,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1328.175737,
+      "endSec": 1328.875737,
+      "text": "do it in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1328.875737,
+      "endSec": 1329.425737,
+      "text": "Just show",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1329.425737,
+      "endSec": 1330.0757370000001,
+      "text": "a studio yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1330.0757370000001,
+      "endSec": 1331.975737,
+      "text": "up and be sick and just be good.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1331.975737,
+      "endSec": 1332.0757370000001,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1332.0757370000001,
+      "endSec": 1332.375737,
+      "text": "Right.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1332.375737,
+      "endSec": 1343.625737,
+      "text": "i wonder if there's and like this i like practice so don't get me wrong but um and i miss i miss it i want to practice more but there's like a weird feeling of when you practice something flashy like you kind of want to do it in a song it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1343.625737,
+      "endSec": 1344.3257370000001,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1344.3257370000001,
+      "endSec": 1348.725737,
+      "text": "like i'm practicing 360 tomahawk dunks here like i want to drop one on the court",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1349.275737,
+      "endSec": 1354.297737,
+      "text": "Yeah, yeah. It's so funny because I have like these like go-to drum beats that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1354.297737,
+      "endSec": 1354.547737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1354.547737,
+      "endSec": 1359.7477370000001,
+      "text": "just when I say to the kids like it's like anything like any instrument, you know I'm sure you have like when you pick up a guitar there's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1359.7477370000001,
+      "endSec": 1359.947737,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1359.947737,
+      "endSec": 1360.147737,
+      "text": "like one",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1360.147737,
+      "endSec": 1360.2477370000001,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1360.2477370000001,
+      "endSec": 1360.297737,
+      "text": "thing",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1360.297737,
+      "endSec": 1360.447737,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1360.447737,
+      "endSec": 1361.9977370000001,
+      "text": "that you're going through right now that you like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1361.9977370000001,
+      "endSec": 1362.047737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1362.047737,
+      "endSec": 1371.339737,
+      "text": "always play like the first thing you do I have these like these grooves or these beats that i play that i like that i think are so sick because they're so musical like on their own to",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1371.339737,
+      "endSec": 1371.589737,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1371.589737,
+      "endSec": 1372.6897370000002,
+      "text": "just playing by myself and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1372.6897370000002,
+      "endSec": 1373.039737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1373.039737,
+      "endSec": 1385.2397369999999,
+      "text": "i've been playing some of them i've been playing for years and i just like have never made a song out of them but yeah i don't know i should i've thought about it tons of times i just never never never happened",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1385.389737,
+      "endSec": 1392.255737,
+      "text": "I'm curious about your solo music inspiration kind of where you draw from how frequently are you writing? for your",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1392.255737,
+      "endSec": 1392.3057370000001,
+      "text": "Sure.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1392.3057370000001,
+      "endSec": 1392.905737,
+      "text": "own stuff versus other",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1392.905737,
+      "endSec": 1392.955737,
+      "text": "I",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1392.955737,
+      "endSec": 1393.155737,
+      "text": "people.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1393.155737,
+      "endSec": 1405.807737,
+      "text": "love my solo stuff. And I say that it's like, yeah, obviously, but I say that because I don't like, it's not like my main priority in life. but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1405.807737,
+      "endSec": 1406.1077369999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1406.1077369999998,
+      "endSec": 1419.6077369999998,
+      "text": "um it's like secretly my favorite thing to work on like of all time you know because i'm just like i don't know it's it's different when it's you and like you're putting yourself out there and like it's you're gonna sing on it and stuff like that it's gonna you make all the decisions",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1420.5917370000002,
+      "endSec": 1428.0917370000002,
+      "text": "uh which is why i made the project in the first place was like i've always been in bands and i really wanted to have like a no compromise situation where",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1428.0917370000002,
+      "endSec": 1428.441737,
+      "text": "Mmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1428.441737,
+      "endSec": 1429.141737,
+      "text": "i don't have to like be",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1429.141737,
+      "endSec": 1429.641737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1429.641737,
+      "endSec": 1436.5917370000002,
+      "text": "like all right i like six out of the eight songs on this album like whatever you know like it is in a band but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1436.5917370000002,
+      "endSec": 1436.991737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1437.615737,
+      "endSec": 1447.8157370000001,
+      "text": "I think I don't know I don't really know that's kind of like a weird one with the solo stuff just because I really have this like fire or I had this fire in me to like really.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1447.8157370000001,
+      "endSec": 1462.137737,
+      "text": "um write music that I wanted to like show the world but I didn't necessarily want to like perform it and I'm not sure what even though I love performing and I have performed it I just have I just again it's just not a priority to like go out there and like play",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1462.137737,
+      "endSec": 1462.637737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1462.637737,
+      "endSec": 1473.787737,
+      "text": "live it really is just like a studio thing for me more so than anything and when I first started it was basically like during the pandemic or like right before the pandemic",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1473.903737,
+      "endSec": 1492.753737,
+      "text": "i like started my like first song and i remember that was right after i was in this band for like a long time like five-ish years and we were like touring and we were like doing all this stuff and i was really cutting my teeth like getting good at playing and stuff like that for the first time and then once that ended",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1493.487737,
+      "endSec": 1505.6877370000002,
+      "text": "uh i wanted to produce again because before the band i would make like beats and like i was like the soundcloud era and like stuff like that i was like really into production and like hip-hop and stuff like that so i remember kind of",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1506.447737,
+      "endSec": 1528.9968966638658,
+      "text": "being inspired by music and wanting to be or wanting to make a song like this or like like like I had a vision in mind and so I ended up just making it and then I'm like well I guess I'm just gonna like sing on it you know and that's kind of how it started uh and then the pandemic happened right as that was all happening so I kind of like doubled down and made like two or three or four of them Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1528.9968966638658,
+      "endSec": 1550.865737,
+      "text": "and uh and then I just I just loved it you know kind of goes back to like if i were to let me just rewind for a second i was so i started playing the drums when i was like 11 12 years old before that i played the piano and when i started playing the drums i was like obsessed with drums i like practice all day like three hours a day i would just sweat in my room and just like play them all day like all middle school uh",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1550.865737,
+      "endSec": 1551.3157370000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1551.3157370000001,
+      "endSec": 1559.865737,
+      "text": "and then in like high school and stuff i got more i got ableton i got really into like hip-hop and like boom bap specifically and like i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1560.1117370000002,
+      "endSec": 1584.8617370000002,
+      "text": "it was really into like the like sampling stuff like that and like I was just really interested in all that so uh start producing and like again this was like those were like the SoundCloud days I was like selling beats to rappers and stuff like that and that was just like my thing it was drummer and like beats guy and then in college I like formed a band and then when I the band got kind of busy and so like I stopped producing and I was also in school so like I didn't have time to like just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1585.263737,
+      "endSec": 1601.263737,
+      "text": "do everything and then again that was like my first time playing like theaters and stuff like that was with this band in college you know having that experience of like touring and playing like bigger shows and we weren't like headlining theaters by the way we were just like opening for we weren't like huge or anything uh",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1601.263737,
+      "endSec": 1601.763737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1601.763737,
+      "endSec": 1610.4137369999999,
+      "text": "but we got some really good opportunities and you know we were just like musicians we were cats i was playing like almost every weekend actually probably every weekend sometimes",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1611.279737,
+      "endSec": 1622.9797370000001,
+      "text": "two or three or four times a weekend for like years at a time and then after that when I moved back to Chicago that's when I started producing again and then I kind of had this new sort of like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1623.7597369999999,
+      "endSec": 1639.7597369999999,
+      "text": "life into it because I had this sort of like songwriting aspect of it and that's kind of where it was just kind of like a marriage of my entire like musical history I was making beats in my mind I would always refer to like the instrumentals as like the beats even though they were like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1640.3037370000002,
+      "endSec": 1650.603737,
+      "text": "songs with like 145s or whatever i was producing songs with that sort of background and yeah and then i recorded i was like recording guitars and like all that all that all that kind of stuff sorry",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1650.603737,
+      "endSec": 1650.953737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1650.953737,
+      "endSec": 1652.3037370000002,
+      "text": "i went on a tangent there",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1652.3037370000002,
+      "endSec": 1652.403737,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1652.403737,
+      "endSec": 1652.703737,
+      "text": "for a second",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1652.703737,
+      "endSec": 1652.903737,
+      "text": "it's fine.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1652.903737,
+      "endSec": 1653.0537370000002,
+      "text": "but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1653.0537370000002,
+      "endSec": 1653.503737,
+      "text": "It was fun.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1653.503737,
+      "endSec": 1654.103737,
+      "text": "yeah yeah yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1654.103737,
+      "endSec": 1667.073737,
+      "text": "I'm really curious about kind of Chicago music scene as somebody that's been a part of it for so long. I don't know a ton about it. I've played a few shows, but like, what's it like? How do you meet people? What are what's the scene like? What are some of your favorite venues? use",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1667.073737,
+      "endSec": 1667.223737,
+      "text": "Sure.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1667.223737,
+      "endSec": 1668.173737,
+      "text": "okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1668.173737,
+      "endSec": 1676.523737,
+      "text": "The scene is good, I think. I think right now there's kind of more of like a shoegazy and kind",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1676.523737,
+      "endSec": 1676.623737,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1676.623737,
+      "endSec": 1679.973737,
+      "text": "of like slightly more of like a punk thing going on",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1679.973737,
+      "endSec": 1680.023737,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1680.023737,
+      "endSec": 1690.323737,
+      "text": "a little bit and I could be wrong because I'm not like, I just know my scene and like my friends and my people, but I see that that's kind of like what's going on.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1691.471737,
+      "endSec": 1698.0717370000002,
+      "text": "I think when I was like when maybe like pre-pandemic there was a little bit more of like a",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1699.023737,
+      "endSec": 1709.023737,
+      "text": "sort of diy like i don't know how to explain it was a little different like it was kind of like more like twin peaks like you know the band twin peaks they were kind of like the godfathers of this whole like diy scene uh",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1709.023737,
+      "endSec": 1709.873737,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1709.873737,
+      "endSec": 1727.065737,
+      "text": "and i think that's like the the scene and like the music that all of our all of us were kind of like playing at the time uh that kind of style like that like stonesy like kind of like uh sexy slacker rock sort of thing whereas",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1727.065737,
+      "endSec": 1727.565737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1727.565737,
+      "endSec": 1739.165737,
+      "text": "i feel like now it's a little bit more heavy there's like a little bit more like it's a little bit yeah maybe just like heavier edgier and like less like kind of like classic rock influenced i guess",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1739.165737,
+      "endSec": 1739.2657370000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1739.2657370000002,
+      "endSec": 1749.565737,
+      "text": "or so to speak so my favorite venues shubas has to be one of the top ones you can't not mention shubas obviously the salt shed is like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1750.191737,
+      "endSec": 1775.2257370000002,
+      "text": "the coolest venue in town that's like a big bucket list I haven't played there yet hopefully get too soon someday what else there's Lincoln Hall of course the shoebas in Lincoln Hall are kind of like a sister venue so Lincoln Hall is just like a little bit bigger but what's cool about shoebas is that like it's like the perfect sort of like 200 ish cap room that sold out is just like the best time ever",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1775.2257370000002,
+      "endSec": 1775.775737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1775.775737,
+      "endSec": 1779.8257370000001,
+      "text": "and the sound is really good and i love doing like those size shows just like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1779.8257370000001,
+      "endSec": 1779.925737,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1779.925737,
+      "endSec": 1801.559737,
+      "text": "uh yeah just like 200 250 like all packed in this i'd rather do that like three days in a row than like solid shed i actually i don't know solid shed would be awesome because it's just like it's huge and it's like they're like the new the new like hot venue but maybe like I'd rather do that than like maybe a Lincoln Hall show which is like maybe two or three times as big you know chance",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1799.547474,
+      "endSec": 1799.5974740000001,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1799.5974740000001,
+      "endSec": 1801.3474740000001,
+      "text": "like maybe two or three times as big you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1801.5974740000001,
+      "endSec": 1803.747474,
+      "text": "I'm curious, how did you start working with Chan?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1803.8474740000001,
+      "endSec": 1817.797474,
+      "text": "Chan's just like my my boy he's just like my my best friend and we met through a friend i had like a high school friend that i had right when i moved back to chicago and from colorado i went to college in colorado",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1817.955474,
+      "endSec": 1832.105474,
+      "text": "you know when i came back no one was here anymore so i hit my friend up her name is valentina she uh she's italian like i'm italian so like we're both like from italy italians like our parents both have like thick accents and like they're like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1832.9634740000001,
+      "endSec": 1845.263474,
+      "text": "actually we're not like New York Brooklyn Italians they're like actually Italian people so like I've known her like most of my life and so she was one of the only people in town so I was like hey like what's up I just moved back here are you still here like what's going on",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1845.667474,
+      "endSec": 1853.717474,
+      "text": "she's like yeah i'm at this bar and like um so i went over there and chan was there and that's how we met and they're actually engaged now fun fact",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1853.717474,
+      "endSec": 1853.767474,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1853.767474,
+      "endSec": 1857.717474,
+      "text": "so that's uh that's how that ended up",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1857.717474,
+      "endSec": 1870.917474,
+      "text": "All right, I'm going to interrupt this very important broadcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot dot dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1870.917474,
+      "endSec": 1896.363474,
+      "text": "under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all this stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star it would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1896.9634740000001,
+      "endSec": 1905.2134740000001,
+      "text": "yeah we kind of hit it off he was uh he was doing his own thing at the time he was kind of like doing this like r&b sort of like prince thing uh",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1905.2134740000001,
+      "endSec": 1905.913474,
+      "text": "Yeah, okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1905.913474,
+      "endSec": 1908.813474,
+      "text": "he was he was on the voice also like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1908.813474,
+      "endSec": 1909.163474,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.163474,
+      "endSec": 1909.2134740000001,
+      "text": "around",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1909.2134740000001,
+      "endSec": 1909.413474,
+      "text": "really?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.413474,
+      "endSec": 1910.013474,
+      "text": "that time yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1910.013474,
+      "endSec": 1910.2134740000001,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1910.2134740000001,
+      "endSec": 1916.563474,
+      "text": "he was like that was like still like that like he was just kind of getting started with music and uh i mean he can sing his ass off so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1916.563474,
+      "endSec": 1916.613474,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1916.613474,
+      "endSec": 1916.863474,
+      "text": "he was",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1916.863474,
+      "endSec": 1916.913474,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1916.913474,
+      "endSec": 1922.313474,
+      "text": "got on the voice so that was that whole kind of and it took us like a couple years to work together somehow",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1922.947474,
+      "endSec": 1922.947474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1922.947474,
+      "endSec": 1941.5974740000001,
+      "text": "like maybe we all may i can't even remember but we like maybe talked about it casually but then it's just like hey man you should come well actually we should work on music together and we're like oh yeah like why didn't we think about that before i don't know why it took like two years to do it but uh we made this one song called can i see you later that song",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1942.499474,
+      "endSec": 1951.2994740000001,
+      "text": "is like still to this day like it's so representative of like this whole project of his his whole project and what's now kind of like our project that's kind of like a a",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1951.2994740000001,
+      "endSec": 1951.849474,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1951.849474,
+      "endSec": 1958.599474,
+      "text": "duo sort of thing yeah it was kind of like the catalyst for everything and that EP that we did together that I like produced in",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1958.599474,
+      "endSec": 1959.199474,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1959.199474,
+      "endSec": 1973.4234740000002,
+      "text": "my studio and stuff did fairly well um you mixed on it actually you mixed like two songs on it yeah yeah yeah because this was right around the time we did our collab too this was all sort of like the same time which is a banger by the way i still",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1973.4234740000002,
+      "endSec": 1973.573474,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1973.573474,
+      "endSec": 1974.1734740000002,
+      "text": "listen to it every once",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1974.1734740000002,
+      "endSec": 1974.323474,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1974.323474,
+      "endSec": 1974.4734740000001,
+      "text": "in a while",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1974.4734740000001,
+      "endSec": 1974.573474,
+      "text": "do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1974.573474,
+      "endSec": 1978.1734740000002,
+      "text": "i'm just like ah these these drums speaking of the drums i love the drums on that song",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1978.1734740000002,
+      "endSec": 1978.323474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1978.323474,
+      "endSec": 1994.477474,
+      "text": "okay anyway yeah so we just met through like mutual friends i love that project because it's like you know my stuff is like really chill and kind of like is beachy and like i don't know why that's just kind of like if i'm gonna write a song and do everything that's just what what it is",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 1994.477474,
+      "endSec": 1994.5774740000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1994.5774740000002,
+      "endSec": 2003.295474,
+      "text": "uh he is kind of like allowing me to be in a project where there's a little bit more energy and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2003.295474,
+      "endSec": 2003.495474,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2003.495474,
+      "endSec": 2008.745474,
+      "text": "a little bit more kind of like rock to it which is kind of what I grew up playing I just like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2008.745474,
+      "endSec": 2008.895474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2008.895474,
+      "endSec": 2026.595474,
+      "text": "I just can't be the front man for something like that I just like it's it's not it's not in me to do it that's been great because I feel like some of my favorite music that I would never be able to have made I can like now make he's like my voice in a way you know like I can't sing like this but he can and then we wrote this song together so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2026.883474,
+      "endSec": 2026.883474,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2026.883474,
+      "endSec": 2028.4334740000002,
+      "text": "well here it is you know so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2028.4334740000002,
+      "endSec": 2028.6834740000002,
+      "text": "isn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2028.6834740000002,
+      "endSec": 2032.533474,
+      "text": "it's a good it's very cathartic to be in a project like that and um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2032.533474,
+      "endSec": 2052.233474,
+      "text": "it crazy how you can do different melodies too like they're in your head they just like when like at least this is my experience when i'm working with a vocalist who has a different range or different access to different things than i do it's easier for me to think of a melody that they can sing even if i can't necessarily sing it and it feels so cool it's like i'm a real songwriter right now i'm not just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2052.515474,
+      "endSec": 2057.915474,
+      "text": "yeah totally totally and i love like sometimes you'll be recording his vocals or something and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2057.915474,
+      "endSec": 2058.265474,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2058.265474,
+      "endSec": 2077.065474,
+      "text": "i'll be giving him be giving him tips or like you know constructive criticism like oh saying like this whatever and uh he's just like oh sorry dude like blah blah and i'm like dude i could never in a thousand years do what you're doing for me to even critique it in the first place it's kind of ironic but you know it's really fun to be in a project where with like an actual like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2077.539474,
+      "endSec": 2082.189474,
+      "text": "good singer that's like seasoned and trained i think he has like a musical theater background so he",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2082.189474,
+      "endSec": 2082.239474,
+      "text": "Cool,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2082.239474,
+      "endSec": 2082.789474,
+      "text": "can just like I belt",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2082.789474,
+      "endSec": 2083.239474,
+      "text": "didn't know that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2083.239474,
+      "endSec": 2102.933474,
+      "text": "and like yeah i'm like scared to belt i'm like scared of what's gonna happen you know i'm like yeah so that's how we met and you know um that's partially why maybe my project has been taking slightly a back seat in the last like just like few months really um just because we've been working on his stuff a lot",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2102.933474,
+      "endSec": 2103.083474,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2103.083474,
+      "endSec": 2108.983474,
+      "text": "and it's it feels good it's like the itch is uh is scratched if you will of",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2108.983474,
+      "endSec": 2109.533474,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2109.533474,
+      "endSec": 2127.083474,
+      "text": "like of like putting out your own music you know that being said i do have an ep that's like written that i am so happy about i just like have had no time to to do it i've been producing for and engineering for more people as well which has been sort of a focus",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2127.4594740000002,
+      "endSec": 2127.4594740000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2127.4594740000002,
+      "endSec": 2134.273474,
+      "text": "um so you know now i'm just kind of like doing that i'm sure when things settle down or like everything happens for a reason so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2134.273474,
+      "endSec": 2134.423474,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2134.423474,
+      "endSec": 2145.823474,
+      "text": "when when eventually i'll do this this ep and it's gonna be great so not i'm not too worried about it i'm not as like a pressed or as like in a rush to put it out immediately as",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2145.823474,
+      "endSec": 2146.173474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2146.173474,
+      "endSec": 2147.273474,
+      "text": "i used to be you know when",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2147.273474,
+      "endSec": 2148.423474,
+      "text": "Yeah. I get it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2148.423474,
+      "endSec": 2151.223474,
+      "text": "when when we met you were putting out so much music",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2151.223474,
+      "endSec": 2151.273474,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2151.273474,
+      "endSec": 2154.123474,
+      "text": "you were doing like a song every two weeks or something yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2154.123474,
+      "endSec": 2155.923474,
+      "text": "Yeah. Sometimes every. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2155.923474,
+      "endSec": 2161.077474,
+      "text": "i still i still can't i believe you because you would also mix it and everything right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2161.077474,
+      "endSec": 2172.327474,
+      "text": "yeah yeah it's doing the whole thing i really liked it it was it was a really really fun time i'd love to get back to it again but yeah i guess you know things happen for a reason as you say uh ebbs and flows looking forward to another flow",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2173.077474,
+      "endSec": 2183.969474,
+      "text": "yeah also like as i've gotten older i just i don't even know what i'm trying to say but i just kind of do things that i want to do when i want to like if i don't want to do something i'm just not gonna gonna do it",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2183.969474,
+      "endSec": 2184.119474,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2184.119474,
+      "endSec": 2184.569474,
+      "text": "especially",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2184.569474,
+      "endSec": 2184.869474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2184.869474,
+      "endSec": 2190.269474,
+      "text": "when it comes to like music like right now I don't want to like go downstairs and like sorry downstairs is my studio and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2190.269474,
+      "endSec": 2190.719474,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2190.719474,
+      "endSec": 2197.319474,
+      "text": "like work on my song for like the next 12 hours whereas like some days that's like all I can",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2197.319474,
+      "endSec": 2197.519474,
+      "text": "do Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2197.519474,
+      "endSec": 2207.019474,
+      "text": "and I can't do anything else until I do that you know so it's like today I want to like prepare for this podcast and like you know I did a little mixing for someone this morning and I'm like that's good I'm good that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2207.019474,
+      "endSec": 2207.4194740000003,
+      "text": "That's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2207.4194740000003,
+      "endSec": 2207.969474,
+      "text": "was a good day",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2207.969474,
+      "endSec": 2226.235474,
+      "text": "Yeah. That's awesome. No, I hear you. I don't know. I think I think it is it's an interesting thing. Sometimes it feels like you have to negotiate with life and figure out like, okay, like these are the things that life wants me to do or I need to do and these are the things that I want to do and you kind of have to go in between them. But there's a season for each, I suppose. But yeah, it is what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2226.235474,
+      "endSec": 2226.2854740000002,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2226.2854740000002,
+      "endSec": 2226.485474,
+      "text": "it is.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2226.485474,
+      "endSec": 2231.735474,
+      "text": "i think i've always worn so many hats i don't know how you feel about this but i've always been like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2232.387474,
+      "endSec": 2237.137474,
+      "text": "I think even like a few years ago, now I feel like a little bit more grounded, but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2237.137474,
+      "endSec": 2237.1874740000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2237.1874740000003,
+      "endSec": 2243.537474,
+      "text": "even like a few years ago, I'm like, who am I? Am I like a singer? Am I a drummer? Am I a songwriter?",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2244.4194740000003,
+      "endSec": 2250.619474,
+      "text": "am I like a producer and it was almost confusing for me like when people would literally ask me like oh like who are you like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2250.619474,
+      "endSec": 2250.6694740000003,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2250.6694740000003,
+      "endSec": 2251.219474,
+      "text": "nice to meet you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2251.219474,
+      "endSec": 2251.369474,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2251.369474,
+      "endSec": 2271.983474,
+      "text": "like what what's up and like other musicians I would I would barely even know like what to say whereas now I'm just like I'm a producer and a musician and I feel like happy with that but I think when I was like starting the project like my solo stuff I like you know I was like should I identify as like an artist and like that's like my main thing or Or not, you know, yeah,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2271.983474,
+      "endSec": 2276.833474,
+      "text": "Yeah, I really like producer because I produce things like I create stuff. I yeah like like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2276.833474,
+      "endSec": 2277.483474,
+      "text": "right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2278.499474,
+      "endSec": 2288.349474,
+      "text": "songwriter is like yeah i can songwrite all day and then no one would ever hear it because it's just in my phone or whatever like producing is like it's tangible go stream it now it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2288.349474,
+      "endSec": 2288.599474,
+      "text": "yes",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2288.599474,
+      "endSec": 2288.999474,
+      "text": "out yes yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2288.999474,
+      "endSec": 2291.249474,
+      "text": "produced it it's a product yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2291.249474,
+      "endSec": 2292.699474,
+      "text": "exactly right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2292.699474,
+      "endSec": 2306.9214739999998,
+      "text": "it's like follow me on spotify or whatever but yeah no i think i've always been a producer like now that like in hindsight it's just like i've always just like that's what i am and that's who what that's really what it's been And I think I just kind of confused myself with like.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2307.021474,
+      "endSec": 2307.571474,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2308.003474,
+      "endSec": 2315.903474,
+      "text": "just like maybe what i was doing that day it's like well i worked on music i worked on my ep all day so if i go to a social thing i'm like oh i'm an artist i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2315.903474,
+      "endSec": 2316.103474,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2316.103474,
+      "endSec": 2316.253474,
+      "text": "don't know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2316.253474,
+      "endSec": 2316.353474,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2316.353474,
+      "endSec": 2316.653474,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2316.653474,
+      "endSec": 2317.103474,
+      "text": "know what you're saying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2317.103474,
+      "endSec": 2317.253474,
+      "text": "also",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2317.253474,
+      "endSec": 2318.103474,
+      "text": "i know what you're saying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2318.103474,
+      "endSec": 2318.153474,
+      "text": "don't",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2318.153474,
+      "endSec": 2318.353474,
+      "text": "well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2318.353474,
+      "endSec": 2319.003474,
+      "text": "know um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2319.003474,
+      "endSec": 2330.903474,
+      "text": "because it's easy when you're in the mud or whatever to like be like this is what i am right now like this is what i've done for the last month but it's like yeah but like what have you done over the last five years it's like okay well yeah then that's actually a different definition",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2330.903474,
+      "endSec": 2334.7854740000002,
+      "text": "yeah it's also i'm learning it's okay to like just be a bunch of I feel",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2334.7854740000002,
+      "endSec": 2334.885474,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2334.885474,
+      "endSec": 2335.235474,
+      "text": "like everyone is,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2335.235474,
+      "endSec": 2335.5354740000002,
+      "text": "is. It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2335.5354740000002,
+      "endSec": 2335.835474,
+      "text": "not me",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2335.835474,
+      "endSec": 2336.185474,
+      "text": "is a life",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2336.185474,
+      "endSec": 2336.335474,
+      "text": "yet.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2336.335474,
+      "endSec": 2336.435474,
+      "text": "essential.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2336.435474,
+      "endSec": 2338.485474,
+      "text": "So yeah, I don't have to pick.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2338.485474,
+      "endSec": 2359.185474,
+      "text": "No, and I'm hoping that we get to a point, I don't know if this will ever be the case, but where that'll be really celebrated because like what the reason why we're interesting is not any individual thing that we do. It's the combination of all the things that we do and learn and the music that we decide to consume and make and participate in. It can never be as small as...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2359.185474,
+      "endSec": 2361.771474,
+      "text": "a single genre or a single like keyword yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2361.771474,
+      "endSec": 2382.163474,
+      "text": "no for sure i feel like so like as a producer i didn't know like i know i wanted i had like opinions and i felt like confidence like in my opinions or whatever like like oh like i think it should be this but i didn't know what that sounded like until like i made at least like 15 songs",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2382.163474,
+      "endSec": 2382.363474,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.363474,
+      "endSec": 2382.7634740000003,
+      "text": "you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2382.7634740000003,
+      "endSec": 2383.113474,
+      "text": "yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2383.113474,
+      "endSec": 2389.163474,
+      "text": "then you kind of like you like take a step back and you're like oh like this is what my like production ear sounds like you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2389.163474,
+      "endSec": 2389.313474,
+      "text": "know yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2389.313474,
+      "endSec": 2389.613474,
+      "text": "even",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2389.613474,
+      "endSec": 2390.113474,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2390.113474,
+      "endSec": 2408.923474,
+      "text": "beyond just my project but just like other people that i like have produced for like engineered for yeah it's like my playlist or like my like you know my produced by Tommaso playlist there is definitely like a through line whereas like when there was only like six songs that existed it's like okay maybe but also oh you know there's not enough like data to",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2408.923474,
+      "endSec": 2409.173474,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2409.173474,
+      "endSec": 2409.473474,
+      "text": "like know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2409.473474,
+      "endSec": 2409.573474,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2409.573474,
+      "endSec": 2410.073474,
+      "text": "what",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2410.073474,
+      "endSec": 2410.523474,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2410.523474,
+      "endSec": 2431.373474,
+      "text": "you actually sound like I feel like now I know what I sound like and it's interesting to see the patterns like I'm attracted to like this sort of snare sound or like this amount of this sort of kick sound or like this amount of low end or whatever yeah so that's been kind of like interesting to kind of like in retrospect like learn about your own production and like have an imagination of like what it could be but until you make you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2432.003474,
+      "endSec": 2434.953474,
+      "text": "20 songs you don't really know like what you what your sound is yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2434.953474,
+      "endSec": 2457.353474,
+      "text": "For sure. And also the way that like success happens is it's all it's all power laws and power laws require a bunch of data points. So it's like you might end up falling on one end or the other of the distribution, but it's typically is like your biggest song is by far your biggest song. And then the next biggest song is like half the size of that half the size of that half the size of that all the way down.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2457.353474,
+      "endSec": 2465.115474,
+      "text": "down and when you make like six songs you might have just picked the six that are like way down on the like your what is meant to be your 500 through 506",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2465.115474,
+      "endSec": 2465.6654740000004,
+      "text": "Right.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2465.6654740000004,
+      "endSec": 2483.215474,
+      "text": "song and that's part of the reason why i make a lot of music is i really believe in that kind of stuff and like creative act unless you're paul mccartney or something you kind of just got to do a bunch of stuff and then things are going to come out the other end and some people really like some stuff some people won't really like the other stuff and doesn't even necessarily mean that one or the other is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2483.075474,
+      "endSec": 2487.575474,
+      "text": "is good or worse it just is the way that it kind of comes out the machine yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2487.575474,
+      "endSec": 2498.225474,
+      "text": "no it's a good point i think i've always been like early on i think maybe everyone does this i don't want to say everyone but i think a lot of people maybe fall into this but i was so like perfectionist about each",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2498.225474,
+      "endSec": 2498.925474,
+      "text": "for sure for sure me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2498.925474,
+      "endSec": 2499.025474,
+      "text": "song",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2499.025474,
+      "endSec": 2499.225474,
+      "text": "too yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2499.225474,
+      "endSec": 2503.525474,
+      "text": "like i would take so long to just do one song because i'm like i made a",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2503.525474,
+      "endSec": 2503.875474,
+      "text": "song yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2503.875474,
+      "endSec": 2504.425474,
+      "text": "and like i like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2504.425474,
+      "endSec": 2504.625474,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2504.625474,
+      "endSec": 2505.025474,
+      "text": "it and so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2505.025474,
+      "endSec": 2505.125474,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2505.125474,
+      "endSec": 2505.475474,
+      "text": "like so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2505.475474,
+      "endSec": 2506.475474,
+      "text": "you want to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2506.475474,
+      "endSec": 2506.525474,
+      "text": "like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2506.525474,
+      "endSec": 2506.675474,
+      "text": "stay behind",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2506.675474,
+      "endSec": 2514.957474,
+      "text": "just make it as good as as good as it could possibly be you know even if it takes like an absurd amount of time Yeah, i also was learning how to like use logic or whatever at",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2514.957474,
+      "endSec": 2515.057474,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2515.057474,
+      "endSec": 2515.607474,
+      "text": "the time but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2515.607474,
+      "endSec": 2515.807474,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2515.807474,
+      "endSec": 2523.207474,
+      "text": "yeah now i'm just like okay we made we recorded three songs today and then like by next week they're all going to be like done and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2523.207474,
+      "endSec": 2523.657474,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2523.657474,
+      "endSec": 2543.003474,
+      "text": "like sent out to mastering or mixing or whatever we're doing with it i think you know this but like my personally most streamed song there's like a label deadline where they're like hey it's great that you're going on vacation just make sure to send us a song before you leave if and this was like three days before so i just like literally stayed up all night like maybe twice or something and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2543.003474,
+      "endSec": 2543.453474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2543.453474,
+      "endSec": 2549.503474,
+      "text": "was just like exhausted on the plane and was just like in full just like living in the song for two days and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2549.503474,
+      "endSec": 2549.853474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2549.853474,
+      "endSec": 2553.003474,
+      "text": "it turned out great you know so yes",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2553.003474,
+      "endSec": 2553.953474,
+      "text": "Yep. Can be like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2553.953474,
+      "endSec": 2555.353474,
+      "text": "there's merit to that for",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2555.353474,
+      "endSec": 2555.403474,
+      "text": "For",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2555.403474,
+      "endSec": 2555.603474,
+      "text": "sure",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2555.603474,
+      "endSec": 2563.673474,
+      "text": "sure. For sure. And all of those things, they kind of compound like understanding how logic works. It's like just that alone takes so much time. of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2563.673474,
+      "endSec": 2564.023474,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2564.023474,
+      "endSec": 2588.9734740000004,
+      "text": "just being able to make it so you have an idea it happens on the computer it happens in whatever you're working on hardware even too that that and then like taste and believing in your taste and being confident and confident enough to speak up and stick to your guns and and also know when to not and compromise and then also like the technical facility and the confidence to like leave some mistakes or some humanity some weirdness like that that could be hard to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2589.635474,
+      "endSec": 2592.635474,
+      "text": "swallow especially when you have the ability to perfect it you know yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2592.635474,
+      "endSec": 2597.0354740000002,
+      "text": "yeah well that's yeah i used to be such a perfectionist with",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2597.0354740000002,
+      "endSec": 2597.2854740000002,
+      "text": "of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2597.2854740000002,
+      "endSec": 2598.335474,
+      "text": "like drums and stuff like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2598.335474,
+      "endSec": 2598.885474,
+      "text": "course drum because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2598.885474,
+      "endSec": 2599.0354740000002,
+      "text": "comping",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2599.0354740000002,
+      "endSec": 2602.585474,
+      "text": "you can you can you can move every single transient to perfectly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2602.585474,
+      "endSec": 2602.885474,
+      "text": "every single",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2602.885474,
+      "endSec": 2603.235474,
+      "text": "on grid",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2603.235474,
+      "endSec": 2603.585474,
+      "text": "thing you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2603.585474,
+      "endSec": 2604.0354740000002,
+      "text": "or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2604.0354740000002,
+      "endSec": 2609.835474,
+      "text": "can make anything sound like anything and then and then uh but as soon as ai started being part of",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2609.835474,
+      "endSec": 2609.885474,
+      "text": "the i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2609.885474,
+      "endSec": 2609.985474,
+      "text": "conversation",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2609.985474,
+      "endSec": 2610.2854740000002,
+      "text": "know right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2610.2854740000002,
+      "endSec": 2614.787474,
+      "text": "i'm just like this is one take i don't care like this is fine it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2614.787474,
+      "endSec": 2615.087474,
+      "text": "agreed",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2615.087474,
+      "endSec": 2615.387474,
+      "text": "great and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2615.387474,
+      "endSec": 2616.637474,
+      "text": "agreed that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2616.637474,
+      "endSec": 2617.037474,
+      "text": "also the it only",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2617.037474,
+      "endSec": 2617.087474,
+      "text": "thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2617.087474,
+      "endSec": 2617.237474,
+      "text": "just doesn't",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2617.237474,
+      "endSec": 2618.9374740000003,
+      "text": "i think that's matter come out of ai honestly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2618.9374740000003,
+      "endSec": 2619.137474,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2619.137474,
+      "endSec": 2619.337474,
+      "text": "is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2619.337474,
+      "endSec": 2619.987474,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2619.987474,
+      "endSec": 2620.137474,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2620.137474,
+      "endSec": 2620.287474,
+      "text": "that's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2620.287474,
+      "endSec": 2620.887474,
+      "text": "like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2620.887474,
+      "endSec": 2631.287474,
+      "text": "interesting yeah i never thought of it that way but i completely agree it's the best thing that came out of ai is that no one wants to use it and they're doubling down and making things more human",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2631.287474,
+      "endSec": 2638.787474,
+      "text": "more human and also like i do in my normal life i am leaving more typos when i type and stuff it's like proof proof",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2638.787474,
+      "endSec": 2640.4374740000003,
+      "text": "huh right right yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2640.4374740000003,
+      "endSec": 2640.987474,
+      "text": "of life",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2640.987474,
+      "endSec": 2644.007474,
+      "text": "i think when I think when chat came out like I was using it for emails and stuff",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2644.007474,
+      "endSec": 2644.157474,
+      "text": "For",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2644.157474,
+      "endSec": 2644.407474,
+      "text": "and then",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2644.407474,
+      "endSec": 2644.457474,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2644.457474,
+      "endSec": 2645.507474,
+      "text": "I was just like no more",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2645.507474,
+      "endSec": 2645.607474,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2645.607474,
+      "endSec": 2646.007474,
+      "text": "no",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2646.007474,
+      "endSec": 2646.157474,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2646.157474,
+      "endSec": 2648.107474,
+      "text": "just send it you know yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2648.107474,
+      "endSec": 2648.507474,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2648.507474,
+      "endSec": 2657.707474,
+      "text": "it's so funny leaving the typos in I completely know what you mean it's just like this yeah it like grosses me out to see like a chat a perfectly chat email",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2657.707474,
+      "endSec": 2658.257474,
+      "text": "I know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2658.257474,
+      "endSec": 2658.757474,
+      "text": "and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2658.757474,
+      "endSec": 2659.407474,
+      "text": "I know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2659.407474,
+      "endSec": 2668.171474,
+      "text": "it's made me faster also so it's like I was able to double down and like and now that i don't like listen to every single take i did on",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2668.171474,
+      "endSec": 2668.471474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2668.471474,
+      "endSec": 2670.121474,
+      "text": "this one measure of the song yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2670.121474,
+      "endSec": 2670.621474,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2670.621474,
+      "endSec": 2689.935474,
+      "text": "and then i also had this other friend who i was co-producing with i was just like oh should we listen to we did like four guitar takes and he looked at me so like nonchalant he's like it doesn't matter like it's fine and he's like he's like a pro you know he's like trust me like they're all doesn't matter just the song sounds fine so like let's just do the next thing and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2689.935474,
+      "endSec": 2690.7854740000002,
+      "text": "Yes, yes, exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2690.677211,
+      "endSec": 2701.777211,
+      "text": "for some reason the way he like his look on his face or like the way it was communicated stuck with me and i'm just like yeah move on it sounds good nothing like takes you out",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2690.7854740000002,
+      "endSec": 2698.085474,
+      "text": "for some reason the way he like his look on his face or like the way it was communicated stuck with me and i'm just like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2702.295211,
+      "endSec": 2702.295211,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2702.295211,
+      "endSec": 2703.895211,
+      "text": "That's the thing if nothing takes Nothing you out then",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2703.895211,
+      "endSec": 2704.0952110000003,
+      "text": "takes you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2704.0952110000003,
+      "endSec": 2704.195211,
+      "text": "there's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2704.195211,
+      "endSec": 2704.245211,
+      "text": "out.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2704.245211,
+      "endSec": 2705.295211,
+      "text": "really no reason to even",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2705.295211,
+      "endSec": 2709.8452110000003,
+      "text": "Really well said. Exactly. Same thing with mixing. It's like the moments that you go, woo. it's like okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2709.8452110000003,
+      "endSec": 2709.995211,
+      "text": "right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2709.995211,
+      "endSec": 2710.295211,
+      "text": "fix that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2710.295211,
+      "endSec": 2710.495211,
+      "text": "right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2710.495211,
+      "endSec": 2721.745211,
+      "text": "but like if you can get all the way through the song and never have the moment like you can be doing something else reading a book listen to the song in the background and nothing pokes at you it's like yeah maybe the mix is done just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2721.745211,
+      "endSec": 2722.795211,
+      "text": "yeah yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2722.795211,
+      "endSec": 2724.645211,
+      "text": "harder to get to it seems",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2724.645211,
+      "endSec": 2735.395211,
+      "text": "it's kind of like mixing is like cleaning like a really messy house where you're just like ah like i don't even know where to start like do i start like with the",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2735.223211,
+      "endSec": 2760.4232110000003,
+      "text": "with the kitchen or do i pick up these socks or whatever and then like you do all of it and then but eventually you're you clean the whole thing and eventually it's done you know what i mean it's kind of what it's like or yeah like sometimes i do like my studio no i don't need to do another analogy but sometimes i'm going to anyway but sometimes i uh move my studio to this house my family's like house in indiana and um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2760.663211,
+      "endSec": 2766.413211,
+      "text": "we do sessions there sometimes if it's like a nice like three to four day session it's nice to go there because everyone can like sleep there",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2766.413211,
+      "endSec": 2766.513211,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2766.513211,
+      "endSec": 2766.863211,
+      "text": "and like you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2766.863211,
+      "endSec": 2767.013211,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2767.013211,
+      "endSec": 2767.2132110000002,
+      "text": "know just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2767.2132110000002,
+      "endSec": 2767.4632110000002,
+      "text": "sure. It's nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2767.4632110000002,
+      "endSec": 2783.913211,
+      "text": "be away from the city and all that and moving the studio takes so long because it's like there's so many there's so much cableage there's like the computer the mouse the every single thing the drums like we have a drum set now they're tearing everything down",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2784.631211,
+      "endSec": 2791.081211,
+      "text": "driving all the way over there then unloading and setting it all back up it's like eventually you're done you know it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2791.081211,
+      "endSec": 2791.181211,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2791.181211,
+      "endSec": 2805.7312110000003,
+      "text": "like it's gonna take like eight hours but eventually it's finished and you're there that's kind of what mixing is like it's like it might take eight hours and like you fix one thing at a time it's so much work to mix it's really what it is it's like you need to like be ready to just work",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2807.793211,
+      "endSec": 2824.493211,
+      "text": "oh i know i know i know it's so funny too because like like your analogy of cleaning the house um the first thing is like i gotta get all of my tracks and i don't do this for my own music because i know where everything is it's like in my own house like i know that's in that like weird dusty cabinet like i got you that's from my cowbell",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2824.493211,
+      "endSec": 2824.643211,
+      "text": "Organized",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2824.643211,
+      "endSec": 2824.993211,
+      "text": "drawer yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2824.993211,
+      "endSec": 2825.6932110000002,
+      "text": "mess, yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2825.6932110000002,
+      "endSec": 2845.513211,
+      "text": "but like if when i'm mixing somebody else's stuff first thing is like i group everything color everything send everything label things rename things things and now i can start like i really really just have to be like okay how many tracks did i miss anything where are my inputs and okay now we can begin like before i even hear anything yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2845.513211,
+      "endSec": 2846.663211,
+      "text": "before you even hear anything yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2846.663211,
+      "endSec": 2847.663211,
+      "text": "it's just i i just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.663211,
+      "endSec": 2847.813211,
+      "text": "need",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2847.813211,
+      "endSec": 2847.863211,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.863211,
+      "endSec": 2856.199211,
+      "text": "i need to start doing that do you start do if you don't mind me asking do you kind of just like level everything pretty perfectly first or do",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2856.199211,
+      "endSec": 2856.2492110000003,
+      "text": "you no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2856.2492110000003,
+      "endSec": 2857.849211,
+      "text": "just sort of not perfectly sorry but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2857.849211,
+      "endSec": 2857.9992110000003,
+      "text": "i don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2857.9992110000003,
+      "endSec": 2858.299211,
+      "text": "like uh",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2858.299211,
+      "endSec": 2879.899211,
+      "text": "level i do not i don't level at all what i like to do is so i like to get like all my drums and percussion bass like everything all colored and routed the way that i typically like to and i'll change it later but like and then the next thing is i like to get kind of a loose master bus like two bus um going for you know like limiting some compression and stuff like that so then i can kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2879.863211,
+      "endSec": 2906.7132110000002,
+      "text": "kind of open stuff up and have it be too loud or kind of crazy and start to kind of just get the gist of sections and like i was saying drums and vocals are what matters most so that's where i'll start is i will get like okay what are the decisions that they made about the drum kit like generally like solo all of the drums not just the kick and snare and like okay kind of get the gist maybe level in the drums a little bit and then bring in the vocals and then okay how do the drums and the vocals kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2906.583211,
+      "endSec": 2917.783211,
+      "text": "kind of play together or don't do i need to do something more aggressive with like the panning like chai and mana and kana like they often have frequencies that kind of clash with like a hi-hat it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2917.783211,
+      "endSec": 2917.8832110000003,
+      "text": "Okay.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2917.8832110000003,
+      "endSec": 2932.783211,
+      "text": "like i really try to like carve out with panning and the interaction between those two things like really really early on to like have some clarity and then start to layer in like okay what's the most important guitar like kind of sample of it be like okay now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2933.015211,
+      "endSec": 2945.315211,
+      "text": "welcome in you know like let's bring in the base like now i kind of like start inviting more people to the party but i try to get like the the guests of honor the heads of the table like feeling pretty good before i start welcoming more people to the table yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2945.315211,
+      "endSec": 2951.015211,
+      "text": "yeah interesting approach because i'm still kind of like i'm not still learning it's just i'm always going to be learning but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2951.015211,
+      "endSec": 2951.065211,
+      "text": "me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2951.065211,
+      "endSec": 2951.1152110000003,
+      "text": "because",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2951.1152110000003,
+      "endSec": 2952.065211,
+      "text": "too yeah for sure yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2952.065211,
+      "endSec": 2958.715211,
+      "text": "the reason why i ask you about if you like just level everything with like no plugins say maybe besides like your like mix bus or whatever",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2958.715211,
+      "endSec": 2959.1152110000003,
+      "text": "because yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2959.1152110000003,
+      "endSec": 2963.435211,
+      "text": "sometimes like it's like i'm tempted to do that but then i'm like but i gotta get these drums to start just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2963.435211,
+      "endSec": 2963.5352110000003,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2963.5352110000003,
+      "endSec": 2963.935211,
+      "text": "to hit",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2963.935211,
+      "endSec": 2964.0352110000003,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2964.0352110000003,
+      "endSec": 2964.485211,
+      "text": "you",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2964.485211,
+      "endSec": 2964.5352110000003,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2964.5352110000003,
+      "endSec": 2964.685211,
+      "text": "know so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2964.685211,
+      "endSec": 2964.985211,
+      "text": "-huh. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2964.985211,
+      "endSec": 2965.2852110000003,
+      "text": "like and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2965.2852110000003,
+      "endSec": 2965.485211,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2965.485211,
+      "endSec": 2967.3852110000003,
+      "text": "then that's just gonna take plugins like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2967.3852110000003,
+      "endSec": 2967.485211,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2967.485211,
+      "endSec": 2967.7852110000003,
+      "text": "off the",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2967.7852110000003,
+      "endSec": 2967.8852110000003,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2967.8852110000003,
+      "endSec": 2968.0352110000003,
+      "text": "bat",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2968.0352110000003,
+      "endSec": 2968.1352110000003,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2968.1352110000003,
+      "endSec": 2968.185211,
+      "text": "because",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2968.185211,
+      "endSec": 2968.935211,
+      "text": "for sure, for sure, for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2968.935211,
+      "endSec": 2977.685211,
+      "text": "like a dry drum even if i get get it perfectly it could sound so different if i like you know just start doing stuff to the kick drum and like maybe",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2977.685211,
+      "endSec": 2978.3852110000003,
+      "text": "Oh, no, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2978.3852110000003,
+      "endSec": 2980.1352110000003,
+      "text": "even adding like trigger or whatever um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2980.1352110000003,
+      "endSec": 2980.485211,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2980.485211,
+      "endSec": 2986.177211,
+      "text": "so there's and then i'm just kind of like already kind of down a rabbit hole just by the time i'm done with",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2986.177211,
+      "endSec": 2986.227211,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2986.227211,
+      "endSec": 2986.5772110000003,
+      "text": "the drums",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2986.5772110000003,
+      "endSec": 2986.727211,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2986.727211,
+      "endSec": 2986.927211,
+      "text": "but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2986.927211,
+      "endSec": 2987.227211,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2987.227211,
+      "endSec": 2987.377211,
+      "text": "i try",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 2987.377211,
+      "endSec": 2987.527211,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2987.527211,
+      "endSec": 3007.0772110000003,
+      "text": "to make the drums sound if the drums sound good there's so many songs where like if the drums are good then it's like automatically going to be a good song like if the song is good it's it needs to be like solid you know but the drums are good then it's like automatically this is going to be a sick song people are going to add it to the playlist so i try to get the drums to just feel like a song and sometimes if like the bass and the drums",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3007.127211,
+      "endSec": 3007.127211,
+      "text": "drums",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3007.127211,
+      "endSec": 3007.177211,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3007.177211,
+      "endSec": 3007.627211,
+      "text": "like feel",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3007.627211,
+      "endSec": 3007.777211,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3007.777211,
+      "endSec": 3011.627211,
+      "text": "like a whole song like you could just walk away with that then",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3011.627211,
+      "endSec": 3012.027211,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3012.027211,
+      "endSec": 3013.8272110000003,
+      "text": "it's like then you're in a good spot sometimes",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3013.8272110000003,
+      "endSec": 3014.5772110000003,
+      "text": "I totally agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3014.5772110000003,
+      "endSec": 3021.777211,
+      "text": "yeah i guess that's a there's a practice for me like now i try to use as few plugins for that as possible you know",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3021.777211,
+      "endSec": 3022.743211,
+      "text": "Yeah. For",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3022.743211,
+      "endSec": 3022.9432110000002,
+      "text": "um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3022.9432110000002,
+      "endSec": 3023.0932110000003,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.0932110000003,
+      "endSec": 3025.993211,
+      "text": "like i did a mix recently where i'm like there's nothing on the drum bus somehow",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3025.993211,
+      "endSec": 3026.393211,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3026.393211,
+      "endSec": 3026.6932110000002,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3026.6932110000002,
+      "endSec": 3027.0932110000003,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3027.0932110000003,
+      "endSec": 3028.243211,
+      "text": "made it work i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3028.243211,
+      "endSec": 3028.4432110000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3028.4432110000002,
+      "endSec": 3031.993211,
+      "text": "don't know or maybe i added one thing at the end like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3031.993211,
+      "endSec": 3032.0932110000003,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3032.0932110000003,
+      "endSec": 3038.993211,
+      "text": "uh like by the by the final mix there was like a compressor on or something like that but yeah yeah sometimes i'll impress myself",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3038.993211,
+      "endSec": 3039.293211,
+      "text": "with I've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3039.293211,
+      "endSec": 3039.4432110000002,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3039.4432110000002,
+      "endSec": 3039.9432110000002,
+      "text": "definitely love used a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3039.9432110000002,
+      "endSec": 3040.043211,
+      "text": "eqing",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3040.043211,
+      "endSec": 3041.243211,
+      "text": "plugin to kick drum throughout for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3041.243211,
+      "endSec": 3041.3432110000003,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3041.3432110000003,
+      "endSec": 3042.043211,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3042.043211,
+      "endSec": 3042.143211,
+      "text": "don't",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3042.143211,
+      "endSec": 3042.543211,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3042.543211,
+      "endSec": 3044.6932110000002,
+      "text": "know what it is about that i could just do that for",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3044.6932110000002,
+      "endSec": 3045.043211,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3045.043211,
+      "endSec": 3052.519211,
+      "text": "like hours and i gotta be like i gotta stop doing this kick Okay, just love it. It's the first only unmuted thing in the whole song",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3053.169211,
+      "endSec": 3072.819211,
+      "text": "i hear you yeah i think i think it's like i do i do the plug-in thing but not nearly as aggressively until i start to welcome everybody to the party and then i start being pretty aggressive but like yeah i want i want the drums and the bass to be able to carry a whole song like you're saying just on their own um want the drums and the vocal to be able to do that it's it depends on the genre but usually like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3072.855211,
+      "endSec": 3081.805211,
+      "text": "like synths and guitars and all that kind of stuff those are those come in to backfill for like our genre i feel like if i was doing acdc kind of rock music it's totally different vibe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3081.805211,
+      "endSec": 3083.305211,
+      "text": "just on mute everything yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3083.305211,
+      "endSec": 3090.369211,
+      "text": "yeah exactly because like and it also would probably be like all recorded really well and there wouldn't be that many tracks and be like all right old",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3090.369211,
+      "endSec": 3090.919211,
+      "text": "yeah so",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3090.919211,
+      "endSec": 3091.469211,
+      "text": "school early",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3091.469211,
+      "endSec": 3093.419211,
+      "text": "you add vocals in early you're",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3093.419211,
+      "endSec": 3093.519211,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3093.519211,
+      "endSec": 3094.519211,
+      "text": "saying yeah i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3094.519211,
+      "endSec": 3095.119211,
+      "text": "not necessarily",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3095.119211,
+      "endSec": 3095.469211,
+      "text": "need to start doing",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3095.469211,
+      "endSec": 3095.719211,
+      "text": "not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3095.719211,
+      "endSec": 3096.119211,
+      "text": "that i think",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3096.119211,
+      "endSec": 3113.8452110000003,
+      "text": "necessarily like constant you know i'll mute them sometimes still but like i like to get the sense of like okay what are we doing here like it's sometimes sometimes like the drums will indicate like hey i want to be big i want to be stadium i want to like really and then you pull and the vocals are all whispery and we're like whoa wait Wait, I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3113.8452110000003,
+      "endSec": 3114.295211,
+      "text": "Mm,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3114.295211,
+      "endSec": 3114.495211,
+      "text": "can't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3114.495211,
+      "endSec": 3114.795211,
+      "text": "right,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3114.795211,
+      "endSec": 3114.8452110000003,
+      "text": "tricking.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3114.8452110000003,
+      "endSec": 3122.975211,
+      "text": "right. Yeah. because i try to get the like i was saying earlier like i think of it as like a instrumental like if i were to mute the vocals i want the instrumental to",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3122.975211,
+      "endSec": 3123.3252110000003,
+      "text": "yeah yo",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3123.3252110000003,
+      "endSec": 3123.475211,
+      "text": "be like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3123.475211,
+      "endSec": 3125.025211,
+      "text": "100 i totally agree with that for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3125.025211,
+      "endSec": 3127.525211,
+      "text": "a beat or whatever quote unquote a but beat",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3127.525211,
+      "endSec": 3130.225211,
+      "text": "then again sometimes sometimes sometimes uh that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3130.225211,
+      "endSec": 3130.425211,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3130.425211,
+      "endSec": 3134.225211,
+      "text": "can be a trap because like you want to have enough room for the vocal and you want the vocal to be the star you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3134.225211,
+      "endSec": 3134.275211,
+      "text": "of",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3134.275211,
+      "endSec": 3143.025211,
+      "text": "know but i agree course with you like yeah so if i'm gonna trade off i would definitely trade off a worse instrumental to make the vocal the star like if the if the instrumental felt a little like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3143.3832110000003,
+      "endSec": 3156.733211,
+      "text": "like little sad um that actually might be sometimes a good sign uh not always but sometimes depends on the vibe but it is funny like talking about mixing is really funny because it is so different every single song because they all want different things broad strokes that's usually how i approach it at least",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3156.733211,
+      "endSec": 3169.611211,
+      "text": "yeah i feel like i'm just now getting to the point well not just now but in the last year or two getting to the point where i can kind of like recreate like there's consistency like i'm not just like going through a bunch of like like presets for",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3169.611211,
+      "endSec": 3169.911211,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3169.911211,
+      "endSec": 3171.9612110000003,
+      "text": "like on like on like ozone or something",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3171.9612110000003,
+      "endSec": 3172.161211,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3172.161211,
+      "endSec": 3182.611211,
+      "text": "to like see if the song like finally feels good or whatever oh yeah that's like 5k-ish or this is like 600 hertz or like whatever like it used to be such a like a guessing game um",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3182.611211,
+      "endSec": 3183.661211,
+      "text": "totally yeah right and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3183.661211,
+      "endSec": 3184.761211,
+      "text": "yeah so it just",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3184.761211,
+      "endSec": 3184.911211,
+      "text": "then it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.911211,
+      "endSec": 3184.9612110000003,
+      "text": "really",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3184.9612110000003,
+      "endSec": 3185.111211,
+      "text": "so easy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3185.111211,
+      "endSec": 3187.361211,
+      "text": "just takes yeah now it's just like right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3187.361211,
+      "endSec": 3199.831211,
+      "text": "you get that intuition you're like you get the feeling in your gut you're like too much weight right here pull it down nailed it like before you had to be like on pro q broke you and you're like kind of like doing the solo thing and dragging it around like sweeping it around like oh it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3199.831211,
+      "endSec": 3199.881211,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3199.881211,
+      "endSec": 3199.9812110000003,
+      "text": "over here",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3199.9812110000003,
+      "endSec": 3201.831211,
+      "text": "never do that yeah i never do that anymore",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3201.831211,
+      "endSec": 3203.131211,
+      "text": "when i was early on early on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3203.131211,
+      "endSec": 3203.181211,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3203.181211,
+      "endSec": 3203.431211,
+      "text": "i was all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3203.431211,
+      "endSec": 3203.531211,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3203.531211,
+      "endSec": 3203.831211,
+      "text": "i had",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3203.831211,
+      "endSec": 3204.131211,
+      "text": "yeah to and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3204.131211,
+      "endSec": 3204.9812110000003,
+      "text": "i had to yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3204.9812110000003,
+      "endSec": 3209.631211,
+      "text": "then i'm just like oh my god there's so many there's so many gross frequencies like i gotta get rid of all of them",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3209.631211,
+      "endSec": 3209.681211,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3209.681211,
+      "endSec": 3210.081211,
+      "text": "you know and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3210.081211,
+      "endSec": 3210.281211,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3210.281211,
+      "endSec": 3213.081211,
+      "text": "then the whole thing is just like deflated yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3213.381211,
+      "endSec": 3224.013211,
+      "text": "totally and one of the things that uh set my mind right for that was live mixing it's Mm. like people do some of that for live mixing for like the toms sound good you know it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3224.013211,
+      "endSec": 3224.2132110000002,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3224.2132110000002,
+      "endSec": 3238.563211,
+      "text": "live that are just kind of loud and sounds good like in recording it's like okay i gotta like clean up all of these and roll that off and you know get that tom really tight and whatever and it's like you need to do all that work for it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3239.063211,
+      "endSec": 3239.063211,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3239.063211,
+      "endSec": 3239.363211,
+      "text": "especially",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3239.363211,
+      "endSec": 3239.563211,
+      "text": "yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3239.563211,
+      "endSec": 3239.663211,
+      "text": "with",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3239.663211,
+      "endSec": 3239.763211,
+      "text": "right",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3239.763211,
+      "endSec": 3244.263211,
+      "text": "recorded okay if it's recorded poorly then yes unfortunately you have to do all the work yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3244.263211,
+      "endSec": 3249.013211,
+      "text": "right right yeah sometimes i had a mix where the lore tom was",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3249.013211,
+      "endSec": 3249.4632110000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3249.4632110000002,
+      "endSec": 3251.7132110000002,
+      "text": "resonating of course uh but",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3251.7132110000002,
+      "endSec": 3252.163211,
+      "text": "totally exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3252.163211,
+      "endSec": 3254.363211,
+      "text": "it sounded so sick that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3254.363211,
+      "endSec": 3254.613211,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3254.613211,
+      "endSec": 3258.863211,
+      "text": "i like basically put it in like the center and it was",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3258.863211,
+      "endSec": 3258.9632110000002,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3258.9632110000002,
+      "endSec": 3269.271211,
+      "text": "like it was just i can't even explain it was just dope it just sounded Sick and so I basically added like a floor tom sample for",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3269.271211,
+      "endSec": 3269.421211,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3269.421211,
+      "endSec": 3281.121211,
+      "text": "there to be like the real floor tom on like the right ear uh like with trigger or whatever because i'm like i need this to be in the center because it's just sick played so well with maybe like the key of the song or something",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3281.121211,
+      "endSec": 3282.071211,
+      "text": "yeah yeah yeah yeah that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3282.071211,
+      "endSec": 3286.871211,
+      "text": "it really felt filled in this sort of like foundation really filled out the landscape of the drums",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3287.371211,
+      "endSec": 3300.025211,
+      "text": "well said it also points to like don't just do the thing always like like the easiest thing to do is just strip silence off it goes it's like but you never listened to it you did something without listening to it like how dare you like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3300.025211,
+      "endSec": 3300.925211,
+      "text": "Right, right, right.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3300.925211,
+      "endSec": 3305.975211,
+      "text": "low end scooping out low end can be the best can be a total trap it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3305.975211,
+      "endSec": 3308.775211,
+      "text": "Yeah, low end is just a beast of a",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3308.775211,
+      "endSec": 3311.125211,
+      "text": "a beast we do whole podcasts on that all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3311.125211,
+      "endSec": 3311.275211,
+      "text": "tan.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3311.275211,
+      "endSec": 3320.677211,
+      "text": "right so Tommaso this show is called love music more and this segment is called love music why i'm excited to ask you this question Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3320.677211,
+      "endSec": 3330.227211,
+      "text": "man that's such a difficult question i sometimes ask myself and i knew this was coming too and i didn't really prepare for it but and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3330.227211,
+      "endSec": 3331.127211,
+      "text": "I want to sneak it on you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3331.127211,
+      "endSec": 3336.077211,
+      "text": "sometimes i just i genuinely ask myself sometimes i'm like do i love music because like",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3336.7272110000004,
+      "endSec": 3342.627211,
+      "text": "I don't I don't necessarily like listen to a ton of music if I've been working on music a lot and",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3342.627211,
+      "endSec": 3342.927211,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3342.927211,
+      "endSec": 3362.627211,
+      "text": "I work on a lot of music all the time so like it's like I don't know if I chose music it's almost like it feels like music chose me and I know that sounds so cliche but it's like it's just always been part of my like consciousness like I can't even remember a time where like I wasn't into music my aunt said that when I was like a baby I had this like little",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3363.063211,
+      "endSec": 3388.063211,
+      "text": "xylophone toy and like i would hear these melodies like on the tv or whatever and i would try to like recreate them on the the xylophone and i could do it apparently i mean i don't know if there's probably like five notes on the thing but apparently uh she says that i could do it so i feel like i just always gravitated towards it and like it was just part such a part of my identity when i was a kid yeah it really shaped my upbringing in a way",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3388.215211,
+      "endSec": 3409.3652110000003,
+      "text": "um i don't know who i am without music even though i it's almost like do i love music or is it just kind of like part of like my everyday sort of like i just live and breathe it i think and i'm very blessed and to be in a position to have my life kind of taken me down this this road i get to do what i love it's almost like i am music i don't know if that answers the question but that's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3409.3652110000003,
+      "endSec": 3410.715211,
+      "text": "It does. I've actually been waiting",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3410.715211,
+      "endSec": 3410.765211,
+      "text": "what",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3410.765211,
+      "endSec": 3414.8072110000003,
+      "text": "for somebody to give this answer because it's like the question of like, do you love air? Do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3414.8072110000003,
+      "endSec": 3415.857211,
+      "text": "yeah right it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3415.857211,
+      "endSec": 3416.8072110000003,
+      "text": "you love light?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3416.8072110000003,
+      "endSec": 3427.257211,
+      "text": "and then it's just like everyone loves music it's like no no shit it's like my uh sometimes I think that like what I do is so like selfish",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3428.215211,
+      "endSec": 3428.215211,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3428.215211,
+      "endSec": 3449.815211,
+      "text": "because all i do is just like hey guys check out what i made you know and everyone's like cool uh or as like my mom is like a doctor and she like actually saved lives today or whatever um but you know art you know art i'm not obviously art is important it's necessary for like the human experience and like we can't",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3450.327211,
+      "endSec": 3455.777211,
+      "text": "escape it but yeah I don't know what else to say I could talk about we could have started with this question and probably",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3455.777211,
+      "endSec": 3455.827211,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3455.827211,
+      "endSec": 3456.227211,
+      "text": "still be talking",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3456.227211,
+      "endSec": 3456.427211,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3456.427211,
+      "endSec": 3457.577211,
+      "text": "about it so yeah",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3457.577211,
+      "endSec": 3475.351211,
+      "text": "and so that's a little much like you can't can't come on that strong you know hey why do you love music i also wonder about like music used to be a very apprenticeship based like a different kind like would beethoven say that he loved music it's like he was music but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3475.351211,
+      "endSec": 3475.451211,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3475.451211,
+      "endSec": 3478.0012110000002,
+      "text": "like do we i don't know i i find",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3478.0012110000002,
+      "endSec": 3478.351211,
+      "text": "Yeah,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3478.351211,
+      "endSec": 3478.801211,
+      "text": "this that's very interesting",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3478.801211,
+      "endSec": 3479.051211,
+      "text": "a good question.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3479.051211,
+      "endSec": 3480.4012110000003,
+      "text": "it's like a vocation certainly but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3480.4012110000003,
+      "endSec": 3480.601211,
+      "text": "Yeah.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3480.601211,
+      "endSec": 3481.351211,
+      "text": "is it yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3481.975211,
+      "endSec": 3483.525211,
+      "text": "or like martial arts maybe it's",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3483.525211,
+      "endSec": 3483.875211,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3483.875211,
+      "endSec": 3500.775211,
+      "text": "like do you love jiu-jitsu or whatever or like is this just like your way of i don't know if you're like really hardcore about it you know i genuinely think music chose me that i've been lucky enough to do it like essentially full-time if you include like the teaching stuff that",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3500.775211,
+      "endSec": 3501.025211,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3501.025211,
+      "endSec": 3501.125211,
+      "text": "i",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3501.125211,
+      "endSec": 3501.375211,
+      "text": "of course.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3501.375211,
+      "endSec": 3510.650632686747,
+      "text": "i'm just lucky enough to do it every day and so just part of my everyday experience and it's my job I do feel like it chose me. I would have chosen it back.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3510.650632686747,
+      "endSec": 3525.395211,
+      "text": "But yeah, I do ask myself if I love music sometimes or not, because I don't listen to sometimes I'm like, I need new music to listen to. And like, there's so many albums that, you know, take me out sometimes that I'm just like, do I even like music? Like what's going on?",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3525.395211,
+      "endSec": 3530.015211,
+      "text": "Ha, ha, ha, ha. Well,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3530.015211,
+      "endSec": 3530.215211,
+      "text": "Um,",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3530.215211,
+      "endSec": 3533.015211,
+      "text": "but then again, exactly. this is love, right? It's got to, it's got seasons.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3533.415211,
+      "endSec": 3533.915211,
+      "text": "Right.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3534.815211,
+      "endSec": 3537.715211,
+      "text": "I'll ask you that again in like 10 years. Yes, We'll see if you yes, were like,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3537.715211,
+      "endSec": 3543.565211,
+      "text": "I'll be back in 10 years. Maybe I'll have a more definitive answer. I'll have just a one liner.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3543.565211,
+      "endSec": 3548.015211,
+      "text": "Exactly. I'll have more gray in my chin. So where can people listen to your music? Where can they connect with you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3548.165211,
+      "endSec": 3555.515211,
+      "text": "Sure. So my solo project is called Tommaso, T-O-M-M-A-S-O, all caps. That's my first name.",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3555.515211,
+      "endSec": 3583.705211,
+      "text": "I am Chan Fuze is my other project that's a C-H-A-N space Fuze F-U-Z-E and I have a playlist on Spotify called produced by Tommaso which is just pretty much all of it everything I've done in the last few years and probably the best place to connect is Instagram just send me a DM if you want to work together or just say hello and yeah it's probably the best that's that's it awesome",
+      "speaker": "TOMMASO"
+    },
+    {
+      "startSec": 3583.705211,
+      "endSec": 3587.055211,
+      "text": "Hell yeah, man. Well, thank you so much for hopping on the pod. This is a super fun combo.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3587.755211,
+      "endSec": 3589.455211,
+      "text": "yeah thank you so much this is great",
+      "speaker": "TOMMASO"
+    }
+  ],
+  "correctionsApplied": [
+    {
+      "id": "fuzzy-host-name",
+      "count": 1,
+      "note": "Fuzzy host name (rapidfuzz) (87.5%): 'scoobert doobert' -> 'Scoobert Doobert'"
+    }
+  ]
+}

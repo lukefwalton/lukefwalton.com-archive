@@ -1,0 +1,2718 @@
+{
+  "schemaVersion": "v1",
+  "slug": "harry-terrell",
+  "title": "A Universe Of Groove with Harry Terrell (Still Woozy, Maggie Rogers, The Breathing Effect)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/A-Universe-Of-Groove-with-Harry-Terrell-Still-Woozy--Maggie-Rogers--The-Breathing-Effect-e37jn8c",
+  "contentStartSec": 137.908,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T22:04:30.156Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 137.908,
+      "endSec": 145.10799999999998,
+      "text": "What's good, everybody? Welcome back to Love Music More. I am Scoobert Doobert, and I am joined with Harry Terrell. What's up, Chef Harry T?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 145.308,
+      "endSec": 148.458,
+      "text": "What's going on happy to be here with you Scoob",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 148.75799999999998,
+      "endSec": 160.658,
+      "text": "I'm so excited to talk to you because I was just listening to your latest single, and I was thinking a lot about drum tone and where we're at in 2025 and just how you were nailing this human.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 160.658,
+      "endSec": 179.122,
+      "text": "touch to the instrument that I think is finally coming back around in a really big way so I'm just excited to talk to you about drum kit about the evolution of your career about all the people that you work with which is an incredible community and yeah get to the end of it and hopefully the guests love music more at the end of it too yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 179.122,
+      "endSec": 180.42200000000003,
+      "text": "Sweet. I love it.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 180.872,
+      "endSec": 196.86,
+      "text": "man so so yeah that's I think that's where my first question would be like what where do you think drums are at where do you think Like the musical vibe out there in the ethos where it's sitting and like, how are you trying to and actively contributing to the direction the music's going?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 196.96,
+      "endSec": 211.66000000000003,
+      "text": "Oh man. Well, that last part you might have to answer for me, but I guess I'll first start by saying that even though it's, you know, on the surface of things, it sort of feels like there's this AI drum machine samples takeover.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 211.66000000000003,
+      "endSec": 240.504,
+      "text": "I still feel like drums are very alive and well just in LA alone I mean there's so many amazing drummers doing very very cool inspiring stuff so many producers that just jump to the the splice library you know as quick as they possibly can but I mean, I include myself in this, but the use of electronics and samples and sort of new like methodologies of recording drums, producing drums, whatever,",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 240.554,
+      "endSec": 255.804,
+      "text": "I think has the like combination of technologies available, I feel like has sort of allowed for some very cool new techniques and things that people are trying that I've heard. I don't know, it's so hard to say right now because everything is like.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 255.804,
+      "endSec": 280.872,
+      "text": "the music industry the world is everything is so in flux right now that i don't really know what the like future of drumming looks like but i feel like even though everything is so messed up it's like people are still constantly searching for new sources of inspiration and you know new approaches i guess as far as what i'm doing i mean i'm i'm mostly inspired by",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 281.748,
+      "endSec": 301.39799999999997,
+      "text": "70s golden age of recording you know kind of drum tones then also like sampled j dilla style hip-hop drums kind of newer golden age of recording almost like whatever 2010s and kind of just this combo of like of like lo-fi and hi-fi and everyone's looking for like the fattest",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 302.228,
+      "endSec": 316.528,
+      "text": "kick drum you know like some stuff like like tame impala's currents you know that kind of drum sound that like very much permeated like indie music producer tone choices yeah i would say those are those are kind of",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 317.236,
+      "endSec": 330.936,
+      "text": "things that i absorb into and then have put into my workflow you know like the use of like cassette and recordings um especially with drums and like how dead to make the drums how much breathing room you want the drums to have you know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 331.186,
+      "endSec": 347.666,
+      "text": "so i think those are cool things to dig into a little bit because some people might just hear and be like sounds cool sounds like now sounds by me they might not be perceiving like dead amount of reverb and things like that like How do you go about it? What does that actually look like for somebody that maybe has never been inside of a recording studio?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 347.666,
+      "endSec": 355.01599999999996,
+      "text": "Like, how are you having that as an end goal and actually like getting there with mic placement or plugins or gating or like what you have to?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 355.26599999999996,
+      "endSec": 369.46599999999995,
+      "text": "A huge thing for me that I got to shout out my OG drum teacher Dan Schnell because I'm at this point in my ethos, I'm still all about just like getting it as close as possible at the source.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 369.46599999999995,
+      "endSec": 397.754,
+      "text": "first things first you know tune the drums up and make sure that with the microphone because the microphone is just capturing the air that you're making by hitting the drum right so if you can get the hit right then it makes it a lot easier on a microphone so uh yeah i gotta shout out dan chanel for teaching me how to tune drums properly then once you kind of get the drums for me once i get the drums at like the pitch that i want them or sort of like almost like i don't want to say genre specific",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 397.908,
+      "endSec": 423.608,
+      "text": "specific but like style specific you know if i'm like going for like a kind of like motown sounding break or something like i'll start with the drums like okay which because i have like five kits you know like okay which kit is going to get me to that to that sound that i'm looking for as quickly as possible from the from the get-go instead of like trying to transform you know something else into what i'm looking for",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 423.608,
+      "endSec": 424.058,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 424.212,
+      "endSec": 429.762,
+      "text": "i'm trying to think of like a good like a i feel like there's a good food analogy or something where it'd be like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 429.762,
+      "endSec": 433.462,
+      "text": "like like going from the sauce versus like the ingredients of it maybe yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 433.462,
+      "endSec": 449.512,
+      "text": "yeah or like like if you want to make like a nice fresh salad you know you got to get the right kind of lettuce to start you know uh depends what you like if you don't like if you're trying to make like a caesar salad but you bought like arugula like it's going to be a different thing you know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 449.94,
+      "endSec": 468.39,
+      "text": "and then i'll use a various array of tools and like kind of garbage and like old clothes and random shit that i have to and also like also like moon gels and there's like a couple like very drummer products that i have that i use to like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 469.108,
+      "endSec": 483.808,
+      "text": "basically reduce overtones that are building up in certain ways that i don't like or things ringing out that i can i really do like every part of the music process for myself at least also for other people but for myself i do it all and so like when i'm like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 484.66,
+      "endSec": 503.21200000000005,
+      "text": "i know that i was when i did that one mix on that one song where i didn't think about this early on it was a pain in the ass later Yes. so now i'm like get ahead of it so when i get down the line i'm like making it easier on myself it's like what's the sound i want what what i want it to sound like in the end and like starting somewhere",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 503.21200000000005,
+      "endSec": 504.262,
+      "text": "mm-hmm i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 504.262,
+      "endSec": 506.21200000000005,
+      "text": "that will help me later.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 506.71200000000005,
+      "endSec": 529.7620000000001,
+      "text": "actually think that's one of the things like going back to that first question that helps me define where we're at musically right now is i think there are more musicians that think like that than ever before because we all have to wear different hats everybody's mixing everybody's doing everything just because you have to and it's also fun like we can like those things i think used to be so reserved for the people like in like literal white coats and now it's so democratized you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 529.716,
+      "endSec": 555.316,
+      "text": "is to the extent where yeah we're all we all know what it's like to have a snare drum that just can't sit in a mix or you're you're like having to fight between two extremes where you're like wanting to gate things because they're ringing out too much but at the same time you're losing like ghost notes you're losing some of the vibe and the dynamics and then when you have a whole bunch of people in a room or a bunch of people working on an individual track that all have that individual experience that's it's pretty powerful and i think it overcomes some some things in the past",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 555.54,
+      "endSec": 580.9399999999999,
+      "text": "absolutely yeah i mean i've i've been noticing that more and more recently it's like everyone i meet that is like keeps themselves inspired and busy and just like excited about what's going on i feel like they do so many people do so many things it's like oh yeah i like direct music videos but i'm also like an artist and i also like do lights and i also like work at this shop and i like or whatever like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 580.9399999999999,
+      "endSec": 581.1899999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 581.1899999999999,
+      "endSec": 601.3100000000001,
+      "text": "i don't know i feel like everyone is just yeah had people who are you recording and producing and mixing and mastering and also like work started a label and like like it's just like everyone is doing so much stuff right now which is obviously like a product of like extreme hyper capitalism and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 601.3100000000001,
+      "endSec": 611.61,
+      "text": "Yeah like the cost of living has increased and like the the attention span of the entire ether of humans is like shortened like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 612.564,
+      "endSec": 620.6139999999999,
+      "text": "so many times over that it's like you have to be doing all this stuff to like stay tapped into like a culture's movement so fast",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 621.2139999999999,
+      "endSec": 639.1139999999999,
+      "text": "yeah i'm also super curious too because like when i was touring more it my life was so up and down based on like if i had a tour or you know and then i just like trying to figure out other things from teaching to recording or whatever to like create some sort of floor in my life so it wasn't like i made no money this month",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 639.604,
+      "endSec": 656.0540000000001,
+      "text": "um what is it what is it like as a touring musician now in terms of like you have your own project you have your duo you have you know session work and touring and like how do you juggle all that how do you prioritize things and how has it changed maybe pre versus post pandemic yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 656.0540000000001,
+      "endSec": 664.254,
+      "text": "Sure. Yeah. Pre-pandemic was, I mean, the answer is there's no way around the instability, right? It's just",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 664.254,
+      "endSec": 664.4540000000001,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 665.172,
+      "endSec": 689.8299999999999,
+      "text": "The way the way that it is is that it's just You're a freelancer, right? Right. So it's like the work comes and then it goes and then more work comes and then it goes but it's also like at the same time you're and I try not to i try not to make myself feel too sterile but at a certain there's a certain degree to which you have to think of yourself like as a business right which like nobody wants you",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 689.8299999999999,
+      "endSec": 690.0799999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 690.0799999999999,
+      "endSec": 706.03,
+      "text": "know no one is excited no artist is excited about doing that but it's like you kind of have to and so it's like the for me it is absolutely whiplash every time i'm like touring and i'm back there's a there's a momentum whiplash because it's like when when you're touring it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 705.972,
+      "endSec": 723.072,
+      "text": "like especially at like a certain level it's you know you have to be here at this time and here at this time and everyone shows up to do their job and it's like there's this it's this weird mix of you're obviously in a different place every day and there's different settings and different surroundings but it's pretty much a routine",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 724.5,
+      "endSec": 751.6,
+      "text": "like to a certain degree so there is a routine but it's also you're not in your own space so your nervous system is sort of like always activated so then that that whole thing sort of entirely flips where all of a sudden your surroundings are the same are the same every day and they're familiar and comfortable but then you don't have the routine so a few things for me that have really like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 752.724,
+      "endSec": 766.1740000000001,
+      "text": "helped to keep my my head on straight is doing what i can to keep the momentum going like so so like sometimes sometimes that involves like not really telling people that i'm gone so that they don't really know so when",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 766.1740000000001,
+      "endSec": 766.6740000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 766.6740000000001,
+      "endSec": 778.4240000000001,
+      "text": "i get back it's like i kind of was never gone which that one doesn't really work but i've tried it um but yeah like trying to set up sessions for when i'm home and even if it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 779.54,
+      "endSec": 789.04,
+      "text": "to me it's like like yes musicians should high value offering to the world and should be paid for that and whatever but it's also like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 789.94,
+      "endSec": 797.84,
+      "text": "if there's something i want to do just to keep my momentum going i'm not the i'm not really like trying to hammer out the rate you know what i mean i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 797.84,
+      "endSec": 797.94,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 797.94,
+      "endSec": 798.1400000000001,
+      "text": "just want",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 798.1400000000001,
+      "endSec": 798.24,
+      "text": "I know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 798.24,
+      "endSec": 798.5400000000001,
+      "text": "to what be you doing",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 798.5400000000001,
+      "endSec": 798.6400000000001,
+      "text": "mean.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 798.6400000000001,
+      "endSec": 800.2900000000001,
+      "text": "stuff uh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 800.2900000000001,
+      "endSec": 800.44,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 800.44,
+      "endSec": 817.7900000000001,
+      "text": "and you know you never know where anything leads that's that's another thing it kind of goes back to the like thinking of yourself as a business like you have to put in sweat equity into your business you know which has been a huge thing for me and so so many things that i've done for no money or because they seemed exciting or because",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 819.38,
+      "endSec": 836.38,
+      "text": "may i don't know whatever i was interested uh you know money aside have led to things that were good for my business you know down the line and so i really try to just kind of take it one punch at a time and just be like do i want to do this",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 837.396,
+      "endSec": 865.2959999999999,
+      "text": "like period and kind of the answer is no no matter what the price tag is i'm kind of out and if the answer is yes no matter what the price tag is and i'm probably another thing is the the actual like personal wellness stuff like making sure i'm not eating like shit while i'm traveling um trying to keep up some sort of stretch slash yoga routine um which is really hard to find the time for but when i do",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 886.6196655,
+      "endSec": 898.4196655000001,
+      "text": "at the end of the day it's like if there's not enough time to sleep there just isn't enough time to sleep and that's you just go and then you can recharge you'll be able to recharge yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 898.4196655000001,
+      "endSec": 920.4636655,
+      "text": "And I really like that concept of momentum with as much balance as you can, like centering yourself as much as you can on that like. because just like momentum can come both ways you can have momentum for eating poorly like for whatever reason i don't know what it is the more like the more days in a row that i eat out the more that my brain is like i need like more salt fat sugar it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 920.4636655,
+      "endSec": 921.0136655,
+      "text": "Interesting.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 921.0136655,
+      "endSec": 922.2136655,
+      "text": "just starts like looping",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 922.2136655,
+      "endSec": 922.3636655,
+      "text": "It's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 922.3636655,
+      "endSec": 922.5136655,
+      "text": "in that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 922.5136655,
+      "endSec": 922.6136655,
+      "text": "like compounds",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 922.6136655,
+      "endSec": 922.9136655,
+      "text": "direction exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 922.9136655,
+      "endSec": 923.4136655,
+      "text": "on itself.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 923.4136655,
+      "endSec": 941.3636655,
+      "text": "exactly i start to crave those things and i'm like whoa i gotta like bring it back but um same thing with like actually getting work and staying in it and like having the emails coming in and stuff like that i've had moments where they just dried up and you have to create your own again otherwise it just won't come back",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 941.8516655,
+      "endSec": 946.7016655,
+      "text": "and a big thing for me as well is not waiting around for",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 946.7016655,
+      "endSec": 947.1516655,
+      "text": "You're cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 947.1516655,
+      "endSec": 969.9756655,
+      "text": "that stuff you know like yeah of course the emails are going to drive someone there's going to be a month where no one has stuff that they want you to be doing so it's like you wake up on monday with no plans it's like okay do i just sit around and wait all day well no what am i inspired to do that would also maybe be like productive for my own well-being my own my business whatever",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 971.3236655000001,
+      "endSec": 984.048317310585,
+      "text": "What's good guys Scoobert Doobert here for the love music more podcast and I want to let you in on a little secret one of my favorite new things Minuendo lossless earplugs So these are really really really cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 984.048317310585,
+      "endSec": 1007.1796655,
+      "text": "I've got two of them here It comes in this awesome sweet box, but it comes with a bunch of little goodies like carrying case tether Cleaning tools, but the real tech is in these little tiny lossless earplugs My favorite thing about it is, one, you can swap out any of the included tips. So depending on the size of your ear canal, we're all built different, you can get a nice comfortable fit.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1007.1796655,
+      "endSec": 1026.9296655,
+      "text": "But there's also this little lever on these adjustable versions that can go from 7 to 25 decibels of cutting. So depending on if you're listening to new metal or jazz, you can just hit the little lever and adjust in real time. And I think that's really, really cool. You know, for the longest time I was listening in those awful foam earplugs and it makes the music sound like that. It just...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1026.9296655,
+      "endSec": 1052.1836655,
+      "text": "and it just cuts off all of those high frequencies um and so i was always tempted to sneak them out a little bit oh it's my favorite song no ear plugs and you get hearing damage you have tinnitus after the show and then you come back you want to work in the studio and guess what your ears aren't right and that's why i love minuedo because you can just pop these in and have full full full fidelity with these lossless ear plugs they're two different versions one is adjustable with a little lever and then this one is fixed",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1052.4436655,
+      "endSec": 1064.8436655,
+      "text": "That's 17 decibels. So check out minuendo, M-I-N-U-E-N-D-O dot com or you can search them on Amazon and find minnuendo earplugs today. Get cracking.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1065.8436655,
+      "endSec": 1079.5596655,
+      "text": "I just finished up or I'm almost finished up with a solo record, which has basically been something I've been working on for years and have like. i sort of fell off this sort of happened to me where like Okay. the momentum on it kind of stops and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1079.5596655,
+      "endSec": 1079.9096655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1079.9096655,
+      "endSec": 1100.5596655,
+      "text": "it was really hard to find it again and like sort of a year or year and a half where i was really busy with other stuff went by where i didn't even think about the solo stuff i like wasn't even and i would you know i'd think like once a month like oh man i wonder how it sounds like maybe maybe i gotta get back to that and then there was a point where i had a couple months free i was like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1101.1476655000001,
+      "endSec": 1122.9976655,
+      "text": "let's go this is the time open that shit up and then all of a sudden where i had i had a month free i think it was like december or january or something like that last year and i could have woken up and been like oh man what am i gonna do today but instead it was like okay opening up that session gonna gotta add this and then today it's like oh now i'm starting",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1123.7076655,
+      "endSec": 1144.9076655,
+      "text": "now that i've given myself enough time to look at this thing as a whole piece my brain is starting to do the work itself and i feel the momentum and then what happened is i had a month of touring at the end of that period and i totally lost the momentum on it and i got home and i was like oh i don't even want to hear that i don't even know whatever and it took the",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1145.7556655,
+      "endSec": 1167.9416655,
+      "text": "uh it took me showing it to my friend who then was like dude this is sick what are you going to do with it and i was like i don't know i think i'm going to abandon it he was like no dude you gotta finish this like do you want help and i was like i would actually love some help and so he came over his name is landon fleshman he's great he goes by uh boy willows he came over and just like helped me finish stuff and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1167.9416655,
+      "endSec": 1168.3916655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.3916655,
+      "endSec": 1177.0916655,
+      "text": "then basically by the end of this one like this this second two-week period of this year i was almost done with the record and he and i wrote a new song together which was great",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1177.8516655,
+      "endSec": 1180.7516655,
+      "text": "Beautiful. That's a beautiful record. I really, really loved listening",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1180.7516655,
+      "endSec": 1181.2016655,
+      "text": "Thank",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1181.2016655,
+      "endSec": 1181.2516655,
+      "text": "to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1181.2516655,
+      "endSec": 1181.4016655,
+      "text": "you.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1181.4016655,
+      "endSec": 1183.2516655,
+      "text": "it. I'm super excited for everyone to hear it as well.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1183.2516655,
+      "endSec": 1184.1516655,
+      "text": "Okay, great.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1184.1516655,
+      "endSec": 1184.3016655000001,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1184.3016655000001,
+      "endSec": 1187.6516655,
+      "text": "I'm kind of curious what your takes were.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1187.6516655,
+      "endSec": 1207.0976655,
+      "text": "for sure. I mean, yeah, I think that one of the things I found most refreshing in what your work was and also the breathing effect was just that feeling of sense of like space location, trying to find humanity, but not in a way that feels like a... I don't know, just an outright folk record or something?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1207.2476655,
+      "endSec": 1207.6976655,
+      "text": "Hmm.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1207.6976655,
+      "endSec": 1212.1976655,
+      "text": "Like something that still feels like it's in a modern electronic world, but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1212.1976655,
+      "endSec": 1212.5976655,
+      "text": "Sure.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1212.5976655,
+      "endSec": 1215.1476655000001,
+      "text": "I can hear the humans inside of it, you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1215.1476655000001,
+      "endSec": 1222.2476655,
+      "text": "Oh, man, I know? love that. I love that take. I mean, that is that is especially specific to the breathing effect, I would say,",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1222.2476655,
+      "endSec": 1222.4476655,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1222.4476655,
+      "endSec": 1222.6476655000001,
+      "text": "which",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1222.6476655000001,
+      "endSec": 1223.0476655,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1224.3156655,
+      "endSec": 1233.5156655,
+      "text": "For those listening that do not know the breathing effect is my my band with my my best friend Eli shout out Eli Goss different chairs He's he's doing some very cool stuff",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1234.0156655,
+      "endSec": 1235.9156655000002,
+      "text": "And that was the song we were talking about, iPod Dealer.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1235.9156655000002,
+      "endSec": 1244.4935098113772,
+      "text": "Yeah, iPod dealer so that song just came out two days three days ago three days ago, which we're all very excited about Eli might might join us later.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1244.4935098113772,
+      "endSec": 1270.8856655,
+      "text": "I'm not sure but yeah we we started basically the breathing effect has been eli and i for 10 plus years but then about two years ago we started playing with three other people kind of in a live setting and started actually doing some writing together which was one of the first times we had we had really done that in a band setting and that was sort of one of the our favorite things that came out of this like jam sleepover weekend that we had as a band uh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1270.8856655,
+      "endSec": 1271.2856655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1272.3796655,
+      "endSec": 1302.2596655,
+      "text": "And it was something that we totally improvised. and it just sort of it just sort of came out in like this free jam sort of setting and yeah that felt very human and we we've always sort of been especially eli is very he's very uh like directed in this kind of esoteric artist way where it's like he's always very much looking for the the human sort of distilled version of music where it's like very authentic but also pushing boundaries and also",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1302.5876655,
+      "endSec": 1309.6876655,
+      "text": "um is like of the time but not in a way that's um like cliche or something",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1309.6876655,
+      "endSec": 1309.9376655,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1309.9376655,
+      "endSec": 1310.3376655,
+      "text": "like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1310.3376655,
+      "endSec": 1310.9876655,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1310.9876655,
+      "endSec": 1311.2376655,
+      "text": "um",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1311.2376655,
+      "endSec": 1311.9876655,
+      "text": "I get what you're saying.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1311.9876655,
+      "endSec": 1320.3876655,
+      "text": "so yeah definitely that song has like this human element that we all were like attached to and we we kind of we actually this this song",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1321.2436655000001,
+      "endSec": 1348.9936655000001,
+      "text": "we did it in this jam that we we wrote it and then like the next weekend we sort of did another session where we recorded this song and we did it here in my studio that you can sort of see behind me and we were working on that for like a month and then we did a little tour last year uh pretty much our first tour ever which was really really fun and we were playing that song every night and the band was getting really tight and then at the end of the tour eli was basically like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1349.4996655,
+      "endSec": 1358.7496655,
+      "text": "dude that it's not right we didn't recapture it right it doesn't give the feeling that we we are now able to pull out of it as",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1358.7496655,
+      "endSec": 1359.0496655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1359.0496655,
+      "endSec": 1360.3996655,
+      "text": "after having played 10 shows",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1360.3996655,
+      "endSec": 1360.6496655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1360.6496655,
+      "endSec": 1373.2496655,
+      "text": "where we played i feel like we all kind of understood the song a little more and i was actually fighting him at first which is is a huge um it's it's totally our mo is like we make something",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1374.1076655000002,
+      "endSec": 1401.2076655,
+      "text": "i get attached he's pushing the boundaries is like no dude we have to like try it again and i'm like ah dude this thing and then we sort of end up deciding the way we can do it better and then we do it together and it turns out usually he's right and we were supposed to do it again and i'm like okay yeah this is the one um so yeah i really appreciate him being able to like push those boundaries all the time um but then the second when we did it after that tour we basically got back and had you",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1401.5316655000001,
+      "endSec": 1408.3316654999999,
+      "text": "like three days after we got back from that tour we recorded the song down in downtown la with um pat howard i don't know if you know pat howard",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1408.3316654999999,
+      "endSec": 1408.5816654999999,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1408.5816654999999,
+      "endSec": 1408.6816655,
+      "text": "from",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1408.6816655,
+      "endSec": 1408.7316655,
+      "text": "don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1408.7316655,
+      "endSec": 1408.7816655000001,
+      "text": "magic",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1408.7816655000001,
+      "endSec": 1408.9816655,
+      "text": "know if I do.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1408.9816655,
+      "endSec": 1417.7576655,
+      "text": "oh cool nice yeah amazing drummer producer engineer um and he's got a sweet studio in downtown la and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1417.7576655,
+      "endSec": 1418.0076655,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.0076655,
+      "endSec": 1432.0576655,
+      "text": "we basically hit him up and we're like yo dude can we record this one song with you at your studio he's got a tash cam 388 we did the we did the whole basic tracking straight to his tape machine live like with no click um",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1432.0576655,
+      "endSec": 1432.6076655000002,
+      "text": "Cool, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1432.6076655000002,
+      "endSec": 1439.2576655,
+      "text": "and it was an amazing day and it turned out so great and then we kept producing it for the next you know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1440.5396655,
+      "endSec": 1458.1396654999999,
+      "text": "few months which is like always hard because eli's busy with his solo thing i'm like touring with other artists so i'm like in and out of town and we're doing our best to like find the time to do it together which we've done pretty successfully i mean we've been a band for 12 years",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1458.1396654999999,
+      "endSec": 1458.2396655,
+      "text": "Wow,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1458.2396655,
+      "endSec": 1458.8896654999999,
+      "text": "now so it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1458.8896654999999,
+      "endSec": 1459.4896655,
+      "text": "cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1459.4896655,
+      "endSec": 1465.4396655,
+      "text": "like you know it's always like this and we've the band has transformed many times over and over again um",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1466.8116655,
+      "endSec": 1481.9616655,
+      "text": "but yeah we came out with a with a with a with an extremely yeah human dynamic sort of sounding recording um that i'm i'm really happy with it's one of my favorite things that i've ever been a part of for sure so appreciate you listening",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1481.9616655,
+      "endSec": 1482.0116655000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1482.0116655000002,
+      "endSec": 1482.4616655,
+      "text": "to it and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1482.4616655,
+      "endSec": 1482.5116655000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1482.5116655000002,
+      "endSec": 1484.2616655000002,
+      "text": "picking up on that human vibe",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1484.2616655000002,
+      "endSec": 1503.3756655000002,
+      "text": "good good i'm glad i also wanted to talk to you about um just like you're saying coming in and out of the road i know you play with still woozy Um, what, what has that been like, obviously like that. Music absolutely blew up. I'm sure that you've played some incredible rooms. What's that touring experience look like for you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1503.4756655,
+      "endSec": 1528.0176655,
+      "text": "oh man it is truly the the greatest job i've ever had um amazing crew Still Woozy his name is fen he's very very sweet and uh really talented it's basically a little family actually the bass player in the band who has been in the band since before my time even they've they've been playing together a long time she is actually his sister-in-law so",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1528.0176655,
+      "endSec": 1529.3176655000002,
+      "text": "Oh, really? I didn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1529.3176655000002,
+      "endSec": 1529.4176655,
+      "text": "it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1529.4176655,
+      "endSec": 1529.6676655,
+      "text": "know that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1529.6676655,
+      "endSec": 1549.8176655000002,
+      "text": "truly a family affair and then the newest member of the band who started playing with us was that just like yeah i guess just last year his name's caleb buchanan who i'm pretty sure you know maybe but yeah it's me caleb tawny and sven is the band and it's just such a great vibe everyone is super nice to each other and it's just very it has this family dynamic where it's like you know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1549.9476654999999,
+      "endSec": 1554.6476655000001,
+      "text": "people are not afraid to tell the truth but it's like we're laughing our asses off all the time and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1554.6476655000001,
+      "endSec": 1554.9476654999999,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1554.9476654999999,
+      "endSec": 1576.2136655,
+      "text": "people are silly and you know there's some hard moments but it's like always touring there's hard moments but yeah it's a great beyond the band it's also a great crew we have basically a 10-piece crew total love absolutely love the tour manager and our engineers it's just a great squad the the shows themselves are so fun though also stressful uh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1576.2136655,
+      "endSec": 1576.2636655000001,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1576.2636655000001,
+      "endSec": 1577.8136655,
+      "text": "specifically for me um",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1577.8136655,
+      "endSec": 1578.3136655,
+      "text": "it seems",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1578.3136655,
+      "endSec": 1578.4136655000002,
+      "text": "maybe",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1578.4136655000002,
+      "endSec": 1579.2636655000001,
+      "text": "like you have a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1579.2636655000001,
+      "endSec": 1580.4136655000002,
+      "text": "for everyone else you too but",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1580.4136655000002,
+      "endSec": 1581.5636655,
+      "text": "have a tough gig with this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1581.5636655,
+      "endSec": 1581.7136655,
+      "text": "i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1581.7136655,
+      "endSec": 1582.0636655,
+      "text": "one",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1582.0636655,
+      "endSec": 1597.9836655,
+      "text": "got a bit of a tough gig because it's like i don't we're not quite at the level where i can have a drum tech so i'm doing all my own drum teching but i'm also like uh there's like you know backing tracks so i'm like also the tracks guy and so that's all running from my riser and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1597.9836655,
+      "endSec": 1598.2836655,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1598.2836655,
+      "endSec": 1598.5836655,
+      "text": "so my",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1598.5836655,
+      "endSec": 1599.3336655,
+      "text": "cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1599.3336655,
+      "endSec": 1601.3836655,
+      "text": "and then i'm also singing background vocals",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1601.3836655,
+      "endSec": 1601.5336655,
+      "text": "for Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1601.5336655,
+      "endSec": 1601.6836655000002,
+      "text": "that second",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1601.6836655000002,
+      "endSec": 1601.9836655,
+      "text": "no way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1601.9836655,
+      "endSec": 1602.1836655000002,
+      "text": "yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1602.1836655000002,
+      "endSec": 1603.0336655,
+      "text": "I didn't know that too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1603.0336655,
+      "endSec": 1614.2836655,
+      "text": "so and then i also i'm triggering all the tracks like during the show and i have a talkback mic where i'm like telling people stuff so it's actually when you look at my i wish i had a picture of fill up of my of my",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1615.2276655,
+      "endSec": 1637.3296655,
+      "text": "space station but it's basically sitting at the then i also have all these like electronic triggers stuff like i have an spd and like i have a second kick pedal next to my acoustic kick pedal it's just an electronic kick pedal so i'm like switching back it's a very hybrid kit actually and it's it's actually doing this setup has given me a lot of ideas over the past few years um to do stuff like this uh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1637.3296655,
+      "endSec": 1637.9296654999998,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1637.9296654999998,
+      "endSec": 1656.9796655,
+      "text": "because basically what happened is i started playing with Still Woozy in 2021 and pretty much what happened is they were just like learn all the songs and i was like wait but there's all these samples what are we gonna and then i talked to the engineer guy at the time who sent me some samples and i kind of",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1657.7556654999998,
+      "endSec": 1669.4556655000001,
+      "text": "kind of built my own little hybrid kit where there's like the SPD but there's also an electronic kick pedal with the SPD but then there's also these triggers to have like layers on a bunch of the drums Yeah, and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1669.4556655000001,
+      "endSec": 1669.7556654999998,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1669.7556654999998,
+      "endSec": 1680.3556655,
+      "text": "so like each song has like a different kit and every song sounds different and then the kit changes with the MIDI playback so it's like there's it's all it's all pretty automated but yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1680.3556655,
+      "endSec": 1682.3556655,
+      "text": "Describing your space station in terms of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1682.3556655,
+      "endSec": 1682.5056654999998,
+      "text": "yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1682.5056654999998,
+      "endSec": 1682.6556655,
+      "text": "like drum",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1682.6556655,
+      "endSec": 1711.9116654999998,
+      "text": "so when you so when you when you if you like pov look at my space station it's like drums and electronics and then it's like my vocal it's like it's like this it's like my vocal mic is here and my talkback is like is like over here and the talkback's on a switch so i have to remember to like turn it on and off back and forth to like sing and then like say shit say shit to the band and then like over off to the left is like the whole tracks situation so yeah it's it's definitely a little stressful especially when it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1711.8676655,
+      "endSec": 1715.4176655,
+      "text": "like uh not now at this point we've done so many shows that it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1715.4176655,
+      "endSec": 1715.6176655,
+      "text": "like Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1715.6176655,
+      "endSec": 1724.9176655,
+      "text": "ingrained but especially in the beginning i was like okay hope this hope this works out but i actually really like my role because it's sort of like one foot in the crew as well",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1724.9176655,
+      "endSec": 1724.9676655,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1724.9676655,
+      "endSec": 1725.3176655000002,
+      "text": "so",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1725.3176655000002,
+      "endSec": 1725.4176655,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1725.4176655,
+      "endSec": 1725.6176655,
+      "text": "like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1725.6176655,
+      "endSec": 1725.6676655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1725.6676655,
+      "endSec": 1734.9176655,
+      "text": "i'm talking to our engineers a lot about like if this sound has too much of this or if like it's possible to do this or if it makes more sense to change this thing",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1740.9556655000001,
+      "endSec": 1751.1556655,
+      "text": "I've got some big news, everybody. My vinyl record is out. We didn't make a ton of these. These guys are going to sell out, and I'd love for you to get your hands on one of them because they're so dope.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1751.1556655,
+      "endSec": 1778.8393310000001,
+      "text": "they're so dope and it comes with a whole bunch of like liner notes and pictures and you know special stuff the things that really went into making this record and i want you to get your hands on it so go to scoobertdoobert.pizza or check out my instagram for a link or click the link in the show notes or the bio or wherever you're watching this to pick up your copy you know they're gonna sell out we really did not make very many of these and i want you to have it it's it's like a collector's item so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1779.291331,
+      "endSec": 1785.641331,
+      "text": "Thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1786.091331,
+      "endSec": 1790.041331,
+      "text": "There's been times where like if they're having trouble because of a weird sounding room I'll",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1790.041331,
+      "endSec": 1790.241331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1790.241331,
+      "endSec": 1814.399331,
+      "text": "like booster cut something on the electronic stuff or i'll cut a cymbal you know or whatever i mean that whole kit has given me a lot of ideas like to do stuff with ableton where you're like like using audio to trigger electronic drum layers which kind of goes back to the first thing we were talking about about how like now there's technology that allows for or like i don't know if you can see i have this i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1814.399331,
+      "endSec": 1814.749331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1814.749331,
+      "endSec": 1815.299331,
+      "text": "have this electronic",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1815.299331,
+      "endSec": 1815.3493310000001,
+      "text": "Trigger",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1815.3493310000001,
+      "endSec": 1815.499331,
+      "text": "drum",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1815.499331,
+      "endSec": 1815.5993310000001,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1815.5993310000001,
+      "endSec": 1816.149331,
+      "text": "kit set",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1816.149331,
+      "endSec": 1816.299331,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1816.299331,
+      "endSec": 1816.449331,
+      "text": "up behind",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1816.449331,
+      "endSec": 1817.283331,
+      "text": "yes, yes. Yep. Yep. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1817.283331,
+      "endSec": 1821.783331,
+      "text": "which like i don't use for the sounds that are in there i just use it as a midi controller and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1821.783331,
+      "endSec": 1822.183331,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1822.183331,
+      "endSec": 1833.033331,
+      "text": "so i have a bunch of drum kits like drum racks in ableton that i'm like controlling with that as a midi controller to sort of like give it this human feel so it doesn't just feel like i'm like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1834.075331,
+      "endSec": 1841.375331,
+      "text": "you know like i can play it like i can really play into the effect too which is one of my favorite things you know playing",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1841.375331,
+      "endSec": 1842.275331,
+      "text": "Yep, I totally know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1842.275331,
+      "endSec": 1853.6473310000001,
+      "text": "with Still Woozy has been really really good for me for for like a lot of reasons but i mean i haven't even talked about the shows are so fun mostly because well the music is great i love the music it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1853.6473310000001,
+      "endSec": 1854.947331,
+      "text": "Music yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1854.947331,
+      "endSec": 1879.947331,
+      "text": "especially great for my style my like drumming style too i just kind of kind of fit right in and sven is really cool about like he he has really good taste and you know if ever i'm overplaying he'll say like a little like maybe we could chill this out we could try this here but basically it kind of lets me have free reign and i kind of just play because i already play in a very similar style complimentary to his music so it's it was like a really good fit and he just brings the energy",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1880.155331,
+      "endSec": 1895.305331,
+      "text": "he is just jumping around especially him him and tony and caleb too i mean all of them are just running around the stage and just putting on like such a great show and the light show is really fun too and you know i mean you obviously have played quite a bit you know what you give to the audience",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1896.347331,
+      "endSec": 1921.845331,
+      "text": "is only what they give to you you know yeah it's very symbiotic relationship where it's like if they are in it it energizes you and you give it right back to them and most shows i would say that energy is extremely palpable and so that makes it really really fun um but yeah i mean we've hit some some of my absolute bucket list venues in the last year um so that's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1921.845331,
+      "endSec": 1921.945331,
+      "text": "What",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1921.945331,
+      "endSec": 1922.295331,
+      "text": "been like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1922.295331,
+      "endSec": 1923.345331,
+      "text": "are some of those? I want to hear.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1923.695331,
+      "endSec": 1924.945331,
+      "text": "uh red rocks",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1924.945331,
+      "endSec": 1925.195331,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1925.195331,
+      "endSec": 1945.645331,
+      "text": "is probably one of my favorites both greek theaters which i'm i'm an la native i grew up in la i grew up going to the greek theater i was always like oh yeah la is the one berkeley who knows about berkeley but then we got i've never been there before we played the berkeley one i was like oh my god this one is crazy and then we played the la greek",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1946.459331,
+      "endSec": 1951.209331,
+      "text": "and it was that same thing in the other direction the crowd was sort of a very la crowd and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1951.209331,
+      "endSec": 1951.659331,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1951.659331,
+      "endSec": 1956.059331,
+      "text": "they were like you know a lot of people kind of crossing their arms and being like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1956.923331,
+      "endSec": 1963.9470907911227,
+      "text": "what what do you have to offer us you know we are the great city of entertainment and entertain us it Are you not entertained?",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1963.9470907911227,
+      "endSec": 1986.887331,
+      "text": "you know that kind of thing it was still a really fun show but i definitely personally had more fun at the berkeley greek than at the la greek which i was not expecting at all because i've been going to la my whole life i was like oh my god i can't believe anyway yeah so that was that was huge there's a lot of outdoor amphitheaters that we do i guess that's kind of the size especially in the summer it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1986.887331,
+      "endSec": 1987.437331,
+      "text": "Yeah, that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1987.437331,
+      "endSec": 1987.637331,
+      "text": "like kind",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 1987.637331,
+      "endSec": 1987.937331,
+      "text": "nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1987.937331,
+      "endSec": 2006.187331,
+      "text": "of a little bit bigger than that like three four thousand cap theater vibe the next step is sort of these outdoor amphitheaters where it's like five six thousand in the summer outdoors which is like i mean come on what's you know what's better than that just a couple weeks ago we played it's called celebrate brick wall and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2006.187331,
+      "endSec": 2007.287331,
+      "text": "I love breast food play.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.739331,
+      "endSec": 2008.8393310000001,
+      "text": "i used to live in new york and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2008.8393310000001,
+      "endSec": 2009.189331,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2009.189331,
+      "endSec": 2011.989331,
+      "text": "i use i love prospect park is one of my favorite",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2011.989331,
+      "endSec": 2012.039331,
+      "text": "Awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2012.039331,
+      "endSec": 2012.489331,
+      "text": "cities",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2012.489331,
+      "endSec": 2012.539331,
+      "text": "place.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2012.539331,
+      "endSec": 2013.3393310000001,
+      "text": "in the states",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2013.3393310000001,
+      "endSec": 2013.539331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2013.539331,
+      "endSec": 2034.683331,
+      "text": "for for for sure so yeah being able to play there was amazing we played the oh what was it called oh two hammersmith in london that was a really great venue pretty much every venue we play is is pretty pretty excellent because it's like i don't love when you get up to that giant size like you're playing arenas or whatever none",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2034.683331,
+      "endSec": 2035.083331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2035.083331,
+      "endSec": 2040.383331,
+      "text": "of those spaces are that can accommodate that many people are really for music",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2040.383331,
+      "endSec": 2040.483331,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2040.483331,
+      "endSec": 2040.983331,
+      "text": "so",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2040.983331,
+      "endSec": 2041.483331,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2041.483331,
+      "endSec": 2046.383331,
+      "text": "it's like it's kind of a weird vibe it's like in a fucking sports stadium",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2046.383331,
+      "endSec": 2046.783331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2046.783331,
+      "endSec": 2047.433331,
+      "text": "or arena",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2047.433331,
+      "endSec": 2047.583331,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2047.583331,
+      "endSec": 2047.883331,
+      "text": "or whatever",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2047.883331,
+      "endSec": 2047.983331,
+      "text": "did",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2047.983331,
+      "endSec": 2048.033331,
+      "text": "oh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2048.033331,
+      "endSec": 2051.033331,
+      "text": "a hockey arena tour. That was bizarre",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2051.033331,
+      "endSec": 2051.483331,
+      "text": "god dude",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2051.483331,
+      "endSec": 2052.333331,
+      "text": "through Canada.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2052.333331,
+      "endSec": 2055.733331,
+      "text": "i hear those are bizarre oh especially in canada oh yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2055.733331,
+      "endSec": 2056.683331,
+      "text": "Hell yeah, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2056.683331,
+      "endSec": 2059.283331,
+      "text": "oh yeah who are you playing with",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2059.283331,
+      "endSec": 2064.115331,
+      "text": "I was playing Doobie Brothers. the opening act too it's really it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2064.115331,
+      "endSec": 2064.465331,
+      "text": "oh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2064.465331,
+      "endSec": 2079.665331,
+      "text": "really sick but it was really funny because i felt like so rock guitar you know like you're in a stadium and you're just like big chords you know like the the nuance and like the funky thing just gets distilled distilled distilled you're like oh this is how acdc happens yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2079.665331,
+      "endSec": 2089.015331,
+      "text": "right right yeah the drop you can't achieve there's a certain amount of like tight dryness that you just cannot achieve in certain settings",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2089.179331,
+      "endSec": 2101.879331,
+      "text": "It's totally and it's like I've seen wolf pack in a large venue like that too and it's very similar of like this is a different band still great still great But it was like this is a different genre entirely just based on sense of space",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2102.587331,
+      "endSec": 2103.537331,
+      "text": "That's so interesting.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2103.537331,
+      "endSec": 2103.937331,
+      "text": "yeah i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2103.937331,
+      "endSec": 2106.937331,
+      "text": "Why do you think that is? Just because of the space itself?",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2107.087331,
+      "endSec": 2118.637331,
+      "text": "think i think it's i think it's a lot of factors i think one of it one of the factors is what you're saying that feedback loop between audience and artist is like you're on stage you're playing a rock concert and you're not going to be hitting your drums like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.195331,
+      "endSec": 2119.845331,
+      "text": "right",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2119.845331,
+      "endSec": 2119.895331,
+      "text": "You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.895331,
+      "endSec": 2120.245331,
+      "text": "that's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2120.245331,
+      "endSec": 2120.5453310000003,
+      "text": "know what I mean?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2120.5453310000003,
+      "endSec": 2120.995331,
+      "text": "a good point",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2120.995331,
+      "endSec": 2127.745331,
+      "text": "I feel like that's a little bit of it. Some of it too is just like, yeah, there's natural reverberance within the arena or whatever.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2127.745331,
+      "endSec": 2130.745331,
+      "text": "probably musicians are responding to that as well right like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2130.745331,
+      "endSec": 2131.095331,
+      "text": "Right. True.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2131.095331,
+      "endSec": 2140.945331,
+      "text": "they're trying to play to that that then changes the music in a way that maybe suits the venue better but it changes the chemical makeup of the music itself",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2140.945331,
+      "endSec": 2145.0453310000003,
+      "text": "Right. Right. And nothing wrong with it. It's just it is kind of fascinating to just see.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2145.0453310000003,
+      "endSec": 2171.609331,
+      "text": "and like a good example is i saw thundercat in a large space like that and the band just did not adapt whatsoever just was the exact same thing and then i saw thundercat in like a tight dry bass heavy cedar and it was like that was the best the outdoor giant festival experience was like it was just a bunch of like you know like i couldn't I couldn't make out the cursive lettering, so to speak, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2171.609331,
+      "endSec": 2186.609331,
+      "text": "right yeah that that is tough i feel like there's there's so many little sub genres that are so hot have been so hot for the past five years that really sort of require this like tight kind of dry thing",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2186.609331,
+      "endSec": 2187.009331,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2187.009331,
+      "endSec": 2198.005331,
+      "text": "uh that it's interesting to see like some of this make it to you know the big pop level and be like yeah you can't you know you",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2198.005331,
+      "endSec": 2198.655331,
+      "text": "yeah totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2198.655331,
+      "endSec": 2200.455331,
+      "text": "gotta change something totally",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2200.455331,
+      "endSec": 2222.305331,
+      "text": "and it's fascinating to see the things that have to change and the things that don't like billy eilish i think is a good example of like bedroom pop goes stadium they've done a good job of like the live shows still rip they're really cool slightly different but just i think you need really good engineers on that stuff too just to make it work otherwise like if i'm playing at like my own music which i don't have a front house",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2222.459331,
+      "endSec": 2232.209331,
+      "text": "person um it's it's hard for me to hear what i'm singing it's like everything's a new adventure something's gonna go wrong nobody else is there to fix",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2232.209331,
+      "endSec": 2233.359331,
+      "text": "Go up to soundcheck.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2234.107331,
+      "endSec": 2235.657331,
+      "text": "I do, but then it all changes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2235.907331,
+      "endSec": 2243.657331,
+      "text": "yeah right i know it's tough it's tough when you don't you can't depend that that is a huge pleasure of the still woozy crew i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2243.657331,
+      "endSec": 2244.307331,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2244.307331,
+      "endSec": 2263.361331,
+      "text": "know that even if it's like a festival we only have a little time to to change over i know that like our modern engineer mike who's my fucking boy mike reina i know he is just gonna have the ears just right and all right no i know i mean sadly i'll never get to hear the show the show from front",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2263.361331,
+      "endSec": 2263.461331,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2263.461331,
+      "endSec": 2264.011331,
+      "text": "of house and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2264.011331,
+      "endSec": 2264.061331,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2264.061331,
+      "endSec": 2289.811331,
+      "text": "people playing it Yeah. but i know that our front of house engineer alice who's awesome is gonna absolutely crush it every night so it's like so nice to know that and if i drop a stick i know our our stage tech liz is there to be like you know dude you're you know like i'm like i'm so happy i can yell into the talkback mic and be like yo this is broken and someone can help you know because yeah when you're playing and look you know i'm saying all this stuff about this big touring act but it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2290.139331,
+      "endSec": 2300.439331,
+      "text": "i've been in la for the last week now between stuff and i played like a house show and a diy show you know and it's like yeah it's obviously not like that",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2300.439331,
+      "endSec": 2300.589331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2300.589331,
+      "endSec": 2315.339331,
+      "text": "you show up and you get a little sound check and maybe your band shows up but usually they're they can't so it's like okay we'll just hope for the best and you hope for the best and it's like usually fine but it's like sometimes it's a disaster and you kind of move through that",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2317.403331,
+      "endSec": 2327.903331,
+      "text": "but yeah so that's that's why it's such a pleasure to have that style i'm no stranger to the you know to deal with it yourself but it is such a pleasure to have people",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2327.903331,
+      "endSec": 2328.303331,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2328.303331,
+      "endSec": 2335.903331,
+      "text": "because it's like this stuff is so important too like we're saying right it's like if we're on in-ears i'm not going to play the same way",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2337.3713310000003,
+      "endSec": 2353.221331,
+      "text": "for the audience unless i can hear how the microphones are like responding to what i'm doing especially with drums it's so tactile you know um and it's really it's really a lot in the drummer i think like as far as like tone goes and stuff it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2353.691331,
+      "endSec": 2367.491331,
+      "text": "yeah obviously you need to spend time tuning and getting your getting the sonics right and the miking or whatever but it's like good drummers know how to pull sound out of the drums in a way that that people who are not good drummers do do not know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2368.141331,
+      "endSec": 2386.2603613030305,
+      "text": "Definitely. I think that's one of the things that drummers is probably the most, but I think all that's one of the things that separates that good to great kind of musician instrument agnostic of like you put some bit of like cheaper kit in front of somebody else and they can figure out a way to make it work.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2386.2603613030305,
+      "endSec": 2400.9873310000003,
+      "text": "Backline drum kits, you know, that's always a fun thing to see like six different drummers play on the same like crappy drum kit that hasn't been tuned in a bunch of years and you see the guys that are really pro like. Like I got that I'm gonna put the moon gel here like okay it works. it's fun it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2400.9873310000003,
+      "endSec": 2401.287331,
+      "text": "yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2401.287331,
+      "endSec": 2401.537331,
+      "text": "fun for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2401.537331,
+      "endSec": 2401.637331,
+      "text": "i've",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2401.637331,
+      "endSec": 2401.9873310000003,
+      "text": "me yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2401.9873310000003,
+      "endSec": 2403.287331,
+      "text": "found a little drummer",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2403.287331,
+      "endSec": 2403.787331,
+      "text": "ready",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2403.787331,
+      "endSec": 2420.085331,
+      "text": "tip for all drummers listening the thickness of the cloth that you use is is very important to how how to deaden and dampen the sound i found that specifically bandanas are like tea towels or like really thin like jersey shirt old jersey shirts are",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2420.085331,
+      "endSec": 2420.285331,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2420.285331,
+      "endSec": 2443.335331,
+      "text": "kind of that's kind of the right thickness then i'll bring i bring these little tiny binder clips like if i'm ever playing a house kit i bring i bring a whole set of various torn up cloths and bandanas of the right thickness a bunch of little binder clips and then i'll basically fold them up into like a you know like like a hippie looking bandana kind of shape and i'll put them over the edge of the drum like i'll sort of",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2443.227331,
+      "endSec": 2447.927331,
+      "text": "or to cut off like a what's that shape i'll do like a protractor shape",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2447.927331,
+      "endSec": 2448.0273310000002,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2448.0273310000002,
+      "endSec": 2448.427331,
+      "text": "you know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2448.427331,
+      "endSec": 2448.477331,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2448.477331,
+      "endSec": 2449.827331,
+      "text": "and then i'll binder",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2449.827331,
+      "endSec": 2450.077331,
+      "text": "Arc.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2450.077331,
+      "endSec": 2450.7773310000002,
+      "text": "clip them right",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2450.7773310000002,
+      "endSec": 2451.127331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2451.127331,
+      "endSec": 2454.427331,
+      "text": "where i feel like the overtones are really ringing out",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2454.427331,
+      "endSec": 2454.5273310000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.5273310000002,
+      "endSec": 2462.7773310000002,
+      "text": "and so that in my opinion is you can kind of get a better range of tones than you can with the moon gels um and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2462.7773310000002,
+      "endSec": 2463.327331,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2463.327331,
+      "endSec": 2467.513331,
+      "text": "you can just stuff them in your pocket and you know it's easy i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2467.513331,
+      "endSec": 2467.613331,
+      "text": "smart",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2467.613331,
+      "endSec": 2469.0633310000003,
+      "text": "mean it sounds like all gross like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2469.0633310000003,
+      "endSec": 2469.213331,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2469.213331,
+      "endSec": 2469.613331,
+      "text": "i don't they it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2469.613331,
+      "endSec": 2470.363331,
+      "text": "do they do get gross",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2470.363331,
+      "endSec": 2475.263331,
+      "text": "kind of great to get all over everything it's kind of gross but yeah binder clips and binder clips and bananas boys",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2475.713331,
+      "endSec": 2492.0633310000003,
+      "text": "guys well i think i think that's one of the things that studio experience like wrapping it back around to like you're talking about getting the tone back out and you have to be able to hear it so that you can get the tone back out and then you're also using that experience of i've solved this problem a million times in a million different ways",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2492.155331,
+      "endSec": 2509.7553310000003,
+      "text": "is like i'm gonna put in my felix bag of tricks exactly what i need to do it as quickly as possible as diy as possible because i know that these are the constraints that i have versus if you were like we're going to practice it uh you know center staging for two weeks and dial in the set exactly you're going to have a completely different mindset",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2510.555331,
+      "endSec": 2512.205331,
+      "text": "well you know what's really good about that mindset",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2512.205331,
+      "endSec": 2512.2553310000003,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2512.2553310000003,
+      "endSec": 2520.305331,
+      "text": "that mindset has totally driven me through my whole musical career but what's really good about that mindset is that it's totally scalable like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2520.305331,
+      "endSec": 2520.805331,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2520.805331,
+      "endSec": 2530.905331,
+      "text": "if you bring that mindset to the soccer arena show that we're talking about you're going to end up with the same kind of solutions where it's like okay well we don't have",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2531.675331,
+      "endSec": 2552.575331,
+      "text": "you know whether whether it's like we don't have a drum key to tune the drums or it's like we don't have the crazy power line we need to go to bring this whatever from front of house to the booth i don't know whatever it is it's like you have to like think creatively and be solutions oriented like on the spot because it's like sometimes you're just you got you know the show must go on",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2552.575331,
+      "endSec": 2552.675331,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2552.675331,
+      "endSec": 2562.7793309999997,
+      "text": "the show must go on and you you got to just do it as as dirty as you got to do it to to get to the end you know you know to get to where you need to be i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2562.7793309999997,
+      "endSec": 2570.129331,
+      "text": "I want to talk about another bag of tools, and that's music theory. So you called that out specifically when you were writing your little bio for me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2570.379331,
+      "endSec": 2571.429331,
+      "text": "don't remember that but i like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2571.429331,
+      "endSec": 2571.5293309999997,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2571.5293309999997,
+      "endSec": 2571.7793309999997,
+      "text": "that um",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2571.7793309999997,
+      "endSec": 2581.929331,
+      "text": "and so I want to know why. What do you love about music theory? Is it the tool set stuff? Is it like breaking down or communication stuff? What is it about music theory that made it be like, I want to talk about this?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2582.479331,
+      "endSec": 2588.1973310000003,
+      "text": "it's it's honestly was sort of one of one of my first loves of music which i didn't realize",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2588.1973310000003,
+      "endSec": 2588.4473310000003,
+      "text": "Because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2588.4473310000003,
+      "endSec": 2588.647331,
+      "text": "yeah",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2588.647331,
+      "endSec": 2596.4473310000003,
+      "text": "a lot of people find music theory really intimidating or scary or icky or like it's going to ruin your artistic inner soul because it's going to give you math.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2596.4473310000003,
+      "endSec": 2608.9473310000003,
+      "text": "i mean look if people want to believe that respect because it is it does change the way that you think about music 100 for me i always just wanted to know i was just i had all these questions because i took drum lessons and it was like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2609.691331,
+      "endSec": 2636.691331,
+      "text": "we were you know we were reading music but it's like drums you're only really reading like rhythms and like placements right it's not you're not like reading melodies and harmony and so i had all these questions about rhythm and so that was where i obviously built my foundation and then i started taking guitar lessons and and also during this time i actually started playing saxophone in like classical school band or whatever so the combination of doing those two things at the same time",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2637.7549965,
+      "endSec": 2641.9049965,
+      "text": "had all these questions about like why why notes are you",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2641.9049965,
+      "endSec": 2642.1549965,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2642.1549965,
+      "endSec": 2665.3549964999997,
+      "text": "know what i mean like what is this what is this what is a note you know and that many years later leads me down the path of like physics and an audio like audio technology which i also love but in this earlier stage it was more like okay you take a song right it's like what what are these chords that are how are they all related and then this is sort of when i my guitar",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2665.2749965,
+      "endSec": 2692.6749965,
+      "text": "guitar teacher started being like oh well you have this thing called a major scale and it turns out that there's all these other scales and they're all like related in all these crazy ways and this started just getting me going and this was kind of at the time that i was like discovering jazz too which was really like what my background was in like high school and i ended up going to jazz school um which that's a whole other can of worms that we don't have to open up but i went to nyu and during my time at nyu i had some really",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2692.6349965,
+      "endSec": 2721.4849965,
+      "text": "really amazing music theory experiences probably the highlights of which were i had this classical like theory and aural skills class with this guy ramin argemond who uh was a very deep guy this sort of like pianist avant-garde pianist composer guy living in from new york i think he's from queens maybe and he just had this really deep way of explaining theoretical stuff and also with stefan harris who is this like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2721.3389965,
+      "endSec": 2722.9889964999998,
+      "text": "it's like jazz vibraphonist who developed",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2722.9889964999998,
+      "endSec": 2723.4389965,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2723.4389965,
+      "endSec": 2736.8389965,
+      "text": "this whole listening system and these ways of approaching chords and melody and basically the two of them had a very the overlap between those two was using emotion",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2738.2029964999997,
+      "endSec": 2747.4529964999997,
+      "text": "to identify certain musical concepts like knowing where because certain notes have they kind of have a mind of their own in this way which",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2747.4529964999997,
+      "endSec": 2747.9029965,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2747.9029965,
+      "endSec": 2761.0449965,
+      "text": "i started to realize when i was younger in these guitar lessons i was like why does that that like sounds wrong but when you play it next to something that sounds right it makes them both sound even more right you know like why is what is that feeling and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2761.0449965,
+      "endSec": 2761.5449965,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2761.5449965,
+      "endSec": 2775.8949965,
+      "text": "so for me in this very scientific way it's it's very uh satisfying to like understand why there are certain poles to do certain things and obviously it's very it's very idiomatic too it's right like it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2776.6669965,
+      "endSec": 2798.9669965,
+      "text": "yes we're talking about western harmony you know it's like and there's all there's all kinds of other bags that i have never truly opened up and so like but within the bag i know it's like very classical but then people are always breaking rules and breaking rules and breaking rules and these ways that create new things and it's like i just wanted to know like what are what are these rules that are being broken how do i break these rules",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2799.2669965,
+      "endSec": 2816.7709965,
+      "text": "i like i know what i like i know what i don't like but like In order to push the envelope of what art can do and how I can relate to it, I want to know like how to break rules and how to abide when I feel like it's right and how to break the rules when I feel like I'm caught up in something. So it's,",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2816.7709965,
+      "endSec": 2817.7709965,
+      "text": "The dude abides.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2817.7709965,
+      "endSec": 2822.2329965,
+      "text": "yeah, that's absolutely right. Gotta abide, gotta abide the music theory.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2822.4829965,
+      "endSec": 2848.1829964999997,
+      "text": "but i like that though too i like i think of it like gravity and also like seasonings like we were talking about food earlier but sometimes you like even in a pop song some of the best moments are like like beatles or something these like boom we're we're changing we're doing like a metric modulation you know like in the middle of nowhere it's like okay we're um papa now or or like we're gonna borrow this chord from this other scale that shouldn't be there but you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.9949965,
+      "endSec": 2852.8949964999997,
+      "text": "for whatever reason just works and then the melody wraps around it in some sort of satisfying way all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2852.8949964999997,
+      "endSec": 2853.3449965,
+      "text": "it creates",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2853.3449965,
+      "endSec": 2853.6949965,
+      "text": "those things",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2853.6949965,
+      "endSec": 2855.4449965,
+      "text": "it creates a feeling right it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2855.4449965,
+      "endSec": 2867.0949965,
+      "text": "yeah yeah yeah it's a feeling right and it hooks you it brings you in i feel like it that's one of the things is like a breath of fresh air that dramatic surprise it has its own energy making an interesting choice yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2867.0949965,
+      "endSec": 2875.0949965,
+      "text": "absolutely and i mean that's really what it's all about right it's like you don't know i don't know when i hear a song for the first time that i really like i don't i don't know",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2876.4429965,
+      "endSec": 2894.8929964999998,
+      "text": "exactly what kind of theoretical things happened that made me feel a certain way i mean at this point i've done so much of this analysis maybe at this point i sort of do when it happens but really it's not usually it's like we're and especially for just like the average listener you just feel a feeling",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2895.8669965,
+      "endSec": 2906.3169964999997,
+      "text": "and you respond to that feeling you don't know that it's the it's the diminished chord going to the minor chord at the end of the chorus that really like brings they really takes you there you know maybe",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2906.3169964999997,
+      "endSec": 2906.8169964999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2906.8169964999997,
+      "endSec": 2922.6669965,
+      "text": "maybe do after the fifth listen you're like oh it's that i love that but it's sort of the the sum of all its parts that wash over you in this way yeah i just always wanted to understand why so i could not only apply it to my own creation in my own life",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2922.7789964999997,
+      "endSec": 2941.1789965,
+      "text": "if but also just i'm just a very curious individual i'm always learning i'm always trying to learn i'm always trying to learn new things try new stuff so yeah i just feel like i was always asking those questions and every time i would dig every time i open a new door there would be a whole vast new room of stuff to explore and so i haven't really stopped opening the doors",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 2941.9149964999997,
+      "endSec": 2958.3649965,
+      "text": "Great. Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go onto the podcast screen, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2958.3649965,
+      "endSec": 2968.4149964999997,
+      "text": "You click on the dot, dot, dot on Spotify under there, it says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms, all that stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2968.4149964999997,
+      "endSec": 2990.7649965,
+      "text": "stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode and i think that music theory is one of those things that rewards you if you go that next step",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2991.3229965,
+      "endSec": 3002.0729965,
+      "text": "deeper i think it's very easy to like think it's musical math until you start going like oh no they were able to break this rule because this really interesting voicing that they did or like oh the bass is doing this chromatic thing that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3002.0729965,
+      "endSec": 3002.4229965,
+      "text": "Yep.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3002.4229965,
+      "endSec": 3013.4469965,
+      "text": "unlocks this whole extra bag that if the bass wasn't doing that all of this would sound wrong you know But like other people just see it they go. Okay, like I'm assigning numbers to everything. It's like no it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3013.4469965,
+      "endSec": 3014.9969965,
+      "text": "but but it kind of is that too",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3014.9969965,
+      "endSec": 3015.0469964999998,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3015.0469964999998,
+      "endSec": 3015.3969964999997,
+      "text": "though you",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3015.3969964999997,
+      "endSec": 3016.3469965,
+      "text": "okay hit me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3016.3469965,
+      "endSec": 3023.3969964999997,
+      "text": "know i don't view that as a pejorative thing to be associated with because it's it's it is you know it's like so many",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3024.2829965,
+      "endSec": 3035.8329965,
+      "text": "so many concepts in music theory are so related to math and computer computer programming and science like i mean the reason an octave is an octave is physics you know so it's like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3035.8329965,
+      "endSec": 3035.9329964999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3035.9329964999997,
+      "endSec": 3047.8329965,
+      "text": "that that alone when i learned that learned that that every interval in western harmony sort of has this physical relationship between the like hertz values it's just like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3048.4109965,
+      "endSec": 3069.3109965,
+      "text": "wait what that's why that's why western harmony like when i learned that in college or i'm still learning about that but when i learned the first bit about that i was just like absolutely blown away and then all of a sudden now i'm talking to all my math computer programming science buddies about like dude it's like this and they're like oh yeah i knew it was like that but i didn't know that's what music was doing",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3069.3109965,
+      "endSec": 3069.6109965,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.6109965,
+      "endSec": 3079.4909964999997,
+      "text": "like isn't that cool So, yeah, I don't know. I feel like it's just a deeper way of relating to art and humans and just the way things are connected.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3079.7909965,
+      "endSec": 3099.4409965,
+      "text": "i like that i agree one of my buddies he does neuroscience and he was studying seizures in mice and his thing was inducing and then stopping seizures midstream hopefully to be able to do the same thing in humans it was all music stuff it was all inverted waves it was like noise canceling headphones because basically what happens in a seizure you know like uh when you turn up the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3099.3549964999997,
+      "endSec": 3114.4549965,
+      "text": "the feedback knob on a delay pedal and it just starts recursively going into itself that's basically what's happening inside of your brain when somebody's having a certain type of seizure and so if you intervene and you send a pulse of a wave that is exactly against that frequency",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3114.4549965,
+      "endSec": 3114.7049965,
+      "text": "Exactly inverted",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3114.7049965,
+      "endSec": 3116.8049965,
+      "text": "you cancel it out knock out the seizure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3116.8049965,
+      "endSec": 3116.9549965,
+      "text": "Wow",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3116.9549965,
+      "endSec": 3124.7349965,
+      "text": "but it's all the same dsp stuff digital signal processing the powers are uh like computer recording see",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3124.7349965,
+      "endSec": 3124.8849965,
+      "text": "wow",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3124.8849965,
+      "endSec": 3126.2849965,
+      "text": "all the so same stuff yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3126.2849965,
+      "endSec": 3129.0349965,
+      "text": "so he's probably doing max msp or something like that wow",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3129.0349965,
+      "endSec": 3131.5849964999998,
+      "text": "totally yeah he was using all that stuff yep crazy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3131.5849964999998,
+      "endSec": 3132.2849965,
+      "text": "that's oh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3132.2849965,
+      "endSec": 3132.9349965,
+      "text": "right yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3132.9349965,
+      "endSec": 3161.0549965,
+      "text": "that's really cool yeah i mean that's what i'm saying you know this is this is that this is that like why why we are supposed to interact as humans type type shit you know it's like these are like foundations of being we're like peeling back this the secrets of the universe i do kind of feel that way about music theory it's like it's like a it's sort of a hard i mean it's i guess it's a soft science but it feels like the hardest science of music you know aside from like synthesizers and audio",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3161.0549965,
+      "endSec": 3161.2049964999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3161.2049964999997,
+      "endSec": 3161.4549964999997,
+      "text": "and stuff",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3161.4549964999997,
+      "endSec": 3161.5549965,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3161.5549965,
+      "endSec": 3166.5589965,
+      "text": "yeah man that's great wow i'm gonna be thinking about that sphere a bit for a while For a while. That's awesome.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3166.6089965,
+      "endSec": 3187.0589965,
+      "text": "Yeah, pretty cool, right? Pretty cool. And I always think about that whenever I turn up the feedback knob. I'm like, I'm giving my computer a little seizure. Not to be trifled with. Well, so I always end this podcast asking the same question. And I want you to take as much time and take this wherever you want to go with it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3187.0589965,
+      "endSec": 3195.0349965,
+      "text": "This is a very simple question, but sometimes it elicits very complex and interesting answers. Chef Harry T, why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3196.6849965,
+      "endSec": 3207.7349965,
+      "text": "um oh man yeah there's a lot of reasons i mean i guess some of it is what i was just saying about the theory stuff about how it's like peeling back the what the universe has to offer and like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3208.2509965,
+      "endSec": 3234.1509965,
+      "text": "the more you connect with that the more you can connect with other humans which is sort of the whole point you know of existing in my humble opinion i also love that it has powers you know it's this i mean art in general but especially music especially the way that like aural sensitivity is connected to the brain which is connected to the nervous system it really has this like healing power and this this parasympathetic reactive",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3235.0029965,
+      "endSec": 3260.1029965,
+      "text": "um quality that for me when i'm listening to music or making music uh i experience in vastly different ways depending on what i'm doing i love that people can make it theirs you know like this is an especially interesting moment for that with all the digital streaming services and stuff but it's like people don't do this as much with like painting and",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3260.6669965,
+      "endSec": 3271.1669965,
+      "text": "sculpture like the fine arts i guess people do this with books and reading and literature and poetry but you can listen to it in your absolutely own way you can create it in your own way",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3271.8989965,
+      "endSec": 3284.05950605414,
+      "text": "There's nothing stopping you, especially at this point, the way you said things are so democratized now, it's like anyone can pick up a little interface or a little recorder and just kind of go for it and see what happens.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3284.05950605414,
+      "endSec": 3294.3489965,
+      "text": "Any person can have any collection of records, CDs, cassettes, digital audio, be streaming, be listening to music while they do stuff or an active listening session where they're not doing anything. It's very personal.",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3294.3489965,
+      "endSec": 3313.6409965,
+      "text": "and it's yet another vehicle for for humans to be able to connect with one another and i you know i'm not doing music things every second of every day of my of my life but most of my favorite people even especially non-musicians it's",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3314.4269965,
+      "endSec": 3342.3269965,
+      "text": "a way to connect with people that i feel like doesn't exist i mean there's outside of music i feel like there's food which is like another one of my favorite things because i think it's one of the most important ways you can connect with people there's obviously you know other arts but i feel like they don't do the same thing maybe maybe literature but i feel like music has a bit it's got this visceral reaction thing because of how immediate",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3343.3229965,
+      "endSec": 3369.6729965,
+      "text": "the sound stuff is connected to your brain i guess same with smell which is and taste which is maybe why i say food you know and like you could say like love maybe but like i don't know that's a little more esoteric i just think it it's it's one of the most important things to facilitate the connection between people which is really what it's all about for me and you know the breathing effect will get an occasional message is just like",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3370.3949965,
+      "endSec": 3384.9449965,
+      "text": "hey this song like really got me through a rough time like someone in my family passed away or like a tough relationship or whatever and this song was just on repeat and it really like thank you guys for making that like it really brought me through to my next",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3385.6589965,
+      "endSec": 3403.3589965,
+      "text": "the phase of life and that's really special for me i mean that's kind of like it's not just like i'm doing it for the validation it's just like oh i'm doing it for me but it's it's also for you and it's for us together and i just think that's beautiful i guess i guess that it's just a beautiful thing totally",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3403.3589965,
+      "endSec": 3412.8769965,
+      "text": "It really is. It's something that can, yeah, it's so cool that it can be both social and incredibly personal. It's addictive, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3413.2769964999998,
+      "endSec": 3415.7269965,
+      "text": "i know i mean i got the bug",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3415.9769965,
+      "endSec": 3426.2269965,
+      "text": "I got the bug too. I got the bug too. All right, where can people connect? I want them to be able to hear your record when it drops. I want them to hear your latest track. What's good?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3426.9769965,
+      "endSec": 3434.9769965,
+      "text": "um i mean the best way to keep up with me is instagram that's kind of the only place i have enough mental space to to keep up with the posting i",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3434.9769965,
+      "endSec": 3435.0769965,
+      "text": "Pick",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3435.0769965,
+      "endSec": 3435.3769965,
+      "text": "can't just",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3435.3769965,
+      "endSec": 3435.4769965,
+      "text": "one,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3435.4769965,
+      "endSec": 3435.7769964999998,
+      "text": "so",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3435.7769964999998,
+      "endSec": 3436.6769965,
+      "text": "man. Yeah, it's wild.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3436.6769965,
+      "endSec": 3437.5269964999998,
+      "text": "hard man",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3437.9469965,
+      "endSec": 3438.2469965,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3438.2469965,
+      "endSec": 3442.5969965,
+      "text": "that is the list of hats i wear you know individual content creator which i never wanted to be but",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3442.5969965,
+      "endSec": 3443.3969965,
+      "text": "nobody does.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3443.3969965,
+      "endSec": 3443.4969965,
+      "text": "uh",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3443.4969965,
+      "endSec": 3443.6969965,
+      "text": "Well,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3443.6969965,
+      "endSec": 3443.7469965,
+      "text": "but",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3443.7469965,
+      "endSec": 3444.1469965,
+      "text": "some people do.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3444.1469965,
+      "endSec": 3457.6969965,
+      "text": "yeah so i'm always posting about shows and music on on instagram you can find me there you can find my band there my i'm on spotify as a solo artist harry terrell that's me i'm my band is on",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3458.3629965,
+      "endSec": 3485.0269964999998,
+      "text": "all the streaming services as well the breathing effect so definitely look out for new releases there and I got a myriad of projects I work with too that I'm always excited to support and shout out so I got I'm starting a new band called big world with my homie Aviv Goldgayer so I'll send that your way when it's when it's coming and yeah yeah just send me a message i'm friendly thank",
+      "speaker": "Harry Terrell"
+    },
+    {
+      "startSec": 3485.0269964999998,
+      "endSec": 3487.3269965,
+      "text": "Well, thank you so much for taking the time, Harry. This is...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3487.4769965,
+      "endSec": 3495.6269965,
+      "text": "you man it's such a pleasure to talk to you it's it's a refreshing to um refreshing this is some refreshing perspective so it's been a pleasure",
+      "speaker": "Harry Terrell"
+    }
+  ],
+  "correctionsApplied": []
+}

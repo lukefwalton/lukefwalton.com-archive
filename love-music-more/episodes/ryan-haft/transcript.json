@@ -1,0 +1,4619 @@
+{
+  "schemaVersion": "v1",
+  "slug": "ryan-haft",
+  "title": "Building a Studio, Analog vs. Digital, and Mixing Rock Guitars with Ryan Haft (Snarky Puppy, OM, Torche)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Building-a-Studio--Analog-vs--Digital--and-Mixing-Rock-Guitars-with-Ryan-Haft-Snarky-Puppy--OM--Torche-e2fd3tp",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T02:37:58.064Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 21.754,
+      "endSec": 37.376,
+      "text": "What's good, everybody? This is Scoobert Doobert with Love Music More, and I am joined with Ryan Haft. who we are going to be talking about uh audio engineering recording talking with bands building studios all sorts of awesome stuff including some live sound too so how are you doing ryan great to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 37.376,
+      "endSec": 37.426,
+      "text": "Good.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 37.426,
+      "endSec": 39.376,
+      "text": "uh great to meet you so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 39.376,
+      "endSec": 40.32599999999999,
+      "text": "You as well.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 40.32599999999999,
+      "endSec": 41.226,
+      "text": "you're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 41.226,
+      "endSec": 41.525999999999996,
+      "text": "Good",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 41.525999999999996,
+      "endSec": 41.675999999999995,
+      "text": "in this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 41.675999999999995,
+      "endSec": 41.775999999999996,
+      "text": "day.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 41.775999999999996,
+      "endSec": 57.599999999999994,
+      "text": "new you're in this new studio space um you just gave me like kind of a 360 tour before we started recording um What prompted you to have to make this move? I feel like it's like a very relatable music story, like recording story.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 58.3,
+      "endSec": 70.89999999999999,
+      "text": "Right. Yeah, I guess we were chatting about it a little bit, but I can give the full story is that I was in a space. I'm in I'm in Miami, Florida. I was in a space in North Miami that I guess in town is kind of known as like.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 70.89999999999999,
+      "endSec": 98.456,
+      "text": "studio central there's like criteria studios is over there where the bgs made famous there's big documentary out i think on hbo or something like that but i was in that area and i've kind of worked in that area since i guess i started getting into this um i worked at another studio up there called the dungeon for a long time which is now defunct that was kind of like the rock and roll studio in miami but i was there for a long time four or five years and kind of smack dab in the middle of the pandemic even",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 98.74,
+      "endSec": 103.32199999999999,
+      "text": "There wasn't a lot going on. They put like a CrossFit gym. and next to us and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 103.32199999999999,
+      "endSec": 103.872,
+      "text": "Ah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 103.872,
+      "endSec": 130.772,
+      "text": "and like we we noticed he was moving in we kind of all he had kind of done is like painted the walls black like just cement walls we were like hey man like i went to the leasing office and we were like hey look like this isn't gonna work and they kind of were like there you know there is one other space like we'll give it to him for the same price like whatever and we approached the dude like hey man like this isn't gonna work like can you can you move over to this other space like we'll paint the walls black for you like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 130.612,
+      "endSec": 130.762,
+      "text": "do like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 130.762,
+      "endSec": 130.81199999999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 130.81199999999998,
+      "endSec": 141.612,
+      "text": "we'll we'll do all this stuff and he straight up was just like nah i'm good like nah i'm straight i'm straight just literally didn't give a shit and then you know drops weights and playing",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 141.612,
+      "endSec": 141.962,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 141.962,
+      "endSec": 143.81199999999998,
+      "text": "music over a pa the whole time",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 144.436,
+      "endSec": 154.286,
+      "text": "so you're like you're like trying to record you're like on an acoustic guitar and you've got like a 45 pound weight like clanging next door and yeah pa music what a freaking",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 154.286,
+      "endSec": 154.436,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 154.436,
+      "endSec": 154.73600000000002,
+      "text": "nightmare",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 154.73600000000002,
+      "endSec": 172.618,
+      "text": "it was just if you tried to do anything delicate like a like a vocal with a condenser mic or yeah any acoustic guitar like between the hours of basically like 11 and 7 p.m just like wouldn't work if i was doing like cranked up guitars or like loud drums like like you know you'd get away with it i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 172.618,
+      "endSec": 173.018,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 173.018,
+      "endSec": 199.418,
+      "text": "should add that this this space was like was built out i think in the 90s i believe originally it was this studio called tapeworm and you know that somebody moved on from it and it was just a built out recording studio in his warehouse space so we we had taken it over so we didn't do the initial build out and for years it was fine and then come to find out with the gym next door like oh yeah there's nothing on the other side of these walls between you know the other space and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 200.756,
+      "endSec": 219.856,
+      "text": "yeah so that led us to like all right we either retrofit this space for a ton of money and like hope it works like float you know float a room inside of a room situation or it was like you know maybe we just moved from this area and just start start from scratch like have a chance to like truly design between the rooms and stuff",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 220.156,
+      "endSec": 228.356,
+      "text": "And I think that's really interesting. Like you have now, obviously, it's hard. I mean, even me, like with my little home studio behind me, I'm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 228.356,
+      "endSec": 249.83,
+      "text": "yeah i'm going through it just trying to be like okay put a bail over here it's like wow these things are expensive this is they gotta get a rug you know all the little things can only imagine what it's like to be actually on the commercial level recording space so but you also have the the added benefit of now you can design it the way you want and for your needs so can you talk about kind of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 250.388,
+      "endSec": 260.088,
+      "text": "what what was the light bulb moment is like hey we're gonna do it our own on our own and then how are how are we going to make it ours like our our dream space okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 261.38800000000003,
+      "endSec": 270.588,
+      "text": "yeah i mean well like i guess from the other space so it's me and like a couple guys that share this this space so and the other space was basically just control room live room that was it you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 270.588,
+      "endSec": 270.788,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 270.788,
+      "endSec": 270.938,
+      "text": "know bathroom",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 270.938,
+      "endSec": 271.188,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 271.188,
+      "endSec": 271.288,
+      "text": "whatever",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 271.288,
+      "endSec": 271.538,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 271.538,
+      "endSec": 285.042,
+      "text": "so we were like all right like if we move to another space like how can we how can we increase the efficiency of the spot so like the idea with the design in this place is i'm in the big control room right now but like across the hall there's a small control room",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 285.042,
+      "endSec": 285.092,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 285.092,
+      "endSec": 285.492,
+      "text": "and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 285.492,
+      "endSec": 285.642,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 285.642,
+      "endSec": 289.592,
+      "text": "both of both of them look out at the same live room so we",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 289.592,
+      "endSec": 289.992,
+      "text": "Neat.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 289.992,
+      "endSec": 296.742,
+      "text": "have we have two control rooms that both face the live room so like one one room could be mixing one room could be tracking both rooms could be mixing but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 296.742,
+      "endSec": 297.242,
+      "text": "That's really cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 297.242,
+      "endSec": 300.742,
+      "text": "allows at least like two two things to cohabitate at once like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 300.742,
+      "endSec": 301.492,
+      "text": "Yes, yes, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 302.516,
+      "endSec": 319.716,
+      "text": "so that was one and then yeah i guess i don't know just organic comics of like i guess the other space had a very large control room and everybody got real comfortable with that so this this room is like a nice comfortable size you could fit like several people in here to not feel like you're all sitting on top of each other",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 320.596,
+      "endSec": 320.696,
+      "text": "and i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 320.696,
+      "endSec": 321.096,
+      "text": "Um.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 321.096,
+      "endSec": 346.546,
+      "text": "think that's kind of that's kind of rare nowadays because there's so many places that are being built as like production spaces like even my home studio is kind of like that where it's like it's not particularly comfortable for an entire team to come through or a whole band and i feel like with the music that you're making it's it's critical to be able to have the entire band in listening to what what you're tracking even if they're not participating in the tracking but like just being able to give their input being able to create that like collaborative space that you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 347.092,
+      "endSec": 350.042,
+      "text": "I feel like that really works with the kind of music that you're making.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 351.142,
+      "endSec": 352.842,
+      "text": "yeah totally yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 354.092,
+      "endSec": 355.542,
+      "text": "And you have a million bathrooms.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 357.042,
+      "endSec": 375.144,
+      "text": "we did it was garage garage sale on toilets when we first started on the spot i guess i had told you that yeah the the bare space came with like four bathrooms in it it was like i think the space was used as like a Underground church at some point so lots lots of shitters",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 376.444,
+      "endSec": 396.694,
+      "text": "I feel like a lot of people don't realize kind of the care and science and the art that goes into like building a creative space where you have you know on the one hand you want it to sound great and then on the other you want it to feel great how did you kind of navigate that like putting up panels choosing colors making it feel like a creative space but also you know checking all the boxes acoustically",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 398.324,
+      "endSec": 404.824,
+      "text": "I mean, at first, like, the design, the layout kind of started as, like, I kind of just sketched out something on paper and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 404.824,
+      "endSec": 405.124,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 405.124,
+      "endSec": 413.474,
+      "text": "just kind of put, like, some of the Studio 101 stuff down. Like, all right, like, let's not do parallel walls and that type of thing. Try",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 413.474,
+      "endSec": 413.624,
+      "text": "But",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 413.624,
+      "endSec": 414.574,
+      "text": "to, like, not have parallel walls.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 414.574,
+      "endSec": 429.342,
+      "text": "just in case people don't understand this stuff, maybe they're just a bedroom producer or not even just a music fan. Why no parallel walls? Why is that like? Bullet point number one of what you're going to avoid when you're building your space.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 430.58,
+      "endSec": 432.68,
+      "text": "i mean i'm not i'm not like super knowledgeable about",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 432.68,
+      "endSec": 432.97999999999996,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 432.97999999999996,
+      "endSec": 433.08,
+      "text": "it",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 433.08,
+      "endSec": 433.22999999999996,
+      "text": "that's cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 433.22999999999996,
+      "endSec": 457.72999999999996,
+      "text": "but like the idea is just you know as a sound comes off speakers it's going to reflect off of surfaces right and the idea of like skewing walls a little bit allows like for sound i mean it's be the same way of like light hitting a mirror i guess similar like as you know a sound like hits one wall it's going to ricochet off of it and you're trying to avoid it ricocheting back to your ears so you to not color like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 458.228,
+      "endSec": 472.378,
+      "text": "color the the source coming out of the speakers from early reflections right so the idea is to like sound hit walls then scatter into a different direction and then the second step is like adding absorption stuff to kind of like grab it and hold it down same",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 472.378,
+      "endSec": 473.678,
+      "text": "Cool. Yeah. And just like you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 473.678,
+      "endSec": 473.778,
+      "text": "same",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 473.778,
+      "endSec": 473.82800000000003,
+      "text": "were.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 473.82800000000003,
+      "endSec": 476.628,
+      "text": "live room control room same same kind of concepts yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 476.628,
+      "endSec": 488.082,
+      "text": "Yeah. And that's that's interesting point. We could we could dig into a little bit. But you were talking about behind you, you're going to put in a huge diffusion panel and you said how many pieces of wood did you. What did you say you have out?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 488.682,
+      "endSec": 497.03200000000004,
+      "text": "man i don't know like we were we were originally on the tip of just like just buying you know buying them you know there's all these companies that make them gik and stuff like that but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 497.03200000000004,
+      "endSec": 497.132,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 497.132,
+      "endSec": 508.28200000000004,
+      "text": "my other partner was like i think it's going to be better if we do it custom and he he convinced me somehow so we actually got a hold of a program that we're going to do like a qrd style",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 508.28200000000004,
+      "endSec": 508.53200000000004,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 508.53200000000004,
+      "endSec": 508.732,
+      "text": "diffuser",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 508.732,
+      "endSec": 509.182,
+      "text": "nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 509.182,
+      "endSec": 509.53200000000004,
+      "text": "and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 509.53200000000004,
+      "endSec": 509.832,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 509.832,
+      "endSec": 531.55,
+      "text": "we got we found a program that like we could kind of put in the dimensions that we wanted on and it would sort of spit out like how many wells it's supposed to have and the you know the depths of the wells and it turned out to be like every little well is going to be one inch and this thing is like i don't know 12 feet long by",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 531.55,
+      "endSec": 531.8,
+      "text": "Oh my",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 531.8,
+      "endSec": 531.9,
+      "text": "like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 531.9,
+      "endSec": 532.05,
+      "text": "god.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 532.05,
+      "endSec": 536.8240000000001,
+      "text": "eight feet high so like it's a it's a ton and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 536.8240000000001,
+      "endSec": 537.774,
+      "text": "that's awesome yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 537.774,
+      "endSec": 545.3240000000001,
+      "text": "yes we still we have it all cut we still need to just like stain it to kind of match some of the stuff that's in here and then assemble it",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 545.3240000000001,
+      "endSec": 563.924,
+      "text": "yep glue that stuff on so yeah just just for people um that uh might might be familiar so like what we were talking about with the parallel walls this is that to the you know nth degree of all these little tiny reflection surfaces that you create and and the the beauty of what you're doing is you actually did it mathematically most people don't realize that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 563.828,
+      "endSec": 572.1279999999999,
+      "text": "I said there is like a mathematical formula to being able to diffuse the sound around the room rather than just having like a bookshelf or or just some random",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 572.1279999999999,
+      "endSec": 572.428,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 572.428,
+      "endSec": 572.528,
+      "text": "bits",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 572.528,
+      "endSec": 572.828,
+      "text": "i mean a bookshelf",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 572.828,
+      "endSec": 573.278,
+      "text": "of wood.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 573.278,
+      "endSec": 576.678,
+      "text": "a bookshelf would kind of do a kick-ass job too you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 576.678,
+      "endSec": 576.828,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 576.828,
+      "endSec": 577.1279999999999,
+      "text": "know what i mean yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 577.1279999999999,
+      "endSec": 577.728,
+      "text": "yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 577.728,
+      "endSec": 589.178,
+      "text": "and i mean we did a little we did some of the math on it but like by no means like is this place like mathematically perfect like if a true designer were to like check out",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 589.178,
+      "endSec": 589.3779999999999,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 589.3779999999999,
+      "endSec": 589.428,
+      "text": "but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 589.428,
+      "endSec": 596.736,
+      "text": "why the magic though, right? Like sometimes I mean. if everything was mathematically perfect then every studio would kind of sound the same or whatever i mean i feel like part",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 596.736,
+      "endSec": 596.786,
+      "text": "but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 596.786,
+      "endSec": 597.1859999999999,
+      "text": "of the magic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 597.1859999999999,
+      "endSec": 599.4359999999999,
+      "text": "but i i've listened i read interviews and i've",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 599.4359999999999,
+      "endSec": 599.536,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 599.536,
+      "endSec": 614.236,
+      "text": "seen stuff with people and like people that are even still mixing i mean even studio designers that are mathematically on paper these rooms are built and should spit out whatever frequency response like perfectly flat like it never fucking does",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 614.9,
+      "endSec": 643.65,
+      "text": "like even these like super expensive rooms like these guys end up still using like dsp on their speakers to like do some correction and stuff like so i mean i don't know i've always kind of worked in whatever no mathematically perfect room like my entire career and like i assume most engineers are working in suboptimal spaces you know you work on them but like there's quirky stuff to all these rooms to every room you work in you know what i mean and like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 645.62,
+      "endSec": 649.32,
+      "text": "great great products come out of these Yeah. things you know what i mean so there's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 649.32,
+      "endSec": 650.07,
+      "text": "Well, that's part",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 650.07,
+      "endSec": 650.22,
+      "text": "something",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 650.22,
+      "endSec": 650.32,
+      "text": "of...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 650.32,
+      "endSec": 658.6,
+      "text": "like your your brain just kind of fills in the gaps of things that are weird in the room you get used to it and you just learn what's weird about it or something",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 658.6,
+      "endSec": 680.6,
+      "text": "yeah and i mean every like every part of the chain like you learn what's weird about certain speakers because every speaker is a little bit different you learn what's different about different headphones or different microphones all these kind of things you almost learn just by osmosis and being around it and then um one of the things i notice a lot of mixing engineers especially they're going into a new room they'll listen down to a bunch of mixes they know super super well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 681.0200000000001,
+      "endSec": 684.4200000000001,
+      "text": "and then they'll kind of in their head create that delta of this is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 684.4200000000001,
+      "endSec": 684.72,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 684.72,
+      "endSec": 685.12,
+      "text": "what it yeah should sound",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 685.12,
+      "endSec": 685.32,
+      "text": "you hear",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 685.32,
+      "endSec": 685.57,
+      "text": "like this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 685.57,
+      "endSec": 685.72,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 685.72,
+      "endSec": 686.9200000000001,
+      "text": "is what it does sound like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 686.9200000000001,
+      "endSec": 699.57,
+      "text": "like in this in this space like oh yeah there's like extra low end or like oh the mid range is like kind of poking out a little bit here like yeah i mean that's that's a good way to you know adapt yourself to a space you're not like completely comfortable with",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 700.07,
+      "endSec": 704.5200000000001,
+      "text": "very cool i like that a lot um in terms of differences between uh how you're treating",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 705.332,
+      "endSec": 724.182,
+      "text": "the live room versus the control room would just be curious just to kind of share with listeners or with me really like what what do you think what do you think like what what was your philosophical kind of difference there more diffusion and open in the live room or did you try to keep everything pretty dead so you could do more stuff in the box or what was your what was your plan there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 724.332,
+      "endSec": 732.606,
+      "text": "My my my preference for it was the live room was to like try to like. try to keep it as live as i could i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 732.606,
+      "endSec": 733.006,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 733.006,
+      "endSec": 737.356,
+      "text": "mean i like i like the rooms to sound live and i have like some rolling gobos and stuff i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 737.356,
+      "endSec": 737.9559999999999,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 737.9559999999999,
+      "endSec": 746.3059999999999,
+      "text": "feel yeah you want something to sound dead you can just surround it by a bunch of things and build like a blanket fort above the drum kit or whatever if you really want to do that like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 746.3059999999999,
+      "endSec": 746.5559999999999,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 746.5559999999999,
+      "endSec": 758.756,
+      "text": "it's easier to do that than i mean you can obviously you can create live stuff with reverbs and stuff like in that but to me it's hard to fake i mean it sounds fine but like there's nothing like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 759.412,
+      "endSec": 768.6120000000001,
+      "text": "the actual space being activated right so we wanted to kind of i wanted to keep it as open as i could without it being like harsh and and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 768.6120000000001,
+      "endSec": 769.412,
+      "text": "Yeah, like a garage.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 769.412,
+      "endSec": 782.312,
+      "text": "just tuning it yeah just kind of tuning it right so we we threw up some stuff put some diffusion and some like some not broadband but like basically kind of like mid-range absorption stuff to just try to control the garagey sounding",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 782.312,
+      "endSec": 782.5120000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 782.5120000000001,
+      "endSec": 791,
+      "text": "things because this was just there it is unparalleled walls in there but you know without treatment it still kind of sounds like a like a warehouse or",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 791,
+      "endSec": 791.1,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.1,
+      "endSec": 791.45,
+      "text": "a garage or",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 791.45,
+      "endSec": 791.6500000000001,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.6500000000001,
+      "endSec": 791.7,
+      "text": "something",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 791.7,
+      "endSec": 791.9000000000001,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.9000000000001,
+      "endSec": 792.3000000000001,
+      "text": "so absolutely",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 792.3000000000001,
+      "endSec": 800.1,
+      "text": "it's i mean it's that sound when people move into a new place you know like picture your apartment or whatever when you walk in for the first time and it's just like wow this feels",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 801.172,
+      "endSec": 805.522,
+      "text": "tough to live in or like a like a really brutal restaurant where you hear everybody's conversation all at once",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 805.522,
+      "endSec": 805.672,
+      "text": "oh",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 805.672,
+      "endSec": 805.8720000000001,
+      "text": "just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 805.8720000000001,
+      "endSec": 806.672,
+      "text": "yeah even",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 806.672,
+      "endSec": 806.972,
+      "text": "stressful",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 806.972,
+      "endSec": 824.172,
+      "text": "like yeah like you say when you move into a place and there's no furniture in it you like clap and you're like holy shit and then as soon as you throw like a carpet down and a couch and some stuff around you're like all right this doesn't feel like you know i'm in a i'm in a garage or a warehouse or something so so yeah we started it like kind of with",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 824.596,
+      "endSec": 838.646,
+      "text": "sort of with nothing i did like some drums and then i was like all right like i was like okay there's some harsh stuff in like the upper mid-range so we we got like a skyline diffuser on one wall and then we started adding some stuff on the ceiling and you kind of",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 838.646,
+      "endSec": 838.746,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 838.746,
+      "endSec": 839.096,
+      "text": "see back",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 839.096,
+      "endSec": 840.146,
+      "text": "I see there it back there, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 840.884,
+      "endSec": 848.384,
+      "text": "yeah and it started to like tighten it up a little bit but it hasn't fully like removed like the life from it so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 848.384,
+      "endSec": 848.534,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 848.534,
+      "endSec": 848.934,
+      "text": "for",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 848.934,
+      "endSec": 849.534,
+      "text": "I love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 849.534,
+      "endSec": 858.134,
+      "text": "now feels all right i'm sure like i don't know in a couple months after doing some more stuff i'll be like all right we should we should change one thing or maybe take some stuff off the wall or",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 859.06,
+      "endSec": 864.01,
+      "text": "i don't know it'll probably like be an endless endless trial and error situation yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 864.01,
+      "endSec": 880.4599999999999,
+      "text": "yeah i mean well i feel like that's the life of the engineer is just you solve one problem you discover the next or just like the little things like oh this channel strip just isn't working today um you know just you constantly uncovering like the next thing that you have to do on your to-do list like linear problem solving yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 880.4599999999999,
+      "endSec": 886.484,
+      "text": "yeah that and like i mean in a weird way taste too like right now i'm like oh i want it live if",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 886.484,
+      "endSec": 886.534,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 886.534,
+      "endSec": 897.984,
+      "text": "you know like I guess I'll have the option like I get on these tips where I'm like yeah I want this super tight drums and then maybe I'll be like we need to put up more diffusion or we need to put up more absorption on these walls so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 899.4453345000001,
+      "endSec": 899.6953345000001,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 899.6953345000001,
+      "endSec": 900.0453345,
+      "text": "and like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 900.0453345,
+      "endSec": 900.2953345,
+      "text": "yeah that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 900.2953345,
+      "endSec": 900.4953345,
+      "text": "we'll",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 900.4953345,
+      "endSec": 900.9453345000001,
+      "text": "a good see point yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 900.9453345000001,
+      "endSec": 902.8453345,
+      "text": "it'll be it'll be a process but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 902.8453345,
+      "endSec": 934.4633345,
+      "text": "yeah but i love that I don't know just just providing yourself that flexibility and like trusting those instincts and trusting that you'll get there when you get there I think all of those are really good lessons because a lot of engineers especially when you're building your first space or building your first home studio the impulse is to do everything at the same time because like anything short you're doing it so like anything short of it being perfect is a failure or whatever it's like no even top of the line commercial recording spaces are have incremental change",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 935.4573345,
+      "endSec": 951.5073345000001,
+      "text": "yeah and i just think i mean i think if you're going to be working in a space like all the time like you like you said like you kind of need to learn it a little bit like you need to spend some time in here to be to realize like all right this is something that actually needs to change or this is something like we should modify right so i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 951.5073345000001,
+      "endSec": 952.5073345000001,
+      "text": "That's a good point. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 952.5073345000001,
+      "endSec": 952.6073345,
+      "text": "think",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 952.6073345,
+      "endSec": 952.8573345,
+      "text": "you gotta.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 952.8573345,
+      "endSec": 962.9573345,
+      "text": "it takes i think it takes a little time to like actually come to those conclusions you know i mean like you could obviously just sit in here and run like a measurement test and then you know you know whatever whatever the math says you know but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 964.4173345,
+      "endSec": 964.9673345,
+      "text": "I feel like you're saying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 964.9673345,
+      "endSec": 965.0673345,
+      "text": "Aside",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 965.0673345,
+      "endSec": 965.3173345,
+      "text": "the great,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 965.3173345,
+      "endSec": 967.6173345,
+      "text": "from the math, I think you can.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 967.8173345,
+      "endSec": 968.8673345,
+      "text": "great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 968.5453345,
+      "endSec": 970.9953345,
+      "text": "you know you can tweak things to your your preference right",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 970.9953345,
+      "endSec": 991.1953345,
+      "text": "yeah i mean if if everything was all math then it would in that way then it would just anybody could do it because you just bring those measurements and it's done it's like yeah not there's there are there are these missing elements it's like when people say like music is math or whatever it's like i don't know you're kind of missing the whole point uh sure parts of it are the magic the magic yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 991.1953345,
+      "endSec": 994.8453345,
+      "text": "the magic the magic's the thing that you can't can't do on the calculator right so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 995.6493345,
+      "endSec": 996.4493345,
+      "text": "On that note,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 996.4493345,
+      "endSec": 997.7493345,
+      "text": "and stuff around",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 997.7493345,
+      "endSec": 997.8993345,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 997.8993345,
+      "endSec": 998.3493345,
+      "text": "until magic",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 998.3493345,
+      "endSec": 998.5993345,
+      "text": "really want",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 998.5993345,
+      "endSec": 998.7493345,
+      "text": "happens.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 998.7493345,
+      "endSec": 1022.9993345,
+      "text": "to talk to you about outboard gear because I know this is always a hot debate with music, just fans and then creators and obviously there are budget issues to have a real LA 2A versus the UAD LA 2A. Would just love to kind of like hear your perspective on you have some awesome outboard gear, I was checking out your website, the magic and the mojo of.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1022.9993345,
+      "endSec": 1029.6773345000001,
+      "text": "outboard versus uh in the box and when you kind of reach for one or the other yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1030.5773345,
+      "endSec": 1053.8133345,
+      "text": "yeah i mean i guess i could bring it back for a long time i was the first studio i mentioned that i worked at called the dungeon was like a full analog spot ssl outboard gear tape machines i kind of came up using all that stuff and i guess maybe somewhere deep down i always wanted to believe that that stuff sounded better and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1053.8133345,
+      "endSec": 1053.8633345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1053.8633345,
+      "endSec": 1054.9633345,
+      "text": "for a long time it did i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1054.9633345,
+      "endSec": 1055.2633345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1055.2633345,
+      "endSec": 1055.6133345,
+      "text": "believed",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1055.6133345,
+      "endSec": 1055.7633345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1055.7633345,
+      "endSec": 1070.6633345,
+      "text": "it did it sounded it had the thing it had the magic right like i had the sauce um i think now we're in a period of time where plugins have leveled the playing field pretty drastically um",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1070.6633345,
+      "endSec": 1070.9133345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1073.3133345,
+      "endSec": 1081.1633345,
+      "text": "yeah i mean it's impressive i do i do actually do a lot of mixing in the box somewhat these days even though i do i am sitting in front of a big ssl",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1081.1633345,
+      "endSec": 1081.7133345,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1081.7133345,
+      "endSec": 1084.4633345,
+      "text": "i do i do like to mix on it but um",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1084.4633345,
+      "endSec": 1084.8633345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1085.8893345000001,
+      "endSec": 1090.2893345,
+      "text": "i do i do heavily use all of this outboard gear that's here in the studio in",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1090.2893345,
+      "endSec": 1090.8393345,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1090.8393345,
+      "endSec": 1095.7393345,
+      "text": "the tracking phase i do i do see that not being replaceable so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1095.7393345,
+      "endSec": 1096.1393345000001,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1096.1393345000001,
+      "endSec": 1102.7393345,
+      "text": "i i the way i like to work is i do like to kind of grab sounds the way i think they should sound or the",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1102.7393345,
+      "endSec": 1102.8893345000001,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1102.8893345000001,
+      "endSec": 1107.2893345,
+      "text": "way any the band the band or the artist thinks they should sound on the way in right",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1107.2893345,
+      "endSec": 1107.4393345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1107.4393345,
+      "endSec": 1112.1393345000001,
+      "text": "so like if it should be if it should be brighter it should be punchier or it should be distorted to all shit",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1112.4893345,
+      "endSec": 1112.7893345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1113.0253345,
+      "endSec": 1116.5753345,
+      "text": "um i like to i like to at least like aim at that on",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1116.5753345,
+      "endSec": 1117.5253345,
+      "text": "Yeah, for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1117.5253345,
+      "endSec": 1117.6753345,
+      "text": "the way",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1117.6753345,
+      "endSec": 1117.7753345,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1117.7753345,
+      "endSec": 1120.6753345,
+      "text": "in and the outboard gear you can you can push it far",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1120.6753345,
+      "endSec": 1121.0753345,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1121.0753345,
+      "endSec": 1121.4253345,
+      "text": "you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1121.4253345,
+      "endSec": 1121.9253345,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1121.9253345,
+      "endSec": 1135.8353345,
+      "text": "know you can you can dime the knobs and things still sound like pleasing where you start doing that stuff from plugins and you start to reach like the upper limitations of what the plugins can do or what what they modeled appropriately right i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1135.8353345,
+      "endSec": 1136.2853345,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1136.2853345,
+      "endSec": 1136.3853345,
+      "text": "know",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1136.3853345,
+      "endSec": 1136.7853344999999,
+      "text": "And that is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1136.7853344999999,
+      "endSec": 1138.0853345,
+      "text": "a lot of guys i implement yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1138.0853345,
+      "endSec": 1139.0853345,
+      "text": "it. Yeah, go for it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1139.0853345,
+      "endSec": 1160.4853345000001,
+      "text": "plugins like i implemented i mean i've listened to some interviews like chad blake talking about it that like he tries to think of plugins as not outboard gear but like as just like a new tool even though the picture of an la2a like is it really an la2a it's yeah it's not exactly the same but it is a new tool so you just you know you have to figure out ways that you can get things out of plugins",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1161.3773345,
+      "endSec": 1169.0273345,
+      "text": "a different way than you would out of outboard gear like 1176 is like outboard ones like you know you could smash them they sound pretty awesome the",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1169.0273345,
+      "endSec": 1169.4273345000001,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1169.4273345000001,
+      "endSec": 1178.7273345,
+      "text": "plugins like you totally smash them and they start to get kind of brittlely and harsh but a lot of what a lot of people do workarounds is like you know you use like three instances of",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1178.7273345,
+      "endSec": 1179.2773345,
+      "text": "Yep, that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1179.2773345,
+      "endSec": 1179.5773345,
+      "text": "a 1176",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1179.5773345,
+      "endSec": 1179.8773345,
+      "text": "what I do.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1179.8773345,
+      "endSec": 1190.6393345000001,
+      "text": "plugin doing just like a little bit and it's like it kind of gets you a closer result to like if you just took one hardware 1176 and just destroyed the shit out of the input or something like and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1190.6393345000001,
+      "endSec": 1199.3893345000001,
+      "text": "that's a good point and yet like a lot of i mean it makes sense why that would be the case right is like when you're driving these actual capacitors and these actual lines and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1199.3893345000001,
+      "endSec": 1200.4893345,
+      "text": "transformers and shit yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1200.4893345,
+      "endSec": 1214.3153345,
+      "text": "transformers yeah like that that makes sense that that would be able to impart a sound that would be super super hard to capture and like there's some approximations like i like a black box there's this thing like true iron by kazrag that's pretty cool that's like transformer",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1214.3153345,
+      "endSec": 1214.8153345,
+      "text": "Yeah, I have both",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1214.8153345,
+      "endSec": 1214.9153345,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1214.9153345,
+      "endSec": 1215.1153345,
+      "text": "of those.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1215.1153345,
+      "endSec": 1224.1613345,
+      "text": "they're cool um but yeah they're not they're not quite that thing but they are enough of that thing that if you need to add like 20 you can so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1224.1613345,
+      "endSec": 1224.4613345,
+      "text": "Right.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1224.4613345,
+      "endSec": 1232.8113345,
+      "text": "it's a really good good point like if you if you're getting the sound that you want in the actual tracking phase and then you need to add an extra 20 it's like hey the plug-in's got your back but if",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1232.8113345,
+      "endSec": 1233.0613345,
+      "text": "Absolutely.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1233.0613345,
+      "endSec": 1236.8113345,
+      "text": "you need to add 100 it's like i don't know i don't know if you're gonna",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1236.8113345,
+      "endSec": 1236.9113345,
+      "text": "get It",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1236.9113345,
+      "endSec": 1237.1113344999999,
+      "text": "there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1237.1113344999999,
+      "endSec": 1245.7613345,
+      "text": "gets a little tricky. And if I get sent, I mean, it happens, I get sent things that like, I do need to get about 80% of it back and I will send out, I",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1245.7613345,
+      "endSec": 1245.9613345,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1245.9613345,
+      "endSec": 1248.2113345,
+      "text": "will treat it like, all right, I am going to retract this",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1248.2113345,
+      "endSec": 1248.2613345,
+      "text": "i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1248.2613345,
+      "endSec": 1248.3613344999999,
+      "text": "files.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1248.3613344999999,
+      "endSec": 1249.6113344999999,
+      "text": "recording this yeah exactly yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1249.6113344999999,
+      "endSec": 1249.8113345,
+      "text": "Yeah.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1249.8113345,
+      "endSec": 1250.0613345,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1250.0613345,
+      "endSec": 1267.2733345,
+      "text": "And I will send it out to like a plethora of. of of outboard stuff and like tweak it till like i'm like this is what it maybe should have sounded like in my tracking stage and then print it back in and that is my starting point like so i kind of capture some of that stuff and then i go into like the mixing portion of it where i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1268.1733345,
+      "endSec": 1277.4233345,
+      "text": "that's like a really interesting not all mixing engineers think like that but i think the ones that do are the ones that really really crush it where they like look at it go okay i would attract that differently",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1278.3373345,
+      "endSec": 1282.6873345,
+      "text": "let's re-amp it like I do that sometimes with guitars if somebody sends me a really crappy line in signal",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1283.2373345,
+      "endSec": 1283.3373345,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1283.3373345,
+      "endSec": 1283.9873345,
+      "text": "just send send them it back",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1283.9873345,
+      "endSec": 1284.1373345,
+      "text": "back out",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1284.1373345,
+      "endSec": 1297.6373345,
+      "text": "to it tube amp send it right back in it's like great it's like we just had a nice tracking session and worked on the tone together instead of like grinding away for three hours trying to get 15 plugins to do the job it's like I've got an amp I'm just gonna throw it in the amp it's gonna take 30",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1297.6373345,
+      "endSec": 1304.6133345,
+      "text": "minutes yeah like yeah like anytime i end up on a track and then like i end up i use the fab filter pro q a",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1304.6133345,
+      "endSec": 1304.7133345,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1304.7133345,
+      "endSec": 1308.4633345,
+      "text": "decent amount for schedules anytime i end up with like this eq curve that's like looks",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1308.4633345,
+      "endSec": 1309.6133345,
+      "text": "Yes. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1309.6133345,
+      "endSec": 1313.3633345,
+      "text": "like this trying to like make it just sound like even that's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1313.3633345,
+      "endSec": 1313.6633345,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1313.6633345,
+      "endSec": 1315.4133345,
+      "text": "when i'm kind of like all right like i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1315.4133345,
+      "endSec": 1315.4633345,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1315.4633345,
+      "endSec": 1324.3633345,
+      "text": "got to do something else to like make this work you know like the eq curve should not have to look like that to have just like an electric guitar sound right so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1324.3633345,
+      "endSec": 1325.6333345,
+      "text": "Yep. Yep. I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1325.6333345,
+      "endSec": 1325.9333345,
+      "text": "usually",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1325.9333345,
+      "endSec": 1326.1833345,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1326.1833345,
+      "endSec": 1332.3333345,
+      "text": "then then then it's like all right let me just send it out through something like I have a tape machine here sometimes I'll",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1332.3333345,
+      "endSec": 1332.4833345,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1332.4833345,
+      "endSec": 1334.7333345,
+      "text": "hit it to like one of one of the tracks on one of the tape machines and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1334.7333345,
+      "endSec": 1335.2833345,
+      "text": "Perfect.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1335.2833345,
+      "endSec": 1341.3333345,
+      "text": "usually like you could start taming the weird stuff that sounded bad and then you can end up with just like a normal EQ on your track mix like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1342.4333345,
+      "endSec": 1358.9333345,
+      "text": "that was a really hard thing for me uh when i was doing my first mixes because i thought like because i would use the presets or whatever i thought that like eqs had to be really drastic and and then like the more i actually just would be in a studio somebody and be like oh you're just using like a shelf it's like oh it's like okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1358.9333345,
+      "endSec": 1374.8193345,
+      "text": "Yeah, yeah, I mean that's been like a i mean it's an ever ongoing thing forever right and i mean i i will do like some extreme shit if it has to be done like i'm not i've had a friends coming up that like would be afraid to like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1375.3933345,
+      "endSec": 1402.0433345000001,
+      "text": "yeah put the high shelf 10 db they're like 10 db that's crazy i'm like dude just close your eyes and turn it up if it sounds good sounds good so sometimes you do just got to close your eyes and make some crazy ass eq move to work but like more more and more now i've learned that like i think what you kind of just said is like yeah like you're like you know what it could be a little brighter i just need a little bit of a high shelf on one thing and that's it i don't need to use the other i don't need to use the other four bands",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1402.0433345000001,
+      "endSec": 1402.1433345,
+      "text": "of Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1402.1433345,
+      "endSec": 1402.4933345,
+      "text": "this eq",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1402.4933345,
+      "endSec": 1404.0713345,
+      "text": "Yeah. exactly there's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1404.0713345,
+      "endSec": 1404.5713345,
+      "text": "Yeah.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1404.5713345,
+      "endSec": 1413.5713345,
+      "text": "there's a plug-in that i've been really liking uh by good hurts called tilt shift and it's literally just the it's just it just does this or this it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1413.5713345,
+      "endSec": 1413.8713345,
+      "text": "Right.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1413.8713345,
+      "endSec": 1414.0213345,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.0213345,
+      "endSec": 1414.3213345,
+      "text": "Yeah.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1414.3213345,
+      "endSec": 1430.0253345,
+      "text": "like it's like the tone knob on decapitator basically uh but just a little more hi-fi and uh it's great because i it it prevents me from doing too much because i just go oh this just needs to be brighter db and a half i'm like oh okay it's sitting now i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1430.0253345,
+      "endSec": 1430.1753345000002,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1430.1753345000002,
+      "endSec": 1431.6753345000002,
+      "text": "gonna step right away but like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1431.6753345000002,
+      "endSec": 1431.7253345,
+      "text": "darker",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1431.7253345,
+      "endSec": 1451.3253345,
+      "text": "before i'd be like you know like oh get the presence like here like oh really tight q which is like a little tight band for listeners um and uh it then at the end of it all i'd be like oh this sounds like thin or really bright or just weird like it doesn't sound like the instrument anymore it's became this other weird thing uh like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1451.3253345,
+      "endSec": 1451.3753345,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1451.3753345,
+      "endSec": 1451.5253345,
+      "text": "my",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1451.5253345,
+      "endSec": 1461.2253345,
+      "text": "and it's weird it's like you you could do some crazy eq move like that with like valleys and peaks and mountains and all kinds of things and then you like like bypass that and then go to like the other one where you just do the tilt you're like just",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1461.2253345,
+      "endSec": 1461.4753345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1461.4753345,
+      "endSec": 1469.0753345,
+      "text": "a bit brighter and then go back and forth and you're like just a bit brighter totally worked I didn't need to squeeze all these peaks into this thing like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1469.0753345,
+      "endSec": 1492.6693345,
+      "text": "Right. Especially because like... i don't know i i had a i had a problem when i was uh when i wasn't mixing and i was just in the band and just sending it to mixing engineers because they would send me back stuff and i'd be like that doesn't sound like the instrument anymore like either they sound replaced the drums or like they they did something so drastically tonally to something that it's like hey that's not what i delivered you i want",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1493.4413345,
+      "endSec": 1493.8413345,
+      "text": "i want like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1493.8413345,
+      "endSec": 1494.0913345,
+      "text": "You",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1494.0913345,
+      "endSec": 1494.2413345,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1494.2413345,
+      "endSec": 1494.2913345000002,
+      "text": "just",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1494.2913345000002,
+      "endSec": 1494.3413345,
+      "text": "song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1494.3413345,
+      "endSec": 1497.0413345000002,
+      "text": "wanted like an enhanced version of that, but not",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1497.0413345000002,
+      "endSec": 1497.1413345,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1497.1413345,
+      "endSec": 1497.3413345,
+      "text": "a completely",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1497.3413345,
+      "endSec": 1497.7913345000002,
+      "text": "like i wanted",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1497.7913345000002,
+      "endSec": 1497.9913345,
+      "text": "different",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1497.9913345,
+      "endSec": 1498.1913345,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1498.1913345,
+      "endSec": 1498.5413345000002,
+      "text": "version of",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1498.5413345000002,
+      "endSec": 1515.7913345000002,
+      "text": "wanted like a i wanted a mix of the arrangement that i provided rather than like like oh this is like a different thing now um not not saying that i like wanted the mixing engineer to not be creative it's like just saying like hey like maybe don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1516.8333345,
+      "endSec": 1525.6333344999998,
+      "text": "uh sound replace everything or put it into this like box or your set of presets like let the song become the best version of itself yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1525.6333344999998,
+      "endSec": 1529.7833345,
+      "text": "do its thing but i i guess i guess i can guess that those",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1529.7833345,
+      "endSec": 1529.8833344999998,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1529.8833344999998,
+      "endSec": 1534.5333345,
+      "text": "experiences are what led you into doing exactly doing it yourself yep",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1534.5333345,
+      "endSec": 1536.9333345,
+      "text": "so it's it's not not necessarily a bad thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1537.4733345,
+      "endSec": 1540.9233345,
+      "text": "no yep i have the same i mean that's how i got into this too yeah same story",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1540.9233345,
+      "endSec": 1543.0233345,
+      "text": "please i'd love i'd love to hear love to hear uh how did yeah how'd",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1543.0233345,
+      "endSec": 1543.0733344999999,
+      "text": "mean",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1543.0733344999999,
+      "endSec": 1546.5233345,
+      "text": "you how'd you come out how'd you decide to be on the side of glass how did how did that happen",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1546.9733345,
+      "endSec": 1562.3113345000002,
+      "text": "i just i mean similar thing to you that you just said like i played in i played in plenty of bands we would do some recordings and they kind of would never really come out how i imagined or wanted and i didn't have i guess i didn't have like the engineering vocabulary so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1562.3113345000002,
+      "endSec": 1563.4113345,
+      "text": "No, of course",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1563.4113345,
+      "endSec": 1563.5613345000002,
+      "text": "to",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1563.5613345000002,
+      "endSec": 1563.6113345,
+      "text": "not.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1563.6113345,
+      "endSec": 1585.9773345,
+      "text": "like say what i wanted right i just like it should be brighter heavier whatever but so yeah at some point i just was like all right i'm gonna buy i think i bought i bought a digi002 and i bought like five 57s maybe a 1421 it's like a birthday present to myself i think when i was fucking 21 or 22 or something like that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1585.9773345,
+      "endSec": 1586.4273345000001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1586.4273345000001,
+      "endSec": 1599.3773345,
+      "text": "and the band i was playing at the time i was like all right i'm gonna record whatever however many songs we've got right now and just just do it just start to do it and just you know tweak you know plugins and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1599.3773345,
+      "endSec": 1599.7273345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1599.7273345,
+      "endSec": 1608.4273345000001,
+      "text": "yeah i just started doing it and then here and there like a buddy's band would just be like you know like that kind of came out cool like we do our little demo and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1609.4733345,
+      "endSec": 1633.2733345,
+      "text": "it did did some people's demos and then you know things started getting better and i was able to like charge a little bit of money and then i got lucky and i actually the the studio that i mentioned the dungeon where i kind of got my first start i straight up just kind of emailed them was like hey i record bands like in my living room like i'd love to like maybe come by and like help out or whatever and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1633.2733345,
+      "endSec": 1633.6733345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1634.3373345,
+      "endSec": 1656.3873345,
+      "text": "i got i got kind of lucky that the owner fred at that time i think had a another young young daughter and he was just like dude i need somebody here to help me like just perfect real just bright place right time thing yeah he brought me in i was there for like a i don't know a week maybe and he realized like i knew how to record bands already and he just gave me the key was like all right cool yeah you work here like and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1656.3873345,
+      "endSec": 1656.9373345,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1657.9873345,
+      "endSec": 1663.5933344999999,
+      "text": "then from there i just you know i i started just collecting gear kind",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1663.5933344999999,
+      "endSec": 1663.6433345,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1663.6433345,
+      "endSec": 1664.0933344999999,
+      "text": "of and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1664.0933344999999,
+      "endSec": 1664.2433345,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1664.2433345,
+      "endSec": 1685.7433345,
+      "text": "then event eventually at some point i was like yeah like i have enough stuff that maybe i don't need to work at this place and then so i started i opened up a like a studio in a house with a partner my buddy john who plays in this band Torche he's also a great engineer um so we we kind of partnered together but both of our",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1686.4973344999999,
+      "endSec": 1691.9473345000001,
+      "text": "collections of gear together and like had this sweet sweet house that had like a huge live room and a control room kind of",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1691.9473345000001,
+      "endSec": 1692.4973344999999,
+      "text": "Awesome. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1693.4473345000001,
+      "endSec": 1709.1833345,
+      "text": "and um did that for a long time and then and then i ended up moving into the the space that was demised by the crossfit gym and then um after that i'm they'll build this place i'm",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1709.1833345,
+      "endSec": 1709.5333345,
+      "text": "yeah man",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1709.5333345,
+      "endSec": 1709.8333345,
+      "text": "here",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1709.8333345,
+      "endSec": 1730.0333345,
+      "text": "awesome awesome so um that that's a really cool uh thing because i was i was going to ask you um this question because i get this a lot of like how does somebody start finding bands to record or like working in that and that that you kind of answered that but feel free to expand on it but just like being in the scene recording your own stuff showing up doing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1730.0333345,
+      "endSec": 1730.0833345,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1730.0833345,
+      "endSec": 1732.0833345,
+      "text": "your job finding your network yeah yeah that's i cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1732.0833345,
+      "endSec": 1736.3993345,
+      "text": "mean for me i guess maybe i don't know i don't know if it's luck or it's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1736.3993345,
+      "endSec": 1736.5493345,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1736.5493345,
+      "endSec": 1736.9493345,
+      "text": "just situational",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1736.9493345,
+      "endSec": 1737.2493345,
+      "text": "everybody's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1737.2493345,
+      "endSec": 1737.4993345,
+      "text": "but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1737.4993345,
+      "endSec": 1737.6493345,
+      "text": "got their",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1737.6493345,
+      "endSec": 1737.6993345,
+      "text": "it",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1737.6993345,
+      "endSec": 1737.7993345,
+      "text": "own journey.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1737.7993345,
+      "endSec": 1752.3993345,
+      "text": "was it was but it was yeah i did i played in bands like i constantly was playing in bands and playing shows with other bands so like i sort of had a network of like local local bands and bands that i was friends with and bands that like eventually it expanded to like bands that like we would tour with and things",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1752.3993345,
+      "endSec": 1753.1993345,
+      "text": "Right, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1753.1993345,
+      "endSec": 1753.9493345,
+      "text": "like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1753.9493345,
+      "endSec": 1754.5993345,
+      "text": "That makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1754.5993345,
+      "endSec": 1765.0393345,
+      "text": "that yeah i mean it was it was just being out meeting bands seeing bands talking to people and then eventually like you record some bands and their buddies band is like it was like who did that and they're like oh this guy did it like and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1765.0393345,
+      "endSec": 1765.5393345,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1765.5393345,
+      "endSec": 1770.6393345000001,
+      "text": "that's kind of how i did it forever like i made i mean i made a website you know that i sent you but like Yeah, i did that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1770.6393345000001,
+      "endSec": 1770.6893344999999,
+      "text": "doesn't.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1770.6893344999999,
+      "endSec": 1789.8893345000001,
+      "text": "like i don't know two years ago because my girl but my girlfriend was kind of just like you fucking need to have this and i was like oh yeah i guess you're right so i mean so i made one and you know it was like fun to make it or whatever but up until then like i didn't advertise at all really it was like everything was just always word of mouth and it kind of sort of still is like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1782.790669,
+      "endSec": 1802.114669,
+      "text": "up until then like i didn't advertise at all really it was like everything was just always word of mouth and it kind of sort of still is like but yeah i don't know yeah just being involved with the local music scene just music scene in general like that is what led me to finding new bands to record and like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1802.114669,
+      "endSec": 1802.2646690000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1802.2646690000001,
+      "endSec": 1810.414669,
+      "text": "yeah just every single time trying to do a good job trying to make every recording I do better than the last one or the best one I've ever done this time and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1810.414669,
+      "endSec": 1810.614669,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1810.614669,
+      "endSec": 1819.498669,
+      "text": "you know just trying to do a good job i mean i love doing it so that's not that's not a stretch to do you know but um yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1819.498669,
+      "endSec": 1829.548669,
+      "text": "have you found have you found that the love has increased the more you've done it or has it just been kind of this constant thing have you had any peaks and valleys with kind of your relationship to to recording production",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1830.798669,
+      "endSec": 1839.758669,
+      "text": "i guess there there are some peaks and valleys i still very i still very much enjoy it because it is not the same every single day every",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1839.758669,
+      "endSec": 1840.408669,
+      "text": "Yes, yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1840.408669,
+      "endSec": 1850.558669,
+      "text": "single recording you do like i'm i'm not a big proponent of like like sound replacing things and and like using tons of sample stuff you know what i mean so like every",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1850.558669,
+      "endSec": 1850.958669,
+      "text": "yep,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1850.958669,
+      "endSec": 1865.992669,
+      "text": "time i record a drum set like it sounds fucking different than the last time i recorded a drum set and like same with the guitar amps like i don't really you know sometimes they sound kind of cool but i try to mic guitar amps and not use you know my model stuff so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1865.992669,
+      "endSec": 1866.542669,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1866.542669,
+      "endSec": 1871.942669,
+      "text": "having that different every time like keeps it exciting to",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1871.942669,
+      "endSec": 1871.992669,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1871.992669,
+      "endSec": 1872.0926690000001,
+      "text": "me",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1872.542669,
+      "endSec": 1894.222669,
+      "text": "Yes. And then how do you how do you like keep your approach different? Is it just by, you know, just listening and being like, OK, no, this would. go well in this sequence or like reevaluating your chains or or kind of approaching things like how do you how do you keep it so you're not feeling on your side like you're being too templated or you're always running the guitars through s7 57 you know like etc etc okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1894.222669,
+      "endSec": 1907.672669,
+      "text": "I don't know I guess like I guess I have a I've in the past had a problem with like gear like like I just lust for like different gear and stuff like that and I think I chase the same thing with sounds in a way we're",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1907.672669,
+      "endSec": 1907.722669,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1907.722669,
+      "endSec": 1907.872669,
+      "text": "like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1907.872669,
+      "endSec": 1908.5726690000001,
+      "text": "i get that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.158669,
+      "endSec": 1916.508669,
+      "text": "Like if I recorded a guitar with a 57 and a 421 last time like this next time I'm like, you know what like maybe we should try like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1917.638669,
+      "endSec": 1921.888669,
+      "text": "so i can a condenser and this other thing you know like let's see if like that's a good combination",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1922.1886690000001,
+      "endSec": 1922.588669,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1922.638669,
+      "endSec": 1943.538669,
+      "text": "like i mean i'm guilty of like maybe experimenting a little bit on the clock i'll be like like let's try this other weird chain or sequence of mics you know because to me it's like you throw it up and if like some magical thing happens you're like damn that's fucking sick like i can keep note of that and if it doesn't work then like it takes like two seconds to just like switch up mic and put",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1943.430669,
+      "endSec": 1944.730669,
+      "text": "but the 57 back which you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1944.730669,
+      "endSec": 1944.780669,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1944.780669,
+      "endSec": 1945.230669,
+      "text": "know works you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1945.230669,
+      "endSec": 1946.530669,
+      "text": "right exactly you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1946.530669,
+      "endSec": 1946.930669,
+      "text": "know what i mean so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1946.930669,
+      "endSec": 1954.480669,
+      "text": "have your bag and so might as well keep exploring and you might find the thing that like makes that record it like that is that magic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1954.480669,
+      "endSec": 1963.634669,
+      "text": "totally and like and i i think maybe either i attract it or i don't know like i choose to work with certain bands that i feel are like open to that type",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1963.634669,
+      "endSec": 1963.684669,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1963.684669,
+      "endSec": 1964.084669,
+      "text": "of thing you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1964.084669,
+      "endSec": 1964.434669,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1964.434669,
+      "endSec": 1968.884669,
+      "text": "know like like yo let's let's throw a drum room mic in the garbage can and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1968.884669,
+      "endSec": 1968.984669,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1968.984669,
+      "endSec": 1970.584669,
+      "text": "you cool. know whatever kind of like just",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1970.584669,
+      "endSec": 1971.084669,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1971.084669,
+      "endSec": 1984.0346690000001,
+      "text": "yeah like weird goofy stuff like that but i think it excites people like oh yeah like what the fuck was that gonna sound like i'm like i don't know like let's do it and then maybe it sucks maybe it doesn't work but you're like all right well you know we'll just mute that but i think",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1984.0346690000001,
+      "endSec": 1984.734669,
+      "text": "There's also...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1984.734669,
+      "endSec": 1989.988669,
+      "text": "i think it makes it exciting for everybody to like try things that things that are like weird like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1989.988669,
+      "endSec": 1990.138669,
+      "text": "well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1990.138669,
+      "endSec": 1990.388669,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 1990.388669,
+      "endSec": 2004.038669,
+      "text": "that that energy is infectious too like um one of the one of my favorite things with uh miking drums is like putting a um i know a lot of people do this but putting like basically a microphone pointed right at their groin like over",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2004.038669,
+      "endSec": 2004.1886690000001,
+      "text": "crotch",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2004.1886690000001,
+      "endSec": 2004.4386690000001,
+      "text": "crotch",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2004.4386690000001,
+      "endSec": 2005.538669,
+      "text": "crotch crotch mic",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2005.538669,
+      "endSec": 2024.412669,
+      "text": "mic and that um like seeing drummers change the way they play when i you know crank that thing a little bit like run into this dresser or something or just like get that get that yeah and plant that in so it doesn't sound anymore like they're just playing like sterile close mic like now they have some energy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2024.412669,
+      "endSec": 2024.462669,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2024.462669,
+      "endSec": 2024.562669,
+      "text": "just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2024.562669,
+      "endSec": 2026.712669,
+      "text": "that doesn't there's like a little pumping thing happening",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2026.712669,
+      "endSec": 2037.000669,
+      "text": "push pull thing and now they're hitting the drums differently and they're you know it's like those those kind of things are really interesting how they are infectious in terms of just the performance on the other side of the glass of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2037.050669,
+      "endSec": 2037.950669,
+      "text": "right right right i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2037.950669,
+      "endSec": 2038.850669,
+      "text": "you're exploring on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2038.850669,
+      "endSec": 2039.100669,
+      "text": "listened",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2039.100669,
+      "endSec": 2039.150669,
+      "text": "this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.150669,
+      "endSec": 2039.350669,
+      "text": "i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2039.350669,
+      "endSec": 2040.700669,
+      "text": "side you explore on that side yeah yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2040.700669,
+      "endSec": 2063.818669,
+      "text": "can't remember if i read it or maybe i heard it in a different podcast but somebody was mentioning like like that mic like taking the crotch mic and like sending just that signal to the drummer when they're playing like you don't give them the kick snare and the other thing you send them just that because because that microphone has its own balance right it has its own balance of kick snare symbols and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2063.818669,
+      "endSec": 2064.668669,
+      "text": "yes right oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2064.668669,
+      "endSec": 2071.968669,
+      "text": "like and psychologically like if they're hearing like oh like there's too much hi-hat happening in this one microphone that they're hearing they",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2071.968669,
+      "endSec": 2072.468669,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2072.468669,
+      "endSec": 2080.618669,
+      "text": "start to they start to like chill out on the hi-hat and maybe just play harder on the kick and snare and like like see like the headphone mix can kind of like change",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2080.618669,
+      "endSec": 2081.718669,
+      "text": "that's so true that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2081.718669,
+      "endSec": 2083.218669,
+      "text": "change people's performances",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2083.218669,
+      "endSec": 2097.540669,
+      "text": "so true i do that a lot with my vocals um is like playing with the level at which my voice is cutting through or being buried by the mix and then also like the level of my headphones um like if it's like really loud i'm going to sing differently even",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2097.540669,
+      "endSec": 2097.740669,
+      "text": "You",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2097.740669,
+      "endSec": 2097.790669,
+      "text": "if",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2097.790669,
+      "endSec": 2097.990669,
+      "text": "sing quieter.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2097.990669,
+      "endSec": 2098.440669,
+      "text": "my yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2098.440669,
+      "endSec": 2098.690669,
+      "text": "Yeah.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2098.690669,
+      "endSec": 2106.740669,
+      "text": "you know it's just like that that give and take of all those variables it yeah it fundamentally changes how you approach performance even just subconsciously i you know i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2106.740669,
+      "endSec": 2111.192669,
+      "text": "Yeah. Yeah. I've always. I had never really thought about it on the drumming side of that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2111.192669,
+      "endSec": 2111.292669,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2111.292669,
+      "endSec": 2111.592669,
+      "text": "till I heard",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2111.592669,
+      "endSec": 2112.142669,
+      "text": "yeah right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2112.142669,
+      "endSec": 2125.842669,
+      "text": "somebody talk about it, but I've always kind of been hip to that idea with vocals. I'm like, if I need these vocals to like push it a little harder, like I'll just send them a little less of themselves. So they got to they got to they got to give more to hear to hear it. Right. So.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2125.842669,
+      "endSec": 2127.242669,
+      "text": "right exactly exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2127.242669,
+      "endSec": 2127.592669,
+      "text": "Yeah.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2127.592669,
+      "endSec": 2135.2806689999998,
+      "text": "and it it's also funny because it like if you hear yourself less you end up singing a little bit more like you do when you're live because you don't hear",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2135.2806689999998,
+      "endSec": 2135.430669,
+      "text": "right",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2135.430669,
+      "endSec": 2154.0306689999998,
+      "text": "yourself super well a lot of times especially if you're a more up-and-coming band you got monitor mixes and no in-ears or anything like that like kind of used to like pushing it uh but then when it's super intimate um yeah you can like kind of back off the mic and and be scared uh and interesting like the psycho acoustics or whatever the uh the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2154.0306689999998,
+      "endSec": 2161.574669,
+      "text": "it's like psychology of recording right like that's that's like i guess that's that's producer stuff right like just the weird tricks that you don't even have to not to tell anyone to",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2161.574669,
+      "endSec": 2161.724669,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2161.724669,
+      "endSec": 2162.024669,
+      "text": "like coax",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2162.024669,
+      "endSec": 2162.474669,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2162.474669,
+      "endSec": 2163.324669,
+      "text": "them to like perform",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2163.324669,
+      "endSec": 2163.474669,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2163.474669,
+      "endSec": 2164.474669,
+      "text": "better like yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2164.474669,
+      "endSec": 2172.524669,
+      "text": "some jedi mind trick kind of zen master stuff of yeah just turn this knob a little bit and you're gonna react to it differently yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2172.524669,
+      "endSec": 2175.274669,
+      "text": "i turn you down you'll sing a little louder and everything's gonna be good",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2175.674669,
+      "endSec": 2199.294669,
+      "text": "love that exactly yeah and i i love that idea of applying that to drums too especially because it's so it's so difficult i think that was the scariest thing to me when i started approaching um like live recordings with drummers especially in the beginning because i think i over mic'd um which is a natural thing that most people do when they're starting up is just put a mic on everything um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2199.294669,
+      "endSec": 2199.8946690000002,
+      "text": "That's still",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2199.8946690000002,
+      "endSec": 2199.994669,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2199.994669,
+      "endSec": 2200.444669,
+      "text": "over, Mike.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2200.444669,
+      "endSec": 2213.550669,
+      "text": "i mean it's fun but like especially in the beginning i think it it's like it's really hard to be like okay now i'm like dealing with 32 channels all at once and i'm like a new engineer or whatever it's like oh my god it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2213.550669,
+      "endSec": 2214.900669,
+      "text": "it's a lot to manage yeah still",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2214.900669,
+      "endSec": 2215.900669,
+      "text": "a lot to manage yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2215.900669,
+      "endSec": 2217.550669,
+      "text": "i mean it's still a lot to manage yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2217.550669,
+      "endSec": 2229.650669,
+      "text": "totally totally uh so like i i almost i felt like liberated when i started miking the drum kit less and then from there i was able to mic it more again you know if that makes sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2230.150669,
+      "endSec": 2235.460669,
+      "text": "yeah every now and then like i guess i get sent something that's like somebody had just i just like kick in snare top tom",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2235.460669,
+      "endSec": 2235.960669,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2235.960669,
+      "endSec": 2237.410669,
+      "text": "tom overhead overhead that's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2237.410669,
+      "endSec": 2237.610669,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2237.610669,
+      "endSec": 2237.910669,
+      "text": "it you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2237.910669,
+      "endSec": 2238.2606690000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2238.2606690000002,
+      "endSec": 2246.710669,
+      "text": "know what i mean Right. and i'm like oh i don't know if i'm gonna be able to do the thing and then like you start working on it and you're like man this shit is just like like the phase is way better so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2246.710669,
+      "endSec": 2246.960669,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2246.960669,
+      "endSec": 2248.160669,
+      "text": "it sounds punchier and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2248.160669,
+      "endSec": 2248.660669,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2248.660669,
+      "endSec": 2255.310669,
+      "text": "like yeah like the less things that there are like the more direct the sounds feel and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2255.310669,
+      "endSec": 2255.360669,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2255.360669,
+      "endSec": 2256.5106690000002,
+      "text": "the phase is better and like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2256.5106690000002,
+      "endSec": 2256.910669,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2257.8946690000002,
+      "endSec": 2259.294669,
+      "text": "sometimes it sounds better you know",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2259.294669,
+      "endSec": 2259.3946690000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2259.3946690000002,
+      "endSec": 2268.3946690000002,
+      "text": "so i i kind of done a similar thing where i you know whatever 20 mics on the kit to like you know what like maybe i should just do kick snare tom tom overheads that's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2268.3946690000002,
+      "endSec": 2268.6446690000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2268.6446690000002,
+      "endSec": 2274.1446690000002,
+      "text": "it and then you know take it back from there and be like all right now room my room mics and then we'll leave it there lately",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2274.1446690000002,
+      "endSec": 2275.194669,
+      "text": "yeah exactly that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2275.194669,
+      "endSec": 2282.244669,
+      "text": "lately i've kind of landed in that like i just have those that simple thing and then a stereo room mic and i limit myself to that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2282.244669,
+      "endSec": 2301.748669,
+      "text": "i love it and i like that too because it's like okay here's my bass line i know that if i don't have this i'm gonna regret it now what does that kit need it's like oh it needs more gut from the snare okay snare bottom you know like that those kind of like like you can react to the sound rather than just being like here's my default miking setup",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2301.748669,
+      "endSec": 2303.598669,
+      "text": "What what I always do yeah?",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2304.422669,
+      "endSec": 2307.422669,
+      "text": "like i i own this many mics i'm going to use them all you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2307.422669,
+      "endSec": 2307.922669,
+      "text": "yeah i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2307.922669,
+      "endSec": 2308.322669,
+      "text": "that kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2308.322669,
+      "endSec": 2308.4726689999998,
+      "text": "mean",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2308.4726689999998,
+      "endSec": 2308.522669,
+      "text": "thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2308.522669,
+      "endSec": 2318.422669,
+      "text": "i i try to keep in my head sometimes when i mic up a ton of stuff just like i'll be like i'm gonna cover a lot of bases and chances are like i'm gonna mute a bunch of these fucking microphones like you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2318.422669,
+      "endSec": 2318.8726690000003,
+      "text": "yes because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2318.8726690000003,
+      "endSec": 2321.922669,
+      "text": "know i'm gonna start pulling them up one by one and see what works and then like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2321.922669,
+      "endSec": 2321.9726689999998,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2321.9726689999998,
+      "endSec": 2322.3726690000003,
+      "text": "i don't have need all",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2322.3726690000003,
+      "endSec": 2322.6226690000003,
+      "text": "that you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2322.6226690000003,
+      "endSec": 2323.022669,
+      "text": "of these",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2323.022669,
+      "endSec": 2327.522669,
+      "text": "have to have that confidence though like yeah that discipline to be like i actually will yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2327.522669,
+      "endSec": 2342.900669,
+      "text": "yeah to me it's discipline because i've been guilty of just like it's like i record it all 18 mics all 18 mics need to make it into this balance when like really just like pull two of them out and you're like oh everything is way more clear now so like just keep it moving like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2343.450669,
+      "endSec": 2367.742669,
+      "text": "Yeah. Yeah. And allowing like trust and room for you to react to it. um it's like i i got i think it was andrew scheps or something was talking about um how it's so natural and native to put um high pass filters on on everything other than like a kick drum but he's like sometimes the magic is in the weird floppy low end from the tom it's like just like reading and reacting allowing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2368.942669,
+      "endSec": 2371.492669,
+      "text": "the sound like you were saying with the mics",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2371.492669,
+      "endSec": 2371.942669,
+      "text": "yeah yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2371.942669,
+      "endSec": 2372.142669,
+      "text": "on the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2372.142669,
+      "endSec": 2372.242669,
+      "text": "i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2372.242669,
+      "endSec": 2372.992669,
+      "text": "guitar or whatever like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2372.992669,
+      "endSec": 2381.692669,
+      "text": "think i think i think i maybe heard that in a interview or something before too or i've had to like kind of consciously do that too because i've gotten to a habit of like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2381.692669,
+      "endSec": 2382.492669,
+      "text": "oh for sure me too absolutely",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.492669,
+      "endSec": 2395.9706690000003,
+      "text": "it doesn't nothing nothing nothing happens below 60 hertz so peace out but like sometimes like like on guitars like on guitar you just like leave it open like there's a weird 20 hertz rumble happening on guitars but if you get rid of it like like guitar sound sound is big so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2395.9706690000003,
+      "endSec": 2400.170669,
+      "text": "Yeah, yeah. That's a great point. I wanted to talk to you specifically about guitars.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2401.270669,
+      "endSec": 2420.920669,
+      "text": "And because I was just listening to the EP that you just sent me over on Bandcamp, and just the size of the guitars, and I was also looking at your website and your size, like make it loud. I'd love to like hear your principles of, you know, making it loud, making things hit hard.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2420.920669,
+      "endSec": 2433.346669,
+      "text": "making rock records and like letting those guitars speak and have their space so um we just love to hear a little bit about kind of like how you approach that ep and then also kind of how you approach that just in general",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2435.142669,
+      "endSec": 2438.342669,
+      "text": "i think in general works a little better i mean the ep is well",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2438.342669,
+      "endSec": 2438.842669,
+      "text": "Yeah, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2438.842669,
+      "endSec": 2441.642669,
+      "text": "the ep was is is my band that i play in which",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2441.642669,
+      "endSec": 2441.892669,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2441.892669,
+      "endSec": 2446.842669,
+      "text": "has its own demons to it i mean maybe maybe you have that same Yeah, experience",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2446.842669,
+      "endSec": 2446.992669,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2446.992669,
+      "endSec": 2453.292669,
+      "text": "like recording my own stuff like to me though it's almost easier to like work with other people's stuff because i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2453.292669,
+      "endSec": 2454.242669,
+      "text": "It's like i'm doctors don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.242669,
+      "endSec": 2454.542669,
+      "text": "just yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2454.542669,
+      "endSec": 2455.192669,
+      "text": "operate on themselves.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2455.192669,
+      "endSec": 2466.126669,
+      "text": "that's that's a that's a fantastic analogy actually um i have a i have a hard time just being um objective sometimes when Yeah, yeah,",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2466.126669,
+      "endSec": 2466.176669,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2466.176669,
+      "endSec": 2483.676669,
+      "text": "when it's my own stuff probably because i've heard it so many times and whatever but i guess maybe just the general ethos of the whole thing maybe it kind of stemmed from just records i liked that inspired me to even want to do this i like just had big ass drums and like big ass guitars and i think um",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2484.998669,
+      "endSec": 2491.9486690000003,
+      "text": "I think not maybe not a race but like maybe it was just kind of like the thing we were pushing is the who I mentioned my buddy John um",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2491.9486690000003,
+      "endSec": 2492.4486690000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2492.4486690000003,
+      "endSec": 2500.748669,
+      "text": "we kind of came up doing this a lot together and I feel like we both were like very much like trying to make recordings that like sounded like in front of the speakers and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2500.748669,
+      "endSec": 2501.248669,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2501.248669,
+      "endSec": 2501.498669,
+      "text": "louder",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2501.498669,
+      "endSec": 2501.798669,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2501.798669,
+      "endSec": 2517.7386690000003,
+      "text": "louder louder but then like not fucked up smushed loud like loudness war stuff but so yeah I kind of always tried to strive for these big larger than life sounds but still kind of keep them natural sounding yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2517.7386690000003,
+      "endSec": 2526.9886690000003,
+      "text": "I love the in front of the speaker thing because I feel that too where it's like some records you just feel like even just on your phone sometimes it feels like it's like levitating up here how",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2526.9886690000003,
+      "endSec": 2527.2386690000003,
+      "text": "i mean",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2527.2386690000003,
+      "endSec": 2529.338669,
+      "text": "did you pull that off where it's not coming from the source",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2529.338669,
+      "endSec": 2529.588669,
+      "text": "for",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2529.588669,
+      "endSec": 2530.838669,
+      "text": "anymore it's so cool yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2530.838669,
+      "endSec": 2542.678669,
+      "text": "yeah like from from what i guess i've learned now that like it's um what's the right word it's like relative is it relative eq it's just like the kind of the way you eq things relative",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2542.678669,
+      "endSec": 2543.0286690000003,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2543.0286690000003,
+      "endSec": 2543.128669,
+      "text": "loudness",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2543.128669,
+      "endSec": 2543.578669,
+      "text": "relative",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2543.578669,
+      "endSec": 2544.178669,
+      "text": "right like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2544.178669,
+      "endSec": 2544.378669,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2544.378669,
+      "endSec": 2566.5286690000003,
+      "text": "the you you can try to eq things in a way that like makes it feel loud but like metering wise like isn't any louder than something else right i think that's that i think that's the trick to like what you just said like it sounds like it's above your phone it's just like finding the right ways to make the mid-range sit and make things jump out of the mix and like shit like that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2566.5286690000003,
+      "endSec": 2577.632669,
+      "text": "and all the saturation i mean like we were that's how we kind of How we kind of began this conversation was talking about all of the different outboard gear and then also the plugins and stuff and trying to coax that saturation, those transistors and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2577.632669,
+      "endSec": 2577.782669,
+      "text": "Yeah,",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2577.782669,
+      "endSec": 2577.982669,
+      "text": "stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2577.982669,
+      "endSec": 2587.084669,
+      "text": "saturation in a way just kind of like. it can like hold back transients without sounding like it's holding back transients",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2587.084669,
+      "endSec": 2587.934669,
+      "text": "cool okay that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2587.934669,
+      "endSec": 2588.234669,
+      "text": "or makes maybe",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2588.234669,
+      "endSec": 2588.534669,
+      "text": "sense for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2588.534669,
+      "endSec": 2590.684669,
+      "text": "it's i mean it's the it's the",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2590.684669,
+      "endSec": 2590.734669,
+      "text": "people",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2590.734669,
+      "endSec": 2591.134669,
+      "text": "idea listening that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2591.134669,
+      "endSec": 2600.584669,
+      "text": "transient is like the the attack and release like the like that that initial like impact the that it's pushing into the microphone just just in case somebody doesn't know yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2600.584669,
+      "endSec": 2609.916669,
+      "text": "right yeah and we do that like on a softer level but like i mean a guitar like a guitar amp if you you know if you hear just a guitar direct in it's just like blank blank it's like all transient right but",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2609.916669,
+      "endSec": 2610.016669,
+      "text": "as yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2610.016669,
+      "endSec": 2615.966669,
+      "text": "soon as you send it through a through like a marshal amp there's no more transients but it's just like so like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2615.966669,
+      "endSec": 2617.116669,
+      "text": "yes yes yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2617.116669,
+      "endSec": 2627.666669,
+      "text": "it's doing a similar doing a similar thing to like snare drums or vocals you know you kind of you kind of like round the top of it off and like it allows like the stuff behind it to kind of feel like it sits more",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2627.666669,
+      "endSec": 2627.816669,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2627.816669,
+      "endSec": 2628.866669,
+      "text": "forward and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2628.866669,
+      "endSec": 2630.416669,
+      "text": "that's a good way to put it yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2630.416669,
+      "endSec": 2634.294669,
+      "text": "i think more now now i'm more conscious of using saturation to do these do these things where",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2634.294669,
+      "endSec": 2634.544669,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2634.544669,
+      "endSec": 2653.444669,
+      "text": "in the past i think by just slamming stuff through outboard gear or mixing on a console those things were happen were happening and i just kind of was rolling with it you know now more like okay yeah like i kind of now now understand why things are happening because i'm using these tools or techniques and things",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2653.444669,
+      "endSec": 2653.6446690000002,
+      "text": "well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2653.6446690000002,
+      "endSec": 2653.694669,
+      "text": "like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2653.694669,
+      "endSec": 2653.844669,
+      "text": "i think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2653.844669,
+      "endSec": 2653.944669,
+      "text": "that",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2653.944669,
+      "endSec": 2666.340669,
+      "text": "that's that's like the difference between early digital and where we are now it's not just the tools got better like obviously the tools got better but it's also the engineers and stuff figured out how to use it and stack it and like have it do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2666.340669,
+      "endSec": 2666.440669,
+      "text": "and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2666.440669,
+      "endSec": 2666.740669,
+      "text": "the thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2666.740669,
+      "endSec": 2666.940669,
+      "text": "come",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2666.940669,
+      "endSec": 2667.340669,
+      "text": "combine exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2667.340669,
+      "endSec": 2668.040669,
+      "text": "it now",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2668.040669,
+      "endSec": 2668.540669,
+      "text": "and like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2668.540669,
+      "endSec": 2668.590669,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2668.590669,
+      "endSec": 2668.790669,
+      "text": "that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2668.790669,
+      "endSec": 2678.440669,
+      "text": "everyone everyone now knows that the marriage between the like dirty analog shit going into the digital recording is like what sounds good the",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2678.440669,
+      "endSec": 2678.840669,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2678.840669,
+      "endSec": 2685.9760035,
+      "text": "real the real clean mic pre into the real clean digital daw kind of kind of boring you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2685.9760035,
+      "endSec": 2686.3760035,
+      "text": "right yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2686.3760035,
+      "endSec": 2692.2260035,
+      "text": "know the the distorting tube pultec shit on the before the daw like is what sounds",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2692.2260035,
+      "endSec": 2692.3760035,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2692.3760035,
+      "endSec": 2693.4260035,
+      "text": "real nice yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2693.4260035,
+      "endSec": 2709.3760035,
+      "text": "exactly it's that marriage and then because then you you get the beautiful combination this is part of the reason why i think stuff sounds better now than it ever did is you have the combination of control and like harmonics and having both you you can do so much more rather than just kind of like this is it yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2709.3760035,
+      "endSec": 2725.8800035,
+      "text": "yeah i mean me me and my one of my studio partners the other day we're they were like listening to a record and like i was like yo this record sounds i think it was a mars volta record we put it on or whatever and he was like so surprised how like little low end there was in it and this is you know this record was what 20 years ago because",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2725.8800035,
+      "endSec": 2726.4800035000003,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2726.4800035000003,
+      "endSec": 2731.2300035000003,
+      "text": "he's like man like low end in records now is like so big and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2731.2300035000003,
+      "endSec": 2731.9800035000003,
+      "text": "it's huge.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2731.9800035000003,
+      "endSec": 2735.8300035,
+      "text": "it's big it is but it's it's because like playback systems can handle it now",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2735.8300035,
+      "endSec": 2735.8800035000004,
+      "text": "Yep,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2735.8800035000004,
+      "endSec": 2736.1800035,
+      "text": "and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2736.1800035,
+      "endSec": 2736.5300035,
+      "text": "yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2736.5300035,
+      "endSec": 2749.4400035000003,
+      "text": "like and you don't like on tape i mean maybe i'm wrong i guess you probably could push low and pretty hard like you know on tape machines and through consoles and stuff but i think like the capturing of it in the digital environment",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2749.4400035000003,
+      "endSec": 2749.9900035,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2749.9900035,
+      "endSec": 2753.8400035,
+      "text": "and then being able to like control it there and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2753.8400035,
+      "endSec": 2754.2900035000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2754.2900035000002,
+      "endSec": 2762.2900035000002,
+      "text": "hold it and allow it to get farther forward in the blend the blend of things allows for records to just have like fucking huge low end",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2762.3900035,
+      "endSec": 2776.9120035,
+      "text": "And also, I mean, like delivery, I was talking to my grandpa about this, about like low end on vinyl. and you know how it was like harder in like the 60s and 70s to be able to be like here's like a super bass heavy thing and not have the needle",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2776.9120035,
+      "endSec": 2777.0120035,
+      "text": "needle",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2777.0120035,
+      "endSec": 2777.1120035000004,
+      "text": "jump",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2777.1120035000004,
+      "endSec": 2777.2120035000003,
+      "text": "jump",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2777.2120035000003,
+      "endSec": 2777.3620035000004,
+      "text": "out",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2777.3620035000004,
+      "endSec": 2777.4120035,
+      "text": "out",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2777.4120035,
+      "endSec": 2777.6120035000004,
+      "text": "of the groove",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2777.6120035000004,
+      "endSec": 2778.8620035000004,
+      "text": "of the yeah groove right the",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2778.8620035000004,
+      "endSec": 2780.7120035000003,
+      "text": "so you have that you have like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2780.7120035000003,
+      "endSec": 2780.7620035,
+      "text": "format",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2780.7620035,
+      "endSec": 2780.9120035,
+      "text": "livery",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2780.9120035,
+      "endSec": 2781.0120035,
+      "text": "afford",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2781.0120035,
+      "endSec": 2781.2120035000003,
+      "text": "vehicle",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2781.2120035000003,
+      "endSec": 2782.9620035000003,
+      "text": "the for the format allows you to",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2782.9620035000003,
+      "endSec": 2783.0620035,
+      "text": "format",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2783.0620035,
+      "endSec": 2783.3620035000004,
+      "text": "have like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2783.3620035000004,
+      "endSec": 2796.5120035,
+      "text": "allows you and we have like flawless fidelity formats like on band camp like we'll drop your your your band's link into the bank for band camps and people can hear it at full res but like all that stuff that actually",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2796.7160035,
+      "endSec": 2809.5360035000003,
+      "text": "that matters like you get more bass information when you're dealing with lossless formats and also i think that mastering has changed pretty drastically and kind of like the ways that mastering engineers look at creating a finished product",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2809.5360035000003,
+      "endSec": 2811.2360035,
+      "text": "i think yeah i think so i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2811.2360035,
+      "endSec": 2811.3860035000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2811.3860035000002,
+      "endSec": 2835.7860035000003,
+      "text": "mean if you if you move from like the 90s into the 2000s and then in i mean i guess like the 2000s was like everyone basically asking mastering engineers like make this shit the loudest fucking thing possible mostly for cds right they were like they wanted like the cd to be like the loudest fucking cd ever and then i think it is it is obviously then now evolved that like most things are mastered",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2836.3960035,
+      "endSec": 2838.4960035000004,
+      "text": "headed towards just digital streaming i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2838.4960035000004,
+      "endSec": 2838.9960035000004,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2838.9960035000004,
+      "endSec": 2841.2960035,
+      "text": "feel it's like digital streaming and vinyl right it's like those",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2841.2960035,
+      "endSec": 2841.4960035000004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2841.4960035000004,
+      "endSec": 2855.5880035,
+      "text": "are the two kind of the two formats that are the most i mean streaming being the most popular by far obviously where like yeah that the the end product is different it doesn't",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2855.5880035,
+      "endSec": 2855.7380035,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2855.7380035,
+      "endSec": 2868.0380035000003,
+      "text": "need to be the loudest loudest thing because a lot of the algorithms of like spotify and all these things kind of just level you can obviously turn that thing off but i assume most consumers just download spotify and like and let it ride",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2868.0380035000003,
+      "endSec": 2871.3160035,
+      "text": "Most people leave it on low res. drives",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2871.3160035,
+      "endSec": 2871.4660035,
+      "text": "yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2871.4660035,
+      "endSec": 2871.7160035,
+      "text": "me crazy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2871.7160035,
+      "endSec": 2872.0160035000004,
+      "text": "you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2872.0160035000004,
+      "endSec": 2881.2660035000004,
+      "text": "i go into my friend's car i'm like this sounds like crap and i go on their settings like you're kidding me even your downloaded stuff is not at like 320 mp3 level but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2881.2660035000004,
+      "endSec": 2898.5980035000002,
+      "text": "put it yeah put it 320 and then i mean you and i are probably just nerdy enough that like i go in and i take like the auto leveling thing off like yeah i want to hear it like i want to hear it like how was this made like what was what was what was the band and the whole process like this is the finished thing i want to hear that and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2898.5980035000002,
+      "endSec": 2900.2480035000003,
+      "text": "Exactly. Exactly. Totally agree. I don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2900.2480035000003,
+      "endSec": 2900.5480035,
+      "text": "like like some",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2900.5480035,
+      "endSec": 2900.6480035,
+      "text": "turning",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2900.6480035,
+      "endSec": 2900.7980035,
+      "text": "some",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2900.7980035,
+      "endSec": 2900.8480035000002,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2900.8480035000002,
+      "endSec": 2901.0980035000002,
+      "text": "of the yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2901.0980035000002,
+      "endSec": 2902.0480035,
+      "text": "down sometimes, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2902.9480035,
+      "endSec": 2922.1480035,
+      "text": "yeah yeah i have to like convince myself that like if i if i end up doing a recording that's like a little bit quieter but like the transients jump more and like you know by lack of a better term maybe like has more fidelity but it's not as loud as like some other thing like i have to convince myself like well yeah like you could just turn it up a little bit and it sounds sick like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2922.1480035,
+      "endSec": 2923.7000035,
+      "text": "Yeah, right. i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2923.7000035,
+      "endSec": 2923.8000035,
+      "text": "But",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2923.8000035,
+      "endSec": 2924.1000035,
+      "text": "i yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2924.1000035,
+      "endSec": 2926.9000035,
+      "text": "like people people chase the loud record things, you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2926.9000035,
+      "endSec": 2927.0500035,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2927.0500035,
+      "endSec": 2927.3000035,
+      "text": "know, like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2927.3000035,
+      "endSec": 2950.2000035,
+      "text": "i understand why and also the perceptual loudness kind of stuff that you were talking about like i understand that even more um and that's also a tricky thing like um i've had some stuff especially on streaming that hits streaming that's um maybe would be perceptually more quiet because there's like more bass and sometimes the streaming doesn't hit the bass as hard i don't know some some interesting things like that but it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2950.9560035000004,
+      "endSec": 2951.3060035000003,
+      "text": "It doesn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2951.3060035000003,
+      "endSec": 2951.5060035,
+      "text": "it's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2951.5060035,
+      "endSec": 2951.7060035000004,
+      "text": "really matter.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2951.7060035000004,
+      "endSec": 2958.4560035000004,
+      "text": "hard to gauge it's hard to gauge because i guess the the codex that the streaming services use to like whether like penalize and turn it down or turn",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2958.4560035000004,
+      "endSec": 2958.6560035,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2958.6560035,
+      "endSec": 2958.8560035,
+      "text": "it up",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2958.8560035,
+      "endSec": 2959.0560035000003,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2959.0560035000003,
+      "endSec": 2963.4060035,
+      "text": "or like are are from what i understand are based like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2963.4060035,
+      "endSec": 2963.5560035000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2963.5560035000003,
+      "endSec": 2980.7840035,
+      "text": "um over over like a period of time on your track and it has a lot to do with like mid-range and low end so if you have a song that's like loud loud loud loud loud and then the whole middle of the song ends up like really quiet and not like very mid-rangey and it gets loud loud loud loud again again it may not get penalized that much because over",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2980.7840035,
+      "endSec": 2981.2840035,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2981.2840035,
+      "endSec": 2987.2840035,
+      "text": "over the duration of their song it didn't feel like there was a ton of like mid-range material",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2987.2840035,
+      "endSec": 2987.5840035,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2987.5840035,
+      "endSec": 2990.1080035,
+      "text": "in it but if you have like like just",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2990.1080035,
+      "endSec": 2990.2580035,
+      "text": "by",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2990.2580035,
+      "endSec": 2990.6580035,
+      "text": "my stuff",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 2990.6580035,
+      "endSec": 2990.9580035,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2990.9580035,
+      "endSec": 3003.4080035,
+      "text": "or like whatever rock rock stuff that's just straight mid-range blaring as loud as it can through the whole thing it's like those types of things probably like absolutely get penalized they're like oh we got to turn this thing down and like normalize it or whatever",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3003.4080035,
+      "endSec": 3022.5340035,
+      "text": "yeah which is why i think like something like bandcamp is so cool to exist and i highly encourage all music fans to to check it out because it's like i know that audiophile people get on their high horse about loss lossless and all this kind of stuff but that's the way that you can really hear it the way that the band approved it and it'll sound",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3022.5340035,
+      "endSec": 3022.9840035,
+      "text": "They put",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3022.9840035,
+      "endSec": 3023.1340035000003,
+      "text": "good on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.1340035000003,
+      "endSec": 3023.3340035,
+      "text": "the final",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3023.3340035,
+      "endSec": 3023.4840035,
+      "text": "any system",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.4840035,
+      "endSec": 3023.8340035,
+      "text": "thing there.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3023.8340035,
+      "endSec": 3024.2840035,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3024.2840035,
+      "endSec": 3024.6840035,
+      "text": "Yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3024.6840035,
+      "endSec": 3048.5340035,
+      "text": "this is it everything else is it's like it's like uh when people would buy vinyl um they would see like okay what like generation vinyl is this because it would get worse every like i was reading um a book and it was talking about like british versus uh english i mean british versus american um acts and they would send different generations of tape to each other and so each had a lesser version",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3048.6520035000003,
+      "endSec": 3052.1020035,
+      "text": "version of the others um acts like because that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3052.1020035,
+      "endSec": 3052.3520035,
+      "text": "Interesting.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3052.3520035,
+      "endSec": 3065.8520035,
+      "text": "would be how they would they would print the the vinyl so it like would sound way worse overseas um and it's like do you really want that or do you want to just like get this is this is better than first generation this is like zero generation it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3065.8520035,
+      "endSec": 3066.1520035000003,
+      "text": "Yeah.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3066.1520035000003,
+      "endSec": 3066.9020035000003,
+      "text": "it's it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3067.8200035,
+      "endSec": 3068.0200035000003,
+      "text": "Yeah,",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3068.0200035000003,
+      "endSec": 3068.2200035,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3068.2200035,
+      "endSec": 3069.0200035000003,
+      "text": "I mean, it's a weird thing.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3069.0200035000003,
+      "endSec": 3069.3700035,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.3700035,
+      "endSec": 3075.7200035,
+      "text": "Like there's a population of people and musicians and music fans too that like care about that, right?",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3075.7200035,
+      "endSec": 3075.8700035,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3075.8700035,
+      "endSec": 3076.0700035,
+      "text": "But",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3076.0700035,
+      "endSec": 3076.4200035000003,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3076.4200035000003,
+      "endSec": 3076.5200035000003,
+      "text": "there",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3076.5200035000003,
+      "endSec": 3076.6200035,
+      "text": "sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3076.6200035,
+      "endSec": 3078.8700035,
+      "text": "is an entire population totally in",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3078.8700035,
+      "endSec": 3079.5200035000003,
+      "text": "i just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3079.5200035000003,
+      "endSec": 3081.0200035000003,
+      "text": "the world that could give a fuck.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3081.0200035000003,
+      "endSec": 3093.8480035000002,
+      "text": "feel like they're missing out it's like it's like it's like adding like enough salt to your dish or something like there's like another layer if this is your favorite thing like this is your favorite song it's like have you ever listened to it for real like it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3093.8480035000002,
+      "endSec": 3094.4480035,
+      "text": "Yeah, there's",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3094.4480035,
+      "endSec": 3094.6480035,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3094.6480035,
+      "endSec": 3098.9980035000003,
+      "text": "probably like a little bit more emotion in it that they like,",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3098.9980035000003,
+      "endSec": 3099.2480035000003,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3099.2480035000003,
+      "endSec": 3099.2980035,
+      "text": "you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3099.2980035,
+      "endSec": 3099.3480035000002,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3099.3480035000002,
+      "endSec": 3099.7480035000003,
+      "text": "know what I mean?",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3099.7480035000003,
+      "endSec": 3119.2760035,
+      "text": "exactly and that's not to say that i don't love i i use stream like i love it i love having access to sample things like that's awesome but yeah if i if i'm about this and i i absolutely love it i want i want that file i want the highest res i want to have that in case you know apocalypse like i'll listen to that tune on my wave player",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3119.2760035,
+      "endSec": 3126.7760035,
+      "text": "Yeah, I mean, for the most part, I use title because it kind of touted itself as like it had all the high res stuff.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3127.5260035,
+      "endSec": 3142.5260035,
+      "text": "yeah yeah i like it um so i'd love to um kind of talk talk about your band um and and see uh you know kind of what you got going on anything that you'd love to you know promote um have people come your way and and listen to your stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.0120035,
+      "endSec": 3151.2120035000003,
+      "text": "yeah i mean uh it's a band that we started in like 2005 did it for a lot of years toured did a couple records and then we",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3151.2120035000003,
+      "endSec": 3151.5120035,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3151.5120035,
+      "endSec": 3151.5620035,
+      "text": "kind",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3151.5620035,
+      "endSec": 3151.7120035000003,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3151.7120035000003,
+      "endSec": 3152.1120035000004,
+      "text": "of just",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3152.1120035000004,
+      "endSec": 3152.4120035,
+      "text": "Caps",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3152.4120035,
+      "endSec": 3152.6120035000004,
+      "text": "light",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3152.6120035000004,
+      "endSec": 3152.7120035000003,
+      "text": "up.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3152.7120035000003,
+      "endSec": 3161.7120035000003,
+      "text": "stuff capsule is capsules the band i'm talking about and um yeah just light stuff started to happen and we kind of didn't didn't do that project anymore",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3161.7120035000003,
+      "endSec": 3162.2120035000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3162.2120035000003,
+      "endSec": 3173.1480035000004,
+      "text": "for a while me and some of the other guys in the band had another band for a period of time we all just kind of ended up being the guys that play together like we kind of speak the same language right so we",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3173.1480035000004,
+      "endSec": 3173.6480035000004,
+      "text": "Love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3173.6480035000004,
+      "endSec": 3196.5980035000002,
+      "text": "didn't do this for a long time and one of the colin the other guitar player in the band besides myself uh he started a project kind of in the pandemic he had like a you know a collection of songs it was like hey man i kind of want to like record these so he would come he came to miami he lives in california now he came to miami and um we kind of just me and him basically just did it as like a recording project",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3196.7800035,
+      "endSec": 3196.8300035,
+      "text": "project",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3196.8300035,
+      "endSec": 3196.8800035000004,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3196.8800035000004,
+      "endSec": 3212.3140035,
+      "text": "and then once you know once it was all done this project was called viral song and once it was all done like he we wanted to play like a couple shows so basically um basically the other guys in capsule ended up just being the band for it so",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3212.3140035,
+      "endSec": 3212.7140035,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3212.7140035,
+      "endSec": 3218.8140035,
+      "text": "we played a couple shows as that and then as we did it we realized you know like man we haven't done this a long time we love playing with each other like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3218.8140035,
+      "endSec": 3218.9640035,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3218.9640035,
+      "endSec": 3220.4640035,
+      "text": "we do it very well together we're",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3220.4640035,
+      "endSec": 3220.7640035000004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3220.7640035000004,
+      "endSec": 3237.2640035000004,
+      "text": "like why don't we do some capsule stuff and we we started to get it we got an offer to go play this um this fest in Gainesville called called the fest it's like a big punk rock music festival that happens every year Gainesville Florida I think they're on like their 20th year 25th year or something",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3237.0680035,
+      "endSec": 3245.4680035,
+      "text": "something crazy we got offered to do that and we were kind of like all right yeah let's fucking do that and if we're going to do that like we should like write record a couple songs",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3245.4680035,
+      "endSec": 3245.5180035000003,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3245.5180035000003,
+      "endSec": 3247.7680035000003,
+      "text": "so so we did that and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3247.7680035000003,
+      "endSec": 3248.3180035,
+      "text": "i love it dude",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3248.3180035,
+      "endSec": 3252.2180035,
+      "text": "they were released officially yesterday yesterday",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3252.2180035,
+      "endSec": 3254.9680035,
+      "text": "yesterday what great timing that's awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3255.5640035,
+      "endSec": 3255.5640035,
+      "text": "All",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3255.5640035,
+      "endSec": 3255.8640035,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3255.8640035,
+      "endSec": 3256.0640035,
+      "text": "right.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3256.4640035,
+      "endSec": 3271.3140035,
+      "text": "All right. Yeah. So I'll definitely put that in the bio so people can check that out. I just have one last question for you. And this is kind of the thing that we do with with every everybody that comes on the show. So it's the show is called Love Music More. Segments called Love Music Why.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3271.3140035,
+      "endSec": 3282.1140035,
+      "text": "This is basically just your chance just to talk just poetically a little bit about like, why do you love music? Why do you love doing this? What is it about you giving so much of your life to music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3283.0520035,
+      "endSec": 3289.5020035000002,
+      "text": "that inspires you to you know wake up the next day and do it again that's man that's that's a that's a deep one i",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3289.5020035000002,
+      "endSec": 3313.5720035000004,
+      "text": "a deep one mean i don't know from a very early age i just kind of became obsessed with music i started playing guitar when i was like eight seven or eight like I mean, I got, I don't know, music just made me and everybody on the planet, hopefully, like it just made me feel, made me feel right like,",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3313.5720035000004,
+      "endSec": 3334.2820035,
+      "text": "Yeah. and I guess that kind of kind of addicting right like the way music can make can make you feel can make you feel all kinds of shit. It can make you feel like super hyped, it can make you cry, it can, you know, and I don't know. I just, I guess I wanted to be a part of that from",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3334.2820035,
+      "endSec": 3342.9320035,
+      "text": "Mm hmm. an early age. Like I just knew I wanted to like be involved in whatever universe that like music is.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3343.5820035,
+      "endSec": 3357.7820035,
+      "text": "And, you know, it initially started with like playing music and like learning how to play and like trying to write songs and start forming bands. And it evolved into like now me helping other people like realize their artistic visions and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3357.7820035,
+      "endSec": 3382.2900035000002,
+      "text": "Yes. make records and like. I mean I don't know it's still just exciting every day just being a part of music it's like a magical thing and like you know I've been fortunate enough to be able to travel a lot of the world like doing music stuff either playing or we didn't really talk about it but I do a lot of live sound engineering I toured with some bands and um i just i just went to china and india this",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3382.2900035000002,
+      "endSec": 3386.7900035000002,
+      "text": "Cool. last month doing No way. sound for this band snarky puppy which",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3386.7900035000002,
+      "endSec": 3386.9900035,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3386.9900035,
+      "endSec": 3387.2900035000002,
+      "text": "is like a pretty",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3387.2900035000002,
+      "endSec": 3388.2400035,
+      "text": "yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3388.2400035,
+      "endSec": 3389.6900035000003,
+      "text": "big jazz fusion group",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3389.6900035000003,
+      "endSec": 3389.7400035,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3389.7400035,
+      "endSec": 3402.9400035000003,
+      "text": "yeah i do monitors for them and Awesome. um yeah i mean literally the other side of the world like thousands of people coming to just you know watch watch those guys which who are virtuosic you",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3402.9400035000003,
+      "endSec": 3416.6980035,
+      "text": "Yes. know musicians yeah just you know whole other culture is whole other side of the planet like also love this music you know like love music music's music's everywhere in the world and i think that's a beautiful fucking thing",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3416.9480035,
+      "endSec": 3427.0480035,
+      "text": "I agree, man. What's the difference doing, you know, live versus studio? Like, is it just a very different perspective or is it kind of same? Same things.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3427.0980035000002,
+      "endSec": 3433.5480035,
+      "text": "I try not to think of it as Yeah. that different. There are different skill sets that you have",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3433.5480035,
+      "endSec": 3442.0980035000002,
+      "text": "For to implement. sure. I started in studio stuff and then moved into live sound. I feel like you don't have to pay attention.",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3443.3400035000004,
+      "endSec": 3455.1400035,
+      "text": "somebody would probably like slap me for saying this but i feel like i feel like i feel in live sound like you don't have to be as fucking detail oriented where in studios i feel like you are like a kick drum you're like",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3455.1400035,
+      "endSec": 3461.0900035000004,
+      "text": "Yeah, oh yeah. yeah it's like a microscope where i feel live you're like that's just sounds like a kick drum it hits next move",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3461.0900035000004,
+      "endSec": 3475.8640035000003,
+      "text": "Yeah, yeah, it on you yeah, yeah. know what i mean you find you fine-tune stuff but yeah the live sound i feel it's the same skill set of the eqing and using dynamic control to hold on to things but then you know the other layer is just feedback and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3475.8640035000003,
+      "endSec": 3491.1140035000003,
+      "text": "Your feedback. like we were and like what we were talking about like building a new studio and like learning how the room sounds live live sound is mixing whatever in a new room every single day and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3491.1140035000003,
+      "endSec": 3499.6640035,
+      "text": "Every single day. sound check has no people at it and then the show has thousands of people at it and then the whole room sounds different",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3500.7480035,
+      "endSec": 3511.6480035,
+      "text": "whole bunch of bodies absorbing yeah that but sound yeah yeah but you know but you're implementing just the same general skills as like you know this needs to be brighter now because there's people here so you know EQ",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3511.6480035,
+      "endSec": 3519.1980035,
+      "text": "yeah brighter thank you here we go exactly shelf shelf up here we go tilt shelf up is that good here it's still awesome",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3519.1980035,
+      "endSec": 3526.0980035000002,
+      "text": "tilt right that was this is a great conversation i learned a lot hopefully listeners did too it was it was an absolute pleasure um and",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3526.0980035000002,
+      "endSec": 3539.6820035,
+      "text": "yeah thank you for having me definitely check out check out um your band also put in your website so people could link up with you and see your the rest of your work and let's definitely keep in touch and I hope to make it out to your part of the country sometime very soon yeah",
+      "speaker": "Ryan Haft"
+    },
+    {
+      "startSec": 3539.6820035,
+      "endSec": 3543.9320035,
+      "text": "If you do, holler, man. I will man all right really appreciate it Peace.",
+      "speaker": "Ryan Haft"
+    }
+  ],
+  "correctionsApplied": []
+}

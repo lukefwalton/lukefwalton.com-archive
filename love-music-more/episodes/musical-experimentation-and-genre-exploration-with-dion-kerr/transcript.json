@@ -1,0 +1,2147 @@
+{
+  "schemaVersion": "v1",
+  "slug": "musical-experimentation-and-genre-exploration-with-dion-kerr",
+  "title": "Musical Experimentation and Genre Exploration with Dion Kerr",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Musical-Experimentation-and-Genre-Exploration-with-Dion-Kerr-e2bjrm1",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T01:08:52.030Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 19.476,
+      "endSec": 41.926,
+      "text": "What's good, everybody? I am Scoobert Doobert with Love Music More, and I am joined with Dion Kerr, awesome multi-dimensional artist. I love that because some of your stuff takes me out to space, man. Instrumentalist, producer, arranger, songwriter, photographer, videographer, runs the gamut of the creative arts. So I'm excited to dig into this, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 41.926,
+      "endSec": 48.376000000000005,
+      "text": "I just want to welcome you to the pod and let's have a great conversation. Make the people love music more.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 49.588,
+      "endSec": 52.288000000000004,
+      "text": "Yeah, agreed. No, thank you for having me. Looking forward to this.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 52.588,
+      "endSec": 69.938,
+      "text": "Yeah, 100%. So one of my favorite ways to start this off is to kind of just ask the question of what got you into this? What was the spark or the series of sparks that kind of led you down, you know, the path of music making and just being a creative in general?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 71.86,
+      "endSec": 76.61,
+      "text": "Well, I guess for me, it started with my family first that",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 76.61,
+      "endSec": 77.01,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 77.01,
+      "endSec": 87.71000000000001,
+      "text": "my father was a musician. So he was a guitarist and a singer and he played in different bands, mostly kind of in the folk genre.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 87.86,
+      "endSec": 88.36,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 88.36,
+      "endSec": 101.442,
+      "text": "And then I also have an older brother who was an amazing drummer, touring artist, and he also is a multi-instrumentalist, plays guitar and bass. primarily on drums but so",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 101.442,
+      "endSec": 101.892,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 101.892,
+      "endSec": 108.642,
+      "text": "I grew up in a very musical household my mother doesn't play music but she's just like a music lover you know just",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 108.642,
+      "endSec": 108.74199999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 108.74199999999999,
+      "endSec": 115.442,
+      "text": "grew up singing and dancing in our house it was just like a typical day you know but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 115.442,
+      "endSec": 115.592,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 115.592,
+      "endSec": 132.308,
+      "text": "I got into performing early on just you know having instruments around the house I took piano lessons growing up studying classical music you um and then i started just playing drums and bass and guitar just because that's what was in my house at the time",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 132.308,
+      "endSec": 139.808,
+      "text": "i love it so wait so were you were you like having musical conversations with your family like where would you guys jump on and like like jam together and stuff that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 139.808,
+      "endSec": 141.208,
+      "text": "yeah definitely yeah like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 141.208,
+      "endSec": 141.458,
+      "text": "so cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 141.458,
+      "endSec": 160.362,
+      "text": "my father was my first teacher um i remember him you know showing my brother and i songs so we would play in a trio setting just you know drums bass guitar at our house so i grew up with that setting and then In middle school, I started playing, you know, the classical instruments, like I played some tuba, some",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 160.362,
+      "endSec": 160.71200000000002,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 160.71200000000002,
+      "endSec": 161.612,
+      "text": "clarinet even.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 161.612,
+      "endSec": 162.012,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 162.868,
+      "endSec": 185.368,
+      "text": "Um, and then in high school, my brother was already there. He was like two years ahead of me, but he was in drum line and I really loved seeing him in drum line when I was graduating middle school. So in high school, I auditioned and just became in the drum line. Cool. So I actually played drums for four years of high school. We didn't have a jazz program or anything that I could play bass on.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 185.368,
+      "endSec": 193.174,
+      "text": "So I just played bass and studied myself outside of. of high school on electric and upright bass um",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 193.174,
+      "endSec": 204.424,
+      "text": "dang cool awesome so yourself uh were you were you did you have a teacher um for like upright and and stuff or are you you kind of teaching yourself because that that instrument's freaking hard man yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 204.424,
+      "endSec": 212.524,
+      "text": "yeah i didn't at first i just was studying you know electric bass i had a fretless bass i was really into jaco and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 212.524,
+      "endSec": 212.774,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 212.774,
+      "endSec": 226.762,
+      "text": "being from south florida too like the legacy of jaco was definitely a huge influence on me at that time so i had you know i stripped my frets i did the whole Jaco thing took the frets off my bass filled",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 226.762,
+      "endSec": 227.11200000000002,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 227.11200000000002,
+      "endSec": 227.21200000000002,
+      "text": "it",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 227.21200000000002,
+      "endSec": 227.262,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 227.262,
+      "endSec": 231.562,
+      "text": "with wood putty so i'd have a fretless bass like i just wanted to be Jaco at",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 231.562,
+      "endSec": 231.71200000000002,
+      "text": "that Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 231.71200000000002,
+      "endSec": 241.96200000000002,
+      "text": "time but then you know i started playing gigs around town and people were really encouraging me to you know you should learn the upright bass as well um so",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 243.028,
+      "endSec": 251.628,
+      "text": "I ended up getting an upright my junior year of high school and just was self-taught for a while and my teacher was a guitarist so I was",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 251.628,
+      "endSec": 252.22799999999998,
+      "text": "Oh, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 252.22799999999998,
+      "endSec": 255.678,
+      "text": "learning from him but I was playing electric and upright bass",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 255.678,
+      "endSec": 256.028,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 256.028,
+      "endSec": 256.628,
+      "text": "and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 256.628,
+      "endSec": 257.028,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 257.028,
+      "endSec": 268.964,
+      "text": "playing along to records and mainly playing by ear at that time until I got to college and then that's when I really started like the deep dive of like musical studies like reading",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 268.964,
+      "endSec": 269.51399999999995,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 269.51399999999995,
+      "endSec": 282.664,
+      "text": "music harmony you know all that stuff just like getting deeper into the things that I kind of just had known by ear but like then I was like able to put you know words to what I was trying to do or hear",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 283.476,
+      "endSec": 311.176,
+      "text": "I love it and I for the for the listeners that don't know uh so the the little lines on guitars that's the frets on the fretboard and that that allows you to press pretty much anywhere in there it's going to sound at that note and when you take the fret off now you have all of the stuff in between like one of the pods that I talked about was like chromatic and then also like atonal or um you know all that good stuff microtonal stuff um upright and fretless bass allow you to do all sorts",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 311.06,
+      "endSec": 328.41,
+      "text": "all sorts of things with sliding into notes and playing in between notes and and whatnot and that's that's one of the reasons why i find upright so difficult is uh not only the change in like the vertical access instead of playing more horizontally diagonally you're playing up and down like upright base um Mm but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 328.41,
+      "endSec": 338.436,
+      "text": "-hmm also the the micro tonality and the like less familiarity of where your hands are even supposed to be because it's it's a different beast So I have a lot of respect.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 339.286,
+      "endSec": 359.694,
+      "text": "no i love what you said about that too like the being able to you know play in between the notes because that's something you know when i was playing fretless bass like the expressiveness you can get out of a fretless is so nice you can really bend give vibrato and all that stuff and then When I play fret threaded instruments, I try to still get",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 359.694,
+      "endSec": 380.048,
+      "text": "Oh, cool. those Yeah. sounds that I can on fretless, like figuring out how to get a vibrato on a fretted bass or playing those slight bends and still getting that expressiveness out of a fretted instrument. But it's really nice to play fretless. I think everyone should. experiment with both because it just opens up you know different worlds for sure",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 380.24800000000005,
+      "endSec": 401.49,
+      "text": "Totally. And what great ear training. You don't have any crutches anymore. There's no like training wheels on the bus. You just got to figure it out by your own ear and your own vibe. So that's a really special thing, especially from the bass because so much of tuning comes from the bottom up. And so it's vital and it's also sometimes harder to intonate. in lower",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 401.49,
+      "endSec": 427.64,
+      "text": "Very registers rather true. than higher registers so it's a it's a great great challenge for for musicians and i agree i mean the the great upright bass players that i know they're the they're the baddest mfers in all music yeah yeah it's sweet so what a cool combination a lot of the bassists that i talked to they play bass because they wanted to play drums and they're like i wasn't very good at that so i'm gonna do this so cool that you play",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 428.34,
+      "endSec": 444.64,
+      "text": "Both. How do you think that's influenced your ability to communicate with drummers or like lock with drummers? Do you kind of feel like you can get inside their head or understand where their instincts are going on kind of a deeper level because you're native to that instrument as well?",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 445.59,
+      "endSec": 467.388,
+      "text": "yeah i think that actually does really help like it gives you insight into how drummers tend to phrase things you know the layout of the kit and how certain phrases certain roles and just you know like learning the phrasing of drummers like in just where they end up coming out of their fills and stuff like when you're trading fours or something like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 467.388,
+      "endSec": 481.58799999999997,
+      "text": "Yeah so you don't get lost like sometimes playing drums like you like you see things from their perspective so you can really like keep on beats in certain settings you know and just the way you know the drums and bass that interaction",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 482.612,
+      "endSec": 508.762,
+      "text": "um how they play together and really create different feels you know with the drummer you know being on top the bass behind and vice versa like experimenting with the beat and all that stuff it's nice to see things from both sides having played drum gigs on and being up been on tour as a drummer and then also doing that as a bass player it really it's just a eye-opening experience too seeing it from both perspectives",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 509.716,
+      "endSec": 530.7620000000001,
+      "text": "I think everyone should play a little drums, even on all instruments, not even just bass, because the rhythmic foundation is pretty much everywhere in all music. And I think everyone should play a little bit of drums, just it enhances your phrasing ability, your just everything. I feel like it just, you know. I don't know. I'm a big",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 530.7620000000001,
+      "endSec": 555.062,
+      "text": "i proponent of everyone playing the drums. agree with you that that's what i felt like that unlocked my and percussion or whatever that unlocked my like sense of grid on a really deep level because i you know i came up playing garage rock and blues guitar and stuff and it was all very like vague fuzzy outlines of where rhythm actually is you know like listen to like a bunch of 60s and 70s guitar solos and they're just kind of",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 555.89,
+      "endSec": 580.14,
+      "text": "mushy floating on top sometimes and it's not as um like locked as when i started getting into more like motown and funk and disco and whatever and then it's and it's like okay understanding how to play drums how to play percussion and where that sense of division subdivisions are um that really opened up guitar for me like in a real professional way before i was just kind of like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 581.364,
+      "endSec": 591.8140000000001,
+      "text": "floating and just following my ear but then the sense of grid allowed me to to lock and and you know become a serviceable musician oh",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 591.8140000000001,
+      "endSec": 607.17,
+      "text": "No, definitely. yeah Yeah. And playing with, you know, great drummers really is just like an eye-opening experience always like you just have to meet them at their level. So I was definitely fortunate to be around a lot of great drummers. Growing up that pushed me, you",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 607.17,
+      "endSec": 618.37,
+      "text": "sure know in those ways rhythmically and all that stuff yeah and that's something that i um you know i was i was lucky to have some of that too but i i didn't have quite the um",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 619.444,
+      "endSec": 645.7439999999999,
+      "text": "musical vocabulary I guess until I until I you know went to music school and stuff and then started playing with people was like dang like there's a there's a different level here and you're right like having to meet them meet them where that is and then you also learn like through osmosis just kind of being around that like grooves and feels I'd love to talk to you a little bit more on kind of like behind the beat ahead together the separation the pocket",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 646.068,
+      "endSec": 658.3679999999999,
+      "text": "it um and kind of like how that's different across different musical genres and across different players i just love to just you know dig into that a little bit more because i think it's a fascinating subject that a lot of music fans like feel and it like hear",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 658.3679999999999,
+      "endSec": 679.714,
+      "text": "Mm this pocket -hmm but they don't really understand like what goes into that what what are we talking about like how how how are these things interacting what are you listening for are you listening to the hi-hat you're listening to the kick or like how are you how are you playing with those things i know that a lot of that's intuitive But I just would love to share some of that musical understanding with some of the listeners here.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 681.364,
+      "endSec": 700.8140000000001,
+      "text": "Yeah, I guess that's, you know, I always try to let the, I guess, music dictate what I'm supposed to do. And so I approach every setting differently. So if I'm playing, you know, a pop gig or if I'm playing, tracking for an indie artist and they want me to play with a pick.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 701.46,
+      "endSec": 723.1600000000001,
+      "text": "Yeah. and play on a four string and get that sound or if I'm playing something more R&B and I have to play five string and like have a different feel regards to what the music is doing so I try to always keep an open perspective but basically your knowledge is everything so I feel like I try to listen to everything absorb everything",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 723.892,
+      "endSec": 752.72,
+      "text": "I check out all musics, all genres, and I guess I've been lucky to play a lot of different stuff in studio settings to where I've just had to check out this music deeply to go be able to replicate it authentically for this session or get this sound. So I really try to be a student of the music always. I approach everything differently. It depends what the music is calling for, but I'll listen to the drums and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 752.72,
+      "endSec": 773.22,
+      "text": "Yeah. hear what the kick drum is doing. A lot of times the kick and the bass should sync up. It's not always the case, but I think it's a good starting point, especially for people who are just trying to get into different genres and stuff, listening to the kick drum, locking in the bass with the kick.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 773.22,
+      "endSec": 783.456,
+      "text": "um and just like getting good at playing parts and stuff too like being okay with playing your part and just nailing that part before",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 783.456,
+      "endSec": 799.306,
+      "text": "Cool. there's any fills or anything i feel like i just always try to go in and let me play my part like authentically first before i start to break away and do all the cool other things and so i'll just try to really just focus on groove and let me just play a couple notes",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 800.436,
+      "endSec": 824.836,
+      "text": "making sure that fits the groove for whatever record we're doing and and just you know i always start with that simplicity is always better in in recordings too like i feel like live i always can go off more but like for records something is nice about just playing simple and locking in with that but i would say like different bands that i'm in like one of my projects like the smoojis",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 825.428,
+      "endSec": 848.278,
+      "text": "where we have two drummers and my role can kind of fluctuate between playing some bass playing some guitar stuff on a six string bass but i tend to play with a different feel you know i play with my fingers maybe i lay behind the beat more we're trying to create more like i don't even know what the feel is like it's a more open feel because",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 848.278,
+      "endSec": 871.56681625,
+      "text": "Yeah, yeah, of the two drummers like it's very elastic the two drummers like it's very elastic and open and there's a lot of space between the notes for me to play a little more like this you know I can kind of like bounce back and forth between different things Or maybe one of my other bands like C Foam Walls is more on the indie rock side and I'm just like playing parts. I want to just play right",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 871.56681625,
+      "endSec": 872.06681625,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 872.06681625,
+      "endSec": 888.81681625,
+      "text": "on the grid. We're just trying to lock in like all, you know, like just par playing. There's no like improvisation and stuff and that too. So to me, like those are like two projects that I see like very differently on how I approach playing that gig.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 889.46081625,
+      "endSec": 889.46081625,
+      "text": "It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 889.46081625,
+      "endSec": 889.8108162499999,
+      "text": "And",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 889.8108162499999,
+      "endSec": 890.1608162499999,
+      "text": "a really cool and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 890.1608162499999,
+      "endSec": 891.4108162499999,
+      "text": "they're equally as fun.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 891.4108162499999,
+      "endSec": 908.61081625,
+      "text": "I like that too. I like it when people can celebrate all genres or the differences, even if there's ones that you can kind of dip into your technical ability and whatever versus locking in with parts, but there's beauty in both.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 909.31081625,
+      "endSec": 910.56081625,
+      "text": "Definitely, yeah.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 912.06081625,
+      "endSec": 929.8488162499999,
+      "text": "Curious about... different genres and like you know like latin music i think is the best example like with like playing against the clave and and a different sort of heartbeat rather than maybe indie pop or something that's like very a four count kind of thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 929.8488162499999,
+      "endSec": 930.29881625,
+      "text": "Mm",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 930.29881625,
+      "endSec": 930.3488162499999,
+      "text": "how",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 930.3488162499999,
+      "endSec": 930.54881625,
+      "text": "-hmm.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 930.54881625,
+      "endSec": 939.64881625,
+      "text": "do you how do you adjust kind of your musical center or do you think that's that's all just kind of intuitive understanding as you like dig into a genre and you like understand the vocabulary",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 942.3248162499999,
+      "endSec": 945.0748162499999,
+      "text": "yeah i mean i yeah that's a tricky one because",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 945.0748162499999,
+      "endSec": 945.27481625,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 945.27481625,
+      "endSec": 970.53481625,
+      "text": "it's like um well i did get to play in ignacio baroa's trio though so he when i got that call i immediately dove into his music and was you know checking out all the clave stuff all that you know just before i went to play with them but then when i showed up to play with them he told me to disregard all that he's like i don't really care if you play the traditional stuff i want you to play you",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 970.63481625,
+      "endSec": 971.88481625,
+      "text": "Cool. Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 971.88481625,
+      "endSec": 984.48481625,
+      "text": "which i thought was really you know refreshing um having that you know i don't i don't feel like i know all the quote-unquote like right things to play over certain",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 985.33281625,
+      "endSec": 1005.78281625,
+      "text": "things you know like I'm I feel like I can stand in those gigs but I don't necessarily do it like the most authentically but he was really just pushing for us as that trio to play what we felt and rhythmically I could communicate with him in different ways like maybe it wasn't authentic in",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1006.48481625,
+      "endSec": 1020.73481625,
+      "text": "the traditional sense but I could still communicate with him in the way I was familiar with rhythmically and it still worked we still had a very solid lock between the bass and drums but he wanted it to be this open thing he",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1020.73481625,
+      "endSec": 1021.0848162499999,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1021.0848162499999,
+      "endSec": 1031.33481625,
+      "text": "didn't want it to be defined like he was just like I want it to be whatever it is just play you lock in you know we have to groove together but it doesn't have to be",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1032.37281625,
+      "endSec": 1038.87281625,
+      "text": "a particular thing i don't want you to have to stick to this particular bass line because that's what it's supposed to be like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1038.87281625,
+      "endSec": 1039.1728162499999,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1039.1728162499999,
+      "endSec": 1055.52281625,
+      "text": "he you know so you know in a lot of the settings i've gotten to play different styles like a lot of times it's not necessarily like playing the right thing in a way i feel like you should always just play what you you're bringing to the table because at",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1055.52281625,
+      "endSec": 1055.62281625,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1055.62281625,
+      "endSec": 1059.22281625,
+      "text": "the end of the day people are hiring you and your voice and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1059.22281625,
+      "endSec": 1059.82281625,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1059.82281625,
+      "endSec": 1085.72281625,
+      "text": "as long as you can still fit in the mold of the band and you're still making the band sound better it can just be whatever you feel and you know in some way you have to make that you know work in in the situation but um i still had the knowledge in the back of my head though like i i approach every gig like from a very studious point like i i go and study the music i memorize everything",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1086.86881625,
+      "endSec": 1114.11881625,
+      "text": "i i dive super deep into the music so i can get on the the bandstand and forget all of it but that's always like the goal so like i i know everything that's supposed to be i studied all this i know all this i memorize the music but then at the end of the day like they just want to hear your voice in this music like how can you step out of the genre and still be like oh i know this is that bass player even if it's",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1114.70881625,
+      "endSec": 1141.7588162499999,
+      "text": "on this music or it's on a indie record or it's on an R&B record you can be like oh I still know the sound and approach of that bassist or whatever you know trying to have your sound cross all those boundaries and and and find your sound that's so uh iconic that it can be different things you know like so that's something I think about when I approach different genres like I want to play authentically but I also want to",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1142.38881625,
+      "endSec": 1144.83881625,
+      "text": "retain my voice in everything I do.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1146.08881625,
+      "endSec": 1153.05481625,
+      "text": "I think that's great wisdom too. And it's, it's simultaneously like less pressure and more. because it's like hey",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1153.05481625,
+      "endSec": 1153.30481625,
+      "text": "Yeah.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1153.30481625,
+      "endSec": 1176.75481625,
+      "text": "you don't have to it's not like you're you're doing a concerto or whatever and even that i think a lot of people they bring their own voice to that but like like it's not like you're you're getting graded on how accurately you are reading the articulations that are presented to you on the sheet music you are internalizing it i like the idea of yeah being very studious and humble coming to the work",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1177.30081625,
+      "endSec": 1199.35081625,
+      "text": "absorbing it and then also being confident enough in the voice that you've created over listening to a whole bunch of different music, finding the through lines, developing your own personal taste and your own personal style so that you're confident that you can bring that to all the different prisms. But like that one thing is the light that's you and then the prism is how you diffuse it. That's cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1199.80081625,
+      "endSec": 1200.45081625,
+      "text": "Definitely.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1200.8848162499999,
+      "endSec": 1201.58481625,
+      "text": "yeah that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.58481625,
+      "endSec": 1201.78481625,
+      "text": "I",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1201.78481625,
+      "endSec": 1201.98481625,
+      "text": "really funny",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.98481625,
+      "endSec": 1203.58481625,
+      "text": "like the way you put it.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1203.58481625,
+      "endSec": 1203.83481625,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1203.83481625,
+      "endSec": 1203.98481625,
+      "text": "Even",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1203.98481625,
+      "endSec": 1204.28481625,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1204.28481625,
+      "endSec": 1206.08481625,
+      "text": "better than I can explain myself.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1206.3848162499999,
+      "endSec": 1226.3848162499999,
+      "text": "i like it you know it's it it helps me because you know these are these are the goals that i feel like all artists have is like how do you what do you at the end of the day you know it's like there's a lot of copying and imposter syndrome and all of those things along that are built in that's part of the process but like how do you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1227.28481625,
+      "endSec": 1250.28481625,
+      "text": "How do you transcend that and swallow that all together so that it becomes a new thing that you're giving to the world? And I mean, I hear it in your music. I'd love to talk to you about kind of the musical conversations that you've been having, the YouTube series Dialogues. I'd love to kind of hear about where that idea came from, how you've been doing that and kind of what that all has in store.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1251.78481625,
+      "endSec": 1260.74481625,
+      "text": "Yeah, well, that first, it was kind of inspired by... My friend who I featured in the first episode, this amazing drummer, David Shiverton.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1260.89481625,
+      "endSec": 1260.99481625,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1260.99481625,
+      "endSec": 1261.24481625,
+      "text": "So",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1261.24481625,
+      "endSec": 1261.44481625,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1261.44481625,
+      "endSec": 1267.84481625,
+      "text": "he has a series called the Shiverton Sessions, which I got featured on in two different projects.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1267.84481625,
+      "endSec": 1268.09481625,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1268.09481625,
+      "endSec": 1282.79481625,
+      "text": "But I just really liked that he, you know, basically like the things we were kind of talking about, he created his own voice and his own thing, you know, trying to navigate the social media and how we should.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1283.57281625,
+      "endSec": 1289.4228162499999,
+      "text": "promote ourselves this day and age too like you want to do it in an authentic way a lot",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1289.4228162499999,
+      "endSec": 1289.62281625,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1289.62281625,
+      "endSec": 1289.82281625,
+      "text": "of times",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1289.82281625,
+      "endSec": 1289.87281625,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1289.87281625,
+      "endSec": 1292.12281625,
+      "text": "I felt like I didn't want to just post a",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1292.12281625,
+      "endSec": 1292.52281625,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1292.52281625,
+      "endSec": 1307.97281625,
+      "text": "lot of videos on my Instagram like I kind of wanted to present more works and stuff so this was like my way of like filtering my creativity into something that can serve a lot of different things you know just like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1309.01281625,
+      "endSec": 1321.9128162499999,
+      "text": "as content or just you know premiering new works and and all those things that wrapped into one um one thing and i thought of the idea of just like having a dialogue between me and one other person being",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1321.9128162499999,
+      "endSec": 1322.36281625,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1322.36281625,
+      "endSec": 1324.51281625,
+      "text": "like something unique that you",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1324.51281625,
+      "endSec": 1324.9628162499998,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1324.9628162499998,
+      "endSec": 1333.4828162499998,
+      "text": "know based and whatever it was like and uh just bass and drums at first with no other instruments like i was like okay this could be interesting let me",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1333.4828162499998,
+      "endSec": 1333.58281625,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1333.58281625,
+      "endSec": 1356.4828162499998,
+      "text": "see if i can write an arrangement so i featured dave on the first one just because he was helping me inspire and push me into doing this in the first place um and that one just you know had such great feedback that i was like okay i'm gonna just keep doing this and next i featured tim watson who i have a lot of projects with now um and then most recently i featured this singer",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1357.33281625,
+      "endSec": 1360.33281625,
+      "text": "Nicole who we just started a project and have an album with",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1360.33281625,
+      "endSec": 1360.53281625,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1360.53281625,
+      "endSec": 1360.83281625,
+      "text": "but in",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1360.83281625,
+      "endSec": 1361.4828162499998,
+      "text": "awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1361.4828162499998,
+      "endSec": 1366.08281625,
+      "text": "the future I want to work with you know dancers even bring some visual artists and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1366.08281625,
+      "endSec": 1366.43281625,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1366.43281625,
+      "endSec": 1380.90281625,
+      "text": "kind of push the boundaries of the like what this dialogue could be and not just have it be musicians like I really want to expand you know yeah who I can collaborate with even maybe a poet or",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1380.90281625,
+      "endSec": 1381.35281625,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1381.35281625,
+      "endSec": 1406.42881625,
+      "text": "something like that so that's like the future of what I want to push with this project and right now it's just a YouTube series but I'm also hoping to turn this into a live show or performance or something I can bring on the road where I can just feature people in their own city it was also like an economical way of figuring out how to tour without touring with a whole band because things",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1406.42881625,
+      "endSec": 1406.77881625,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1406.77881625,
+      "endSec": 1431.8488162499998,
+      "text": "are so tough to you know take four people on the road get hotels like so I was also thinking of this in the back of my head like this is something I could present and just there's such amazing musicians all around the world like I can go to a city and find someone that I'm friends with online and be like can we collaborate on the show and it'll still be a dialogue as a live performance but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1431.8488162499998,
+      "endSec": 1432.3488162499998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1432.3488162499998,
+      "endSec": 1443.19881625,
+      "text": "then I can fly to another city and just play you know the same or different music but feature another artist and still kind of like have it all fit under one umbrella but it's like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1443.9248162499998,
+      "endSec": 1448.1748162499998,
+      "text": "um i guess the thing tying it together is it's music that i wrote or arranged um",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1448.1748162499998,
+      "endSec": 1448.72481625,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1448.72481625,
+      "endSec": 1475.6948162499998,
+      "text": "that's like the only connecting thing but i try to write for whoever i'm featuring thinking of them in mind like oh i'm writing this for dave because i know he's gonna go crazy on that drum solo like i'm writing this thing for tim because i know his soundscapes are so amazing like let me do something that it's going to just be an open canvas for him to do whatever he does the best you know but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1475.6948162499998,
+      "endSec": 1476.34481625,
+      "text": "I love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1476.34481625,
+      "endSec": 1490.59481625,
+      "text": "yeah I'm hoping there will be more you know I'm working on some things right now so to push this project even further than what it is with these couple videos on YouTube so far but this is definitely just the start of that",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1491.12481625,
+      "endSec": 1513.62481625,
+      "text": "I love the vision. It's such a, I feel like vision is one of the defining characteristics of like an artist where it's like you, it might not all be there yet, but it's like you have this grand idea of how could it all integrate and turn it into something more than like you were saying, like disposable content. It's like, this is the opposite of that. This is building content. This is foundational content.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1513.62481625,
+      "endSec": 1539.1948162499998,
+      "text": "It's not even content. It's like, it's your work. it's Right. it's you know and that that's where i think that's where i honestly think social media is going just in general is like anybody can make little skits or whatever but is that really what you want out of your your artists in the world it's like i want that like one of my friends uh nico seropolis he uh went to thornton school music with me he um he did a",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1540.0208162499998,
+      "endSec": 1565.72081625,
+      "text": "keyboard small uh ensemble i think like string quartet and percussionist and then tap dancers and it was like his like kind of senior thing and then he went on and toured that a little bit and i thought it was the coolest thing ever because it was like there were improvisational sections where the tap dancers would do something and that would influence what he played on jazz piano and vice versa and then it would go to the percussionist and it was this whole cool",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1565.94081625,
+      "endSec": 1583.5408162499998,
+      "text": "whole conversation of different mediums different artistic things but all unified in sound and movement and it was like that it felt that kind of stuff i think is the future because it opens people's minds and it also connects it with like the things we know about music like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1584.24481625,
+      "endSec": 1597.94481625,
+      "text": "musicals and and underscore and video games like the all of the interactions but then you get to see it viscerally in a deeper level and i think that's just like it's a really cool thing for you to be be pointing your ship towards it's really cool",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1599.28481625,
+      "endSec": 1604.48481625,
+      "text": "Oh, thank you. Yeah, I for sure. know Nico's, isn't he from Miami? He might be, man.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1604.48481625,
+      "endSec": 1608.48481625,
+      "text": "I think I think I know he Nico's. might be. Yeah, You know Nico's? I think he went to New World. Yeah, he's",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1608.48481625,
+      "endSec": 1618.28481625,
+      "text": "That dude's bad. amazing. Yeah. Yeah, yeah. His brother's also a burning saxophonist. Yeah, they're crazy talented. Yeah.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1619.08481625,
+      "endSec": 1628.81681625,
+      "text": "It's amazing the kind of talent that's out there that people haven't really heard yet. I hope they all do because. It's the world will be better for it kind of thing, you know",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1628.96681625,
+      "endSec": 1650.3868162499998,
+      "text": "I'm always shocked to see that like not enough people get the attention and love they deserve because I mean the internet is great for that you know like I find a new artist every day that I'm just you know shocked about and then sometimes i'll go to their page and i'm like oh they're you know they only have a couple followers a couple things but it's like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1650.3868162499998,
+      "endSec": 1673.6968162499998,
+      "text": "Yeah. wow this like impacted my day so much and i feel like we all could do better in our community like uplifting everyone because like you know it's just at the end of the day you know we only are showed certain percentage of media or the top artists are here but there's really an unlimited amount of artists and talent around the world and i",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1673.6968162499998,
+      "endSec": 1694.4468162499998,
+      "text": "Yeah. hope that you know those barriers even get broken down even more and we were able to see these things um even easier like everyone definitely um well like i've just been influenced by so many people i can't even begin to name the amount of people um that have influenced me but i wish i could give them each each",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1698.0616324999999,
+      "endSec": 1704.8616324999998,
+      "text": "But yeah, hopefully they'll all, you know, be recognized at some point for their stuff.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1705.3616324999998,
+      "endSec": 1725.7316325,
+      "text": "Agreed. And also I think like us as music fans. Like identifying and changing the way that we react to like numbers is a positive thing. It's like now that I have more listeners, people talk to me differently. But why? you know i Right, just it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1725.7316325,
+      "endSec": 1725.9316325,
+      "text": "right.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1725.9316325,
+      "endSec": 1744.7316325,
+      "text": "the same but it's but it's not it's like there's like a psychological effect of like you see big number you know it's popular and now it like looks a little shinier because it's popular but it's like if we can identify that as a weird little psychological effect then maybe we could fight against it like we do other psychological effects and like just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1744.7316325,
+      "endSec": 1745.0316325,
+      "text": "Right,",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1745.0316325,
+      "endSec": 1745.1316324999998,
+      "text": "try",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1745.1316324999998,
+      "endSec": 1745.3316324999998,
+      "text": "right.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1745.3316324999998,
+      "endSec": 1750.3316324999998,
+      "text": "to just listen like absorb it because that that person may be massive someday or they may never",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1750.5096325,
+      "endSec": 1778.3096325,
+      "text": "ever have a big audience but they could be genre defining or they could chart an entire new course of of music musical exploration or mixed media or like there are all of these kind of like seeds that should be watered and appreciated and a lot of people that like shouldn't have a day gig they should be focusing on this but there's just there's not like the economics or the popularity or whatever but we could change that by just kind of opening our our minds a little bit more and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1778.6376324999999,
+      "endSec": 1784.9376324999998,
+      "text": "Getting out of the popularity equals ability kind of, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1784.9376324999998,
+      "endSec": 1794.5436324999998,
+      "text": "For sure. I think even like the small victories like so many things go a long way just like a little shout out or reshare for",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1794.5436324999998,
+      "endSec": 1795.0436324999998,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1795.0436324999998,
+      "endSec": 1800.2936324999998,
+      "text": "you know it it really does like mean a lot to like independent artists like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1800.2936324999998,
+      "endSec": 1800.4436325,
+      "text": "it's true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1800.4436325,
+      "endSec": 1805.3436324999998,
+      "text": "so i think we all could do even better that like we we gotta hype ourselves up like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1805.3436324999998,
+      "endSec": 1805.3936325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1805.3936325,
+      "endSec": 1814.6056325,
+      "text": "you're saying with this podcast you know we're trying to bring everyone together like I think that's something that the music community sometimes lacks like sometimes",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1814.6056325,
+      "endSec": 1815.2056324999999,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1815.2056324999999,
+      "endSec": 1821.1556325,
+      "text": "we're all pinned against each other like there's only this many venues there's only this many gigs we're",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1821.1556325,
+      "endSec": 1821.6056325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1821.6056325,
+      "endSec": 1836.2636324999999,
+      "text": "all fighting for the same space it is tough you know and it it can create some of that battling mentality but at the same time I think that musicians, if we gathered our power even more separate",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1836.2636324999999,
+      "endSec": 1836.8136324999998,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1836.8136324999998,
+      "endSec": 1851.6136325,
+      "text": "from the venues and all this other stuff, like if we really were united even more, I think it's going to benefit all of us in the long run, like over the venues, over the promoters and all this stuff, like we really do have the power.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1853.1976324999998,
+      "endSec": 1858.3476325,
+      "text": "over these things sometimes and you know sometimes we let the venues or the promoters get the best of us but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1858.3476325,
+      "endSec": 1858.7476325,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1858.7476325,
+      "endSec": 1873.8976324999999,
+      "text": "it's like i really hope um we can grow the community and just like have everyone everyone really you know be more mindful and helping each other out it's a tough journey being a musician it's already difficult enough so",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1874.7016325,
+      "endSec": 1881.3016324999999,
+      "text": "if you if we make it more difficult with each other it's just like it's almost unbearable at that point like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1881.3016324999999,
+      "endSec": 1881.7516325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1881.7516325,
+      "endSec": 1898.5516324999999,
+      "text": "it's already so tough we already you know spend so many hours doing what we do just like i'm just hoping these little victories and these little things you know that could bring a tiny bit of light to somebody sometimes those things go a long way and we don't realize it",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1898.9576324999998,
+      "endSec": 1906.0076325,
+      "text": "yeah and i think some music fans don't know the ways that they can affect change like band camp it's a great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1906.0076325,
+      "endSec": 1906.1576324999999,
+      "text": "Mm",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1906.1576324999999,
+      "endSec": 1906.4076324999999,
+      "text": "place",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1906.4076324999999,
+      "endSec": 1906.5576325,
+      "text": "-hmm.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1906.5576325,
+      "endSec": 1927.8576325,
+      "text": "if like especially because you then you can download the high-res audio like you get the full wave and then the artist gets way more money like you'd have to stream for like a year kind of situation not to say that streaming is not is bad or anything i really like streaming too i do it it's convenient it's great but like for the ones that you really rep and the ones you know they're independent",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1927.6616325,
+      "endSec": 1953.3116324999999,
+      "text": "they're independent they're grinding they're trying to get out of the day job hustle or whatever like throwing them a few bucks on band camp can make their day change their trajectory um and i think like people interacting a little bit more like taking the next step from i just kind of like add people to playlists or scroll through curated playlists and i don't really like listen to the artist i just listen to the song it's like take that next leap like get to know that artist maybe reach out follow them on socials or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1953.6136324999998,
+      "endSec": 1969.8136324999998,
+      "text": "DM them and maybe figure out a way to like get money to them and uh and make their days and maybe like make music yourself so you can kind of like get the feeling for all that goes into getting great at this thing that is uh it's really difficult but um very rewarding at the same time",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1970.9576324999998,
+      "endSec": 1986.5076325,
+      "text": "yeah even like using social media to our benefit is Yeah, like i right. really think some people feel intimidated to just dm artists or that might seem bigger than them or but like so many things that have happened to me that have been great or even",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 1987.0856325,
+      "endSec": 2014.3356325,
+      "text": "with with our bands you know like we've just sent artists our music or just dm them being like we you're like one of our favorite bands and we love your music it's funny when you realize how many people actually respond and like they're all just normal people like us too like they're and you know sometimes obviously these artists won't see your your dm but that's like the worst that can happen there's no bad outcome out of putting yourself out there",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2014.8296325,
+      "endSec": 2019.5296325,
+      "text": "like the worst that could happen is maybe you don't get written back and that's really not a bad thing but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2019.5296325,
+      "endSec": 2041.6276325,
+      "text": "No. like in some of my bands like we've gotten huge opportunities just by making a connection like that and just reaching out to someone and they're just happy to hear that we love their music too and like hey do you guys want to open for us on this bill when we come to your town like there's there's a lot of things that can just happen that out of like a small effort Um, yeah,",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2041.6276325,
+      "endSec": 2063.7276325,
+      "text": "yeah and like a and I try always, like an honest effort like a community effort not just being like hey give me something it's like hey like let's connect let's let's be let's be part of each other's worlds and like make each other better and give to each other i mean that that was the same way that i i mean i i got my biggest opportunity just by dming somebody that posted one of my songs in a story i saw that they posted i hit them up and then",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2064.4936325,
+      "endSec": 2074.8436325,
+      "text": "you know my one of my songs is in japanese movie theaters it's like weird left turn on left turn but it is like the coolest thing that i've done in my career because",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2074.8436325,
+      "endSec": 2088.5936325,
+      "text": "That's awesome of it you know you're right it's it's like getting over the fear and also but also bringing the right mentality to it like i get dms from people that are just straight up like thirsty or",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2090.3496325,
+      "endSec": 2095.4996324999997,
+      "text": "the wrong they give you the wrong impression of like hey you you owe me something and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2095.4996324999997,
+      "endSec": 2116.8496325,
+      "text": "Right, it's like right. like whoa yeah but like if somebody hits me up and is like hey like actual conversation like i was listening to this song i heard how it fit mine and like whatever it's like hey now we'll now we do a collab and that that that's happened like one of my best buddies uh con who was who i did on the podcast he just he hit me up in the same way and then we started doing collabs and he's one of my my best friends now so it's how it goes",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2118.3816325,
+      "endSec": 2124.1816325,
+      "text": "yeah that yeah finding out how to to interact with one another too yeah like Yeah.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2124.1816325,
+      "endSec": 2143.7316325,
+      "text": "we we don't want to be asking each other for free work or you know all this stuff like but like yeah genuine connections really do go a long way and yeah i feel like just those little things putting the effort like going out to people's shows and like supporting them in person or all the all those things like really",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2144.7496324999997,
+      "endSec": 2168.1736325,
+      "text": "go so so much further than you can imagine like you could ask for all these favors just right in to people online but if you just were to go to one of their live performances Totally. and meet them in person and like hey let me buy you a drink and let's chat about this and then it's like you know those things go way further than um yeah sometimes it's like asking too much off",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2168.1736325,
+      "endSec": 2192.0736325,
+      "text": "Uh-huh. a stranger for something you know like Yeah. Yeah, I agree. I want to, so I want to talk a little bit about touring. So you brought up a very interesting point about how expensive it is to bring four people out on the road. And it's like, I feel like people, people look at touring, oh, that's how musicians make their money. It's like, yes, but also that's how they spend all their money. It's like, picture going on vacation.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2192.0736325,
+      "endSec": 2206.1336324999997,
+      "text": "with a family of four and how expensive that is it's like you're basically doing the same thing but expecting to make money it's like there's a lot of kind of overhead you're you're currently on the road is that is that correct or you're",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2206.1336324999997,
+      "endSec": 2211.4336325,
+      "text": "Well, on the east I coast will you be, yeah, will next week, be soon got yeah. it next week so what's what what kind of run do you have coming up",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2212.5896325,
+      "endSec": 2219.4396325,
+      "text": "Just doing like some local stuff in New York and Nice. then back to Miami, I'm teaching at the University of Miami for a week and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2219.4396325,
+      "endSec": 2232.1636325,
+      "text": "Cool. then I'm back in New York playing some shows, playing a festival in Miami as well with my band C4 Walls. We're doing three points. But this isn't a tour per se.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2232.1636325,
+      "endSec": 2237.3136325,
+      "text": "Yeah, I'm just bouncing yeah. around doing a bunch of travel one-off dates this month. I just",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2237.3136325,
+      "endSec": 2248.1136324999998,
+      "text": "Very cool. Very cool. got off the road last week with Stephen Walls. We were just in like Chattanooga, Nashville the month before I was in Europe with Marcus Strickland.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2248.5136325,
+      "endSec": 2256.6896325,
+      "text": "Cool. That's awesome. How was the Europe gig? How are the Europe gigs? Oh, those were amazing. Yeah, it's always fun to go overseas and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2256.6896325,
+      "endSec": 2262.5396325,
+      "text": "how do you get around when you're in europe are you guys taking a van around are you taking trains what's or planes from nice",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2262.5396325,
+      "endSec": 2275.0896325,
+      "text": "we actually flew city to city, but then we had just, you know, buses or like little vans like between, you know, the smaller dates, but we would fly to different countries.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2275.5396325,
+      "endSec": 2293.1256325,
+      "text": "gotcha That's which interesting. is always tough with a bass um All right. still like even to this day every time i get on a plane with the instrument that's stressful whether i can actually get it on or they're gonna you know make me try to put it under and get destroyed it's just that's",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2293.1256325,
+      "endSec": 2298.4716325,
+      "text": "Yep. something i wish was easier but Me too. I It's mean, you one of those things",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2298.4716325,
+      "endSec": 2309.4716325,
+      "text": "would think that like airlines at this point would like, like we've been doing this since airplanes were basically like commercially available musicians have been taking them with their gear and like.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2309.4716325,
+      "endSec": 2333.3136325,
+      "text": "so much gear has gotten destroyed on an airplane like i remember one time my pedal board it was in a flight case too it got so destroyed it was just a bunch of pedals and wires and a plastic bag came down the conveyor i was like you kidding me luckily it worked it worked still but it was like it was like man that that is just so much risk especially when it's like those are the tools to do your job",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2334.5096325,
+      "endSec": 2361.3096324999997,
+      "text": "yeah it always breaks my heart when i see a post like my stuff is lost in transit or my stuff is destroyed or like a broken neck on a guitar bass like that's why i always insist on carrying it on the plane but that has challenges of its own in a way they have all these great cases now you know these hard shells but there's still the risk of it getting lost you know that's the thing that i still see oh it didn't miss the",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2361.8696325,
+      "endSec": 2370.0696325,
+      "text": "layover because the first plane was delayed and now your stuff is lost in transit so it's like I'd rather at least know okay my",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2370.0696325,
+      "endSec": 2379.2256325,
+      "text": "Yeah. instrument's with me Yeah. but a lot of times you have to you know figure out the ways like now i know which airlines which planes to take which",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2379.2256325,
+      "endSec": 2396.0256325,
+      "text": "Ooh, ones have storage closets which ones i can upgrade a seat and get an earlier boarding sometimes i'll have to be like oh let me get the extra leg room because i know i'm in boarding class too and i can get on early and get a spot for the base in the overhead so you",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2396.0256325,
+      "endSec": 2415.2636325,
+      "text": "yes. just learn all the tricks but it takes a lot of testing out there's been some planes where i'm like i'm not even gonna get on this flight because they're they're not gonna let me bring it on and like you have to argue luckily i've never missed a flight because of that like i've always somehow managed to get on but there's been some close calls for sure",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2416.9636325,
+      "endSec": 2424.3696325,
+      "text": "So any airlines that in particular you'd be like. fly this one or is it kind of hit and miss depending on where you're at yeah",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2424.3696325,
+      "endSec": 2431.5196324999997,
+      "text": "I think Delta, honestly, they're like one of the planes that still have the coat rack storage closet in the front.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2431.5196324999997,
+      "endSec": 2437.9196325,
+      "text": "totally yeah mm So that's like one of the best ones because of that. -hmm They mm",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2437.9196325,
+      "endSec": 2441.9696325,
+      "text": "have the closet. A lot of other airlines have eliminated that closet space now where",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2441.9696325,
+      "endSec": 2455.9616324999997,
+      "text": "-hmm right they've just added more seats. like Spirit Airline Yeah, like Skrillex Blue is tough. Like, sometimes the one thing good about those ones is if you can get a low enough fare, you just buy two seats.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2456.6216325,
+      "endSec": 2480.4716325,
+      "text": "Oh, so and nice. a lot of times i'll just you know you can do that i know jet blue has a option where you can select is this for an extra seat and it's for a musical instrument so sometimes they'll have low affairs where you might have an 80 flight and at that point i'm like maybe i'll just buy two tickets at least for the same price as another airline i can just have an extra seat and i put my bass there",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2481.2616325,
+      "endSec": 2486.2616325,
+      "text": "and you get an extra you know thing to put your backpack under and Right. stuff too so",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2486.2616325,
+      "endSec": 2493.4616324999997,
+      "text": "Yeah. but it's just like takes research every time I'm booking trips I'm just I gotta look at every single thing you know like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2494.1896325,
+      "endSec": 2498.8396325,
+      "text": "compare all the prices how many is how much is two seats on this flight versus a",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2498.8396325,
+      "endSec": 2504.7896325,
+      "text": "yeah got regular delta one with this you know like so yeah all the tabs going yeah",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2504.7896325,
+      "endSec": 2522.7396325,
+      "text": "exactly right see i i think it's funny because i i think a lot of people that they just show up to a concert and they figure yeah the band got here somehow or like somebody takes care of all of that and like i don't think a lot of people realize all of the stuff that goes into it to uh to make a concert happen for people",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2523.7576325,
+      "endSec": 2552.1076325,
+      "text": "yeah i mean now like especially like the way everything runs now we have to be our own tour manager like um when my band seafoam went on the road with umo we we didn't have anyone we didn't have even the budget to take a fifth person on the road with us we had to make it work with just the four of us like because having a fifth person means one more hotel room means one more flight means a bigger car we can't fit an suv now we need uh",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2547.29244875,
+      "endSec": 2552.19244875,
+      "text": "one more flight means a bigger car we can't fit in an suv now we need That's a and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2552.19244875,
+      "endSec": 2552.54244875,
+      "text": "good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2552.54244875,
+      "endSec": 2561.19244875,
+      "text": "a bigger vehicle so all those expenses were just too much like so we had to just eliminate all that and be like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2561.8624487499997,
+      "endSec": 2578.1124487499997,
+      "text": "we got to just figure this out the four of us in the band and we're just going to do everything we book everything tour manage everything you know carry our own gear run our own sound we ran our own in-ears ran our own stage monitors ourselves like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2578.1124487499997,
+      "endSec": 2578.56244875,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2578.56244875,
+      "endSec": 2585.8624487499997,
+      "text": "so those are all the things that are so behind the scenes that we're preparing like months in advance of a",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2585.8624487499997,
+      "endSec": 2586.46244875,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.46244875,
+      "endSec": 2593.47244875,
+      "text": "tour that even just looking like oh do we have to fly this tour what can we bring that means we can't bring amps so now",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2593.47244875,
+      "endSec": 2593.87244875,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2593.87244875,
+      "endSec": 2596.47244875,
+      "text": "we're flying how do we do an amp list rig all",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2596.47244875,
+      "endSec": 2596.92244875,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2596.92244875,
+      "endSec": 2614.52244875,
+      "text": "right let's run in ears and we're just going to send di's to the house and stuff like that it's always a problem problem solving depending on the situation and the gig if they have a back line if they don't there's so many variables and it's just like breaking down all that stuff like do we fly do we drive",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2615.65444875,
+      "endSec": 2625.93044875,
+      "text": "there really is a lot of it is on the artists these days so it's good to like get organized i feel like organization to me is still everything like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2625.93044875,
+      "endSec": 2626.68044875,
+      "text": "mm-hmm yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2626.68044875,
+      "endSec": 2636.6304487499997,
+      "text": "being the most organized one is like always like that that's the only way you're going to get by you know having a calendar having a shared notes with everyone like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2636.6304487499997,
+      "endSec": 2637.33044875,
+      "text": "uh-huh totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2637.33044875,
+      "endSec": 2641.33044875,
+      "text": "it's just you need a couple of those guys in every band at least you know because",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2641.33044875,
+      "endSec": 2662.68444875,
+      "text": "totally or you got like to become it because like i'm not naturally that way but i had that has been like a a place for improvement and practice and i've gotten a lot better at it the last couple years because otherwise otherwise it's just it's not going to happen like i'm just not going to be successful unless i i figure it out so i'm i'm working every every",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2662.68444875,
+      "endSec": 2663.0344487499997,
+      "text": "yeah",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2663.0344487499997,
+      "endSec": 2663.18444875,
+      "text": "bit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2663.18444875,
+      "endSec": 2663.33444875,
+      "text": "but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2663.33444875,
+      "endSec": 2670.5344487499997,
+      "text": "that i can to like get better at organized organizing stuff and get the drop box hierarchy and you know you gotta you gotta kind",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2670.5344487499997,
+      "endSec": 2670.68444875,
+      "text": "yeah",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2670.68444875,
+      "endSec": 2671.0344487499997,
+      "text": "of you're do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2671.0344487499997,
+      "endSec": 2671.08444875,
+      "text": "forced",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2671.08444875,
+      "endSec": 2671.38444875,
+      "text": "it gotta",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2671.38444875,
+      "endSec": 2672.43444875,
+      "text": "to do it sometimes it's",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2672.43444875,
+      "endSec": 2672.73444875,
+      "text": "do it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2672.73444875,
+      "endSec": 2673.18444875,
+      "text": "just like all",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2673.18444875,
+      "endSec": 2673.43444875,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2673.43444875,
+      "endSec": 2673.7844487499997,
+      "text": "right true you",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2673.7844487499997,
+      "endSec": 2674.23444875,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2674.23444875,
+      "endSec": 2683.89244875,
+      "text": "have this opportunity and there's no other way to go about it it's like all right we just gotta figure out that's that's the best thing about being an improviser in",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2683.89244875,
+      "endSec": 2684.2424487499998,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2684.2424487499998,
+      "endSec": 2684.5924487499997,
+      "text": "music and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2684.5924487499997,
+      "endSec": 2685.0924487499997,
+      "text": "right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2685.0924487499997,
+      "endSec": 2711.15244875,
+      "text": "in life it's really all is part of the same mentality of like a lot of this the career just happens like that it just unfolds and we don't know where it's going to go we have to just improvise our way and figure out the best solution to get through whatever it is if it's changes if it's you know figuring this stuff out it's like part of that stuff is like ties into the music as well like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2711.45244875,
+      "endSec": 2738.21444875,
+      "text": "Yeah. for sure i mean just like you're talking about you know you're going from gig you're going to go back teach hit a festival go back to do some other gigs it's like that is the that is the life of uh of artists nowadays it's like you're doing session work you're doing education you're doing um you're doing flight aids you're doing tours you're different multiple bands like that's that's and i also i want to talk to you real quick about um kind of music scoring for films",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2738.6304487499997,
+      "endSec": 2749.08044875,
+      "text": "Because I know that you've done stuff Miami Film Festival, South by New Orleans Film Festival. Would love to kind of hear kind of your experience on that, just another hat that you wear.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2749.93044875,
+      "endSec": 2756.53044875,
+      "text": "But like, how did you get into it? And what was the workflow like? How did you go about it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2758.08644875,
+      "endSec": 2761.0364487499996,
+      "text": "um i just had some friends that were involved in it",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2761.0364487499996,
+      "endSec": 2761.08644875,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2761.08644875,
+      "endSec": 2780.5364487499996,
+      "text": "and you know just so that kind of just got me into it just by osmosis through some people that i already knew that were doing that and um you know like i'm a visual artist as well like i started as a visual artist i painted and and drew i even was taking um oil painting classes in",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2780.5364487499996,
+      "endSec": 2780.98644875,
+      "text": "oh, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2780.98644875,
+      "endSec": 2794.32844875,
+      "text": "in college before i really switched my focus to like like being fully music but I still see myself as a visual media artist first I feel like that was my first love and then I got into music so even",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2794.32844875,
+      "endSec": 2794.97844875,
+      "text": "Yeah, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2794.97844875,
+      "endSec": 2807.77844875,
+      "text": "when I approach music to me it's coming from an artistic way like I see the music as the same as a blank canvas so I feel like I always take that approach to sound and like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2810.11844875,
+      "endSec": 2834.6684487499997,
+      "text": "yeah like film scoring and stuff too but people told me my music fit um film and they always felt like it was a visual thing plus in my earlier days like I would make videos for um the music I was creating like even on my other YouTube page or my last album I created video works that were like art pieces that just were visualizers",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2835.8784487499997,
+      "endSec": 2842.47844875,
+      "text": "So my music, so I was creating things that were like that and I think that got my attention to some filmmakers as well, seeing",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2842.47844875,
+      "endSec": 2842.97844875,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2842.97844875,
+      "endSec": 2845.22844875,
+      "text": "like the visuals that I had created with",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2845.22844875,
+      "endSec": 2845.8784487499997,
+      "text": "That makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2845.8784487499997,
+      "endSec": 2861.02844875,
+      "text": "my music. And so I was just approached by some local people in Miami to soundtrack a film. And the first gig I got doing that, they actually just selected a song that I had already created to use for a project.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2861.02844875,
+      "endSec": 2879.02044875,
+      "text": "but that went on to get some recognition and then you know I got on a list of film score people and composers and got on this mailing list and then I was able to interact with some other people that hit me up to actually create sounds for their scores but",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2879.02044875,
+      "endSec": 2879.5704487499997,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2879.5704487499997,
+      "endSec": 2899.10644875,
+      "text": "a lot of it I feel like it's already built into the music I make I feel like I take that approach like I'm always seeing visuals When I create music, like I'm a very visual sensory person, like when I'm playing, I'm picturing things or colors or sounds, you know.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2899.3064487499996,
+      "endSec": 2926.18244875,
+      "text": "Yeah, yeah yeah tell me more about that so like do you uh do you think visually on different instruments like i know that some drummers think like with like shapes and stuff in mind because it's like physically laid out do you do kind of like do that kind of thing or how does that exactly work like is it mostly when you're soloing you're kind of like the next stage is coming to you in terms of like like evolution of a of a gradient or something like that is that is that kind of how that flows",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2927.55844875,
+      "endSec": 2929.15844875,
+      "text": "yeah definitely the shapes thing i",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2929.15844875,
+      "endSec": 2929.3584487499998,
+      "text": "Shapesing?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2929.3584487499998,
+      "endSec": 2954.80844875,
+      "text": "mean for sure because i feel like the shapes of music and mathematics and all these things are related in a way and i always found that stuff interesting but also just a general landscape of sound just being like is it something rigid or is it something flowing or is it something if i'm if i'm going to play some tension what is that creating to the waves like that i'm hearing like sometimes i",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2955.3984487499997,
+      "endSec": 2960.59844875,
+      "text": "I think of that stuff like, am I going to play with the waves or am I going to play against it and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2960.59844875,
+      "endSec": 2961.19844875,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2961.19844875,
+      "endSec": 2982.34844875,
+      "text": "create the tensions or, and film scoring is really nice when you can put the sonic stuff to the visuals like where you're able to create those moments that align with the visual. I really like doing that. I hope I get to do it more, but it really is special working with video and...",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 2982.34844875,
+      "endSec": 3006.17044875,
+      "text": "and sound design is something i've always been interested in so i like implying sound design elements to my live shows as well like i'm one of those bass players who plays with a lot of effects pedals and stuff too that i know a lot of bass players may not use um effects i see it more now but like you know putting reverb on bass like",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3006.17044875,
+      "endSec": 3006.8204487499997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3006.8204487499997,
+      "endSec": 3016.72044875,
+      "text": "i'm i'm guilty of that like but like i'll be someone who just really likes sound design so i feel like i am always trying to incorporate those elements in everything i do",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3018.02044875,
+      "endSec": 3027.38444875,
+      "text": "I like that a lot. And the way that you put it. really works for me for the are you going with the waves or against the waves i think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3027.38444875,
+      "endSec": 3027.5344487499997,
+      "text": "Mm",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3027.5344487499997,
+      "endSec": 3027.7844487499997,
+      "text": "about that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3027.7844487499997,
+      "endSec": 3027.88444875,
+      "text": "-hmm.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3027.88444875,
+      "endSec": 3034.2844487499997,
+      "text": "a lot with like when i'm playing diads like two notes at a time but also you can think of that especially as a bass player",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3035.71844875,
+      "endSec": 3062.61844875,
+      "text": "and the ways that you're you're changing like like every so every note has got a wave right and every different instrument has got a harmonic series and you can manipulate both of those things by the context that it's it's put in and the different waves that it's working against i love thinking like that because that's that's what we're doing but it is also feels like metaphysical it feels like a higher thing that you're you're like resonating or counter resonating",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3062.98244875,
+      "endSec": 3069.58244875,
+      "text": "intentionally to amplify or diminish these things and i really like the way you put that i'm gonna use that i'm gonna keep that in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.58244875,
+      "endSec": 3069.6324487499996,
+      "text": "No,",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3069.6324487499996,
+      "endSec": 3069.93244875,
+      "text": "my back pocket",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.93244875,
+      "endSec": 3070.23244875,
+      "text": "definitely.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3070.23244875,
+      "endSec": 3070.43244875,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3070.43244875,
+      "endSec": 3070.6324487499996,
+      "text": "Yeah,",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3070.6324487499996,
+      "endSec": 3070.8824487499996,
+      "text": "that's yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3070.8824487499996,
+      "endSec": 3071.23244875,
+      "text": "that's great.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3071.23244875,
+      "endSec": 3090.0324487499997,
+      "text": "it's good stuff um okay so last question thank you so much for for taking all this time with me super super super fun um great journey in uh in all this uh creative discourse but um i want to i want to end with a segment that we recently started called love music why and it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3090.59844875,
+      "endSec": 3117.7484487499996,
+      "text": "why do you love music it's kind of like a moment for you to pitch especially like if you're thinking of like a 12 year old or something that's like getting into this that's starting it and it's like why did it make such an impact in your life like why is music that guiding force why have you given so much to it and like how could you share that to somebody even if they're like 70 or something like hey this is your time pick it up interact with it become this so i just want to pose that question to you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3118.66244875,
+      "endSec": 3119.06244875,
+      "text": "Why?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3120.0124487499997,
+      "endSec": 3142.2624487499997,
+      "text": "music is really such a powerful force in my life i really i don't know who i would be with even out it but it's it's like i feel like it is a teacher of its own like playing music and it causes you to be more self-aware being aware of your surroundings having to interact with",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3142.7264487499997,
+      "endSec": 3156.02644875,
+      "text": "other musicians converse with people like it being a language beyond languages like it we can communicate with anyone around the world regardless if we speak the same language through music and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3156.02644875,
+      "endSec": 3156.62644875,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3156.62644875,
+      "endSec": 3170.62644875,
+      "text": "just like dealing with you know patience the patience that it takes to learn an instrument to learn a piece of music all these things are kind of like lessons that we have to teach ourselves when learning music and I really think",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3171.33444875,
+      "endSec": 3195.58444875,
+      "text": "There are even some bigger, great life lessons that come out of these lessons in music. It really is applicable to our life, like the patience, the understanding, the humility, being selfless on the bandstand to play the best music. It's not about showing off or being the best, and that's another thing, a great life lesson is being humble.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3195.58444875,
+      "endSec": 3222.68844875,
+      "text": "respectful of one another you have to respect each other as musicians on the bandstand you have to respect the music I feel like everything that is a life lesson music embodies all of that and I really think yeah I've learned so much from music that I feel like is a part of who I am as a person because of my journey in music and I still love it every day like there's not a day",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3223.33444875,
+      "endSec": 3245.68444875,
+      "text": "i'm not excited to pick up an instrument there's a never-ending um platform of music it's just like every day i'm like there's something else that i could learn it's really going to be never ending so i feel like that drive is just always inspiring there's always something else you can learn there's always another instrument another sound another groove",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3246.63044875,
+      "endSec": 3262.23044875,
+      "text": "another production as technology goes on there's more pedals there's more of this like it's a never-ending spectrum of stuff so i feel like it's just like yeah i don't know how to conclude it um",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3262.23044875,
+      "endSec": 3262.93044875,
+      "text": "No, it's great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3262.93044875,
+      "endSec": 3274.9624487499996,
+      "text": "yeah just like i feel like i'll always be inspired because of that and that's like a it's a good mentality to have being inspired and I don't know, it brings my mood up, you",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3274.9624487499996,
+      "endSec": 3275.06244875,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3275.06244875,
+      "endSec": 3276.1124487499997,
+      "text": "know, it makes me happy.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3276.4624487499996,
+      "endSec": 3276.91244875,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3277.06244875,
+      "endSec": 3295.7624487499997,
+      "text": "Simple things like that too. Like I'm like, I'm just a huge advocate of learning music, even if it's you're doing it seriously as a full time thing or you're just playing for fun. I still feel like you can still get all of those things out of it, even if it's a hobby or you're trying to be a professional.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3297.31244875,
+      "endSec": 3313.82644875,
+      "text": "I agree. I agree. And I think that's beautifully said. It's a gift, and I love the sentiment of creates humility because, you know, sometimes people get a little cocky, sometimes you get good at it, and then you come back down to earth.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3314.52644875,
+      "endSec": 3328.52644875,
+      "text": "And that kind of maturity, I think, when you get that as a musician is a really powerful, like you're saying, life lesson. It makes you an easier person to just be around, play with.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3328.52644875,
+      "endSec": 3343.01444875,
+      "text": "and exist and create with so really really love the way that you're putting all that i encourage everybody to to check out your your work where would be the best place for people to to get in contact or check out all of your your goings on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3343.86444875,
+      "endSec": 3353.0324487499997,
+      "text": "Well, on all streaming platforms is Dion Kerr. I'm on Bandcamp, dionkerr.bandcamp. My website is dnker.xyz and",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3353.0324487499997,
+      "endSec": 3353.58244875,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3353.58244875,
+      "endSec": 3364.08044875,
+      "text": "then obviously my YouTube is under dialogues dnker dialogues But yeah, all streaming platforms, I have records out on everything.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3364.6304487499997,
+      "endSec": 3376.1304487499997,
+      "text": "Awesome. Well, definitely encourage everybody to check out the incredible music and try and visualize just like Dion's doing when he's making it. Try and visualize, see what you see while you're listening to his music because there's a lot there.",
+      "speaker": "Dion Kerr"
+    },
+    {
+      "startSec": 3376.9804487499996,
+      "endSec": 3387.29844875,
+      "text": "Once again, I'm Scoobert Doobert. You can check out my stuff at scoobertdoobert.pizza. I love we both got the alternative URLs going and I really appreciate you joining. Joining the pod,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3387.29844875,
+      "endSec": 3391.6484487499997,
+      "text": "Thanks Dion DeMucci. for having me. Thank you. Super fun. Thank you.",
+      "speaker": "Dion Kerr"
+    }
+  ],
+  "correctionsApplied": []
+}

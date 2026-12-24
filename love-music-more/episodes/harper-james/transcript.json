@@ -1,0 +1,4613 @@
+{
+  "schemaVersion": "v1",
+  "slug": "harper-james",
+  "title": "Mixing, Production, and an AI Gut-Check with Harper James (Marshmellow, James Bay, Frawley)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Mixing--Production--and-an-AI-Gut-Check-with-Harper-James-Marshmellow--James-Bay--Frawley-e2acp9o",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T21:49:22.684Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 21.044,
+      "endSec": 28.944000000000003,
+      "text": "Scoobert Doobert with Love Music More. I am joined with producer, mix engineer, musician extraordinaire Harper James. Welcome to the show, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 29.588,
+      "endSec": 31.188000000000002,
+      "text": "Thanks for having me. I'm really excited.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 31.438000000000002,
+      "endSec": 56.89,
+      "text": "We're going to have a great conversation about all of the above, making music, mixing music, the modern world. We were just talking about kind of how the mixed note processes evolved with all these new tools and stuff. But before we hop into all that, my favorite thing to talk about is just kind of how you came up. How did you kind of fall in love with music? How did you get into this bizarre career? that uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 56.89,
+      "endSec": 56.99,
+      "text": "totally",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 56.99,
+      "endSec": 57.49,
+      "text": "pursuit yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 57.49,
+      "endSec": 82.09,
+      "text": "i feel like it's one of the things where i i wind up sort of talking about this my sort of like introduction to all this stuff a lot and it's like every time i try and like hone it down to like a less ambling version so this like doesn't take 40 minutes so i initially was like a total like jazz head in high school and i was one of those people i would go in my basement and practice like eight hours a day and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 82.09,
+      "endSec": 84.14000000000001,
+      "text": "guitar guitar what was what was your where'd",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 84.14000000000001,
+      "endSec": 84.19000000000001,
+      "text": "guitar",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 84.19000000000001,
+      "endSec": 84.948,
+      "text": "you start yeah Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 84.948,
+      "endSec": 85.098,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 85.098,
+      "endSec": 85.24799999999999,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 85.24799999999999,
+      "endSec": 110.99799999999999,
+      "text": "and i was in some sort of like you know bands and in like middle school but but sort of like end of middle school high school i got really into it um and i ended up uh studying jazz and really sort of being disillusioned with it in just sort of like the not the music but in just sort of like the way that it seemed like it was playing out",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 111.668,
+      "endSec": 121.61800000000001,
+      "text": "with the people who are teaching me who are my idols the cool thing about jazz is like you can have your favorite living jazz player you can go to their show and they'll give you a lesson for like 60 you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 121.61800000000001,
+      "endSec": 122.168,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 122.168,
+      "endSec": 122.268,
+      "text": "and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 122.268,
+      "endSec": 122.768,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 122.768,
+      "endSec": 142.59,
+      "text": "so I had access to these people who I idolize and I ended up feeling like you know a lot of it especially now and I think every generation gets harder so even some of the guys who had cool careers and were touring and on Blue Note or whatever like they were the last the last of a certain kind of generation like joshua redman and you know like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 142.59,
+      "endSec": 142.84,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 142.84,
+      "endSec": 153.44,
+      "text": "this guy peter bernstein i really like and it seemed like the more years that passed the more it really just disappeared as like a career and it became more of a teaching thing and i think teaching is great but i sort of",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 154.388,
+      "endSec": 160.638,
+      "text": "felt a little bit alienated by like oh it's just this sort of like self-fulfilling cycle of like you learn it and then you teach it and it didn't",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 160.638,
+      "endSec": 175.58,
+      "text": "Yeah, really seem like right. there was a lot of options for a career outside of you know maybe just gigging around at restaurants and maybe if you get lucky getting on like crisscross and they'll send you to europe for a week and you make like a thousand dollars or whatever at the best at",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 175.58,
+      "endSec": 175.93,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 175.93,
+      "endSec": 176.13000000000002,
+      "text": "the top",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 176.13000000000002,
+      "endSec": 176.43,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 176.43,
+      "endSec": 178.68,
+      "text": "you know and there are those exceptions you know like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 178.68,
+      "endSec": 178.83,
+      "text": "Of course.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 178.83,
+      "endSec": 195.45,
+      "text": "but but yeah but generally I just sort of felt like oh maybe this isn't really a life that I want even though I love the music and so I had a period of time where I was a little bit just like lost and playing in bands and being the kind of like de facto logic you know engineer for",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 195.45,
+      "endSec": 195.65,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 195.65,
+      "endSec": 196.04999999999998,
+      "text": "bands because",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 196.04999999999998,
+      "endSec": 196.1,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 196.1,
+      "endSec": 196.54999999999998,
+      "text": "no one else wanted",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 196.54999999999998,
+      "endSec": 196.65,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 196.65,
+      "endSec": 216.35,
+      "text": "to do it and then having some good experiences and bad experiences in studios that led me to sort of have that like miss sort of guided thought of like hey maybe I could do this better you know and of course when you have that thought you can't but it can lead you down a path where eventually maybe you can and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 216.35,
+      "endSec": 216.95,
+      "text": "That's good wisdom.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 216.95,
+      "endSec": 228.704,
+      "text": "so I sort of had that thought and it was got me into some trouble but it ended up like where i kind of ended up like recording and mixing some like indie pop indie rock you know eps",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 228.704,
+      "endSec": 229.25400000000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 229.25400000000002,
+      "endSec": 237.34,
+      "text": "and one of the situations got me in a in a place where actually this guy michael brower was mixing it but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 237.34,
+      "endSec": 237.49,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 237.49,
+      "endSec": 239.74,
+      "text": "something that i had like produced right like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 239.74,
+      "endSec": 239.94,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 239.94,
+      "endSec": 263.79,
+      "text": "i didn't know what i was doing i just had recorded a few things and it was the band and the band sort of was like you know nothing but but they had a manager who knew a lawyer who was michael brow's lawyer and i guess our ep got to him and um he was like this is cool and it was like we couldn't really afford his rates but he's like if you come in like next weekend i'll just do it and it was cheap you know and i mean relatively cheap i can't remember exactly how much but between everybody",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 263.956,
+      "endSec": 264.50600000000003,
+      "text": "I mean, it was fine.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 264.606,
+      "endSec": 265.206,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 265.206,
+      "endSec": 278.906,
+      "text": "And I was like, you know, you have those moments when you're like, what is this? This is cool. You know, and I think I so I walked into Electric Lady and I knew enough to know like this guy, you know, Michael Brower.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 278.906,
+      "endSec": 302.51800000000003,
+      "text": "uh had done some Coldplay records that I liked he done a John Mayer record and back in that he'd done some like cool solo stuff like a Luther Vandross thing that you know I'd heard that was cool and it was like very much one of those like transformative experiences where like I'd never been in front of like a large format console I'd never really talked to someone who was like in the middle of it you know and he's a character and like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 303.188,
+      "endSec": 311.638,
+      "text": "you know still an inspiration and and it turned out to just be this fortuitous thing where even to this day i'm still very interested in like his workflow and anyway",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 311.638,
+      "endSec": 312.038,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 312.038,
+      "endSec": 312.738,
+      "text": "you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 312.738,
+      "endSec": 313.038,
+      "text": "Me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 313.038,
+      "endSec": 313.188,
+      "text": "know he",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 313.188,
+      "endSec": 313.33799999999997,
+      "text": "too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 313.33799999999997,
+      "endSec": 332.49199999999996,
+      "text": "had uh an assistant ryan gilligan who's a good friend of mine who i kind of became friends with over the weekend and then stayed in touch with a little bit and i had reached out to him at some point and i was like hey man like i'm kind of just like working at a restaurant doing some live sound gigs uh kind of hating life you know but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 332.49199999999996,
+      "endSec": 333.792,
+      "text": "Yeah, for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 333.792,
+      "endSec": 342.792,
+      "text": "i really like you know and i'm kind of like over the band thing and i'm kind of i don't know what to do but i really had a great time mixing this record and he was like you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 343.316,
+      "endSec": 364.316,
+      "text": "you know you should like apply to this program mix with the masters which didn't have a website at the time some people have heard of this for people who haven't it's essentially like an educational website where they talk to the great engineers of our day and get them to give you sort of tips and tricks and inside scoops or whatever but at the time it was actually michael brower's i think idea to get a bunch of kids",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 364.316,
+      "endSec": 372.78200000000004,
+      "text": "Oh, people together I didn't know that. to just teach and it was the i think the first or the second ever year so it was just this like like summer camp for like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 372.78200000000004,
+      "endSec": 372.832,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 372.832,
+      "endSec": 373.732,
+      "text": "grown-ups basically victor",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 373.732,
+      "endSec": 376.832,
+      "text": "Was Victor involved? I think Victor,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 376.832,
+      "endSec": 376.882,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 376.882,
+      "endSec": 377.03200000000004,
+      "text": "yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 377.03200000000004,
+      "endSec": 388.744,
+      "text": "yeah victor yeah yeah in fact yeah victor's funny uh but like yeah so and and at the time it was it was very much like invite only kind of thing and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 388.744,
+      "endSec": 389.294,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 389.294,
+      "endSec": 403.044,
+      "text": "it wasn't clear that i would be able to go because i wasn't really a professional a lot of the guys who end up going they had grammys and they had mixed number one records like the students right and i was just like some kid who like thought mixing was cool you know but because i had worked a little bit with",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 403.508,
+      "endSec": 412.308,
+      "text": "brower i i sort of got like just sort of ushered in as like a kind of a guinea pig like you're the one who's in the band like we can kind of like make fun of you and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 412.308,
+      "endSec": 412.558,
+      "text": "whatever Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 412.558,
+      "endSec": 412.808,
+      "text": "and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 412.808,
+      "endSec": 413.258,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 413.258,
+      "endSec": 419.65799999999996,
+      "text": "you had that experience of actually having your record mix which never got released whatever but still like i you know i could stand in for the artist basically",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 419.65799999999996,
+      "endSec": 420.558,
+      "text": "Yes, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 420.558,
+      "endSec": 443.104,
+      "text": "but So I went and like, it was one of those rare, like, again, sort of like reorienting experiences in life where I remember my main thought was like, so I have half of the shit I don't really understand, but I'm very interested in it. And I felt like. I had found my people like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 443.104,
+      "endSec": 443.154,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 443.154,
+      "endSec": 447.604,
+      "text": "there was a kind of combination of like creativity and like nerdiness that",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 447.604,
+      "endSec": 448.004,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 448.004,
+      "endSec": 464.254,
+      "text": "I felt really comfortable with that I did not sort of feel so aligned with a lot of the sort of like musicians and bands and artist vibes that you hang out with in the green room or whatever like there because I think one of the things a lot of producers and engineers have in common is they don't actually want to be the center of attention and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 464.254,
+      "endSec": 465.254,
+      "text": "Yeah. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 465.254,
+      "endSec": 470.058,
+      "text": "I found that to be nice like I don't want to be the center in either",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 470.058,
+      "endSec": 470.108,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 470.108,
+      "endSec": 481.672,
+      "text": "exactly i mean i am in a band now with my brother but like sort of conveniently i'm the as they say what's that movie uh uh you know uh almost",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 481.672,
+      "endSec": 483.02200000000005,
+      "text": "like 10 feet from the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 483.02200000000005,
+      "endSec": 483.072,
+      "text": "almost",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 483.072,
+      "endSec": 483.372,
+      "text": "almost",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 483.372,
+      "endSec": 484.122,
+      "text": "famous and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 484.122,
+      "endSec": 484.622,
+      "text": "famous yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 484.622,
+      "endSec": 507.372,
+      "text": "they get in this argument where the guitar they print the t-shirt or the record cover and the guitar player is out front and the singer is like oh i'm just like the out of focus guy that's great he's like really pissed because like he's not but i'm like i want to be the out of focus guy you know uh and i feel like the producers are totally you're like you're in the band but you're the out of focus guy you know and i felt like way more comfortable in that relationship to music",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 507.796,
+      "endSec": 507.796,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 507.796,
+      "endSec": 508.096,
+      "text": "and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 508.096,
+      "endSec": 508.296,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 508.296,
+      "endSec": 528.796,
+      "text": "the kind of i i realized that my like jazz stuff interest in like really deep harmony and functional harmony all the kind of nerdy technical stuff there was a huge aspect of that in mixing and so my my brain i was able to sort of make that changeover actually like that was when i kind of fully had found the next thing you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 529.524,
+      "endSec": 558.124,
+      "text": "and so anyway i'm sorry i'll fast forward i ended up basically having that experience but then i came back home and it was sort of a letdown because like great now what you know and i had made some friends who were in new york and some of them were like super cool and great engineers and one of them had worked on like you know a bunch of like i think beautiful dark twisted fantasy and one of them had a bunch of latin you know stuff he done was really cool but even so it's just like i didn't really know what to do with myself i kind of had a network of support but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 558.836,
+      "endSec": 587.5360000000001,
+      "text": "nowhere to be an engineer so my partner who's still my you know partner basically was like dude you're depressed you need to like do something why don't you get a job at a studio and i was like well you know that's not how it works anymore there is no there are no jobs whatever so she sent me and at some point she maybe passive aggressively or maybe it was an earnest thing sent me like a link to a studio opening announcement and sonic scoop which was justin coletti is a pretty big sort of like youtube tutorial like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 587.924,
+      "endSec": 591.9739999999999,
+      "text": "guru type online person now but he had a cool blog and he's a mastering engineer",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 593.14,
+      "endSec": 601.34,
+      "text": "called tonic scoop and it had listed degrasse sound as a new studio opening and i realized that i knew someone who knew someone who knew someone who like knew ben donor",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 601.34,
+      "endSec": 601.39,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 601.39,
+      "endSec": 602.74,
+      "text": "i was like that's my in you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 602.74,
+      "endSec": 602.89,
+      "text": "know yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 602.89,
+      "endSec": 622.144,
+      "text": "so at the time i didn't want a job i just i emailed him and genuinely was like i had this experience with brower and it really inspired me and then i've been sort of like practicing on my own i come from i'm a musician i've been in bands i'm a jazz cabler but like i'm new to the studio world my main question is like i'd love to meet with you and just ask you should i pursue this do this like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 622.144,
+      "endSec": 622.644,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.644,
+      "endSec": 652.188,
+      "text": "what do you think as someone who's like been doing it and he sort of told me later that he was getting lots and lots of like emails from uh you know every day from colleges for like to place assistants and would just delete them but with mine somehow he thought he knew me like the informality of like how i reached out and the fact that i wasn't asking for a job i just wanted to say hey at first he was like yeah i opened it because i thought i like you were a friend of mine from like back in the day when i had a studio at my house or whatever and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 652.188,
+      "endSec": 652.538,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 652.538,
+      "endSec": 681.278,
+      "text": "then he realized oh no he's just like a random person but it was too late you know he said so he said sure come on by and you know i came by the studio and i i flatter myself maybe but i think we ended up having like a great like three-hour conversation about life and music and everything and he sort of was like okay fine and come back monday and like let's see i don't really want to get an assistant i don't really want whatever but you seem cool we had a good chat come on back and like you know i have been here every single day for like 10 years and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 681.278,
+      "endSec": 681.678,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 681.678,
+      "endSec": 689.5300000000001,
+      "text": "over that that time i ended up evolving into more of less of like an engineer and whatever and more of like my own production career where",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 689.5300000000001,
+      "endSec": 689.88,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 689.88,
+      "endSec": 707.504,
+      "text": "i'm not like engineering on i started assisting and then i was engineering bands and stuff and now i sort of have my own space and do that but we're still every day hanging um and it's great to have that friendship and like collegiality in a profession that can be kind of isolating honestly sometimes",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 707.504,
+      "endSec": 707.5540000000001,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 707.5540000000001,
+      "endSec": 719.004,
+      "text": "you know just you and your computer screen and artists and clients but having that kind of colleague on call in their next room is has been a good a good thing and part of the reason I stayed here for so long",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 719.796,
+      "endSec": 720.6460000000001,
+      "text": "Yeah, that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 720.6460000000001,
+      "endSec": 720.846,
+      "text": "So",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 720.846,
+      "endSec": 720.9960000000001,
+      "text": "really cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 720.9960000000001,
+      "endSec": 722.446,
+      "text": "I did not cut it down.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 722.446,
+      "endSec": 722.4960000000001,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 722.4960000000001,
+      "endSec": 722.796,
+      "text": "That was probably",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 722.796,
+      "endSec": 723.4960000000001,
+      "text": "was good. It was good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 723.4960000000001,
+      "endSec": 724.3960000000001,
+      "text": "a longer version.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 724.696,
+      "endSec": 733.096,
+      "text": "I love that there's like a million things I don't want to dig deeper into in there too. So don't feel bad. You actually gave me a really good table of content for the rest of this podcast.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 733.096,
+      "endSec": 734.696,
+      "text": "Yeah, I think it just set the scene",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 734.696,
+      "endSec": 734.846,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 734.846,
+      "endSec": 737.296,
+      "text": "so exactly. it sort of makes sense and then we can just talk about whatever.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 737.296,
+      "endSec": 748.76,
+      "text": "Yeah, for sure. I'd love to talk about That kind of mix of the masters is that did you feel like you were kind of like networking with people? Are you still in contact with some of these people just just curious",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 748.76,
+      "endSec": 748.86,
+      "text": "You",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 748.86,
+      "endSec": 749.21,
+      "text": "kind of how",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 749.21,
+      "endSec": 749.26,
+      "text": "know,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 749.26,
+      "endSec": 749.6600000000001,
+      "text": "that I'm evolved",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 749.6600000000001,
+      "endSec": 766.1719999999999,
+      "text": "like, you know, someone who's super skeptical of all of the like educational content online. I think a lot of it does more harm than good. And ironically, I think some of the technical stuff that I was gleaning from Mix of the Masters, like might have been too much too soon and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 766.1719999999999,
+      "endSec": 766.222,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 766.222,
+      "endSec": 766.822,
+      "text": "set me off on",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 766.822,
+      "endSec": 766.9219999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 766.9219999999999,
+      "endSec": 767.222,
+      "text": "these tangents",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 767.222,
+      "endSec": 767.4219999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 767.4219999999999,
+      "endSec": 768.872,
+      "text": "of trying to like browerize stuff",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 768.872,
+      "endSec": 769.0219999999999,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 769.0219999999999,
+      "endSec": 770.0219999999999,
+      "text": "and whatever and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 770.0219999999999,
+      "endSec": 770.5219999999999,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 770.5219999999999,
+      "endSec": 787.622,
+      "text": "so you know whatever I learned technically and whatever relationships and networking I did there you know was less important than being inspired and one of the things about that sort of situation in particular is it was really it was",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 788.18,
+      "endSec": 808.03,
+      "text": "it's now it's sort of an institution and it just had that feeling you know when something is but like before it becomes a thing but like right before there's a kind of energy and like I said I you know I don't know how it is now but like literally in my class it was like the guy who had produced this record for Train that actually Brower had been I think",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 808.5,
+      "endSec": 812.6,
+      "text": "maybe like almost mix but then they went with like chris lord algae or something",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 812.6,
+      "endSec": 812.8,
+      "text": "You're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 812.8,
+      "endSec": 813.15,
+      "text": "instead and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 813.15,
+      "endSec": 813.3,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 813.3,
+      "endSec": 835.4,
+      "text": "so he mixed like some train he did like mixed it himself and was like well this is what i would have done and another guy was like really had like multiple like latin grammys another one had worked on a bunch of you know massive records i was like so out of my depth and it was great you know it was like one of those rare just you know it was like kismet or whatever i just was at the right",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 835.988,
+      "endSec": 853.354,
+      "text": "time in the right place in the right series of events and just kind of like allow me to have the privilege of this kind of like really eye-opening opportunity and meet these really cool people but I have to say it's funny when I came back to New York it really felt like I was kind of back at square one and it was through this another sort of series of just like funny little circuitous turn",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 853.354,
+      "endSec": 853.7040000000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 853.7040000000001,
+      "endSec": 854.8040000000001,
+      "text": "that i wound up here and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 854.8040000000001,
+      "endSec": 854.9540000000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 854.9540000000001,
+      "endSec": 857.2040000000001,
+      "text": "i'm still friendly with all those guys and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 857.2040000000001,
+      "endSec": 857.7040000000001,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 857.754,
+      "endSec": 863.654,
+      "text": "ryan is a great mixing engineer out in la who's very much like in my generation and community and i'm still friends with him and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 863.654,
+      "endSec": 863.7040000000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 863.7040000000001,
+      "endSec": 874.2040000000001,
+      "text": "he's yeah people like that who like are around your age but have been doing it longer are a great resource in the beginning and so i've definitely like called on people but more is just like help with",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 874.9,
+      "endSec": 878.9499999999999,
+      "text": "questions about career and engineering managers and all this kind of stuff that you run into.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 879.1999999999999,
+      "endSec": 884.8,
+      "text": "Yes, it's funny that you should say that. So one of the people that I talked to.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 885.844,
+      "endSec": 894.594,
+      "text": "before i kind of went this direction with with my music and mixing and all this kind of stuff was john stork who designed electric lady studios forever",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 894.594,
+      "endSec": 895.244,
+      "text": "Oh, yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 895.244,
+      "endSec": 897.344,
+      "text": "ago and i was That's talking to him",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 897.344,
+      "endSec": 897.394,
+      "text": "awesome.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 897.394,
+      "endSec": 909.184,
+      "text": "about like how you know this kind of stuff it wasn't a podcast i wish it was but he was talking about that kismet that serendipity that that like literally the best thing you can do is go where you're led and go there Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 909.184,
+      "endSec": 910.0840000000001,
+      "text": "yeah yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 910.0840000000001,
+      "endSec": 911.284,
+      "text": "And how that, yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 911.284,
+      "endSec": 911.384,
+      "text": "i",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 911.384,
+      "endSec": 918.734,
+      "text": "I keep hearing that from person after person after person. It's not really luck. It's something else. It's like this kind of channeling that you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 918.734,
+      "endSec": 918.784,
+      "text": "think",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 918.784,
+      "endSec": 918.984,
+      "text": "follow",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 918.984,
+      "endSec": 919.184,
+      "text": "it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 919.184,
+      "endSec": 919.284,
+      "text": "like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 919.284,
+      "endSec": 919.534,
+      "text": "a you it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 919.534,
+      "endSec": 920.3340000000001,
+      "text": "reward it. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 920.3340000000001,
+      "endSec": 921.734,
+      "text": "a deep clarity of purpose like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 921.734,
+      "endSec": 922.0840000000001,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 922.0840000000001,
+      "endSec": 922.434,
+      "text": "i think even",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 922.434,
+      "endSec": 922.734,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 922.734,
+      "endSec": 929.684,
+      "text": "like and i think that's when i say like that experience of like getting to work with michael bauer before i really had any you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 929.684,
+      "endSec": 929.934,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 929.934,
+      "endSec": 958.334,
+      "text": "know reasonable reason to be doing so and then doing this little sort of you know training program it was more like it clarified in me what I wanted on a deep level I don't know how to get it so I kind of felt like I'd see there but I think it was like it was like every day became a search for how am I gonna like express this desire to like become more a producer engineer on the other side of the glass thing and it was just like any little opportunity like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 959.028,
+      "endSec": 969.328,
+      "text": "you know to sort of like check out was of interest to me but it did take uh my lovely partner sort of goading me to actually make a move but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 969.328,
+      "endSec": 969.828,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 969.828,
+      "endSec": 975.6400000000001,
+      "text": "i think that aside i just i it was eventually i was gonna have to do something because I knew and I think",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 975.6400000000001,
+      "endSec": 975.74,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 975.74,
+      "endSec": 1001.5400000000001,
+      "text": "that was like that's often I think at the the heart of why things kind of work out it's just because you know what you what direction you want to go in you might not know how but there's I think a lot of my life I'm very unclear about what I really want specifically in this context or that context but in that time of my life I think it was clear I needed to sort of like make a change and I I had I identified the direction I just didn't know what to do about it and so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1002.068,
+      "endSec": 1005.818,
+      "text": "when the opportunity presented when ben asked me to come back on monday i",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1005.818,
+      "endSec": 1005.918,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1005.918,
+      "endSec": 1028.268,
+      "text": "heard in my head i'm here for the rest of my life like it was just like you just like i don't even know that he really meant that but i took it because i was so i was like sure whatever you need me to clean the bathroom whatever you need me to you know and i i've noticed talking with young people who maybe want to be in it and do some work with me or an assist or whatever which which happens that there's people where it's like they're",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1029.204,
+      "endSec": 1032.3039999999999,
+      "text": "they're very unclear as to whether they really want to do this or",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1032.3039999999999,
+      "endSec": 1032.654,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1038.5573355,
+      "endSec": 1047.9373355,
+      "text": "does this make sense with my schedule? And then there's the people who were just like, okay, I will, you know. I'll just quit my job and move to the stage",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1047.9373355,
+      "endSec": 1048.1373355,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1048.1373355,
+      "endSec": 1063.7873355,
+      "text": "you know they're like so gung-ho even if I'm like okay I don't quite have that spot I have no doubt that they're gonna find something because there's just that like there's that clarity you know of of what they want I want to be in a studio I wanted to be in a studio every day you know what I mean I think I realized",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1063.7873355,
+      "endSec": 1063.8873355,
+      "text": "Yep,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1063.8873355,
+      "endSec": 1064.3873355,
+      "text": "that and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1064.3873355,
+      "endSec": 1064.4373355,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1064.4373355,
+      "endSec": 1064.5873354999999,
+      "text": "I was",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1064.5873354999999,
+      "endSec": 1064.6373355,
+      "text": "get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1064.6373355,
+      "endSec": 1064.8373354999999,
+      "text": "like you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1064.8373354999999,
+      "endSec": 1064.9873355,
+      "text": "you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1064.9873355,
+      "endSec": 1065.0373355,
+      "text": "I",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1065.0373355,
+      "endSec": 1065.3373354999999,
+      "text": "I feel",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1065.3373354999999,
+      "endSec": 1065.4873355,
+      "text": "need",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1065.4873355,
+      "endSec": 1065.5373355,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1065.5373355,
+      "endSec": 1066.8873355,
+      "text": "to be in a studio every day my",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1066.8873355,
+      "endSec": 1066.9873355,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1066.9873355,
+      "endSec": 1072.5373355,
+      "text": "studio someone else's studio as a band as a producer but that's the place that I feel like I want to be you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1073.1533355,
+      "endSec": 1075.3333355,
+      "text": "I feel that very deeply. And",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1075.3333355,
+      "endSec": 1075.6333355,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1075.6333355,
+      "endSec": 1080.9333354999999,
+      "text": "having that kind of North Star that helps make those hard decisions easier.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1081.7833355,
+      "endSec": 1082.2333355,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1082.4333354999999,
+      "endSec": 1082.7333355,
+      "text": "Like, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1082.7333355,
+      "endSec": 1084.4333354999999,
+      "text": "And I think it was, yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1084.4333354999999,
+      "endSec": 1085.7333355,
+      "text": "No, no, you go for it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1085.7333355,
+      "endSec": 1089.1333355,
+      "text": "And it wasn't like, I want to be a famous engineer, producer,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1089.1333355,
+      "endSec": 1089.2833355,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1089.2833355,
+      "endSec": 1099.1833354999999,
+      "text": "hero. I don't, it was like, I just want to be in a studio every day. It was, and it still is very, it's like a very like, you know, mundane, you know,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1099.1833354999999,
+      "endSec": 1111.7473355,
+      "text": "ambition. And I definitely have other ambitions too, but really at the at the core of it the thing that i've never wavered on is just like i need to figure out a situation where i can just be in the studio every day Yep. and like everything else will kind of sort itself out you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1111.7473355,
+      "endSec": 1112.0973354999999,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1112.0973354999999,
+      "endSec": 1112.4473355,
+      "text": "know yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1112.4473355,
+      "endSec": 1113.4973355,
+      "text": "Exactly. No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1113.4973355,
+      "endSec": 1113.6973355,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1113.6973355,
+      "endSec": 1132.2013355,
+      "text": "I resonate deeply with that where it's like my North Star is I have a lot of musical ideas and I need to express them and it's through studio. It's like it's not really like live is fun, but that's fun. It's like what I need to be doing is like making these ideas real so that people can have them. have them.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.2013355,
+      "endSec": 1136.5013354999999,
+      "text": "exactly you know it's funny I think for me it's like even more amorphous because I'm not I",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1136.5013354999999,
+      "endSec": 1136.5513355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1136.5513355,
+      "endSec": 1140.3013355,
+      "text": "am in a band and I have a side project but I'm just sort of like I want to be in a studio",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1140.3013355,
+      "endSec": 1140.4513355,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1140.4513355,
+      "endSec": 1140.7013355,
+      "text": "and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1140.7013355,
+      "endSec": 1141.1513355,
+      "text": "love it. I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1141.1513355,
+      "endSec": 1141.4013355,
+      "text": "it could",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1141.4013355,
+      "endSec": 1141.4513355,
+      "text": "love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1141.4513355,
+      "endSec": 1142.3513355,
+      "text": "be my it. idea or their",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1142.3513355,
+      "endSec": 1142.4013355,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1142.4013355,
+      "endSec": 1142.8013355,
+      "text": "idea and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1142.8013355,
+      "endSec": 1143.4013355,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1143.4013355,
+      "endSec": 1162.2013355,
+      "text": "I think that's probably what makes me more of like a producer and less of a you know an artist or whatever in terms of just like the way things do even in my own artist projects I'm just like I just sort of like playing around in the studio and I think like it's like I feel a bit almost like as and one of the things that's that's for me is like building my own little room I mean",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1162.2013355,
+      "endSec": 1162.7513354999999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1162.7513354999999,
+      "endSec": 1187.8033355,
+      "text": "it's a very small space but I've spent a lot of time just like really getting it to be the like the sort of like creative like embodiment or reflection of like the inside of my own mind and I feel like you know I love this little space and it's like exactly how I want it and it's sort of weird and an eclectic sort of stuff but it just I feel like really happy here you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1187.8033355,
+      "endSec": 1187.9033355,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1187.9033355,
+      "endSec": 1188.3533355,
+      "text": "know most",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1188.3533355,
+      "endSec": 1188.7533355,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1188.7533355,
+      "endSec": 1193.0533355,
+      "text": "yeah. of the time when it's not 3 a.m and i'm like doing like mix eight or something yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1193.0533355,
+      "endSec": 1194.6033355,
+      "text": "Exactly. There's always doubts.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1194.6033355,
+      "endSec": 1195.4033355,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1195.4033355,
+      "endSec": 1207.4773355,
+      "text": "But I hear you. I mean, my space is not ideal. I'm in my bedroom. But I've, you know. produced and mixed several things that have gone in movie theaters and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1207.4773355,
+      "endSec": 1207.6273354999998,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1207.6273354999998,
+      "endSec": 1216.6273354999998,
+      "text": "major labels on tv all this kind of stuff in my little bedroom but it's because i kind of like figured out i need this much everything else would be really nice but like i've got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1216.6273354999998,
+      "endSec": 1230.5473355,
+      "text": "no yes no space is ideal like my space isn't ideal at all but it's like my space and i think it's like i it's like every inch of it is like exactly the thing that emerged out of my particular version of of crazy or whatever",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1230.5473355,
+      "endSec": 1230.6973355,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1230.6973355,
+      "endSec": 1249.7473355,
+      "text": "and I think like you know that was important to me like in some ways one of the I don't know I could go on but yeah so I think it was like it was like just this wanting to be in a studio so when it was when I was an assistant it was in the tracking room every day I just wanted to be there making coffee setting up mics whatever and it evolved you know but like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1250.6573355,
+      "endSec": 1257.2573355,
+      "text": "Yeah, it's always sort of been that, you know, being in that creative physical space, I just love, you know.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1257.2573355,
+      "endSec": 1278.4573355,
+      "text": "yeah yeah i i i resonate with that i'm curious i wanted i want to dig into what you were talking about like youtube tutorials because i think a lot of people think like oh i could do this all on my own or i don't need collaboration i don't need the physical space i'm just going to grind youtube tutorials and like um i see a lot of people that do reproductions like they break down a mix or an arrangement and they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1278.4653355,
+      "endSec": 1283.9153354999999,
+      "text": "like build it back up themselves i see value in a lot of that kind of stuff but i'm curious where kind of where your",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1283.9153354999999,
+      "endSec": 1284.0653355,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1284.0653355,
+      "endSec": 1289.5653355,
+      "text": "take is and your your your take on like learning in general especially in such a nebulous thing like production",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1289.5653355,
+      "endSec": 1289.8653355,
+      "text": "100%.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1289.8653355,
+      "endSec": 1290.5653355,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1290.5653355,
+      "endSec": 1291.0153355,
+      "text": "Well,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1291.0153355,
+      "endSec": 1291.1653354999999,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1291.1653354999999,
+      "endSec": 1297.9153354999999,
+      "text": "the classic thing right around when I was looking was that the model was switching over from like an apprenticeship model to a more like you're on your own kid model.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1298.1653354999999,
+      "endSec": 1298.2153355,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1298.2153355,
+      "endSec": 1307.2693355,
+      "text": "And it was like you have to prove to the world that you're capable of making something cool in your bedroom. room and then someone might take notice and kind of mentor you but it",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1307.2693355,
+      "endSec": 1307.3693355,
+      "text": "still Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1307.3693355,
+      "endSec": 1310.6193355,
+      "text": "won't be this official one-on-one year-long to year-long relationship and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1310.6193355,
+      "endSec": 1310.9693355,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1310.9693355,
+      "endSec": 1332.0193355,
+      "text": "I kind of had a few moments where I thought maybe if I like reached out I could probably have a chance of getting sisters and I sort of decided not to I I don't I think it was ego I think I was like I just want to make my own shit now I don't want to wait two years and be someone's like whatever and I was young so it was just like I don't know who knows I don't have any regrets but I think I think at this point it's like that",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1332.3853354999999,
+      "endSec": 1338.5242243888888,
+      "text": "that ship has sailed. And so it really leaves the question of how do you learn stuff?",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1338.5242243888888,
+      "endSec": 1371.3933355,
+      "text": "And I don't think the answer is probably going to school for it not that you shouldn't because i think there can be relationships that you build uh but it you know reminds me a lot of like jazz school where it was like the kids who were good when they graduated were good when they got there or they just hold themselves up in their room and just practice like more than anyone else that was the only thing there was nothing there was no one who was like oh if you take this class like you're gonna it was very much you know this kind of like uh you yourself in yourself figuring it out i think and then you had teachers",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1372.3533355,
+      "endSec": 1385.2533355,
+      "text": "But I think, okay, so I think my like philosophy around it is learning is really personal and like intimate,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1385.2533355,
+      "endSec": 1385.7533355,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1385.7533355,
+      "endSec": 1391.5533355,
+      "text": "like everyone learns how to do stuff in a different way. And, you know, my metaphor is.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1391.5533355,
+      "endSec": 1418.1753355,
+      "text": "it's like learning from someone else can be like someone giving you directions when they don't know where you're at so they're like oh it's easy the ghost stories that go out you know take a left another left and go straight you're like but you don't know where i am so if i follow your directions i'm going to wind up in the fucking you know in a lake or whatever and so the the issue with like a youtube tutorial is the person there's you know a lot of issues but but one that i think you can't really get around is that the person",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1418.8173355,
+      "endSec": 1421.3173355,
+      "text": "saying it doesn't know you and doesn't know where you're at so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1421.3173355,
+      "endSec": 1421.8673355,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1421.8673355,
+      "endSec": 1445.3673355,
+      "text": "they don't know how to give you directions to where you want to go because they don't even not know where you're at they actually don't know where you want to go so like I think that it's an art finding resources that you know will work for you and in a weird way the skill that you have to develop is identifying the people and the resources that just kind of you you have an intuition that I can trust this person because",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1445.7933355,
+      "endSec": 1469.2953355,
+      "text": "they're kind of speaking from a place that's a little bit like where I'm at or speaking to people who are like me but that's like not something that is um you know out there as information like you just have to like deduce that from contacts and from experience But I also think the idea that this kind of thing can be taught is",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1469.2953355,
+      "endSec": 1469.7453355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1469.7453355,
+      "endSec": 1476.0453355,
+      "text": "to some degree like wishful thinking because, man, wouldn't it be great if someone could just kind of tell you how to mix because",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1476.0453355,
+      "endSec": 1476.3953354999999,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1476.3953354999999,
+      "endSec": 1477.8953354999999,
+      "text": "it's so hard,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1477.8953354999999,
+      "endSec": 1477.9453355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1477.9453355,
+      "endSec": 1490.2213355,
+      "text": "you know, and I think I think partly it's out of like a desire to just bypass the torturous self-doubt and failings and stuff that are just just always part of it",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1490.2213355,
+      "endSec": 1490.3213354999998,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1490.3213354999998,
+      "endSec": 1491.4713355,
+      "text": "like mentor or not and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1491.4713355,
+      "endSec": 1491.9713355,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1491.9713355,
+      "endSec": 1515.4713355,
+      "text": "like i think partly it can just be a distraction from sitting with what's in front of you and trying to really see what's there and like using your ears and your imagination and the tools you have at your disposal to make the next best choice which is essentially what everything ends up being and like there is no like promised land of figuring it out as far as i can tell there's just",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1515.3613355,
+      "endSec": 1525.1973355,
+      "text": "is just getting better and better at like flying by the seat of your pants where you're just i feel like for me the thing that's really changed other than my monitoring getting better which",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1525.1973355,
+      "endSec": 1525.2973355,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1525.2973355,
+      "endSec": 1525.8973354999998,
+      "text": "was helpful the",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1525.8973354999998,
+      "endSec": 1526.2973355,
+      "text": "That's helpful.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1526.2973355,
+      "endSec": 1548.9913354999999,
+      "text": "thing that's changed that i that i've learned is to be better at zooming in and zooming out on problems so Yep. like when i'm working with like a you know an artist who's maybe like mixed their own song and it's like help me it's a mess you know and they'll bring it in like 90 of the time i'll just be like all right well your kick drum's like 12 db2 loud and they're",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1548.9913354999999,
+      "endSec": 1549.0413355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1549.0413355,
+      "endSec": 1549.9913354999999,
+      "text": "like oh my god you fixed it",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1549.9913354999999,
+      "endSec": 1550.1413355,
+      "text": "All",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1550.1413355,
+      "endSec": 1551.7413354999999,
+      "text": "you know right. and it's because I just zoomed out",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1551.7413354999999,
+      "endSec": 1551.8413355,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1551.8413355,
+      "endSec": 1563.4773354999998,
+      "text": "for one second because they're in there doing all the stuff and I'm just like zoom out you know all right you pick MC a lot you know and then you just learn by sort of like unconscious like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1563.4773354999998,
+      "endSec": 1563.7273354999998,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1563.7273354999998,
+      "endSec": 1563.9273355,
+      "text": "accumulation",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1563.9273355,
+      "endSec": 1564.1273354999998,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1564.1273354999998,
+      "endSec": 1568.1773355,
+      "text": "of experience like how to be better but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1568.1773355,
+      "endSec": 1568.7273354999998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1568.7273354999998,
+      "endSec": 1572.0773355,
+      "text": "I think that like the idea that someone can speak to you that",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1572.0773355,
+      "endSec": 1572.1773355,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1572.1773355,
+      "endSec": 1587.7773355,
+      "text": "information and then you can kind of like now know at best it just confirms what you already know so the best teaching experiences have been when I sort of suspected something and someone I really respect and trust has basically said something that makes me feel like okay I'm not crazy I'm on the right path",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1588.0973355,
+      "endSec": 1588.3473355,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1588.3473355,
+      "endSec": 1593.7973355,
+      "text": "as I was continued you know like that it can just be reassuring to hear someone else",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1594.5933355,
+      "endSec": 1607.0933355,
+      "text": "is thinking about in a similar way but man i feel like my whole life i've been really into learning how to do stuff like first it was guitar and then it was engineering and when i was a kid i wanted to speak french so i really like you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1607.0933355,
+      "endSec": 1607.1433355,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1607.1433355,
+      "endSec": 1607.3933355,
+      "text": "i",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1607.3933355,
+      "endSec": 1607.5433355,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1607.5433355,
+      "endSec": 1628.1893355,
+      "text": "don't know why it's like a person i like work but the thing i've learned about learning is it's like it's a lonely experience when it's done right you know i think to some degree it's a very like or it's not it doesn't have to be lonely but it's it's a singular it's an introspective thing it's not a looking for the right tip thing and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1628.1893355,
+      "endSec": 1628.2893355,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1628.2893355,
+      "endSec": 1634.2393355,
+      "text": "yeah i think a lot of the a lot of the tips educational stuff comes out of a economic",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1635.2013355,
+      "endSec": 1635.2013355,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1635.2013355,
+      "endSec": 1635.4513355,
+      "text": "engine",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1635.4513355,
+      "endSec": 1635.6513355,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1635.6513355,
+      "endSec": 1645.8513355,
+      "text": "that needs content and it's very easy you know i know i have like a tiktok account where i you know i try not to give tips but i just talk about music and how i think about stuff",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1645.8513355,
+      "endSec": 1646.2513354999999,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.2513354999999,
+      "endSec": 1668.5013355,
+      "text": "but even then i sometimes catch myself being like wow i can kind of like wind up a good story about almost anything it doesn't necessarily mean it's helpful do you know what i mean so i gotta kind of like watch my that sort of tendency to just kind of talk about stuff because it's fun and interesting but is it helping someone you know i don't know so i have to like i definitely i definitely think about that",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1668.9613355,
+      "endSec": 1669.3113355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1669.3113355,
+      "endSec": 1669.4113355,
+      "text": "You",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1669.4113355,
+      "endSec": 1669.7613354999999,
+      "text": "Well,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1669.7613354999999,
+      "endSec": 1669.8613354999998,
+      "text": "know,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1669.8613354999998,
+      "endSec": 1677.7613354999999,
+      "text": "and I think you're hitting on like the deductive versus inductive kind of, is it logical or is it actually illogical, these steps,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1677.7613354999999,
+      "endSec": 1677.8613354999998,
+      "text": "yeah,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1677.8613354999998,
+      "endSec": 1682.5613355,
+      "text": "where you have to almost learn by osmosis, you have to learn by doing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1682.6113354999998,
+      "endSec": 1682.9113355,
+      "text": "yeah,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1682.9113355,
+      "endSec": 1690.4113355,
+      "text": "It's not, there's like a funny phrase that I've used before, it cannot be taught, it can only be learned. It doesn't mean consent and colon,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1690.4113355,
+      "endSec": 1690.5613355,
+      "text": "yeah,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1690.5613355,
+      "endSec": 1692.1613355,
+      "text": "like you have to do it, you have to learn it yourself.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1692.1613355,
+      "endSec": 1692.5113354999999,
+      "text": "yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1692.5113354999999,
+      "endSec": 1704.9713355,
+      "text": "It hasn't, and like you're saying, it can be led. in certain directions and that can help and there is like a logical underpinning that you have to kind of understand like how to use the tools the keyboard shortcuts like how to troubleshoot",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1704.9713355,
+      "endSec": 1705.3213355,
+      "text": "Yeah,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1705.3213355,
+      "endSec": 1715.2213355,
+      "text": "like they're they're they're linear logical things that are built in but that's not the thing itself those are like the the the nuts and bolts",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1716.1293354999998,
+      "endSec": 1718.3793354999998,
+      "text": "when i when i it's really funny and i think",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1718.3793354999998,
+      "endSec": 1718.5293355,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.5293355,
+      "endSec": 1721.8793354999998,
+      "text": "the truth is those things that can be taught are very easy to learn i",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1721.8793354999998,
+      "endSec": 1722.2793355,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1722.2793355,
+      "endSec": 1744.6793355,
+      "text": "mean you know everything's relative but like actually i you know yeah at first you got to like understand compression and learn how to use a compressor and you got to learn how to use your daw like your software but that actually doesn't take very long like almost anyone can spend like a month and kind of learn learn how to do that stuff and then and then at that point it's like it's almost like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1745.4093355,
+      "endSec": 1748.0093355,
+      "text": "the the the on ramp just ends and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1748.0093355,
+      "endSec": 1748.5093355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1748.5093355,
+      "endSec": 1750.0593355,
+      "text": "you're just in a field and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1750.0593355,
+      "endSec": 1750.6093355,
+      "text": "You're right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1750.6093355,
+      "endSec": 1752.8593355,
+      "text": "you just got to start walking in a direction like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1752.8593355,
+      "endSec": 1753.1093355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1753.1093355,
+      "endSec": 1765.2593355,
+      "text": "and i don't know that there's a way around it and i'm almost glad that there's not because it means that everyone who arrives i think when you're like when i was starting had this idea that all of the greats at any given field",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1765.2593355,
+      "endSec": 1765.3093355,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1765.3093355,
+      "endSec": 1772.9013355,
+      "text": "had like arrived in the same room and they were all in this room over there and talking to each other and i'm over here in my room and i just know how to get into that room rub so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1772.9013355,
+      "endSec": 1773.0513354999998,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1773.0513354999998,
+      "endSec": 1773.4513355,
+      "text": "i can like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1773.4513355,
+      "endSec": 1773.5013355,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1773.5013355,
+      "endSec": 1790.9513355,
+      "text": "do what they do turns out they're all just totally spread across the globe in different places and a lot of the times like you know my take is like okay you know if you're talking about mixing engineers like someone like chad blake or manny marijuana or michael brower cannot do and does not understand what the other people are",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1790.9513355,
+      "endSec": 1791.2513355,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1791.2513355,
+      "endSec": 1801.0413355,
+      "text": "doing they're doing their own thing and if you were to try and ask them to like do this other thing it would be like asking someone you know who played guitar to play the same thing on a tuba they most",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1801.0413355,
+      "endSec": 1801.1913355,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1801.1913355,
+      "endSec": 1803.2413354999999,
+      "text": "most of them would just be like i don't do that that's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1803.2413354999999,
+      "endSec": 1803.5913354999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1803.5913354999998,
+      "endSec": 1822.9793355,
+      "text": "not what i do i do something else yeah so we all have to just come to our own arrival and there's no one who's going to tell us that we've arrived anywhere like so it is kind of got this like zen paradox you know quality to it where it's like there is nowhere to arrive you know and there's like there's nothing to arrive at and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1822.9793355,
+      "endSec": 1823.1293355,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1823.1293355,
+      "endSec": 1823.4293355,
+      "text": "yet somehow",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1823.4293355,
+      "endSec": 1823.6293355,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1823.6293355,
+      "endSec": 1847.8433354999997,
+      "text": "and there's there's no direction that's progress and somehow we all have to just walk in a direction and say that it's progress and then say we've arrived somewhere and that's all there is to it you know we just have to believe it and i think so much of like the journey is of creativity or art or anything is just convincing yourself through your experience that indeed you can be trusted your impulses",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1847.8433354999997,
+      "endSec": 1847.9933354999998,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1847.9933354999998,
+      "endSec": 1848.7433354999998,
+      "text": "are right",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1848.7433354999998,
+      "endSec": 1848.8433354999997,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1848.8433354999997,
+      "endSec": 1849.8433354999997,
+      "text": "and it's that weird",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1849.8433354999997,
+      "endSec": 1850.0433355,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1850.0433355,
+      "endSec": 1868.7933355,
+      "text": "experience that sometimes it takes 10 years to look back and be like man that work I was doing like way before I knew anything was pretty good and some of the stuff I was doing when I thought I was learning stuff was really bad you know like the intuition got sucked out of it and that's that like weird learning graph or whatever where it's like you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1868.7933355,
+      "endSec": 1869.6433355,
+      "text": "The Dunning-Kruger.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1869.6433355,
+      "endSec": 1873.2813354999998,
+      "text": "you gotta yeah exactly some version of that Right.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1873.2813354999998,
+      "endSec": 1881.7813354999998,
+      "text": "Yeah. And I hear you like most of my first mixes at Scoobert Doobert were me just being like, I don't have any money.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1882.6573355,
+      "endSec": 1898.2573355,
+      "text": "I'm just going to finish it and I don't know what I'm doing and I'm not even necessarily trying to be a mixing engineer. I'm just doing this because it needs to be done. And then at a certain point, do you know, do you know Sam? Is that a little bit, he's the guy that connected us to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1898.2573355,
+      "endSec": 1898.4573354999998,
+      "text": "Oh,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1898.4573354999998,
+      "endSec": 1898.7073354999998,
+      "text": "do this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1898.7073354999998,
+      "endSec": 1898.7573355,
+      "text": "I",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1898.7573355,
+      "endSec": 1898.8073355,
+      "text": "podcast.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1898.8073355,
+      "endSec": 1899.5573355,
+      "text": "don't know him personally,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1899.5573355,
+      "endSec": 1899.8573354999999,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1899.8573354999999,
+      "endSec": 1900.1573355,
+      "text": "just cool. from",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1900.1573355,
+      "endSec": 1900.6573355,
+      "text": "Cool, cool, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1900.6573355,
+      "endSec": 1900.8573354999999,
+      "text": "that,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1900.8573354999999,
+      "endSec": 1901.0073355,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1901.0073355,
+      "endSec": 1901.0573355,
+      "text": "yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1901.0573355,
+      "endSec": 1906.9073355,
+      "text": "I was wondering. So he actually, I paid to have somebody else mix my stuff and he's like, it's worse.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1907.8733355,
+      "endSec": 1907.8733355,
+      "text": "Yeah,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1907.8733355,
+      "endSec": 1908.3233355,
+      "text": "yeah and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1908.3233355,
+      "endSec": 1908.5233355,
+      "text": "yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1908.5233355,
+      "endSec": 1908.5733355,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1908.5733355,
+      "endSec": 1909.3233355,
+      "text": "That always happens.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1909.3233355,
+      "endSec": 1909.5733355,
+      "text": "was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.5733355,
+      "endSec": 1909.9733354999998,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1909.9733354999998,
+      "endSec": 1913.2233354999998,
+      "text": "the moment of like okay i guess i gotta become this thing and then i fell",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1913.2233354999998,
+      "endSec": 1913.3233355,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1913.3233355,
+      "endSec": 1920.0733355,
+      "text": "in love with it absolutely fell in love but i had to get over the hump of like i'm not this like i don't deserve that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1920.0733355,
+      "endSec": 1920.5733355,
+      "text": "100%. Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1920.5733355,
+      "endSec": 1924.1733355,
+      "text": "and then it's like no actually like i do i can't i can't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1924.1733355,
+      "endSec": 1924.2233354999998,
+      "text": "I",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1924.2233354999998,
+      "endSec": 1924.5233355,
+      "text": "make those",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1924.5233355,
+      "endSec": 1931.0733355,
+      "text": "spent like my entire career trying to figure out how to actually improve on people's demos and not make them worse.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1931.0733355,
+      "endSec": 1931.4233355,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1931.4233355,
+      "endSec": 1938.1793355,
+      "text": "I feel like most like 90 of professionals make the demo worse and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1938.1793355,
+      "endSec": 1938.4793355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1938.4793355,
+      "endSec": 1964.8393354999998,
+      "text": "that was my experience as an artist and like the ability to take something that really is an idea that someone had that works that has an artistry to it that just but for whatever reason doesn't quite how do you expand on that in a way that feels connected to the creativity of it and not just turn it into like a professional version job of",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1964.8393354999998,
+      "endSec": 1964.9893355,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1964.9893355,
+      "endSec": 1966.3893355,
+      "text": "the mix like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1966.3893355,
+      "endSec": 1966.7393355,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1966.7393355,
+      "endSec": 1986.5393355,
+      "text": "and i feel like i think the reason that i work is because that's like been my focus so i sort of like have managed to like avoid the i mean knock on wood but the like constant like oh but the demo it's like because i think partly my the hard lesson that i've learned is respect the stuff that's cool don't",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1987.2653355,
+      "endSec": 1993.1653354999999,
+      "text": "mess with it and don't don't tell artists like when people will like oftentimes like when",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1993.1653354999999,
+      "endSec": 1993.7153355,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1993.7153355,
+      "endSec": 1997.0653355,
+      "text": "someone like will call me to like mix something like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 1997.0653355,
+      "endSec": 1997.2153355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1997.2153355,
+      "endSec": 2008.6933354999999,
+      "text": "i had this happen they'll be like man i i did this myself blah blah blah like you know can you listen to it and what do you think i very often will just be like it sounds really good and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2008.6933354999999,
+      "endSec": 2009.0933354999997,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2009.0933354999997,
+      "endSec": 2034.6933354999999,
+      "text": "then like okay but do you think it could be better i'm like yeah totally could be better you know because i don't want to be the one who like is like oh man i don't know your snare sounds weird because then then i'm gonna be the guy who told them their shit sucked and then i get into the the actual doing of it and i realize oh shit actually there's kind of a thing here that's kind of cool but i told them that so like i'm very cautious about thinking of myself as like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2034.4973355,
+      "endSec": 2037.7473355,
+      "text": "It's like a professional.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2038.4333354999999,
+      "endSec": 2038.8333355,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2038.9833355,
+      "endSec": 2039.0333355,
+      "text": "Do",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2039.0333355,
+      "endSec": 2039.3333355,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.3333355,
+      "endSec": 2039.8333355,
+      "text": "you know what I mean?",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2039.8333355,
+      "endSec": 2040.8333355,
+      "text": "I like it. I get it. I get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2040.8333355,
+      "endSec": 2040.9333354999999,
+      "text": "I've",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2040.9333354999999,
+      "endSec": 2041.3833355000002,
+      "text": "it. I get it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2041.3833355000002,
+      "endSec": 2044.1833354999999,
+      "text": "just done the thing way",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2044.1833354999999,
+      "endSec": 2044.4833355,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2044.4833355,
+      "endSec": 2045.5333355,
+      "text": "more hours.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2045.7833355,
+      "endSec": 2046.1333355000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2046.1333355000002,
+      "endSec": 2046.6333355000002,
+      "text": "That's all.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2046.8333355,
+      "endSec": 2047.0333355,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2047.0333355,
+      "endSec": 2047.1833354999999,
+      "text": "But",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2047.1833354999999,
+      "endSec": 2047.3333355,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2047.3333355,
+      "endSec": 2056.2333355,
+      "text": "like as soon as I'm a professional, I start making stuff sound lame. Do you know what I mean? I totally. start doing the things. I start notching 300 out of a kick drum just because I saw",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2056.2333355,
+      "endSec": 2057.0333355000002,
+      "text": "Because that's what you do.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2057.0333355000002,
+      "endSec": 2058.5333355000002,
+      "text": "it in a YouTube tutorial or whatever.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2058.5333355000002,
+      "endSec": 2058.6833355,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2058.6833355,
+      "endSec": 2059.1833355,
+      "text": "Like, you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2059.1833355,
+      "endSec": 2059.5333355000002,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.5333355000002,
+      "endSec": 2064.4833355,
+      "text": "know, and I think it's, you know, and I think I'm at a place finally now where I feel a little bit more like, okay.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2089.766671,
+      "endSec": 2090.916671,
+      "text": "that part of it that part",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2090.916671,
+      "endSec": 2091.166671,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2091.166671,
+      "endSec": 2091.3666709999998,
+      "text": "of it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2091.3666709999998,
+      "endSec": 2091.516671,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2091.516671,
+      "endSec": 2103.166671,
+      "text": "just like the good stuff is always just random and chaotic and then the skill isn't taking something identifying what's wrong with it and then fixing it it's like just finishing the the gesture in",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2103.166671,
+      "endSec": 2103.6166709999998,
+      "text": "Yes, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2103.6166709999998,
+      "endSec": 2105.416671,
+      "text": "the best possible way that you can and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2105.416671,
+      "endSec": 2105.8666709999998,
+      "text": "Very good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2105.8666709999998,
+      "endSec": 2118.818671,
+      "text": "that doesn't there's just like not rules there and like it's like such a cliche but it's like it's one thing to be like well you know there's no rules but like obviously there's rules it's like no no no there's like no rules like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2118.818671,
+      "endSec": 2119.068671,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.068671,
+      "endSec": 2119.218671,
+      "text": "we're",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2119.218671,
+      "endSec": 2119.268671,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.268671,
+      "endSec": 2121.768671,
+      "text": "totally just like free floating and fucking space like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2121.768671,
+      "endSec": 2121.968671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2121.968671,
+      "endSec": 2127.068671,
+      "text": "this is why references are problematic to me and comparing your mix to here and there it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2127.068671,
+      "endSec": 2127.168671,
+      "text": "Agreed.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2127.168671,
+      "endSec": 2137.418671,
+      "text": "just like what you realize is you have 10 references and they all sound more different to each other than your mix does to the reference so you're what are you going to do about it you know there's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2137.418671,
+      "endSec": 2138.268671,
+      "text": "I'd switch",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2138.268671,
+      "endSec": 2138.318671,
+      "text": "nowhere",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2138.318671,
+      "endSec": 2138.468671,
+      "text": "to.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2138.468671,
+      "endSec": 2139.0226709999997,
+      "text": "to go so yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2139.0226709999997,
+      "endSec": 2147.622671,
+      "text": "I've switched to asking artists to be like irregardless like regardless of this tune what are you listening to right now you're super excited about yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2147.622671,
+      "endSec": 2161.7726709999997,
+      "text": "yes what do you like i i think the funny thing is like i i have this experience like way more than i should where someone will come to me and oftentimes it's someone who's more in like the mainstream pop world because they're such like a",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2162.470671,
+      "endSec": 2170.370671,
+      "text": "Puppy mill of just like cranking out that kind of song in like the music industry or whatever that it's like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2171.238671,
+      "endSec": 2197.788671,
+      "text": "what happens is people are like i would like to be a musician and then some manager is just like here you go boom and they just shove him a room with like somebody who like makes a beat in ableton and they sing over it or whatever not there's anything wrong with ableton but and like they've never asked themselves like do they like that style of music is it the genre that they wanted to do when they were a kid is it what they thought in their mind that they would be doing it's like so i will sometimes be the first person to ask someone who maybe has a career",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2198.0226709999997,
+      "endSec": 2198.072671,
+      "text": "like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2198.072671,
+      "endSec": 2198.472671,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2198.472671,
+      "endSec": 2198.7726709999997,
+      "text": "so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2198.7726709999997,
+      "endSec": 2198.972671,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2198.972671,
+      "endSec": 2209.972671,
+      "text": "like how do you feel about like the music you've made so far and what music do you like to listen to and is there any overlap and if there's not does that bother you like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2209.972671,
+      "endSec": 2210.922671,
+      "text": "Mm-hmm. Mm-hmm. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2210.922671,
+      "endSec": 2229.010671,
+      "text": "and and most of the time they're like oh yeah it totally bothers me i don't really like the genre i'm in i just sort of thought that that's like what i had to do and i'll be like well it's not it's not it's not And they'd be like, I guess it's not. And it'd be like, I mean, so we could just rethink things here and try to do something that you might like.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2229.010671,
+      "endSec": 2246.110671,
+      "text": "And oftentimes it's like interjection, but can be a little bit scary because it's like, you know, and so anyway, I don't know, I'm just spiraling, but like, I think that there's something to.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2246.110671,
+      "endSec": 2277.190671,
+      "text": "the way that we learn and the way that things have become so accessible in terms of like tips and tricks and you know that that help that can kind of put us at a distance from like what we always knew which is that we have our taste we have the stuff we like and then that's the thing that's going to like guide us and that you just yeah you're going to learn what an EQ is you got to learn what whatever is and once you start to really get into it you can start looking at like loudness and like how low end you know eats up more headroom but doesn't give you as much perceived loudness",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2277.094671,
+      "endSec": 2281.1946709999997,
+      "text": "and now i'm mixing and i'm thinking i do some technical knowledge that i can apply and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2281.1946709999997,
+      "endSec": 2281.4446709999997,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2281.4446709999997,
+      "endSec": 2283.144671,
+      "text": "do you know what i mean and like okay",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2283.144671,
+      "endSec": 2283.344671,
+      "text": "Totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2283.344671,
+      "endSec": 2283.594671,
+      "text": "because like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2283.594671,
+      "endSec": 2283.744671,
+      "text": "know what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2283.744671,
+      "endSec": 2283.894671,
+      "text": "what a multi",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2283.894671,
+      "endSec": 2284.144671,
+      "text": "you mean.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2284.144671,
+      "endSec": 2289.094671,
+      "text": "-band compressor does oh i can sidechain a multi-band compressor you know so you can learn things but they're actually",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2289.094671,
+      "endSec": 2289.294671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2289.294671,
+      "endSec": 2290.6946709999997,
+      "text": "none of them are hard to learn the",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2290.6946709999997,
+      "endSec": 2291.1946709999997,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2291.1946709999997,
+      "endSec": 2297.294671,
+      "text": "technical goobly gook that people who aren't engineers won't understand on this podcast turns out good news it doesn't really matter like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2297.294671,
+      "endSec": 2297.644671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2297.644671,
+      "endSec": 2301.894671,
+      "text": "understanding it isn't necessary to even make a great production like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2301.894671,
+      "endSec": 2302.1946709999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2302.1946709999997,
+      "endSec": 2304.1946709999997,
+      "text": "it's just like yeah yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2304.454671,
+      "endSec": 2318.104671,
+      "text": "well i mean it's it's a the thing that clicked for me that made mixing start to make sense was when i listened to something from dave pensato and he was like stop using equal equalization so much start using more compression start using more saturation use",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2318.104671,
+      "endSec": 2318.404671,
+      "text": "yes",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2318.404671,
+      "endSec": 2323.454671,
+      "text": "use use some tools that are meant for this for that and then once i started doing that i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2323.454671,
+      "endSec": 2323.5046709999997,
+      "text": "i'm",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2323.5046709999997,
+      "endSec": 2323.804671,
+      "text": "like oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2323.804671,
+      "endSec": 2327.154671,
+      "text": "like surprised dave gave such good advice on his show that's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2327.154671,
+      "endSec": 2328.5046709999997,
+      "text": "yeah i know right it was good it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2328.5046709999997,
+      "endSec": 2329.204671,
+      "text": "really good good",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2329.204671,
+      "endSec": 2330.2546709999997,
+      "text": "was really good it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2330.2546709999997,
+      "endSec": 2330.304671,
+      "text": "no",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2330.304671,
+      "endSec": 2330.7546709999997,
+      "text": "really good advice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2330.7546709999997,
+      "endSec": 2331.1746709999998,
+      "text": "he's great Great.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2331.1746709999998,
+      "endSec": 2358.624671,
+      "text": "and then i got to i got to attend a workshop thing with derek ali and it was like same kind of deal watching him i got to go in the studio we're sitting near the console watching him do his thing i'm like i am soaking up a bunch of knowledge just by being in this room watching him reach for different tools identify a problem reach for a different tool and it's not necessarily the tool that the textbook or the tips would be like that's what you use here he's instead knows what he gets out of it and he goes hey if i mix this in you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2358.438671,
+      "endSec": 2369.338671,
+      "text": "And it's going to achieve the same, you know, addition of presence on this decapitator setting or whatever instead of reaching for an EQ like you start using things that are out",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2369.338671,
+      "endSec": 2369.3886709999997,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2369.3886709999997,
+      "endSec": 2369.688671,
+      "text": "of box.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2369.688671,
+      "endSec": 2369.8886709999997,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2369.8886709999997,
+      "endSec": 2370.1386709999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2370.1386709999997,
+      "endSec": 2390.372671,
+      "text": "yeah i mean one one good experience for people to have i feel like is meeting someone who like you you sort of idolize and trying to be like so like when when you're using like you know like your bass and your kick do you ever like send the then the kick to like the bottom end of the multiband compressor to sidechain that and they just look at you like dude what the",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2390.372671,
+      "endSec": 2390.622671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2390.622671,
+      "endSec": 2394.172671,
+      "text": "fuck are you on man like relax you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2394.172671,
+      "endSec": 2394.322671,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2394.322671,
+      "endSec": 2409.354671,
+      "text": "and like i've had that happen to me a few times in different ways and it really just like you're like oh you don't even know what i'm talking about and you're the guy with the you know the billboard or whatever so it's like you know the billboard hits or whatever and it's like you I think that like that's what people need more",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2409.354671,
+      "endSec": 2410.0046709999997,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2410.0046709999997,
+      "endSec": 2411.5046709999997,
+      "text": "than the YouTube videos telling",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2411.5046709999997,
+      "endSec": 2411.7546709999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2411.7546709999997,
+      "endSec": 2416.154671,
+      "text": "you how to do all the shit that no one could actually understands anyway because they're just having fun playing",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2416.154671,
+      "endSec": 2416.2546709999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2416.2546709999997,
+      "endSec": 2416.604671,
+      "text": "around,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2416.604671,
+      "endSec": 2416.804671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2416.804671,
+      "endSec": 2417.404671,
+      "text": "you know.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2417.404671,
+      "endSec": 2424.154671,
+      "text": "And understanding like they develop this develop their sense of taste, their sense of taste works and then they do whatever it takes to get there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2424.806671,
+      "endSec": 2426.256671,
+      "text": "Yeah. Yes,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2426.256671,
+      "endSec": 2426.506671,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2426.506671,
+      "endSec": 2428.556671,
+      "text": "exactly. And being honest with yourself,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2428.556671,
+      "endSec": 2428.756671,
+      "text": "Good,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2428.756671,
+      "endSec": 2436.756671,
+      "text": "like, yeah, like being honest with yourself about what you like. And I think that sounds obvious, but most people aren't.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2436.756671,
+      "endSec": 2438.506671,
+      "text": "No, no, it's not obvious at all.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2438.506671,
+      "endSec": 2445.9066709999997,
+      "text": "You know, most people actually they know what they like, but when you when they tell the story of what they like, there's there's all kinds of",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2446.854671,
+      "endSec": 2473.204671,
+      "text": "you know stuff that's in there to protect their ego or to make them tell a story that's more interesting about themselves or whatever it is like we have all these motivations for but like the truth is like i really like third eye blind self-titled record and i will never get over it you know and for a while i was like embarrassed by that until i realized that eric valentine who did it is like the greatest living engineer and it's trained all of the cool guys like he's him and tony berg",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2473.382671,
+      "endSec": 2498.382671,
+      "text": "are responsible partly for sean everett who does all the cool killers and war on drugs and phoebe bridgers and you know like then i was like oh that is a great all-time record you know and what but you know just an example it's like so i think like even the idea of a guilty pleasure obviously is like sort of a harmful idea but like because the whole thing is like just understanding our own like on our own taste and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2499.142671,
+      "endSec": 2508.842671,
+      "text": "and i think i don't know like there's nothing intrinsically wrong with like giving mixing tips on youtube but like i think that it's not what's needed most of the time you know yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2508.842671,
+      "endSec": 2514.842671,
+      "text": "And I think it speaks to that like AI kind of mentality that's out there in the ethos right now where,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2514.842671,
+      "endSec": 2514.942671,
+      "text": "yes",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2514.942671,
+      "endSec": 2520.5426709999997,
+      "text": "you know, they're so focused on like, what is the problem set that gets us from A to B rather than being like,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2520.5426709999997,
+      "endSec": 2520.592671,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2520.592671,
+      "endSec": 2522.892671,
+      "text": "wow, that's not even the point. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2523.462671,
+      "endSec": 2527.5626709999997,
+      "text": "Right, exactly. Yeah. And also, like, again, honesty, I honestly don't",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2527.5626709999997,
+      "endSec": 2527.8126709999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2527.8126709999997,
+      "endSec": 2531.262671,
+      "text": "believe that people like stuff that AI makes like the full stuff.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2531.262671,
+      "endSec": 2531.362671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2531.362671,
+      "endSec": 2545.7195506068797,
+      "text": "People will say they like it. I just don't believe that they're telling the truth because it's not very good yet. I think there's a kind of like, there's a kind of like, you know, rose tinted glasses because people want it's like everyone's a futurist now they want all the technology to be great when it's not yet.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2545.7195506068797,
+      "endSec": 2551.334671,
+      "text": "I mean, and then the idea is, you know, every Silicon Valley tech bro, their whole thing is thing is oh don't just you wait and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2551.334671,
+      "endSec": 2551.434671,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2551.434671,
+      "endSec": 2551.734671,
+      "text": "against",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2551.734671,
+      "endSec": 2551.834671,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2551.834671,
+      "endSec": 2556.834671,
+      "text": "just you wait it's gonna be great and you're just like why don't you just wait until it is great and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2556.834671,
+      "endSec": 2557.184671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2557.184671,
+      "endSec": 2574.584671,
+      "text": "then you can let us know and then i'll be interested because i have nothing like i have nothing theoretically against ai i don't actually i think it'll probably just be used as a tool by people but i i find it amusing like people like man have you seen this like someone was showing me like dolly like a while ago and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2574.584671,
+      "endSec": 2575.084671,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2575.084671,
+      "endSec": 2594.152671,
+      "text": "he was like have you seen this can't remember it was like uh some kind of ai version of a famous artist i think it was um something sort of obnoxiously like modern or whatever but anyway so he showed me like the ai version and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2594.152671,
+      "endSec": 2594.652671,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2594.652671,
+      "endSec": 2610.822671,
+      "text": "then he showed me like you know what it was imitating and i was like what it looks really similar and I would say they both have a lot in common. The one thing I'm noticing about the AI thing is that it sucks, you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2610.822671,
+      "endSec": 2611.422671,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2611.422671,
+      "endSec": 2611.622671,
+      "text": "know?",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2611.622671,
+      "endSec": 2612.322671,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2612.622671,
+      "endSec": 2617.972671,
+      "text": "That's the only difference I can sort of point to is it sort of sucks, you know? Everything else though, nailed it.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2617.972671,
+      "endSec": 2618.322671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2618.322671,
+      "endSec": 2637.876671,
+      "text": "Vibes, style, color, genre, all that stuff is good. It just sucks. And I don't know why it sucks, but it does. But I would postulate if you've managed to figure out how to make something look sound... don't feel exactly like another thing but you haven't figured out the suck part that's like a really bad sign because i'm not",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2637.876671,
+      "endSec": 2637.976671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2637.976671,
+      "endSec": 2641.074671,
+      "text": "sure what you do at that point how",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2641.074671,
+      "endSec": 2641.624671,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2641.624671,
+      "endSec": 2664.902671,
+      "text": "do you unstuck something when you've nailed all of the superficial characteristics there's not like an unstuck program and i think partly there's like a paradox here which is that we've forgotten that like art is for humans so you can't it's like the blade runner like slogan uh where they have made these like robots or whatever and it's called more human than human is like the slogan which",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2664.902671,
+      "endSec": 2665.252671,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2665.252671,
+      "endSec": 2666.802671,
+      "text": "of course is a silly oxymoron",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2666.802671,
+      "endSec": 2667.202671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2667.202671,
+      "endSec": 2671.652671,
+      "text": "or whatever but this is i think where people's heads are at it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2671.652671,
+      "endSec": 2671.902671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2671.902671,
+      "endSec": 2672.302671,
+      "text": "like we don't",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2672.302671,
+      "endSec": 2672.502671,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2672.502671,
+      "endSec": 2674.752671,
+      "text": "want more human than human that's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2674.752671,
+      "endSec": 2675.252671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2675.252671,
+      "endSec": 2676.602671,
+      "text": "not a real thing and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2676.602671,
+      "endSec": 2676.952671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2676.952671,
+      "endSec": 2685.902671,
+      "text": "so it's like all of these kind of like futurist fantasies we have about like sort of transcending ourselves ourselves",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2686.566671,
+      "endSec": 2690.816671,
+      "text": "end up in the same problem which is like we don't want things that transcend humanity those",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2690.816671,
+      "endSec": 2691.416671,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2691.416671,
+      "endSec": 2693.666671,
+      "text": "are like nightmarishly ghoulish scenarios",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2693.666671,
+      "endSec": 2694.216671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2694.216671,
+      "endSec": 2701.166671,
+      "text": "and uncanny valley problems and all this stuff and so i don't see like theoretically where this is going because it's like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2702.2146709999997,
+      "endSec": 2718.264671,
+      "text": "we already have humans are incredible machines like our brains are you like unsurpassable devices right and so it's like we're clearly not making machines that are as sophisticated as like a human mind or a body mind integration we're",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2718.264671,
+      "endSec": 2719.814671,
+      "text": "That goes back to doing the inductive",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2719.814671,
+      "endSec": 2721.064671,
+      "text": "something else yeah yes",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2721.064671,
+      "endSec": 2730.610671,
+      "text": "deductive thing. We can create something that is more deductively powerful than the human mind. Absolutely. You can do way more calculations, way better math. math but can we make something",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2730.610671,
+      "endSec": 2730.8106709999997,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2730.8106709999997,
+      "endSec": 2734.360671,
+      "text": "that's even close to as inductively powerful as a human mind that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2734.360671,
+      "endSec": 2735.1606709999996,
+      "text": "yeah and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2735.1606709999996,
+      "endSec": 2735.360671,
+      "text": "like fundamentally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2735.360671,
+      "endSec": 2753.1606709999996,
+      "text": "those deductive things are only useful when a brain a human mind is using them so if they create output that somehow transcends humanity they will be of no use to us and they'll just be trash so like there has to be you know it's a little bit like my problem with a lot of like cutting edge physics that sort of defaults to like well",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2754.310671,
+      "endSec": 2783.210671,
+      "text": "we don't really understand conceptually fundamentally what like the double slit experiment means but it doesn't matter because it's predictive and the math works and i'm just like so as soon as science gives up trying to explain like reality and trying to be symbolically meaningful then it's just a thing to build weapons basically because the only thing that we use science for now is basically like building bigger bombs and like all the science that we have to like feed everyone forever and so like what is like there we don't",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2783.014671,
+      "endSec": 2806.9646709999997,
+      "text": "we don't need more so the only reason to do it is to like get a better conceptual window into the nature of reality and as soon as physicists are out there basically being like well don't worry too much about like what the big bang actually looked like just know that we've done the math or don't worry too much about like what you know quantum entanglement actually conceptually is but like we've done the math i'm just like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2807.974671,
+      "endSec": 2816.774671,
+      "text": "well then what's left of value really do you know what i mean other than just like these systems that like do shit that we may",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2816.774671,
+      "endSec": 2816.874671,
+      "text": "or Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2816.874671,
+      "endSec": 2818.974671,
+      "text": "may not want or need or like anyway not to whatever",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2818.974671,
+      "endSec": 2819.624671,
+      "text": "no, no, but I'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2819.624671,
+      "endSec": 2834.124671,
+      "text": "i feel like there's i feel like you know it's very all of this stuff is related we want to live on mars because we don't want to take responsibility for the planet we want ai to solve all our problems because we want to live in a problemless reality where our comfort is maximized and whatever we want",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2834.726671,
+      "endSec": 2846.826671,
+      "text": "you know we want to believe that you know that carbon capture technology is going to allow us to pollute as much as we want indefinitely and solve the problem they're just fantasies do you know what i mean like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2846.826671,
+      "endSec": 2846.876671,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2846.876671,
+      "endSec": 2864.764671,
+      "text": "they're just fantasies and it's like i think the youtube tutorials are like a light fantasy of like i want to just watch something that's going to tell me what to do and it's just a fantasy that's not how that's not how it works and the discomfort of learning is unavoidable i think you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2864.764671,
+      "endSec": 2865.814671,
+      "text": "yeah and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2865.814671,
+      "endSec": 2866.414671,
+      "text": "know yes",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2866.414671,
+      "endSec": 2888.416671,
+      "text": "the discomfort maybe just discomfort is unavoidable but like uh something that uh another guy that's part of this this regular performer he talks about he's he's kind of you know futurist we're already in this technology but i love it because he always pushes back way harder than a lot of artists do and he's like if the coolest thing about the art is how it's made it's not cool like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2888.416671,
+      "endSec": 2888.8166709999996,
+      "text": "Exactly.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2888.8166709999996,
+      "endSec": 2892.716671,
+      "text": "if you have to tell me that ai made it and now i'm like oh that's neat",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2893.466671,
+      "endSec": 2903.246671,
+      "text": "Exactly. Exactly. this is where i say i don't believe when people say they like it i say you know that ai made it and you're grading on a curve you're",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2903.246671,
+      "endSec": 2903.6966709999997,
+      "text": "yeah okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2903.6966709999997,
+      "endSec": 2904.246671,
+      "text": "grading on a curve",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2904.246671,
+      "endSec": 2906.1966709999997,
+      "text": "i like that that's good that's a good way to put it uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2906.1966709999997,
+      "endSec": 2926.566671,
+      "text": "it's just like yes we all know that ai has like you know struggles with doing stuff that isn't a parody and so when it sort of succeeds we like give it a big pat on the back but it's it's not real like it's like this sequestered little thing where we're all patting ourselves on the back for making these cool technologies but They're not that useful like to me yet at least",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2926.566671,
+      "endSec": 2926.766671,
+      "text": "Well,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2926.766671,
+      "endSec": 2927.666671,
+      "text": "you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2927.666671,
+      "endSec": 2927.766671,
+      "text": "some",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2927.766671,
+      "endSec": 2928.416671,
+      "text": "know, I yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2928.416671,
+      "endSec": 2941.1166709999998,
+      "text": "of it's the mentality. Like if they had the mentality of we're making a tool to help you go faster or to help you like solve the worst parts of what you do in the mixing process, we will help you do that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2941.862671,
+      "endSec": 2944.512671,
+      "text": "and i don't understand like the real technical lines between",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2944.512671,
+      "endSec": 2944.662671,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2944.662671,
+      "endSec": 2945.0626709999997,
+      "text": "different types",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2945.0626709999997,
+      "endSec": 2945.262671,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2945.262671,
+      "endSec": 2967.862671,
+      "text": "of artificial intelligence because i'm not even sure that we have like a standard definition of what it means but i would just say like ozone or autotune like are already implementing like smart you know actions or whatever where they're like you know that's what autotune was it was like the first tuning ai it's basically when you turn it into auto mode it's sort of saying all right the pitch manual pitch correction stuff which is under the hood we're just going to do a really quick",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2967.7186709999996,
+      "endSec": 2971.418671,
+      "text": "like quick version of that based off of like you know some kind of machine learning so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2971.418671,
+      "endSec": 2971.568671,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2971.568671,
+      "endSec": 2971.818671,
+      "text": "we",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2971.818671,
+      "endSec": 2971.9686709999996,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2971.9686709999996,
+      "endSec": 2996.568671,
+      "text": "already use it so there's no conceptual problem with it it's like that's what i mean when people talk about ai they're really talking about this like futurist fantasy that they have that isn't connected to like any of the actual plugins or tools it's like the thing that people are worried about is really the thing that they want you know oh no a world where ai like does everything for us oh no it's like i mean that wouldn't actually be bad we could all just like hang out and we can get you know universal basic income or whatever",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2996.422671,
+      "endSec": 2996.5226709999997,
+      "text": "more whatever",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 2996.5226709999997,
+      "endSec": 2996.672671,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2996.672671,
+      "endSec": 3023.822671,
+      "text": "but unfortunately that's not gonna happen just like we're not gonna go to mars we're not gonna solve you know global warming by by making it making pollution go away like you know what i mean like we have to just if you want to solve climate crisis you have to burn less fuel use less plastic like you have to do less you're light you have to be more uncomfortable and maybe just billionaires have but someone has to be less comfortable",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3024.006671,
+      "endSec": 3024.006671,
+      "text": "right",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3024.006671,
+      "endSec": 3024.256671,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3024.256671,
+      "endSec": 3041.556671,
+      "text": "like and i think like this is mars is not a solution right like it would take more resources to like terraform mars than it would to just like fix our planet for sure and like i i think like yeah anyway so yeah yeah it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3041.556671,
+      "endSec": 3042.356671,
+      "text": "Yeah, yeah, no,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3042.356671,
+      "endSec": 3042.4066709999997,
+      "text": "all",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3042.4066709999997,
+      "endSec": 3042.6566709999997,
+      "text": "it's it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3042.6566709999997,
+      "endSec": 3047.256671,
+      "text": "fun fantasy but i don't find but i don't think it's like useful you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3047.942671,
+      "endSec": 3047.942671,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3047.942671,
+      "endSec": 3048.442671,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3048.442671,
+      "endSec": 3059.792671,
+      "text": "But I think that these kind kind of conversations are important, especially for technologists and stuff to listen to, because they need to hear the way that their tools are being used and are",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3059.792671,
+      "endSec": 3060.342671,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3060.342671,
+      "endSec": 3064.192671,
+      "text": "interesting by the actual people that end up creating with",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3064.192671,
+      "endSec": 3064.392671,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3064.392671,
+      "endSec": 3071.994671,
+      "text": "them. And by tuning them out or trying to automate them out, I think that they're ultimately cutting off. the like outcome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3071.994671,
+      "endSec": 3072.144671,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3072.144671,
+      "endSec": 3075.644671,
+      "text": "that they're looking for like a profitable cool product that people use yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3075.644671,
+      "endSec": 3081.744671,
+      "text": "exactly and the truth is all the products the musical ai stuff that i've come across are like are like goofy like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3081.744671,
+      "endSec": 3081.7946709999997,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3081.7946709999997,
+      "endSec": 3099.648671,
+      "text": "they're like they're dragon bass line where they automatically do your base it's just like some midi thing where they like can deduce the key using some kind of like key finder or the root finder and then just like put the midi notes in and they have some presets it's just like this is not a cell on ai replacing you know humans or whatever or whatever and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3099.648671,
+      "endSec": 3100.3486709999997,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3100.3486709999997,
+      "endSec": 3112.948671,
+      "text": "i still don't particularly i've never seen like the ai art stuff i think it's because it's not music it's like you know you go on there and you try and have it draw the thing you want it to draw and see how far it gets you i",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3112.948671,
+      "endSec": 3113.3486709999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3113.3720064999998,
+      "endSec": 3124.6720065,
+      "text": "at one point wanted it to like do a compressor and like it couldn't it just couldn't do it you know and i was like okay so i guess not gonna be useful here you know like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3124.6720065,
+      "endSec": 3125.1720065,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3125.7080065,
+      "endSec": 3127.4580065,
+      "text": "so i don't know yeah i'm",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3127.4580065,
+      "endSec": 3127.9080065,
+      "text": "gotcha",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3127.9080065,
+      "endSec": 3132.7080065,
+      "text": "just a little i feel like yeah i'm like i'm like not impressed you know so far you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3132.7080065,
+      "endSec": 3134.4580065,
+      "text": "yeah no and that's uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3134.4580065,
+      "endSec": 3134.5080064999997,
+      "text": "know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3134.5080064999997,
+      "endSec": 3135.7080065,
+      "text": "i i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3135.7080065,
+      "endSec": 3148.2080065,
+      "text": "and i'm i'm open to being impressed but i'm also not impressed by people promising me that i would be impressed or i will be impressed or i should be impressed that also doesn't impress me i actually have to be impressed i have to like something you know made in that way yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3148.2080065,
+      "endSec": 3155.3380064999997,
+      "text": "yeah yeah i like that um in terms of we were just talking about uh kind of mixing sessions and I know that after",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3155.3380064999997,
+      "endSec": 3155.6380065,
+      "text": "Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3155.6380065,
+      "endSec": 3169.8880065,
+      "text": "the pandemic there we get we get these new tools so that people can can pipe in and and see what you're doing or or comment in real time you can video share can you talk a little bit about kind of like the way that the mixing notes and revision processes has evolved over time for you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3170.8600065,
+      "endSec": 3173.1600065,
+      "text": "yeah so i'm funny with mixing like like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3173.1600065,
+      "endSec": 3173.2100065,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3173.2100065,
+      "endSec": 3195.0600065,
+      "text": "i said i do a lot of i'd say like a lot of productions and mixes and then probably 30 25 is just like pure mixing stuff for people that's happening more and more i think that happens as you go on in your career like that so like uh the way i do it emerged it did emerge out of like remote producing in the pandemic and it was it was funny i just had this idea and i was like i want",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3196.3000064999997,
+      "endSec": 3211.0500064999997,
+      "text": "something that will allow me to just send like a stream of what i'm working on to someone and so i just like googled that and lo and behold this happens sometimes right there was a thing called audio movers listen to that did that and it was i kind of like new this is like 2018",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3211.0500064999997,
+      "endSec": 3211.4000065,
+      "text": "Yeah, it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3211.4000065,
+      "endSec": 3211.6000065,
+      "text": "or",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3211.6000065,
+      "endSec": 3211.7500065,
+      "text": "was.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3211.7500065,
+      "endSec": 3225.6560065,
+      "text": "19 yeah and so it was not it was just catching on in like la uh where everything you know they would get all the tech stuff first but yeah so what i ended up doing was was basically trying to create like a virtual",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3226.7640065,
+      "endSec": 3241.6140065,
+      "text": "session experience so it was like facetime on a phone and then i would send a listen to stream from my session of like a live feed of exactly what i was working on to their computer and so we'd be on a phone like this chatting and they could see the inside of the studio or whatever and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3241.6140065,
+      "endSec": 3241.9640065,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3241.9640065,
+      "endSec": 3257.2880065,
+      "text": "uh and see what i was doing and they would be hearing with a small delay right what i was doing on the other end and you know so they could just in real time talk to me about what i was that i was playing this works best when i'm doing most of the heavy lifting in terms of recording but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3257.2880065,
+      "endSec": 3257.7380064999998,
+      "text": "Makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3257.7380064999998,
+      "endSec": 3262.2880065,
+      "text": "it can also work the other way around where someone can send me a listen to their session and i can kind of comment on it the",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3262.2880065,
+      "endSec": 3262.6880065,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3262.6880065,
+      "endSec": 3266.1880065,
+      "text": "real only downside is like what you know zoom fatigue or whatever like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3266.1880065,
+      "endSec": 3266.3380064999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3266.3380064999997,
+      "endSec": 3267.8380064999997,
+      "text": "i can't do 10 hour sessions like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3267.8380064999997,
+      "endSec": 3268.0880064999997,
+      "text": "No",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3268.0880064999997,
+      "endSec": 3268.3380064999997,
+      "text": "that so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3268.3380064999997,
+      "endSec": 3268.5380065,
+      "text": "way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3268.5380065,
+      "endSec": 3275.4880064999998,
+      "text": "what i ended up doing is identifying like the fact that okay mostly in like a production session um",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3278.4120064999997,
+      "endSec": 3286.4620065,
+      "text": "mostly in a production session I am getting to like what the thing is in the first part of the process so it's like once",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3286.4620065,
+      "endSec": 3286.6120065,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3286.6120065,
+      "endSec": 3307.6120065,
+      "text": "you throw those like four key ideas down you're really locked in to like what it's going to be which can be good because it means that at that point the artist can say I really like this direction this is super cool do your thing I'm going to go in and do all my editing and lay down some ideas and then maybe I send them a bounce and they have some notes and we get back together on another remote thing so it's sort of like this on again off again like thing where I'm",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3307.5960065,
+      "endSec": 3311.0460064999997,
+      "text": "i'm minimizing the amount of like zoom fatigue and like six hour phone",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3311.0460064999997,
+      "endSec": 3311.0960065,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3311.0960065,
+      "endSec": 3331.4980065,
+      "text": "calls or whatever but still for those really important like foundational setup things you get them in in the virtual room with you um and for mixing that so for mixing like i actually am a weird person where i'm like pretty split between I actually like having people here sometimes and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3331.4980065,
+      "endSec": 3331.9480065,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3331.9480065,
+      "endSec": 3334.3480065,
+      "text": "like while I'm mixing just looking over my shoulder",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3334.3480065,
+      "endSec": 3334.5980065,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3334.5980065,
+      "endSec": 3349.1980065,
+      "text": "and I do like it because I doesn't bother me I don't feel like some people are like anxious or whatever I think it took a little confidence you know but like I think that I'm I'm confident enough now that like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3349.9960065,
+      "endSec": 3376.3960064999997,
+      "text": "i'm not i'm not embarrassed about my process which i think i probably was before because it probably involved a lot of guessing and or whatever but i think as i became like less embarrassed about the process and just more like yeah this is how i do it and if this feels weird to you it's probably just because like you haven't sat down on a mixed session or i'm just doing it a little differently not because i'm like faking it and just like you know anyway so when when i sort of felt a little more confident about this stuff i started inviting people into the session who were",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3376.1720065,
+      "endSec": 3377.1220064999998,
+      "text": "who are local and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3377.1220064999998,
+      "endSec": 3377.6220064999998,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3377.6220064999998,
+      "endSec": 3382.3220064999996,
+      "text": "it felt sort of cool and i was able to take way bigger risks in mixes",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3382.3220064999996,
+      "endSec": 3382.5220065,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3382.5220065,
+      "endSec": 3382.7720065,
+      "text": "so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3382.7720065,
+      "endSec": 3383.2220064999997,
+      "text": "Yeah, I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3383.2220064999997,
+      "endSec": 3383.2720065,
+      "text": "like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3383.2720065,
+      "endSec": 3383.4720064999997,
+      "text": "get that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3383.4720064999997,
+      "endSec": 3383.6220064999998,
+      "text": "i",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3383.6220064999998,
+      "endSec": 3384.2720065,
+      "text": "for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3384.2720065,
+      "endSec": 3401.8800065,
+      "text": "could halfway through be like hey can i try and recut the bass and they'll be like i mean sure and i do it and sometimes it's like oh my god that's that's the whole game because it turned out the other you know original performance just like wasn't didn't have the feel and embedded",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3401.8800065,
+      "endSec": 3402.0800065,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3402.0800065,
+      "endSec": 3421.5300064999997,
+      "text": "in it no matter what i did it would work but like so in some ways i feel like i think like about mixing sort of like a producer more than most people probably where my first thing is what's the thing that's going to make this as good as possible mix or not i just want to know in my head like what i what do i really think about this and sometimes it's like you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3421.9320064999997,
+      "endSec": 3428.7320065,
+      "text": "you know it's basically like okay the whole rhythm section really in an ideal world needs to be redone and that's not always an option but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3428.7320065,
+      "endSec": 3429.1820064999997,
+      "text": "No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3429.1820064999997,
+      "endSec": 3440.7300065,
+      "text": "then when i'm mixing i understand that that's what i'm up against and so but if the client's there i can say can you can we try and like just like find some different drum sounds here see",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3440.7300065,
+      "endSec": 3440.8300065,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3440.8300065,
+      "endSec": 3441.4800065,
+      "text": "what you think and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3441.4800065,
+      "endSec": 3441.8800065,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3441.8800065,
+      "endSec": 3463.2060064999996,
+      "text": "i found those are oftentimes discussions people walk away being like oh my god thank you we fucking saved it and so the in-person mixing stuff or the people even a remote mixing session if someone's on the listen to while i'm starting a mix i can kind of show them how i'm thinking about it like hey i think we can place the guitars like way up front or",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3463.2060064999996,
+      "endSec": 3463.7560065,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3463.7560065,
+      "endSec": 3468.1560065,
+      "text": "we can put them back and it can be more of like a rhythm section forward thing do you have and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3468.1560065,
+      "endSec": 3468.5060065,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3468.5060065,
+      "endSec": 3475.6060064999997,
+      "text": "they'll sort of be like no no i want the guitars loud because like that's my thing i'm like good i'm glad i had you here because 50 50 i could have gone this other direction",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3475.6060064999997,
+      "endSec": 3475.7560065,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3475.7560065,
+      "endSec": 3487.4140064999997,
+      "text": "and like my worst nightmare with that stuff is like committing to like a fucking cause and getting it really great and being stoked about it and then being like you do get the oh this is actually really good but like it's not the",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3487.4140064999997,
+      "endSec": 3488.0640065,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3488.0640065,
+      "endSec": 3505.7020064999997,
+      "text": "thing that i wanted and you're just like oh no because your whole brain has been rewired to like hear it in this one way so i really try to avoid that at all costs and sometimes the extreme version is having in there and then the remote mixing notes is great instead of doing eight back and forth i just i'm like like get on the line how",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3505.7020064999997,
+      "endSec": 3506.0520065,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3506.0520065,
+      "endSec": 3532.2520065,
+      "text": "loud do you want the backing vocal tell me when there okay good versus too loud too quiet a little too loud and you need that six bounces right that's like a whole day so I feel like the remote mixing in person is like amazing because it just you just get it right and they're listening on the thing that they used to listening to it on so it's sort of like it's not like it's almost better than being in the studio for notes where they're like yeah your speaker sound great on everything I don't know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3532.5880064999997,
+      "endSec": 3536.5380065,
+      "text": "this way they're like okay I'm listening to my earbuds that's what I know and okay so",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3536.5380065,
+      "endSec": 3542.8880065,
+      "text": "yeah I get that and it is it is important how you know everything in a mix affects everything else so yeah like a big",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3542.8880065,
+      "endSec": 3548.4880064999998,
+      "text": "yeah bold decision like is it guitar heavy like are we pushing the speakers or is that bad",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3548.4880064999998,
+      "endSec": 3554.0880064999997,
+      "text": "yeah things you know in the little exactly and blurry sometimes it's like hey what if I rant your guitars through this tape machine and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3554.0880064999997,
+      "endSec": 3559.6380065,
+      "text": "cool yeah yeah it's for so sure cool for sure but I mean I'm never gonna do that if they're not in a room it's too much of a risk and it's like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3559.8200065,
+      "endSec": 3572.2200064999997,
+      "text": "Totally. You know, I don't have the license to do that. Right. Yeah. Right. And that's a good point. Like thinking like the producer where, yeah, a lot of people that are just writing that mixing lane, they're polishing, they're not making like that huge, bold decision,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3572.2200064999997,
+      "endSec": 3596.3540064999997,
+      "text": "Yeah. but that can be the magic sometimes. Yeah. yeah well and there's a real split i mean Yeah. like the reason i like i mean my favorite mixers are more heavy-handed mixers like i like like chad blake or michael brower and you know um i have a friend andrew marry who's like a shout out who's like i really love his mixes and i've worked with him you know a little bit and like he's i always like his stuff because",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3597.1640064999997,
+      "endSec": 3622.2640064999996,
+      "text": "he's i'll sort of be like hey i'm just like up to my eyeballs can you please do this i'm lost and he'll just do whatever he just grounds up everything and it's just like you get back like some different thing but it's great and obviously i'm sure there's situations where he's doing more commercial stuff where he doesn't but i know that he's had as it has it in him and i think a lot of the people that i know now who are full-time mixers and not producers they're literally just like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3623.3400064999996,
+      "endSec": 3632.2560065,
+      "text": "you know it's like really stem mastering and Yeah, yeah. the the remit is like do not change this the producer signed off the anr signed off",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3632.2560065,
+      "endSec": 3638.9560064999996,
+      "text": "Yes. the label signed off the artist you know signed off like you're gonna go there and you're gonna like reinvent reinvent it good luck with that like never",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3638.9560064999996,
+      "endSec": 3655.0560065,
+      "text": "gonna Yeah. get an approval and that's not what i'm interested in doing you know and i always thought of that as almost like mastering but i think that we're in this weird place where professional mixers full-time mixers really don't have a lot of wiggle room to to improve stuff",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3655.5000065,
+      "endSec": 3658.5500064999997,
+      "text": "Yeah, you just know the like one genuinely reason. improve that Yes. the soul of it you",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3658.5500064999997,
+      "endSec": 3662.9000065,
+      "text": "Yes. know they're Yeah. just trying to create more headroom basically Right. they're",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3662.9000065,
+      "endSec": 3667.1500065,
+      "text": "Yeah. There is that trying to get another issue. 2db of volume yeah Yeah, yeah, yeah. I get that.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3667.1500065,
+      "endSec": 3667.9,
+      "text": "Yes.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3667.9,
+      "endSec": 3678.0500064999997,
+      "text": "Um, so to close out the pod, I have one last question. It's kind of the opposite of the AI question. So the podcast is named, uh, love music more, and this is love music. Why?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3678.0500064999997,
+      "endSec": 3696.4820065,
+      "text": "So basically the concept is pitching somebody that's like a 12 year old, 13 year old, why they should love music, why it was so impactful in your life, why, you know, we give so much to it. It's like almost like a, you know, a stump speech or an appeal. feel to music itself and so i just want to hear in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3696.4820065,
+      "endSec": 3696.5820065,
+      "text": "yeah",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3696.5820065,
+      "endSec": 3707.0320064999996,
+      "text": "your own words like why do you love music why why do you grind for this why why is the studio your like your home like what makes you tick what drew you in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3707.2820064999996,
+      "endSec": 3718.2320065,
+      "text": "so i think i think there's two sides to it one is being a fan of music which i think always almost always comes first like you love other people's music and then you decide i want to do it and then there's the",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3719.0520065,
+      "endSec": 3749.6860065,
+      "text": "why is it that i found my particular thing in the studio and stuck with it you know despite it being just long hours and hard to make it work and all that stuff and like i feel like for a young person this is what i would say you know you're born and you get one or two parents right and like those are those are the adults in your life that's the perspective right But I don't really think that's enough.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3749.6860065,
+      "endSec": 3779.9480065,
+      "text": "Like I think as a kid, you need. like you need to be like you need to experience other sort of grown-ups now it may be that the grown-up is like 22 or whatever but like other people in your life who have a perspective or something to add that's freed from your little world you know and so like people think of music as an escape but it's what it really is it's like a portal into somebody else's universe and because music is",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3779.9480065,
+      "endSec": 3802.3480065,
+      "text": "is all about someone telling you who they are it's a really great way to just connect with somebody different and i think those are like it's almost when you know when you're younger i mean i remember it's like it's like maybe you haven't done psychedelics but it is like a psychedelic i mean when you're 12 but it is like a psychedelic experience like being being",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3802.7000064999997,
+      "endSec": 3829.2000064999997,
+      "text": "in a space in your headphones with like some grown-up like pouring their heart out and telling you how they feel about their fucking life and their fucking girlfriend or their whatever and it's just like as you get older I think it's a different relationship because it's like you're out in the world and some of this is less alien and strange and less sort of trippy because like you're like I know about that I had my heart broken once too or whatever but like I think getting those perspectives",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3830.5400065,
+      "endSec": 3856.7900065,
+      "text": "early in a safe way right in headphones you're not having like and from all these like people out in the world like trying to be their true self i mean i think that that's what it's about like i always feel like at the end of the day even though i'm like one of those you know song it's all about the song or whatever it's really all about the artist or the person at the other end of the telephone basically and it's like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3857.4840065,
+      "endSec": 3883.0840064999998,
+      "text": "these people and their work end up really forming who you are I think to some degree that and your parents if you're lucky you know and your sibling or whatever but it's like it's like that access to a different world it's not your peers it's not your parents you're just escape into some other world it's like reading you know some people get into really reading for that reason it's like my dad talks about he you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3883.6600065,
+      "endSec": 3892.8600065,
+      "text": "He grew up in, you know, South Louisiana and, you know, Lafayette and felt pretty alienated. He was like just.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3892.8600065,
+      "endSec": 3919.6580065,
+      "text": "not always having a great time but he escaped into books and books literally were his ticket out of town he got out he made a life for himself you know he married my mom whatever like he transformed himself largely by basically having the voices of all of these authors like imagine you're like you know 14 and you're in the deep south and you're feeling like no one totally understands you because you're the kid who's like sitting in like your class",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3919.9800065,
+      "endSec": 3939.6300064999996,
+      "text": "reading a book like in your binder and you know you get sent to the principles for reading in school you know like and you're just like what am I doing here but on the other hand you've got like you know um the voices of like all of these like really worldly grown-ups right",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3940.5240065,
+      "endSec": 3964.7240064999996,
+      "text": "in front of you who are telling you about a different way that you can be and showing you there's a possible different way of being and thinking and you know that there's a big world out there so i think music is just like a more of a visceral like mainlined version of that escape into other worlds you know so anyway and then the reason i like studio is it's like it's about play it's about like having fun it's about creating a space of just like",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3965.1320065,
+      "endSec": 3971.5320064999996,
+      "text": "We don't get to play as grownups, you know, like everything is fucking serious and there's rules, you know, and I think.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3971.5320064999996,
+      "endSec": 3999.6940065,
+      "text": "this is again why like maybe coming back to some of the like more formulaic ways of teaching and learning are are detractive because they they set up the illusion that there are these like guard rails or these rules or these best practices in when the whole point is it's like the one time in your life when you don't have to do it one way or another and i think that like that is probably what keeps me coming back more than anything about like man it feels so great when you just like rip a great mix",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 3999.5960065,
+      "endSec": 4008.3460065,
+      "text": "it mix and it sounds and it feels you know and a great song that's all good but i think it really is just about having a place to like play you know sorry",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4008.7460064999996,
+      "endSec": 4014.1960065,
+      "text": "I love that. I love that. Great answer. i went on but That i was good. That's what i'm",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4014.1960065,
+      "endSec": 4032.6480064999996,
+      "text": "i here for. do go on i think like talking is a defense mechanism for doing really long sessions and not being able to work consistently through the whole time so i've got to like just You got to fill the dead space while you recalibrate or whatever. So I always just turn around in my chair and then talk to someone about whatever.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4032.9480065,
+      "endSec": 4051.2240064999996,
+      "text": "I love it. Well, I really appreciate feels all like of that your, and it was good. It was good. I really appreciate all your insight. I think that, you know, this kind of thinking can really help somebody that's trying to figure this out in a mindset shift rather than a skill shift. And I think that that was important to pass on. Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4051.2240064999996,
+      "endSec": 4062.4360065,
+      "text": "yeah all of my big proudest moments were about that it wasn't like I finally got good at something I just looked at it at a different angle and was just like oh that's what it is you know",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4062.4360065,
+      "endSec": 4075.0360065,
+      "text": "Yeah. and i think like so much is like that like singer is trying to find how they're the best way to sing it's like everyone thinks they need to take lessons they get better and better but it's just like you need to like take a step back and and understand your own voice and how it works and",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4075.0360065,
+      "endSec": 4084.4360065,
+      "text": "Yeah. then when you do that i think you can just sort of like fall into place you don't actually have to get good at anything but that's like what getting good is or something you know i don't know it's weird it's",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4084.4360065,
+      "endSec": 4094.1680065,
+      "text": "Yeah, it is weird. like letting go of the idea of there being a good that you have to get to then you realize you but it's you you can't fake it you actually have to like come to that genuine",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4094.1680065,
+      "endSec": 4099.8680065,
+      "text": "Yes. conclusion or Yes. something and then maybe you have a shot you know at doing something cool but",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4099.8680065,
+      "endSec": 4106.718006499999,
+      "text": "Yeah. Yeah, there's its own little hero's journey of shedding. yes joseph Yeah. Yeah,",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4106.718006499999,
+      "endSec": 4108.468006499999,
+      "text": "campbell Yeah, exactly.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4108.6680065,
+      "endSec": 4111.5680065,
+      "text": "Well, thank you, Harper. I really appreciate it. Thank you for everybody tuning",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4111.5680065,
+      "endSec": 4118.0180064999995,
+      "text": "Of course. Where could people, you know, connect with you or book you or what would be the best place for people to find you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4118.540006499999,
+      "endSec": 4127.790006499999,
+      "text": "Totally. I have a website. It's harperjamesmusic.com or social media harperjamesx and harperjamesx on TikTok.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4128.1400065,
+      "endSec": 4130.6400065,
+      "text": "Perfect perfect There's another harperjames somewhere. I don't know. Cool. Yeah.",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4130.6400065,
+      "endSec": 4135.3400065,
+      "text": "The x in the name. Awesome. Well, thank you so much really appreciate you coming on and I hope everybody enjoys",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4135.3400065,
+      "endSec": 4145.0080065,
+      "text": "Cheers. Yeah. And let's you and I stay in touch. Yeah, absolutely. I'll be in I'll actually be in New York next month in October. So If you're Hit around all else",
+      "speaker": "Harper James"
+    },
+    {
+      "startSec": 4145.0080065,
+      "endSec": 4148.2580065,
+      "text": "me up. fails, you got it. All right, man. Yes. Thanks Okay. so much. Bye.",
+      "speaker": "Harper James"
+    }
+  ],
+  "correctionsApplied": []
+}

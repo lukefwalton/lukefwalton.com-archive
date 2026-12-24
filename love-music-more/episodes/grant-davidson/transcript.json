@@ -1,0 +1,2375 @@
+{
+  "schemaVersion": "v1",
+  "slug": "grant-davidson",
+  "title": "Songwriting, TikTok and Determinism with Slow Leaves (Grant Davidson)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Songwriting--TikTok-and-Determinism-with-Slow-Leaves-Grant-Davidson-e1fl09s",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T20:47:49.750Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0,
+      "endSec": 13.5,
+      "text": "Hey everybody and welcome back to Music 101 podcast. I am Scoobert Doobert and I'm joined by a very, very, very special guest, Slow Leaves, aka Grant, coming all the way from Canada, I assume.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 14,
+      "endSec": 15.75,
+      "text": "That's right. I'm in Winnipeg.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 15.75,
+      "endSec": 17.2,
+      "text": "Winnipeg! I've been to Winnipeg.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 17.55,
+      "endSec": 18.1,
+      "text": "Oh, yeah?",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 18.1,
+      "endSec": 22.3,
+      "text": "Have you heard of the band Royal Canoe? Local band.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 22.3,
+      "endSec": 24.000000000000004,
+      "text": "Yes, I know those guys.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 24.000000000000004,
+      "endSec": 24.150000000000002,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 24.150000000000002,
+      "endSec": 24.35,
+      "text": "Yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 24.35,
+      "endSec": 27.2,
+      "text": "I love that band. I didn't know you were in Winnipeg. How cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 27.924,
+      "endSec": 30.774,
+      "text": "Yeah, very cool band. Yeah, I know those guys pretty",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 30.774,
+      "endSec": 30.823999999999998,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 30.823999999999998,
+      "endSec": 31.073999999999998,
+      "text": "well.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 31.073999999999998,
+      "endSec": 32.424,
+      "text": "no way. You're kidding me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 32.524,
+      "endSec": 32.574,
+      "text": "Yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 32.574,
+      "endSec": 53.524,
+      "text": "So we're going to have a fun little conversation just about music, life, internet, and just kind of jump around fluidly from topic to topic. Kind of the premise of this podcast is inviting both music fans and musicians into other people's process, other people's views on music, and then hopefully expanding their ability not just to make music, but also consume it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 53.524,
+      "endSec": 57.266,
+      "text": "and be a part of that like dialogue with creators and stuff like that so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 57.94,
+      "endSec": 60.839999999999996,
+      "text": "sounds good and it looks like you're coming from Maui or",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 60.839999999999996,
+      "endSec": 60.94,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 60.94,
+      "endSec": 61.339999999999996,
+      "text": "something where",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 61.339999999999996,
+      "endSec": 61.489999999999995,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 61.489999999999995,
+      "endSec": 61.79,
+      "text": "are you oh",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 61.79,
+      "endSec": 65.74,
+      "text": "I am in San Diego, but also my bedroom. It's not very pretty",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 65.74,
+      "endSec": 65.84,
+      "text": "nice",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 65.84,
+      "endSec": 66.34,
+      "text": "behind me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 67.34,
+      "endSec": 72.74,
+      "text": "so it looks nice looks nice we got about 15 feet of snow outside right now so yeah",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 72.74,
+      "endSec": 73.28999999999999,
+      "text": "15 feet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 73.28999999999999,
+      "endSec": 90.646,
+      "text": "it's well I'm exaggerating a little bit but but no but no shit a good like up up to your waist for sure the snow banks on the roads are are easily easily 10 feet it's been an epic uh winter of snow this year we're",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 90.646,
+      "endSec": 91.096,
+      "text": "amazing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 91.096,
+      "endSec": 92.94600000000001,
+      "text": "waiting for spring still patiently yeah",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 92.94600000000001,
+      "endSec": 97.796,
+      "text": "yes well i will try and send a little san diego your way is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 97.796,
+      "endSec": 98.64600000000002,
+      "text": "you don't know what that's",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 98.64600000000002,
+      "endSec": 98.69600000000001,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 98.69600000000001,
+      "endSec": 98.74600000000001,
+      "text": "like",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 98.74600000000001,
+      "endSec": 98.89600000000002,
+      "text": "i don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 98.89600000000002,
+      "endSec": 102.64600000000002,
+      "text": "i know what it's i know what it's like down there my sister lives in san diego i",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 102.64600000000002,
+      "endSec": 102.74600000000001,
+      "text": "what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 102.74600000000001,
+      "endSec": 103.44600000000001,
+      "text": "know what it's all about",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 103.44600000000001,
+      "endSec": 104.14600000000002,
+      "text": "part what part",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 106.036,
+      "endSec": 113.136,
+      "text": "uh well actually she she moved around a bit but more most recently i think uh just a few months ago she she actually moved up to carlsbad",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 113.136,
+      "endSec": 125.036,
+      "text": "Nice. So that's actually not far from where I'm from. I grew up a little beach town called Encinitas, which is just south of Carlsbad. So plenty of good times in that beautiful, beautiful part of the country. So if you do, if",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 125.036,
+      "endSec": 125.13600000000001,
+      "text": "i",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 125.13600000000001,
+      "endSec": 125.286,
+      "text": "you make",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 125.286,
+      "endSec": 125.38600000000001,
+      "text": "know",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 125.38600000000001,
+      "endSec": 125.486,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 125.486,
+      "endSec": 125.536,
+      "text": "i",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 125.536,
+      "endSec": 125.63600000000001,
+      "text": "out.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 125.63600000000001,
+      "endSec": 130.88600000000002,
+      "text": "know about the weather yeah yeah exactly yeah i know about the weather you're keeping",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 132.564,
+      "endSec": 152.914,
+      "text": "So speaking of kind of being tucked in by snow and weather and things like that, I'm curious, does seasonality affect your writing process, like writing songs or thinking about music? I always am curious with songwriters, how much of it's outside, how much of it's inside that affects what you make?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 153.76399999999998,
+      "endSec": 167.81199999999998,
+      "text": "Absolutely. Yeah. Yeah, absolutely. It does. I mean, like, yeah, here in Winnipeg and, you know, in a lot of Canada, like a lot of our year is defined by winter,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 167.962,
+      "endSec": 184.712,
+      "text": "you know, and we have a really nice summer, but it's like summer is so precious to us, especially like here in Winnipeg is right in the center of the country and it's like prairies and we get a ton of snow, we get a long cold winter.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 186.836,
+      "endSec": 191.98600000000002,
+      "text": "yeah our summers come around and it's nice it's like you know plus 30 i guess that's like i don't know plus 90 fahrenheit or",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 191.98600000000002,
+      "endSec": 192.086,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 192.086,
+      "endSec": 207.88600000000002,
+      "text": "something uh 98 or something uh so it gets hot in the summer and uh but people just like it's like a celebration you know people you gotta soak it up because it's so precious and then we we uh we hunker down for these long winters and uh it gets dark right",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 209.684,
+      "endSec": 222.734,
+      "text": "like uh in the in the real thick of it uh it's it it basically gets dark at like 4 30 p.m so you come home it's dark you're making dinner you get up it's dark and uh can i swear a",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 222.734,
+      "endSec": 222.884,
+      "text": "Of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 222.884,
+      "endSec": 223.084,
+      "text": "little bit",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 223.084,
+      "endSec": 223.184,
+      "text": "course.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 223.184,
+      "endSec": 224.334,
+      "text": "i don't know what your vibe",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 224.334,
+      "endSec": 224.434,
+      "text": "You're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 224.434,
+      "endSec": 224.634,
+      "text": "is here",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 224.634,
+      "endSec": 226.084,
+      "text": "good. You're good. Go for it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 226.084,
+      "endSec": 229.884,
+      "text": "i'm not like a sailor or something you're in the sailor territory you got those yeah",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 229.884,
+      "endSec": 231.884,
+      "text": "Exactly. I'm even kind of wearing like a pirate-y.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 232.084,
+      "endSec": 237.71,
+      "text": "yeah but uh uh it uh it fucks with you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 237.71,
+      "endSec": 237.86,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 237.86,
+      "endSec": 238.21,
+      "text": "um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 238.21,
+      "endSec": 238.46,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 238.46,
+      "endSec": 262.06,
+      "text": "it really does uh and and yeah so i mean some people are more uh affected by it than others but absolutely i i'm affected by you know the the the amount of light and my mood is affected by that but more so yeah like uh the the lyrically there's just sort of like ideas and themes that just naturally work into my songs that are affected by uh you know i think we're just all",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 262.804,
+      "endSec": 287.404,
+      "text": "uh products of our environment to a certain extent or to a larger extent than we want to maybe uh acknowledge but um yeah like in the winter i have snow and darkness and isolation that stuff just works it into works into my songs and likewise in summer it feels weird to write about you know i don't mention snow in anything either yeah yeah so i don't know yes i guess that's a long way of saying yes",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 287.404,
+      "endSec": 287.604,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 287.604,
+      "endSec": 287.854,
+      "text": "it",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 287.854,
+      "endSec": 287.95399999999995,
+      "text": "I like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 287.95399999999995,
+      "endSec": 288.00399999999996,
+      "text": "does",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 288.00399999999996,
+      "endSec": 288.104,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 288.104,
+      "endSec": 289.104,
+      "text": "impact the way i write",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 289.104,
+      "endSec": 289.25399999999996,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 289.25399999999996,
+      "endSec": 289.404,
+      "text": "you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 289.404,
+      "endSec": 313.052,
+      "text": "I like that. I also, I mean... Sometimes I feel like there's like a component of, yeah, what you're getting in terms of weather and vibe of like the people around you, but then also just the way that you kind of your brain chemistry is in a given moment. I'm curious with writers, do you feel like the sparks of inspiration where like if you have to table a song and come back to it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 313.052,
+      "endSec": 331.352,
+      "text": "it's a it's like it's not going to be the same song like you all like almost have to there are certain moments you have to like crystallize in order to make like like for example if there's a song that i'm editing over the course of several weeks that it's just going to be there's going to be a fundamentally different flavor to something that it just came in one session",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 331.352,
+      "endSec": 331.952,
+      "text": "Totally.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 331.952,
+      "endSec": 333.102,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 333.80199999999996,
+      "endSec": 336.652,
+      "text": "Yeah. Well, there's work involved no matter what. Right.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 336.652,
+      "endSec": 336.902,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 336.902,
+      "endSec": 352.014,
+      "text": "And I think I agree with what you're saying for me. people i've talked to creative people i think this is pretty common it's like sometimes your your best stuff uh comes without with it feels like the least amount of effort",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 352.014,
+      "endSec": 371.214,
+      "text": "Mm-hmm, mm-hmm. and then uh because you know there's there's some moments where you know lightning strikes or whatever and you just you have that it's like the right time the right frame of mind the right sort of inspiration and things just pour out like some of my what i think some of my best songs are and i could i could you know i could look at them",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 371.892,
+      "endSec": 394.992,
+      "text": "from album to album and all the what I would consider my best songs are generally the ones that came within like a day or two you know just like but for sure like the lightning strikes in a day and I just you know where it's going you just got to put the pieces together and the words come and all that stuff and then there's you know it doesn't some people maybe are like that if you know there's Bob Dylan's out there but",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 394.992,
+      "endSec": 395.242,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 395.796,
+      "endSec": 401.246,
+      "text": "uh that doesn't always happen for me um and so a lot of the time it just becomes work",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 401.246,
+      "endSec": 401.44599999999997,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 401.44599999999997,
+      "endSec": 401.746,
+      "text": "right",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 401.746,
+      "endSec": 402.346,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 402.346,
+      "endSec": 421.246,
+      "text": "it's still you know it's still satisfying work but you get that initial inspiration and you try to sort of carve out where it's going but it doesn't get there so easily and so yeah some songs i have uh there's a whole process and it's sometimes it's frustrating it feels like work you got to force things into shape you know you're like trying to mold it",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 421.524,
+      "endSec": 428.824,
+      "text": "and it takes some effort you get there in the end you get you might get a great song and the listener maybe they don't know anything you know they're they're they",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 428.824,
+      "endSec": 429.274,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 429.274,
+      "endSec": 448.652,
+      "text": "don't detect that but i i there is something there's a balance between the work and the inspiration that if you get it right because it's always work right If you get it right, then it just it feels effortless, but the craft is like well intact,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 448.952,
+      "endSec": 466.652,
+      "text": "where sometimes if you labor over it, it just feels labored over and it's missing a bit of that, that sort of whimsy that that comes with not overthinking because it's it's coming from, you know, some kind of deep inner inner place that your intellect hasn't interfered with too much. You",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 466.652,
+      "endSec": 466.752,
+      "text": "know I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 466.752,
+      "endSec": 466.952,
+      "text": "what I mean?",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 466.952,
+      "endSec": 481.0226308492201,
+      "text": "totally know what you mean. And I'm curious about... like because i i know that some people will hear this concept of work and be like that's where i stop like the you know like they'll they'll be carried by that chord of inspiration and then they'll they'll get discouraged and i know that a Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 481.0226308492201,
+      "endSec": 507.55600000000004,
+      "text": "lot of people have trouble finishing and and actually being like this song is done or this song is ready to be recorded this song is ready to be released there are traps kind of all along the way to make it so the song never gets birthed into the world do you have any techniques or anything that you could share like if somebody's running into those walls what do you do personally like how do you interpret that work how do you get from that that place where you have the inspiration it's almost there but then you turn it into something real",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 508.906,
+      "endSec": 512.916,
+      "text": "Hmm. my initial thought is i abandon it but",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 512.916,
+      "endSec": 513.816,
+      "text": "Yeah, yeah, yeah. No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 513.816,
+      "endSec": 513.866,
+      "text": "but",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 513.866,
+      "endSec": 514.7660000000001,
+      "text": "that could be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 514.7660000000001,
+      "endSec": 515.616,
+      "text": "no it",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 515.616,
+      "endSec": 515.916,
+      "text": "appropriate too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 515.916,
+      "endSec": 534.0160000000001,
+      "text": "there no you're you're i know exactly what you're saying and um there's a there's a gradation right obviously like each each song each each project each kind of piece is different in terms of you know measuring kind of what you need to put in to get what you want out of it",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 534.74,
+      "endSec": 543.64,
+      "text": "and and like i said on one extreme of the scale is like effortless in 20 minutes sometimes you're like oh fuck it just flows out you're like holy shit the gods gifted me a",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 543.64,
+      "endSec": 543.79,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 543.79,
+      "endSec": 544.19,
+      "text": "song right",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 544.19,
+      "endSec": 546.24,
+      "text": "yeah like i didn't write that actually yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 546.24,
+      "endSec": 556.99,
+      "text": "and yeah and i think uh that's a gift you know nobody knows where that comes from and you hear that over and over from creative people that that happens but it's not always the case like you know uh",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 558.068,
+      "endSec": 563.468,
+      "text": "so it's just yeah like there's some songs that I I love it's like there's a seed there that I'm really excited about",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 563.468,
+      "endSec": 563.568,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 563.568,
+      "endSec": 575.93,
+      "text": "I'm like oh I just gotta hammer through this but sometimes it just it just it it isn't working and I I don't give up though until I feel like I've really you know what happens",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 575.93,
+      "endSec": 576.18,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 576.18,
+      "endSec": 579.18,
+      "text": "i don't actually give up but some other song sort of takes its place",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 579.18,
+      "endSec": 579.38,
+      "text": "I like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 579.38,
+      "endSec": 579.48,
+      "text": "and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 579.48,
+      "endSec": 579.58,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 579.58,
+      "endSec": 580.38,
+      "text": "i get excited about that",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 580.38,
+      "endSec": 580.58,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 580.58,
+      "endSec": 603.08,
+      "text": "and then i move on to something so it's a balance i i guess i i have a hard time totally relating to people who say i just never finished it or i couldn't finish it um there's tons of songs that i haven't finished but there's always something else that kind of gets me excited to keep going and then i feel good about that and sometimes i'll go back to things i'll keep you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 603.06,
+      "endSec": 605.56,
+      "text": "plug in a way when i'm not feeling overly inspired",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 605.56,
+      "endSec": 606.1099999999999,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 606.41,
+      "endSec": 626.83,
+      "text": "by something i'm excited about because i think you need to keep that element of work in it because it is work there's a bit of a mythology about it like just it's always got to be joy or it's always just going to you're going to feel it well that's not reality like you know like leonard cohen for instance he would he just he saw it purely as work and obviously we're not all Leonard",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 626.83,
+      "endSec": 626.98,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 626.98,
+      "endSec": 637.28,
+      "text": "Cohen's but you know I've read about you know moments he he'd literally be lying on his floor smashing you know banging his forehead against the floor trying to just find the word it's work",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 637.28,
+      "endSec": 637.43,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 637.43,
+      "endSec": 652.222,
+      "text": "he would he would sit down with a pen and paper whether he had an idea or not so there's kind of two spectrums right and then you got your Bob Dylan's who are writing a song in a cab ride i guess the idea is it's just always work but the mythology getting back",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 652.222,
+      "endSec": 652.322,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 652.322,
+      "endSec": 668.722,
+      "text": "to it with bob dylan he's on that extreme but but his notes are filled with edits like his songs if you go back into it he's he was always editing always working it's just uh everybody's got to work at it and sometimes some people it comes a little more easily some are not but",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 669.268,
+      "endSec": 681.2180000000001,
+      "text": "it's there's a balance i guess right totally it's like you could work as hard as you want and end up with a piece of shit that you're not happy with well then that works wasted so it's a it's sometimes you got to be prepared to walk away is all i'm gonna say i",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 681.2180000000001,
+      "endSec": 681.318,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 681.318,
+      "endSec": 681.4680000000001,
+      "text": "guess",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 681.4680000000001,
+      "endSec": 695.996,
+      "text": "it's good that's a good point i i think that that's one of the it's one of the fun things about conversations like this is that fundamentally both extremes end up being true where it's like some days you're going to feel like bob dylan some days you're going to feel like leonard cohen some days you're going to feel like you don't even know how to play music music and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 695.996,
+      "endSec": 696.196,
+      "text": "Yeah,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 696.196,
+      "endSec": 696.5459999999999,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 696.5459999999999,
+      "endSec": 699.496,
+      "text": "there's no one way to do it. That's the thing. There's no rules in this shit,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 699.496,
+      "endSec": 699.596,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 699.596,
+      "endSec": 709.596,
+      "text": "right? I think we get bogged down by you see what other people are doing and you think that's the way to do it. And you always think other people are doing it more easily than you.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 709.596,
+      "endSec": 709.7959999999999,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 709.7959999999999,
+      "endSec": 715.596,
+      "text": "They're doing it better than you. And most of the time they're having the same thoughts, you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 715.596,
+      "endSec": 716.146,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 716.146,
+      "endSec": 716.396,
+      "text": "know?",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 716.396,
+      "endSec": 717.096,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 717.096,
+      "endSec": 717.246,
+      "text": "We're",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 717.246,
+      "endSec": 717.596,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 717.596,
+      "endSec": 718.196,
+      "text": "all full of doubts.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 718.196,
+      "endSec": 722.446,
+      "text": "want to talk to you about because so personally my my journey i started on acoustic guitar",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 722.772,
+      "endSec": 742.772,
+      "text": "singer-songwriter writing everything on acoustic guitar with pad of paper and then I have turned into this top liner this computer-based guy that I feel like a lot of my music ends up sounding like that but is still a core of me that is a singer-songwriter every once in a while go back to it can you talk about like your process",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 744.724,
+      "endSec": 756.524,
+      "text": "like said sitting down writing that song i know you're great with finger style guitar i love the tones you're able to get out of it are do you do you come from that kind of more singer songwriter place",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 757.268,
+      "endSec": 769.068,
+      "text": "or do you come from it from the computer side or do you kind of meld the two like i i write a lot when i'm recording i kind of i get inspiration hearing where i'm gonna sit if that makes sense Yeah, but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 769.068,
+      "endSec": 771.868,
+      "text": "yeah, it does make sense. What do you mean by topliner?",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 771.868,
+      "endSec": 776.918,
+      "text": "top line like like so like if somebody makes a beat and they just send me the beat and then i write on top of it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 777.588,
+      "endSec": 779.1379999999999,
+      "text": "oh i see like right lyrics",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 779.1379999999999,
+      "endSec": 790.3879999999999,
+      "text": "yeah or like like right lyrics melody sing basically basically they'll they'll give me an instrumental like a dance groove or something that they produce that has just cool sounds and then they say hey turn this into a song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 791.1379999999999,
+      "endSec": 800.448,
+      "text": "i gotcha i gotcha yeah um and that's a few question um I definitely identify myself more in the sort of like singer-songwriter category",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 800.448,
+      "endSec": 800.548,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 800.548,
+      "endSec": 800.8480000000001,
+      "text": "and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 800.8480000000001,
+      "endSec": 800.948,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 800.948,
+      "endSec": 811.0980000000001,
+      "text": "because my whole life well my whole sort of you know songwriting life was really like you described with a guitar kind of just fiddle around come up with something write a song",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 811.0980000000001,
+      "endSec": 811.198,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 811.198,
+      "endSec": 822.5500000000001,
+      "text": "and up until not that long ago that's how I wrote every song no song was finished or even like no no recording was started until I had the song written",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 822.5500000000001,
+      "endSec": 822.75,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 822.75,
+      "endSec": 843.85,
+      "text": "with the lyrics and guitar Yes. and then the production was an after thing but I kind of had a transition with that like you know slowly over time I've sort of built a little studio for myself here which is really the first key to being fully creative with production obviously and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 845.3,
+      "endSec": 860.5,
+      "text": "and uh you know uh two records ago i put out a record called shelf life and i was kind of a lot of those songs i wrote them on guitar but i experimented with the production myself uh in this room here and um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 861.78,
+      "endSec": 876.68,
+      "text": "but after that uh i kind of well basically i put that i'd put that album out and it was a really personal album like i put a lot of myself into it i thought a lot of my best songs were on it and then the pandemic hit i had tours canceled basically like a stillbirth album you know it just like what",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 876.68,
+      "endSec": 876.73,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 876.73,
+      "endSec": 877.8299999999999,
+      "text": "the fuck uh",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 877.8299999999999,
+      "endSec": 878.03,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 878.03,
+      "endSec": 887.936,
+      "text": "and um it was i was kind of i was devastated in a way only because it was like i you know i was proud of this album i wanted to to get out there",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 887.936,
+      "endSec": 887.986,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 887.986,
+      "endSec": 888.236,
+      "text": "and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 888.236,
+      "endSec": 888.3860000000001,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 888.3860000000001,
+      "endSec": 890.486,
+      "text": "it couldn't really it was stifled in",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 890.486,
+      "endSec": 890.5360000000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 890.5360000000001,
+      "endSec": 903.336,
+      "text": "that way so anyway we're all sitting around like everybody was right sitting around and i didn't know i started thinking like shit maybe i just need to find something else i started thinking about becoming an electrician or something i got a friend who's an electrician and um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 904.116,
+      "endSec": 912.366,
+      "text": "i experimented with that but that you know i was just sitting around i was like fuck i got i got this space in the basement i got tons i always have tons of musical ideas that's one",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 912.366,
+      "endSec": 912.4159999999999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 912.4159999999999,
+      "endSec": 914.316,
+      "text": "thing the lyrics are always the thing that",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 914.316,
+      "endSec": 914.466,
+      "text": "hold yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 914.466,
+      "endSec": 914.9159999999999,
+      "text": "me back um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 914.9159999999999,
+      "endSec": 915.4159999999999,
+      "text": "yeah, yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 915.4159999999999,
+      "endSec": 930.516,
+      "text": "because i care about the lyrics and they don't always come so easily but i get tons of like melody ideas sort of seeds of songs little bits and pieces and i was thinking i got i got all this stuff like why don't i just i just i was like shit just go down and make music and i",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 930.676,
+      "endSec": 957.176,
+      "text": "it was kind of a process of letting go and the idea was I would just make songs before I had lyrics and that was the first time I really did that so I would I'd have a musical idea like I'd have a lyrical melody with no words attached but I would just build songs around that and I started making productions and then adding the lyrics last and that was a really liberating thing for me because I'd never done that and and now I do a combination of that",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 957.954966,
+      "endSec": 966.254966,
+      "text": "a lot of the time i build the songs uh and then i'll have you know i won't worry about finishing the lyrics before i start building the",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 966.254966,
+      "endSec": 966.454966,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 966.454966,
+      "endSec": 966.9049660000001,
+      "text": "song the production",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 966.9049660000001,
+      "endSec": 967.204966,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 967.204966,
+      "endSec": 967.554966,
+      "text": "of the song",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 967.554966,
+      "endSec": 967.804966,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 967.804966,
+      "endSec": 986.814966,
+      "text": "and uh it's fun it's more fun to do it that way i don't always end up with like the part of it was letting go of of being so precious about every word uh needing to be some kind of like personal manifesto because i think i've written enough songs for me to have clearly identified sort of what I wanted to say in those songs",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 986.814966,
+      "endSec": 987.164966,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 987.164966,
+      "endSec": 1010.814966,
+      "text": "that I felt good about just like you know and not every song has to be chock full of like deep personal meaning sometimes they could be meaningless you know so so yeah that's kind of where I'm at now I'm in like a combination zone where if if if the inspiration strikes and I get a song and I write it and I feel good about it but if not I'll still I'll still start working on a song and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1011.010966,
+      "endSec": 1013.360966,
+      "text": "see where it goes and it's it's a fun process",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1013.360966,
+      "endSec": 1037.360966,
+      "text": "that is a fun process and i i resonate with that too because that that was my that was my kind of flow and it opened me up once i stopped feeling the song had to be done before i could move to the next stage once i've started to blur those lines i feel the same thing with mixing now where mixing used to be this distinct like i'm gonna mix i'm gonna make things sound good now and now i just make things sound good when i want them to sound good and then at the end i'll make",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1037.250966,
+      "endSec": 1053.450966,
+      "text": "it'll make them sound good together but like breaking breaking down the walls of like the arranger the producer all the different hats and just turning them into one hat i felt was liberating and made me create more made me make more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1053.450966,
+      "endSec": 1053.600966,
+      "text": "Yeah,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1053.600966,
+      "endSec": 1053.900966,
+      "text": "stuff right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1053.900966,
+      "endSec": 1056.100966,
+      "text": "it's just making music at that point,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1056.100966,
+      "endSec": 1056.150966,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1056.150966,
+      "endSec": 1056.250966,
+      "text": "right?",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1056.250966,
+      "endSec": 1057.050966,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1057.050966,
+      "endSec": 1057.100966,
+      "text": "All",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1057.100966,
+      "endSec": 1057.450966,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1057.450966,
+      "endSec": 1058.700966,
+      "text": "those things are pieces of it.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1058.700966,
+      "endSec": 1072.9409660000001,
+      "text": "a good way to put it really good way to put it um In terms of fingerstyle guitar, could you talk about kind of your inspirations? I really love some of the stuff that you do with rhythms.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1074.140966,
+      "endSec": 1088.640966,
+      "text": "I'm still working on it. I play with a pick 99% of the time. So when you take the pick out of my hands, I kind of feel like I have four or five different individual characters all kind of wanting to do their own thing. Can you talk about like finding different rhythms, playing with that?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1089.538966,
+      "endSec": 1108.188966,
+      "text": "Experimenting with patterns where you get inspiration. Sure. Like my whole story with guitar is like I have an older brother and I was about 15 and I started like digging into his tapes, you know, and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1109.250966,
+      "endSec": 1116.300966,
+      "text": "and uh and i a tape that i put in and it literally blew my mind was uh zeppelin uh two",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1116.300966,
+      "endSec": 1131.9009660000002,
+      "text": "Mm. you know and uh and just hearing like jimmy you know i hadn't really listened to much zeppelin i'd heard zeppelin obviously but like just just putting that on in my bedroom and uh heartbreaker came on you know and these riffs like holy shit it just uh",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1132.578966,
+      "endSec": 1138.828966,
+      "text": "I went to my mom and I was just like, I want to play guitar and she took me to the mall and we bought an acoustic guitar.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1138.828966,
+      "endSec": 1163.760966,
+      "text": "I started taking lessons and so it was just I mean the ironic thing is like I wanted to be like Jimmy Page but I was like I was like mom I want lessons or I want to learn guitar and she's like well I'll get you lessons so she just signed me up for some lessons and the lessons just happened to be a classical guitar lesson so I'd go there and I'd you know I'd have my foot on a stool and like play with the guitar on my left knee you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1163.760966,
+      "endSec": 1178.936966,
+      "text": "Right, right. know like Totally elevated. kind of formal and uh and i did that for two years and um and then eventually you know it's like i was learning to read music and stuff but that's not really what i wanted i was already starting to write songs",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1178.936966,
+      "endSec": 1193.470966,
+      "text": "Mm and -hmm. and i was just like uh i'm good i'm good now but um i just went from there but but i guess like the what i'm grateful for is uh is And accidentally, I was given that sort of skill base",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1193.470966,
+      "endSec": 1198.570966,
+      "text": "Mm. of like learning to use all my fingers. Well, You're not the pinky, right. but the three,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1198.570966,
+      "endSec": 1215.970966,
+      "text": "Yeah. you know, now I mostly use the two. I'll throw the three and the third and once in a while. But I learned to do that and that became the basis from which I just experimented with guitar. And so I started as a finger picker and I never used a pick and for years and years.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1215.970966,
+      "endSec": 1228.808966,
+      "text": "I would never use a pick and a pick felt really foreign to me and it's only been in the last several years that I've started using a pick just to more so when I'm when I'm producing songs,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1228.808966,
+      "endSec": 1237.108966,
+      "text": "Yeah. you know, because for a part, Right. but I'm still not totally comfortable with it. It's a whole art form in itself. And on stage, I've never once used a pick.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1237.4589660000001,
+      "endSec": 1242.108966,
+      "text": "Really? So yeah, How cool. I just I just strum with my fingers and my I thumb. love it.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1242.754966,
+      "endSec": 1264.704966,
+      "text": "and i often i'll do a combination of like finger picking and strumming for you know different moments or whatever but um but yeah i just uh the language that i use with the guitar is my fingers and that's what feels right for me the pick still feels foreign i'm getting better at it as i as i go along but i know that you know i have friends who are great guitar players and they're you know the pick they can",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1264.704966,
+      "endSec": 1283.542966,
+      "text": "Yeah, totally. do whatever um but that's sort of like i said it's kind of an accidental accidental gift i was given to learn that because you know there's lots of great i'm i'm good at i'm pretty good at guitar like the sort of style that i've developed um but i'm limited you know",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1283.542966,
+      "endSec": 1303.070966,
+      "text": "Mm but -hmm. people but but you know i've had enough people kind of come up to me and compliment me on it i'm like hey maybe i'm a pretty good finger picker but i guess the reality is a lot of people don't do that that much And as far as like inspirations Yeah. go, like, I mean, you know, I listen to a lot of like John Fahey and stuff like that.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1303.070966,
+      "endSec": 1311.450966,
+      "text": "I don't play anything like, I don't know if you're familiar with John Fahey, but really experimental, kind of a weirdo who just played. amazing guitar",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1311.450966,
+      "endSec": 1329.000966,
+      "text": "Sweet. pieces that don't sound like anything I else and must check it like Leo Kottke and you know these sort of like guitar wizards and I was never one of those but I loved that kind of style and I loved listening to Bert Jansch like he was one of my early influences I don't know if you know him he's a British psych folk",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1329.000966,
+      "endSec": 1333.600966,
+      "text": "You're dropping some cool people guitar player yeah for me to check out after this pod. I'm excited.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1333.600966,
+      "endSec": 1341.678966,
+      "text": "well well you know what what happened was I had a real coming of age with music where I moved into a house with a buddy of mine.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1341.678966,
+      "endSec": 1356.578966,
+      "text": "Mm-hmm. He bought a house, you know, in like a central part of town and, you know, I was in my early 20s and it was the first time moving out and we moved in together and then a third friend of mine that I went to high school with and we were like really good buddies back then, but we sort of, you know.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1357.378966,
+      "endSec": 1361.628966,
+      "text": "fell apart not because of any reason reason just sort of drifted apart is a better",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1361.628966,
+      "endSec": 1382.778966,
+      "text": "Mm word -hmm. um but then reconnected and he was getting into records and he was big into music like buying cds records and he got me into records and uh i started going down to the record store and uh just collecting records finding records that sounded cool look the cover looked cool i'd check them out and went down all these rabbit holes and it was a total music awakening for me",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1383.106966,
+      "endSec": 1401.806966,
+      "text": "where i discovered all sorts of music that got me excited it didn't matter what the genre was but just something that sounded interesting and through that i got into all sorts of stuff but um but yeah bert bert yanch was one of them he he's he uh well i guess just to give a bit of context like um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1402.7869660000001,
+      "endSec": 1414.736966,
+      "text": "he uh he's been around since the 60s he's dead now but a really influential uh acoustic guitar player uh really great with his fingers used weird tunings but really like pulled on the strings like snapped them",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1414.736966,
+      "endSec": 1430.7869660000001,
+      "text": "Hmm. in a way that he felt like he was uh had control of the guitar in a way that i hadn't really heard and then i remember reading this quote that uh neil young had said something like something to the effect of like bert yanch did for the acoustic guitar what hendrix did for the electric electric",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1430.946966,
+      "endSec": 1446.7969659999999,
+      "text": "Hmm. and I mean that might be a bit you know hyperbole but there's no question you listen to this guy play and like he he really you know nobody sounded like him and so he was a big influence on me as well and yeah and then just basic stuff like Bob Dylan doing you know he's a finger",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1446.7969659999999,
+      "endSec": 1456.056966,
+      "text": "For picker sure. too right and I was I was big into Bob Dylan in my formative years I mean I still am he's Bob Dylan but But just stuff like that.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1456.056966,
+      "endSec": 1478.832966,
+      "text": "Yeah. I was a folk musician and a lot of folk stuff was finger picked. Yeah, exactly. Exactly. And I think that's what ultimately draws me to it so much is that it unlocks a part of the instrument that I still struggle with. And I feel like a pretty capable guitarist, but it's fun to... it's like it's like brushing your teeth through your left hand kind of kind of feeling a little bit",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1478.832966,
+      "endSec": 1485.1329660000001,
+      "text": "yeah well it's a lifelong journey you know you can keep learning like uh i'm trying to learn the piano right now you know it's hard",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1485.1329660000001,
+      "endSec": 1492.7469660000002,
+      "text": "it's it's hard man yeah hard but but that's the beauty of it like you keep You never, you never, there's no point where you're like, okay, I've learned guitar.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1492.7469660000002,
+      "endSec": 1497.146966,
+      "text": "Yeah, I know. Yeah, exactly. Exactly. Yeah. Oh, that's done. I've learned music now.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1497.146966,
+      "endSec": 1506.896966,
+      "text": "Yeah, exactly. Exactly. Time to do puzzles and And retire. And listen back on my greatness. Yes, exactly.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1506.896966,
+      "endSec": 1513.4969660000002,
+      "text": "Yeah, exactly. Wait for the accolades to be showered upon me, deservedly, much deservedly.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1514.946966,
+      "endSec": 1528.300966,
+      "text": "One of the things I wanted to talk to you about was. is obviously your TikTok and your reels and the kind of kind of content side of what you're doing getting your music out there getting your personality out there but I",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1528.300966,
+      "endSec": 1533.6509660000002,
+      "text": "Mm-hmm. know that there's like the typical questions about that the thing that I want to talk to you about most about it is",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1534.498966,
+      "endSec": 1560.448966,
+      "text": "you have personal conversations with yourself and I feel like that is so songwriter of you because that's fundamentally what I feel like when I'm writing a song or something I'm singing something back to myself gut checking it you know going going back this dialectic that you have between between yourself how does that feel I've never done that before how does it feel doing it how do you come up with those ideas is it like songwriting where you're like you have this little nugget and you go okay I'm going to follow that idea",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1560.2589659999999,
+      "endSec": 1565.408966,
+      "text": "That idea or, you know, how does that process work?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1566.626966,
+      "endSec": 1592.386966,
+      "text": "Yeah, good question. Well, I mean, the whole social media thing is just a nightmare for me. I don't, I don't like it. I don't like anything about it. You know, it just like, and it's been around for so long that I, it's just, you can't be in the game and not participate in Totally. that side of it. So I've, so generally I've really struggled to like find my place in like how to use that in a way that feels good. um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1592.386966,
+      "endSec": 1604.2869660000001,
+      "text": "Mm-hmm. and tiktok is the first app that came along where i was like okay this kind of can make sense this makes sense to me more than anything else like instagram facebook was the worst twitter",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1604.2869660000001,
+      "endSec": 1614.136966,
+      "text": "Yeah. not good Yeah. um I agree. Facebook was the worst. but uh but yeah like i love i love film i love movies i love the idea of like making",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1615.106966,
+      "endSec": 1620.506966,
+      "text": "little little films and stuff and um and so i experimented a lot with tiktok and it was just kind of",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1620.506966,
+      "endSec": 1634.918966,
+      "text": "Yeah, fun i yeah like that none of it went anywhere right i'd make these little what i'd consider masterpieces these little like mini these these little like little films with like a poetic uh narration",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1634.918966,
+      "endSec": 1659.402966,
+      "text": "Mm and -hmm. they they just wouldn't go anywhere right it's like holy fuck what's going on this app's broken but uh but slowly over time i i tried all sorts of stuff and i i certainly you know so i i basically started doing those dialogues um and they haven't taken off by any means like i am small time tiktok but the dialogues started resonating pretty clearly with like a small subset Mm of",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1659.402966,
+      "endSec": 1672.884966,
+      "text": "-hmm, musicians who mm-hmm, mm who at least think like me and and -hmm. I think there's a there's something relatable that all of us who are trying to like you know communicate something through music or through art it's not just Mm music um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1672.884966,
+      "endSec": 1694.7629660000002,
+      "text": "-hmm. something personal and something special but are continually faced with the fact that most people don't give a shit you know the internet is like the ocean and you're you know you're like spitting into a wave like it's just most people don't give a shit and so um uh that that felt good to keep doing that because of the feedback i",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1694.7629660000002,
+      "endSec": 1725.608966,
+      "text": "Mm was -hmm. getting and that i continue to get of just people who are like saying like you know you've kind of you've put into words what i think and i think there's power in that it's that's encouraging but as far as like where it comes from uh i think about this shit all the time all the time ever you know i ever since i i quit my job to be like i do music full time And with that choice is the...",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1725.608966,
+      "endSec": 1750.232966,
+      "text": "uh comes the the puzzle of trying to justify that choice Yeah. over and over because you're you're surrounded by people who uh you can easily perceive as being more successful than you in life because they have nicer houses they have nicer cars they make more money they can do more things right and uh it's really easy to feel like a failure and a loser in",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1751.202966,
+      "endSec": 1756.8029660000002,
+      "text": "Not just music, but like I said, like any artistic form, because you make yourself so vulnerable and",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1756.8029660000002,
+      "endSec": 1776.634966,
+      "text": "Yeah. your worth is generally made through that vulnerability. And so when it doesn't... uh succeed uh in the according to the metrics that every every other success in life is measured by when you look out your window right",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1776.634966,
+      "endSec": 1789.184966,
+      "text": "Yeah. uh it's really easy to feel like like a loser like you're failing and so i've struggled with those uh those thoughts all the way along and i'm always thinking i like philosophy too you know like i i i'm a i'm a thinker",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1789.954966,
+      "endSec": 1797.404966,
+      "text": "uh well you know i don't mean i don't want to sound pretentious by that other than the simple fact that i spend a lot of my time thinking that's what i mean by",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1797.404966,
+      "endSec": 1802.904966,
+      "text": "Well, i think i that's what philosophy means, don't think that's love of wisdom and thinking. So it's not,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1802.904966,
+      "endSec": 1815.704966,
+      "text": "yeah yeah. yeah i won't say i'm smarter than anybody i'm smarter than a few people but there's lots of people smarter than me anyway i'm just trying to you know give a give a little context before uh people think i'm some pompous ass but i do enjoy reading",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1815.8749659999999,
+      "endSec": 1823.3749659999999,
+      "text": "thinking philosophy and thinking about these things i'm always thinking about life like what goes into a meaningful life what do i want out of my life and that's why i'm doing music",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1823.3749659999999,
+      "endSec": 1844.6249659999999,
+      "text": "Yeah. because ultimately that's what i want to do and it feels meaningful to me in in the real way um so that stuff just goes into those dialogues it's i get that feedback from other people but also kind of it's cathartic for me to work that stuff through in words and um and i like exploring that stuff i like writing i like",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1844.5149660000002,
+      "endSec": 1858.464966,
+      "text": "I like the idea of like writing the dialogues and so it's kind of been a nice little pocket of social media that feels good for me where like I said everything else mostly feels uncomfortable and inauthentic to me.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1858.5149660000002,
+      "endSec": 1874.210966,
+      "text": "I like that a lot. And I like that you've carved that. I feel like I'm still trying to carve that. This podcast has been the closest thing for me because I get to have real conversations with people that I am just curious about the way they think and the way they create. some",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1874.210966,
+      "endSec": 1887.210966,
+      "text": "yeah you i get that know you that makes sense i know but i i hear you especially i don't even have a facebook i it was the worst i i've had past musical lives and there's part of the reason why i wear the mask is um because",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1887.210966,
+      "endSec": 1891.5109659999998,
+      "text": "thought it's you were like a great a burn i victim know totally i proved it to you i showed you my face i'm just kidding oh",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1891.5109659999998,
+      "endSec": 1893.589932,
+      "text": "i'm just kidding you're very handsome very handsome handsome.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1893.589932,
+      "endSec": 1905.689932,
+      "text": "thank you, sir. The lighting is terrible. But yeah, I mean, one of the interesting things about like vulnerability or wearing a mask or whatever, you know, literally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1905.689932,
+      "endSec": 1934.055932,
+      "text": "is you you cut off some of those like creative flows when you think too much when you not think too much about it when you wallow too much in it at least i did um like putting on the mask was liberating to me because then it's like okay now i'm pouring myself my truest self into this entity this bucket and people can judge the bucket but it's not me but it is me you know it created this like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1935.873932,
+      "endSec": 1939.873932,
+      "text": "ironic double think that opened me up creatively.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1941.273932,
+      "endSec": 1959.623932,
+      "text": "I get it. I get it because it's, you know, your creative side is your identity, but it's also not like, it's good to decouple that creative identity from this identity that you have built from.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1960.489932,
+      "endSec": 1978.3959320000001,
+      "text": "thinking about how other people see Mm you and -hmm. I think I to me that makes sense that wearing a mask puts a slight layer between that between what what you're trying to do internally and what you can be sort of caught up in",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1978.3959320000001,
+      "endSec": 1986.845932,
+      "text": "Mm assuming -hmm. what people are seeing from the external and trying to make sense of that. I mean, that's the real web of consciousness really of",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1986.845932,
+      "endSec": 1998.6459320000001,
+      "text": "Yeah, yeah. any existence is like trying to tease apart the inside and the outside and make sense of it all. So that makes sense to me is purely from a creative side. I mean, you know, not quite the same thing, but...",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 1999.3379320000001,
+      "endSec": 2007.037932,
+      "text": "a similar logic sort of went into my decision to use a moniker like Slow Leaves instead of my own name",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2007.037932,
+      "endSec": 2027.787932,
+      "text": "Yeah, was that's a good point. was a similar kind of process of just having some kind of some kind of layer that I could you know I mean ironically I've sort of like I'm you know I'm more myself than ever under the Slow Leaves things and so and so I sometimes I feel a little bit like why don't I just use my own name",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2028.553932,
+      "endSec": 2039.603932,
+      "text": "but uh but there is some kind of like some comfort in um in having that sort of like building that house in which i can live a certain way but",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2039.603932,
+      "endSec": 2039.9539320000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.9539320000001,
+      "endSec": 2041.503932,
+      "text": "it doesn't have to be everything",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2041.503932,
+      "endSec": 2042.503932,
+      "text": "Yep. Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2042.503932,
+      "endSec": 2043.403932,
+      "text": "if that makes",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2043.403932,
+      "endSec": 2043.553932,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2043.553932,
+      "endSec": 2043.9539320000001,
+      "text": "if that makes",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2043.9539320000001,
+      "endSec": 2044.053932,
+      "text": "does.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2044.053932,
+      "endSec": 2044.2039320000001,
+      "text": "sense",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2044.2039320000001,
+      "endSec": 2073.049932,
+      "text": "There's a certain baggage that comes with your own personal identity. that obviously you're drawing from creatively but like i have a certain sense that i want my parents or my sister to look at me and think of me in a certain way and that doesn't always sus with the kind of music that i want to make and the kind of music videos that i want to make like I want to be able to be stupid and free and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2073.049932,
+      "endSec": 2073.299932,
+      "text": "Yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2073.299932,
+      "endSec": 2074.249932,
+      "text": "chaotic,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2074.249932,
+      "endSec": 2074.599932,
+      "text": "Yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2074.599932,
+      "endSec": 2085.349932,
+      "text": "you know, and I don't want people to necessarily think like, oh, he's actually insane. Maybe just a little bit, but like that decoupling, I think was pretty.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2085.3999320000003,
+      "endSec": 2087.599932,
+      "text": "Yeah, I get it. I totally get it.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2087.599932,
+      "endSec": 2097.299932,
+      "text": "Yeah. I want to talk one more thing about fitting it in your life. I saw that in, I think it was in one of your videos about.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2099.113932,
+      "endSec": 2112.863932,
+      "text": "you you you obviously you you had a great video about choice and whether or not you were led to make the decision to focus on music full-time or if that decision was just fundamental something that was going to happen beyond",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2112.863932,
+      "endSec": 2113.363932,
+      "text": "Mm-hmm.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2114.413932,
+      "endSec": 2137.179932,
+      "text": "that i want to talk like i'm thinking of the like the you know people people that are making music listening to this podcast How do they find the time to fit it in their life? How do they make the right, how do they make the choices? Or are those things that it's kind of like you have excuses or you have action? I just kind of wanted to unpack that conversation a little bit with you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2137.179932,
+      "endSec": 2139.679932,
+      "text": "I know that there's no real answer, but I just figured that would be fun",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2139.679932,
+      "endSec": 2139.729932,
+      "text": "Yeah,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2139.729932,
+      "endSec": 2140.229932,
+      "text": "to talk",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2140.229932,
+      "endSec": 2140.379932,
+      "text": "man,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2140.379932,
+      "endSec": 2141.479932,
+      "text": "about to close out the show here.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2143.579932,
+      "endSec": 2176.665932,
+      "text": "you know, I don't know, like. it's controversial and that's kind of what i i enjoyed about that that particular uh dialogue was that some people not a lot but some people kind of came at me not not in an aggressive way but just in a you know wanted to have the discussion uh because there is a lot to unpack there and i guess i guess in this in this most simple way i could put it it's like If you have another choice,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2176.915932,
+      "endSec": 2194.093932,
+      "text": "you're probably going to choose that path. Mm-hmm. Because spending your life... in a creative realm like trying to make your living in a creative realm for the same for the reasons that i already itemized",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2194.093932,
+      "endSec": 2213.793932,
+      "text": "Yeah. like making yourself vulnerable as the primary purpose of your occupation and then with that coming the cost of having to like pick yourself up scrape your self-esteem off the floor time and time again reassemble yourself to do it over and over to be more vulnerable you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2214.409932,
+      "endSec": 2232.191932,
+      "text": "um is really difficult and so few people really make meaningful success out of that in terms of like again what the typical markers of success in life are so it's really hard but of course there's a whole nother side like",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2232.191932,
+      "endSec": 2242.441932,
+      "text": "Mm it's -hmm. it's an incredible privilege of course to even have that option like i mean you know if you if you were in a in you know destitute poverty you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2242.441932,
+      "endSec": 2249.141932,
+      "text": "Yeah. might not have a choice you just have to get a job and and whatever you're not going to you know spend i'm just going to write some poems you know",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2249.141932,
+      "endSec": 2267.555932,
+      "text": "like Yeah, yeah. i get it so there is that that other side to it but i think within the context of anybody's life If there's something stirring in you that needs to create, I think it's going to find a way.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2268.361932,
+      "endSec": 2273.261932,
+      "text": "to to come out you're going to find a way to to do it it doesn't mean that you have to make it your job",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2273.261932,
+      "endSec": 2289.811932,
+      "text": "Mm-hmm. but if you have a job that is occupying all your time and there's something eating away at you saying oh i wish i could i wish i had a bit more time to paint not that i want to be a painter and i'm going to make my life as a painter but but you're going to find a way to carve that out if",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2289.811932,
+      "endSec": 2293.861932,
+      "text": "Yeah. it matters enough you're going to find another job that can still pay your bills",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2294.089932,
+      "endSec": 2318.339932,
+      "text": "but allows you some time to paint it might be a small sacrifice but you're gaining access to that part of you that was eating away and so i think there's different context in everybody's life where that fits in what the right balance is but i think that's what i meant by you don't have a choice and so some people are like oh i wish i could do that or i want to do that if you",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2320.0739320000002,
+      "endSec": 2346.517932,
+      "text": "If you're not going to do it, then I don't think that I really feel like it's probably not burning strong enough that it's a strong enough need in your life. It's not going to override your want to like have a nice house and be able to like go to parties and feel like you are part of the gang and stuff like that. those are the choices and I guess what I was exploring and within that",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2346.517932,
+      "endSec": 2375.817932,
+      "text": "Yeah. is like how much of a choice is it really for me and I can only again I can only talk about my own experience really and then try to draw universal conclusions but um but for me like I worked I worked jobs like I started doing music for real uh when I was about 33 I think 34 maybe and and like I said I started playing guitar at 15 and I went to university. I went into a job.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2375.817932,
+      "endSec": 2381.1679320000003,
+      "text": "But I never gave myself into any kind of career. I float around with different jobs because I always wanted to play",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2381.1679320000003,
+      "endSec": 2397.867932,
+      "text": "Yeah. music. Yeah. I always had this like door open to play music. And so as a result, I didn't commit to anything. I didn't commit to music certainly, but I didn't commit to a career either. And so I wasn't achieving anything and it was, it was eating away at me and I got married, I have a kid and.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2397.867932,
+      "endSec": 2415.721932,
+      "text": "my wife was just watching me like my you know I felt like I was dying on the inside I was just slowly because of that core piece of me I wasn't uh I wasn't giving it the attention I knew that it needed and so eventually you know at 33 after just like floating around with certain jobs",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2416.4579320000003,
+      "endSec": 2421.507932,
+      "text": "talking about you know the millionth time that i was like oh i wish why am i even writing songs what's the point you know all",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2421.507932,
+      "endSec": 2445.407932,
+      "text": "Yeah, this stuff and my wife said to me at dinner one time we just you know we went out we had a babysitter and we had that conversation and said well why don't you just quit your job we'll figure you know we'll figure it out and it was literally the first time that it really seemed like a real option and i was kind of struck by it like wow like could i actually do that and so that's what we did and um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2446.313932,
+      "endSec": 2459.313932,
+      "text": "And I haven't looked back. It hasn't been easy. There's no question. But I don't regret that moment for an instant. I think it was the best thing I did. Because I know if I stayed in that job and I kept doing it, I would have been miserable.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2460.063932,
+      "endSec": 2470.413932,
+      "text": "I like that. And I like the way that you phrased it because people phrase it like, listen to your heart. But I like the idea of competing wants and seeing which one overrides the other.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2471.241932,
+      "endSec": 2496.991932,
+      "text": "yeah exactly i mean choice is such a such a flimsy uh vague concept and everybody's you know i mean we live in this time of like a lot of people want to manifest things and like uh time like gratitude is a big thing like i think ultimately uh there's no answers to any of this we're all so confused um and all of those things are just they're great mechanisms for",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2497.577932,
+      "endSec": 2510.477932,
+      "text": "giving us the belief that we have some agency over our lives. When I firmly believe the reality is we don't. We have very little agency. I don't believe in free will, for instance. But...",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2510.477932,
+      "endSec": 2531.279932,
+      "text": "but that's a powerful idea to think that you can control those things and that's where i think this idea of like choice like everybody chooses and that's what you get these people who like you know i'm a self-made millionaire or whatever i just made the choice to pull up my bootstraps and work and then you know people who don't succeed it's it's nobody's fault but their",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2531.279932,
+      "endSec": 2552.495932,
+      "text": "Yeah own i think that's a totally false narrative um i think so much of it is like uh is I don't know about pre-built into us, but there are certain things that you're exactly right. It's about measuring wants and within the circumstance, the limitations of what your life can allow.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2552.495932,
+      "endSec": 2569.351932,
+      "text": "Mm-hmm. if you need if you have such a dying need to create there's some people who are in abject poverty and the dying the need to to paint or to write poetry or whatever it is to fucking you know design puzzles i don't know it's so strong Yes. they'll almost starve to",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2569.351932,
+      "endSec": 2580.8019320000003,
+      "text": "Yes. do it right Right. there's extremes and so that's what i'm getting at that's not just a choice right that's that's that's something that's deep in you that's a drive it's driving you just like you would be driven to",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2580.617932,
+      "endSec": 2596.7679319999997,
+      "text": "to find food if you were starving so there's a whole spectrum we all fall along some line in that but I think if you're somewhere along the line where you're like I just gonna follow my heart it's my dream to be a musician and you want to give it a shot or something it's probably not going to work out",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2598.825932,
+      "endSec": 2607.2259320000003,
+      "text": "yeah you might get lucky but uh but the the the heart of it um is really i don't think there is a choice i guess i don't know now i'm now",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2607.2259320000003,
+      "endSec": 2607.275932,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2607.275932,
+      "endSec": 2607.675932,
+      "text": "i'm rambling",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2607.675932,
+      "endSec": 2607.825932,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2607.825932,
+      "endSec": 2607.875932,
+      "text": "i've",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2607.875932,
+      "endSec": 2608.2259320000003,
+      "text": "good yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2608.2259320000003,
+      "endSec": 2609.4759320000003,
+      "text": "been rambling this whole time but",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2609.4759320000003,
+      "endSec": 2609.9759320000003,
+      "text": "i i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2609.9759320000003,
+      "endSec": 2610.075932,
+      "text": "um",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2610.075932,
+      "endSec": 2610.9759320000003,
+      "text": "really i really enjoyed it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2610.9759320000003,
+      "endSec": 2612.375932,
+      "text": "now i'm acknowledging it",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2612.375932,
+      "endSec": 2626.7259320000003,
+      "text": "no i really i really enjoyed it because i mean just just as like how i'm digesting this at least is i'm i'm resonating with with it in the sense of there are certain things in music that you can't stop me from doing i'm going to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2627.465932,
+      "endSec": 2635.915932,
+      "text": "produce write and record songs everything else is is i don't have an insatiable need to release them",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2637.0339320000003,
+      "endSec": 2637.2839320000003,
+      "text": "Yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2637.2839320000003,
+      "endSec": 2637.933932,
+      "text": "I don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2637.933932,
+      "endSec": 2638.233932,
+      "text": "Well,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2638.233932,
+      "endSec": 2638.483932,
+      "text": "have it essentially",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2638.483932,
+      "endSec": 2639.433932,
+      "text": "and hey, look,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2639.5339320000003,
+      "endSec": 2639.583932,
+      "text": "market",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2639.583932,
+      "endSec": 2639.883932,
+      "text": "hey, look,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2639.883932,
+      "endSec": 2640.083932,
+      "text": "them.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2640.083932,
+      "endSec": 2640.183932,
+      "text": "the",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2640.183932,
+      "endSec": 2640.483932,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2640.483932,
+      "endSec": 2643.233932,
+      "text": "fact is music is fun. It feels good.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2643.233932,
+      "endSec": 2643.2839320000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2643.2839320000003,
+      "endSec": 2661.233932,
+      "text": "People like it. You don't have to have that burning need to like music. Like people can just play music, like find a little slice in your life, get together with your buddies, sit in your basement, whatever. It's a joy. It's like reading, you know, like make time for it if it's something that brings you joy. It doesn't have to be this like burning creative statement.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2661.233932,
+      "endSec": 2661.683932,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2662.583932,
+      "endSec": 2662.633932,
+      "text": "So",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2662.633932,
+      "endSec": 2662.983932,
+      "text": "And that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2662.983932,
+      "endSec": 2663.183932,
+      "text": "that's",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2663.183932,
+      "endSec": 2663.683932,
+      "text": "is an an important",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2663.683932,
+      "endSec": 2664.2839320000003,
+      "text": "important distinction to",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2664.2839320000003,
+      "endSec": 2664.633932,
+      "text": "distinction.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2664.633932,
+      "endSec": 2664.933932,
+      "text": "make.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2664.933932,
+      "endSec": 2691.387932,
+      "text": "I think that's an important distinction. that's an important caveat of like i i personally feel my the best way that you can be a better music fan is to learn a little bit of music like just a little bit like interact with it in some way to make it personal and like feel like what does it feel like to play an instrument that you really like and and write a little bit like like write a simple melody like those kind of things then you can i feel like it just unlocks worlds of in the same way like you cook so i think it's easier",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2692.169932,
+      "endSec": 2695.169932,
+      "text": "To appreciate a great chef because you cook like people",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2695.169932,
+      "endSec": 2695.669932,
+      "text": "absolutely",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2695.669932,
+      "endSec": 2707.969932,
+      "text": "that play soccer can appreciate the pros that play soccer. I didn't play soccer. I don't get it. I play basketball And so I love watching basketball because I get it like they're incredible because I know how hard it is just to dribble, you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2707.969932,
+      "endSec": 2712.769932,
+      "text": "exactly you can appreciate the what goes into the people who do it really well",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2712.769932,
+      "endSec": 2718.105932,
+      "text": "Exactly the people that took it almost extremist like To get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2718.105932,
+      "endSec": 2718.205932,
+      "text": "Yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2718.205932,
+      "endSec": 2737.255932,
+      "text": "that good at any of those things that we talked about, even being a Michelin star chef, you have to sacrifice to a point of near insanity to be able to accomplish those things that ultimately get accolades, but there's no guarantee and there's a lot of traps along the way. So I think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2737.255932,
+      "endSec": 2737.355932,
+      "text": "Yeah,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2737.355932,
+      "endSec": 2737.905932,
+      "text": "there's a lot of analogs",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2737.905932,
+      "endSec": 2738.255932,
+      "text": "yeah, yeah.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2738.255932,
+      "endSec": 2738.305932,
+      "text": "there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2739.705932,
+      "endSec": 2740.205932,
+      "text": "Absolutely.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2740.205932,
+      "endSec": 2742.105932,
+      "text": "Very fun. Well, this is a super fun conversation.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2742.889932,
+      "endSec": 2746.539932,
+      "text": "I am hoping Yeah, that our listeners I enjoy like this too. talking about this shit,",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2746.539932,
+      "endSec": 2750.089932,
+      "text": "It's great. right? I love this kind of stuff. It's great. So I appreciate the invite.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2750.089932,
+      "endSec": 2772.439932,
+      "text": "Absolutely. I have a musician that I've collaborated with. His name's Eric. He goes by the crazy band name Oku Doxish, and he is like an alternative folk artist. I would love to connect the two of you because just based on this conversation, it's so similar to some of the things that he and I have talked about, but very different in specific ways. I would love to hear a song that you guys.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2772.439932,
+      "endSec": 2779.675932,
+      "text": "could make together so sorry Interesting. to make that proposition publicly but I kind of want to make that happen just as a music fan I want to hear what",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2780.041932,
+      "endSec": 2781.441932,
+      "text": "What would be the fruit of that?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2781.441932,
+      "endSec": 2783.491932,
+      "text": "Hey, I'm always open to new I'll things.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2783.491932,
+      "endSec": 2786.241932,
+      "text": "send you some of this stuff after this episode. Thank you so much, Grant,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2786.241932,
+      "endSec": 2786.391932,
+      "text": "Sounds",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2786.391932,
+      "endSec": 2786.641932,
+      "text": "for joining",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2786.641932,
+      "endSec": 2786.8419320000003,
+      "text": "good.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2786.8419320000003,
+      "endSec": 2806.391932,
+      "text": "all of us, everybody listening, and myself. If you guys want, I have links at scoobertdoobert.pizza. You can find all of my stuff. Grant, what would be the best place for people to get in contact with you, ask any questions, hear your tunes? Obviously, you slow leaves on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2806.793932,
+      "endSec": 2812.443932,
+      "text": "and wherever but Yeah, yeah I'd say the internet. the internet join me on the internet on your browser",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2812.443932,
+      "endSec": 2820.943932,
+      "text": "Yeah, I'm easy to find. cool There's not too many gatekeepers between me and anybody that wants to communicate with me.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2820.943932,
+      "endSec": 2830.293932,
+      "text": "well perfect i'll put i'll put a link in the uh in the bio as well so thanks again for uh for joining and i hope you have a wonderful night in winnipeg",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2831.657932,
+      "endSec": 2836.7079320000003,
+      "text": "Thanks a lot. You too. Enjoy San Diego. Looks beautiful behind you. Thanks, man. It's noon here.",
+      "speaker": "Grant Davidson"
+    },
+    {
+      "startSec": 2837.357932,
+      "endSec": 2839.557932,
+      "text": "Another sunny day. Take it easy.",
+      "speaker": "Grant Davidson"
+    }
+  ],
+  "correctionsApplied": []
+}

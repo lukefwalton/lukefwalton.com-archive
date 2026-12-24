@@ -1,0 +1,2250 @@
+{
+  "schemaVersion": "v1",
+  "slug": "levi-mcclain",
+  "title": "Bending The Fabric Of Scales with Levi McClain (31-Note Microtonalist)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Bending-The-Fabric-Of-Scales-with-Levi-McClain-31-Note-Microtonalist-e3acc80",
+  "contentStartSec": 152.436,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T23:58:01.070Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 152.436,
+      "endSec": 159.23600000000002,
+      "text": "And everybody, welcome back to Love Music More. I am Scoobert Doobert, and I am joined with special guest Levi McClain. Welcome to the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 159.786,
+      "endSec": 160.836,
+      "text": "Hey man, what's going on?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 160.98600000000002,
+      "endSec": 184.824,
+      "text": "Just super excited to dig deep about music and harmony and... like i want to open some people's minds with this episode so just to give them a little bit about what you do and kind of the perspective of your youtube channel which is where i found you could you give like a like a brief overview of like what you've been working on what you've been telling people and maybe how you ended up talking about these concepts",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 185.274,
+      "endSec": 211.012,
+      "text": "Yeah, for sure. So I have a music theory YouTube channel. We discuss topics about music theory in general, but specifically what I'm interested in is microtonal harmony. And specifically, what happens if we instead of dividing an octave into 12 equally distant notes, what happens if we divide them into 31 equally distant notes? And how does that bend the fabric of harmony itself?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 211.012,
+      "endSec": 219.612,
+      "text": "And then how does that give us new tools as composers and as musicians and as sound designers to, you know, express ourselves in a deeper way?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 220.212,
+      "endSec": 235.06199999999998,
+      "text": "Love it. And it's so fun to think about like painting or colors where it's like, OK, you only have 12 colors. It's like, OK, I could do a lot with 12 colors, but now I maybe want to start blending colors and you go, oh, is that the same color? Is that the same green or the same blue? And you're starting to blend them together.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 235.06199999999998,
+      "endSec": 248.66199999999998,
+      "text": "So I like hearing the way that you've been putting these concepts is as a guitarist, I think a lot about this, too, because I'm oftentimes playing slightly out of tune or intentionally bending or doing something in between this.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 248.66199999999998,
+      "endSec": 261.31399999999996,
+      "text": "in the spaces or like a lot of great bassists that play fretless and the ways that they can kind of just distort that sense of time and place by choosing exactly where to place their notes those that are really good at it those that aren't you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 262.414,
+      "endSec": 274.714,
+      "text": "Right. Yeah, I think there's definitely a lot to that. And I think something in there that you mentioned is really important, which is that we usually think of my personality as being something that's usually distinctly outside of the West.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 274.714,
+      "endSec": 301.426,
+      "text": "West so you know like whether it's like Iraqi maqams or kind of like Indonesian gamelan we expect microtones in that area but we don't really think of microtones being a part of you know kind of like the Western harmonic tradition but it absolutely is like what you mentioned with bends when you're bending you often you're going into some microtonal territory you know and it's it's it's a huge part of our tradition that isn't systematized in the way that we we think about it like we usually",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 301.46,
+      "endSec": 314.10999999999996,
+      "text": "think about music theory on in terms of like a piano keyboard you know that's one of the easiest ways to visualize it but the truth of the matter is that in all kinds of music we're always hitting kind of the notes in between the notes yeah",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 314.10999999999996,
+      "endSec": 322.85999999999996,
+      "text": "absolutely and just as a vocalist you know I'm never perfectly in tune and when I make myself perfectly in tune using technology sounds a little weird to me you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 323.96,
+      "endSec": 337.67,
+      "text": "yeah absolutely definitely you can play with that with like just intonation as well which is kind of like of like we can kind of instead of pushing it on one end we could push it on the other and get like so perfectly in tune that it almost sounds like uncanny valley you",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 337.67,
+      "endSec": 338.37,
+      "text": "Yeah, that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 338.37,
+      "endSec": 353.71999999999997,
+      "text": "know that's something that's like I think I usually think of these things in terms of tools like it's not is this something that sounds good is it something that sounds bad is it's more of like what sounds good in the appropriate context and I think you can make anything sound good if given the right context",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 354.71999999999997,
+      "endSec": 358.174,
+      "text": "a beautiful way to put it. I'm also curious, maybe we start with the ox. the octave you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 358.174,
+      "endSec": 358.724,
+      "text": "Sure.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 358.724,
+      "endSec": 371.024,
+      "text": "so people probably know like there's an a note or there's a c note and then it happens again and it happens lower it happens higher and somehow it feels like the same note could you maybe we start there and just explain like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 371.732,
+      "endSec": 378.432,
+      "text": "why is a C note a C note and then why are we talking about the divisions between C to C or A to A?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 378.432,
+      "endSec": 397.4801443298969,
+      "text": "So you can think of it in terms of frequencies. So you have like A, which is usually described as like, oh, A440. That's going to be your A kind of in the middle of the keyboard. That's what most of music is tuned to is A440. Now, if you go an octave lower, essentially what you're doing is you're dividing that frequency in half.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 397.4801443298969,
+      "endSec": 425.278,
+      "text": "So if you have that A note in the middle of the keyboard, and then you go an octave lower, it means you're doing 220, you know, divided by 2. So you get A at 110 hertz, right? And then you can do it the opposite way. If you're going the octave up, you multiply by 2. So that A440 becomes A880. And so that's like kind of like the more scientific physics stuff that's happening is your brain is really, really good.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 425.278,
+      "endSec": 428.182,
+      "text": "but at essentially doing your math, you",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 428.182,
+      "endSec": 428.332,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 428.332,
+      "endSec": 457.26399999999995,
+      "text": "know math um to be able to tell the difference between certain frequencies um and and when something sounds like a perfect octave when it locks in that's your brain telling um telling itself and registering that like oh this is the same note at a frequency either double or half of this of its given you know um value essentially so that's what's happening with octave and it happens also not just with octaves but with every interval you know like a fifth",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 457.364,
+      "endSec": 474.114,
+      "text": "is going to have a very specific relation, numeric relation back to that fundamental, that first A440, or whatever note you choose to start with. And these relationships exist with every interval, and your brain is just really, really good at being able to identify those.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 474.664,
+      "endSec": 480.486,
+      "text": "I love that. And it's so interesting, too, that... like i'm still with you there right i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 480.486,
+      "endSec": 481.086,
+      "text": "Yeah, sure.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 481.086,
+      "endSec": 502.536,
+      "text": "though the one to two ratio like i even think there would be alien species that would be using the octave in their music the the part that i think we start that you know people that are into microtonality maybe diverge from the rest is saying oh therefore you know the two to three ratio and then the four to five ratio and then the 16 to nine ratio like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 503.796,
+      "endSec": 530.396,
+      "text": "the idea of all of the other intervals somehow being holy or sacrosanct like maybe the fifth maybe the fourth and those are the reason why we call them perfect but then the other ones it's i feel like the math starts to get a little fudgy and it kind of feels like heliocentricity like like trying to be like okay everything revolves around the earth so we're gonna have to fudge the math a lot to make things kind of look like they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 530.932,
+      "endSec": 535.232,
+      "text": "You know revolve around the earth and you go actually no it revolves around the Sun and now look the math is elegant",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 536.052,
+      "endSec": 536.552,
+      "text": "Right.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 536.852,
+      "endSec": 536.902,
+      "text": "You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 536.902,
+      "endSec": 537.2520000000001,
+      "text": "Yeah,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 537.2520000000001,
+      "endSec": 537.352,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 537.352,
+      "endSec": 552.052,
+      "text": "yeah, absolutely. And there's, you know, there's a lot of different ways to think about it, you know, and to think of music in terms of like, okay, the best music, the music that sounds the greatest is that that's going to be mathematically simple, right?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 552.052,
+      "endSec": 563.852,
+      "text": "So there's a principle that music theorist called Norman Chasden kind of talked about a lot and he called it the natural law theory, which is that simple harmonic ratios like you're",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 563.988,
+      "endSec": 590.288,
+      "text": "you know you're five to four you're three to two you're two to one those are simple mathematically harmonically so they're going to sound good to the ear and what we find is that music that tends to hit those harmonic intervals that are relatively simple we find that that correlates with pleasing sounds what people would describe as pleasing sounds right and then when we do things like a minor seconds got this like a little bit more scraggly kind of number it's like okay that",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 590.196,
+      "endSec": 594.8960000000001,
+      "text": "Okay, that explains it. But what we find is that that explains Western music very well. That explains",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 594.8960000000001,
+      "endSec": 595.196,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 595.196,
+      "endSec": 609.496,
+      "text": "the practice of 18th century harmony very well. And, you know, this is an idea that you can even trace back to the Greeks, you know, and Pythagoras and then even before that in Mesopotamia. There's this idea that the natural law, so to speak,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 609.496,
+      "endSec": 609.6460000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 609.6460000000001,
+      "endSec": 612.846,
+      "text": "dictates what sounds good.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 612.846,
+      "endSec": 613.096,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 613.096,
+      "endSec": 646.09,
+      "text": "But if going back again to the Greeks, we have people like Aristoxenus. guess who came up with this Aristoxinian theory which is that what sounds good is extremely culturally dependent it it's it's more of like what kind of sounds are you used to hearing and then those sounds are going to be the sounds that are rated the most pleasing so if you again if you step outside of the West and you go to like Indonesian gamelan is usually the favorite example it's like those harmonic intervals that they're messing with there I don't don't have not",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 645.844,
+      "endSec": 674.0440000000001,
+      "text": "have nice math at all um right you know they're they're usually quasi uh pentatonic or or you know quasi seven notes equal but but when you actually like identify harmonic ratios between them it's a little bit scraggly but it doesn't mean that the music's bad so there's this like difference between modeling your how you understand the world of music through math and then there's this aesthetic side of it right and it's like i think a lot of people will",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 674.196,
+      "endSec": 679.6460000000001,
+      "text": "you know with good intentions be like oh you know the best music is the music that's mathematically perfect perfect",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 679.6460000000001,
+      "endSec": 679.8960000000001,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 679.8960000000001,
+      "endSec": 683.296,
+      "text": "that's not necessarily the case all the time right",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 683.296,
+      "endSec": 705.048,
+      "text": "Yep. And I really like that you went back to the Greeks, but not as a point of, so therefore they're right and everything is right. Pointing out that even in ancient Greek times, there was contention and there was disagreement. There was conversation about this where it says, I feel like a lot of people point to Pythagoras and they go. He figured it out way back then.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 705.598,
+      "endSec": 712.698,
+      "text": "Yeah, yeah. And it's true, like Pythagoras too, and mostly with what like consonant intervals. So octaves, fourths and fifths is what he used.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 712.698,
+      "endSec": 732.2479999999999,
+      "text": "And you can you can basically create three limit tuning, three limit just intonation is Pythagorean tuning and you can create all of that using just three intervals. But, you know, there's a lot more theorists than just Pythagoras at the time. You have people like Archytas of Tarentum who is much more of like an ethnomusicologist, what we would consider in.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 732.2479999999999,
+      "endSec": 760.612,
+      "text": "in modern day whereas you know he didn't come up with a model and then applied it to music he went out to see what actual musicians were doing on the streets what the lived experience of those musicians were and then went back and tried to create a mathematical model which represented what was happening in lived practice to a high degree so he tuned with what were called diachronic intervals so dissonant intervals which were based off of like the seventh harmonic which it's you know maybe we could play I could",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 760.916,
+      "endSec": 760.916,
+      "text": "sounds",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 760.916,
+      "endSec": 761.1160000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 761.1160000000001,
+      "endSec": 762.0160000000001,
+      "text": "like sound example we",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 762.0160000000001,
+      "endSec": 762.216,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 762.216,
+      "endSec": 762.3660000000001,
+      "text": "could kind",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 762.3660000000001,
+      "endSec": 762.5160000000001,
+      "text": "very,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 762.5160000000001,
+      "endSec": 762.666,
+      "text": "of kind",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 762.666,
+      "endSec": 763.0160000000001,
+      "text": "very, very.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 763.0160000000001,
+      "endSec": 773.966,
+      "text": "of play it um but um it's a lot more dissonant so that consequently the scales that he created were full of microtones that were dissonant but you know dissonance isn't bad like",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 773.966,
+      "endSec": 774.716,
+      "text": "Great. Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 774.716,
+      "endSec": 777.7660000000001,
+      "text": "our musical system is based off",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 777.7660000000001,
+      "endSec": 777.8660000000001,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 777.8660000000001,
+      "endSec": 778.066,
+      "text": "of dissonant",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 778.066,
+      "endSec": 778.566,
+      "text": "like metal.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 778.566,
+      "endSec": 794.1080000000001,
+      "text": "consonants right it's it's it's push and pull it's tension and then it's release and so um you know there's even at the time And there was a lot of disagreement about how music should be thought of, how it should be performed, and then how we should model it with music theory.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 794.508,
+      "endSec": 814.758,
+      "text": "I love that. And I think that that can expand just that way of thinking, like even zooming out further could expand to all of aesthetics and all of just like the creative arts as like, what are you trying to present? Like there's the Wes Anderson style of movie, you know, with the symmetry, you know, there are all of these different ways that and they can all be.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 814.758,
+      "endSec": 823.5120000000001,
+      "text": "emotionally impactful and enjoyable um but mandating only one way is so limiting and like imagine if every movie looked like wes anderson you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 823.5120000000001,
+      "endSec": 823.8620000000001,
+      "text": "Yeah",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 823.8620000000001,
+      "endSec": 839.212,
+      "text": "know that would that would be bizarre but in the same way that i like that you're talking about the greek the greeks because uh one of my favorite things was herodotus's history one of the things that when he went out talking to people he found well uh the ethiopian gods look like ethiopians",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 839.892,
+      "endSec": 858.442,
+      "text": "And the Greek gods look like Greeks. And he started to piece all this together. And it's kind of undeniable information out there of like comparative cultural practice, reflecting truth more than just trying to do it from like the armchair or the mathematics notebook.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 859.444,
+      "endSec": 861.8439999999999,
+      "text": "Yeah, 100%. 100%. Sure.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 861.8439999999999,
+      "endSec": 874.294,
+      "text": "I like how I like how these these things in music can point to other kind of threads to pull regardless of what you're doing or what if you're just creating I think music is just such a good analog for art",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 874.294,
+      "endSec": 874.394,
+      "text": "Yeah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 874.394,
+      "endSec": 874.5939999999999,
+      "text": "in books.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 874.5939999999999,
+      "endSec": 886.8439999999999,
+      "text": "And, you know, for sticking again in music, which is, you know, like this idea that music is part of the key to living an ethical life and kind of having that that mindset,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 886.85366775,
+      "endSec": 895.25366775,
+      "text": "which is that like, no, it's not just music and ethics, it's music and ethics and it's politics and it's diet and it's exercise. Everything is interconnected.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 895.25366775,
+      "endSec": 914.27766775,
+      "text": "and can be understood through each other you know you have like people looking at the the idea of the harmony of the spheres which is to take the difference uh the distance between different celestial bodies so like uh for the distance from earth to mars represents like a you know my i forget the exact number but i think it's like a three to two um",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 914.27766775,
+      "endSec": 914.5776677499999,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 914.5776677499999,
+      "endSec": 929.9816677499999,
+      "text": "ratio and then you can kind of you can kind of do this and pretend like there's an imaginary string between the earth and all of the uh the heavenly bodies and then think of the universe verse as a set of concordant and discordant music you know playing",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 929.9816677499999,
+      "endSec": 930.3816677499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 930.3816677499999,
+      "endSec": 947.83166775,
+      "text": "and winding and it doesn't mean that they you know necessarily literally believe this you know maybe in in some cases that's that's the case but it's it's a good framework of understanding to kind of live your life through is is i think um the thing to pull from there and i think i think it's really interesting for sure i",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 947.83166775,
+      "endSec": 948.3816677499999,
+      "text": "I do too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 948.3816677499999,
+      "endSec": 961.0296677499999,
+      "text": "heard somewhere that uh pythagoras would prescribe melodies as if they were medicine so if you were feeling sad about something you would wake up and sing these melodies to yourself and you know it was it's",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 961.0296677499999,
+      "endSec": 961.62966775,
+      "text": "That's nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 961.62966775,
+      "endSec": 967.37966775,
+      "text": "it's an it's an interesting way to to think about and look about you know life I think",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 967.86766775,
+      "endSec": 988.2416677499999,
+      "text": "I do too. And I also think this is an interesting moment for creatives or really just for humans when we have things like AI and you're trying to figure out like, where do I fit in? Where's my job at the end of all of this? Like, what is it going to do versus what am I going to do? And I think it could provide a really interesting mirror as to what. our value actually is like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 988.2416677499999,
+      "endSec": 988.7416677499999,
+      "text": "Hmm",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 988.7416677499999,
+      "endSec": 1012.19166775,
+      "text": "is our value sending emails or is our value holding every email we've ever sent in our life in the same brain as memory is fuzzy memory and then you think about like yeah the music that you were listening to on the drive to work influences the creative idea that changes your company you're like without maybe even you knowing it but the embodied self the embodied wisdom the strange",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1012.9236677499999,
+      "endSec": 1038.57366775,
+      "text": "tangents and things that we can inhabit that an artificial intelligence simply couldn't and it never will because it doesn't have a physical body and even if it does have a robotic body it's not going to have the same kind of tactile experience of the world but all those things I think add up to be like okay this is what my creative value actually is it's not that I know how to use Pro Tools it's not even that I know how to play an instrument it's like it's something else and trying to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1038.90766775,
+      "endSec": 1052.56166775,
+      "text": "identify that and like water it and nurture it I think is a really like important practice especially now that we're confronted by this like crazy economic reality of I don't know, whatever we're living in now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1052.76166775,
+      "endSec": 1067.11166775,
+      "text": "yeah yeah yeah for sure it's crazy there's um i like that idea that that you hit on first which is like that you know like everything kind of influences everything and it's you know it's something to consider especially like i i don't know i i do a lot of brain rock scrolling i",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1067.11166775,
+      "endSec": 1067.6616677499999,
+      "text": "Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1067.6616677499999,
+      "endSec": 1082.6529348732877,
+      "text": "just kind of go into it and then it's like to take a step back and it's like what is this doing you know other than the hour i am wasting just sitting there like a potato just going through going through something that doesn't It doesn't positively impact my life in any way.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1082.6529348732877,
+      "endSec": 1100.7296677499999,
+      "text": "Other than that, like what's this doing downstream of, you know, in terms of my creative output when I sit down, you know, later and I grab my bass and, you know, like how inspired am I going to be, you know, versus if I don't know, I went out and gardened, you know what I mean?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1100.87966775,
+      "endSec": 1101.17966775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1101.17966775,
+      "endSec": 1104.62966775,
+      "text": "What's your opinion on like the ethics of AI as musicians?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1105.12966775,
+      "endSec": 1106.62966775,
+      "text": "yeah like usage and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1106.62966775,
+      "endSec": 1107.02966775,
+      "text": "Yeah,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1107.02966775,
+      "endSec": 1107.2296677499999,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1107.2296677499999,
+      "endSec": 1107.42966775,
+      "text": "yeah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1107.42966775,
+      "endSec": 1123.50166775,
+      "text": "copyrighted work and all that kind of stuff stuff it's this is going to be a cop-out answer i just don't think it's interesting enough for it to really matter like i think it's i think really the ethics is if you're using it in a way that creates ethical concerns the music probably just is irrelevant",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1124.28366775,
+      "endSec": 1125.68366775,
+      "text": "Yeah, yeah, I think that's fair.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1125.68366775,
+      "endSec": 1151.53366775,
+      "text": "It's so derivative if you use it in an interesting way like say for example you have a notebook that you have a thousand different song titles and you want the AI to like pick one today or like combine them in some interesting way or like something that you are putting work into a database or somebody a series of people that you know or you want it to like crawl Reddit and find some interesting topics that you can dive deep on and then you have it research it and then",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1151.57966775,
+      "endSec": 1179.02966775,
+      "text": "you comb through it and find some interesting song titles or lyrics or or like maybe um they watch one of your youtube videos and they say hey ai teach me more about this subject and then like let me put it into song or like how should i resolve this weird chord that i really like like all of that i think is perfectly reasonable and not unethical it's just like using it as another tool um but like being like hey write the verse",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1179.57966775,
+      "endSec": 1189.7296677499999,
+      "text": "um it's just gonna suck and it always sucks and it might always suck but like using it in the right way that's that's what changes it from slop to a tool um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1189.7296677499999,
+      "endSec": 1190.27966775,
+      "text": "Sure, yeah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1190.27966775,
+      "endSec": 1190.82966775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1190.82966775,
+      "endSec": 1205.9996677499998,
+      "text": "I think there's a lot of stigma around using it as a tool in an interesting way. I'll give an example like years, I think, maybe not years, maybe like two years before chat GPT, I'm sure it existed, but before I was aware of it. no one's aware of",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1205.9996677499998,
+      "endSec": 1206.14966775,
+      "text": "All",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1206.14966775,
+      "endSec": 1206.4996677499998,
+      "text": "it um",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1206.4996677499998,
+      "endSec": 1206.89966775,
+      "text": "of us maybe.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1206.89966775,
+      "endSec": 1215.14966775,
+      "text": "i have this crazy idea to take a murmuration which is like those you ever see those geometric flock patterns that some birds do",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1215.14966775,
+      "endSec": 1215.19966775,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1215.19966775,
+      "endSec": 1215.69966775,
+      "text": "um",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1215.69966775,
+      "endSec": 1216.04966775,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1216.04966775,
+      "endSec": 1231.59966775,
+      "text": "so you can model that um pretty effectively using just a few different rules in terms of coding it's called boids algorithm and this has existed for a long time but i thought wouldn't it be cool it's like to take uh kind of like maybe these three different inputs that affect how birds",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1232.05966775,
+      "endSec": 1258.05966775,
+      "text": "fly around and create this this this wonderful geometry and map it to musical parameters and assign different musical parameters to it so if you like um there's you know like a murmuration controlled delay every time a bird turns it activates like a you know some effect that is controlled by delay and so i had this this this crazy you know like um synthesized bird flock pattern which was controlling my delay it was controlling the melody trajectory",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1258.0756677499999,
+      "endSec": 1266.22566775,
+      "text": "trajectory and all this kind of stuff and i was like oh this is you know make a fun video uh you know maybe one day i throw i turn it into some sort of plug-in or something",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1266.22566775,
+      "endSec": 1266.37566775,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1266.37566775,
+      "endSec": 1285.12566775,
+      "text": "and so i have this idea and i put it out as um as a video and kind of like tied it to the work of um olivia michelle he's a composer who transcribe bird song and then use it in in his uh in his compositions and i was really obsessed with that and i put it out and i i titled the video something like uh you know like",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1284.95566775,
+      "endSec": 1312.45566775,
+      "text": "you know like artificially intelligent birds or i can't remember what it was there something uh doesn't really matter i used the word artificially intelligent in there i kind of just forgot about it for a while and then chat gpt came out and then and then all of the ethical concerns that everyone had like dropped like a ton of bricks and it made me feel so sour about the whole thing and it's like it's i i you know i don't like that uh my fellow musicians myself included are getting our music is being",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1312.57166775,
+      "endSec": 1313.47166775,
+      "text": "you scraped uh you",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1313.47166775,
+      "endSec": 1313.6716677499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1313.6716677499999,
+      "endSec": 1316.1716677499999,
+      "text": "know like without our consent and without our pay being",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1316.1716677499999,
+      "endSec": 1316.4216677499999,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1316.4216677499999,
+      "endSec": 1339.16566775,
+      "text": "used to generate this stuff like that is is is so wrong on so many levels and because of that i privated that video just because i was so sour about it and like thinking about it's like i think that's like a legitimate okay use uh you know using it using uh you know these kind of tools in a somewhat creative way but i don't want to do that again because because there's so much there's so much stigma on",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1339.16566775,
+      "endSec": 1340.26566775,
+      "text": "no yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1340.26566775,
+      "endSec": 1346.6156677499998,
+      "text": "it where i'm like i'm like i just want to stay as far away from any ai tool as humanly possible this is only humanly",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1347.06566775,
+      "endSec": 1365.56566775,
+      "text": "yeah and i i but i worry about that though because so there's like i almost feel like there needs to be the divide between the like suno kind of world of it trained on all of our music versus the like mathematics of machine learning like that is just stochastic gradient descent and really interesting uses of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1366.04366775,
+      "endSec": 1380.74366775,
+      "text": "some pretty simple math but with a lot of it that could make the next cool synthesizer or instrument or like maybe that turns into like a really sick guitar pedal that everybody wants for their delay and or chorus like i want to talk about your your your",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1380.74366775,
+      "endSec": 1380.9436677499998,
+      "text": "Of course.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1380.9436677499998,
+      "endSec": 1393.51366775,
+      "text": "video in in the in the context of all of this but i almost i worry about shutting off like the tributaries of creativity because there is a use case that is like obviously and universally negative yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1393.51366775,
+      "endSec": 1414.61966775,
+      "text": "yeah i i think that requires maybe a lot of folks to give give some more grace and just saying like wait like wait wait wait am i going to just immediately comment ai slop or like take a second and be like wait is this actually ass up yes ai slop or actually this is kind of cool and it's not by unethically scraping people's",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1414.61966775,
+      "endSec": 1414.7696677499998,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.7696677499998,
+      "endSec": 1416.36966775,
+      "text": "data you know and it's done",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1416.36966775,
+      "endSec": 1416.71966775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1416.71966775,
+      "endSec": 1433.2696677499998,
+      "text": "in in in the right way and you know maybe that can be cool i i unfortunately i feel like i haven't seen too much of that and i've seen everything i see is the suno stuff and i'm like maybe we need a lot of space a lot of grace and 10 years and then and we'll we might get there you know",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1433.2696677499998,
+      "endSec": 1439.2696677499998,
+      "text": "probably and a lot of courage too i think like it's gonna be hard because that's the prevailing wisdom and it's mostly right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1439.7196677499999,
+      "endSec": 1439.7696677499998,
+      "text": "Mm",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1439.7696677499998,
+      "endSec": 1466.7696677499998,
+      "text": "to be able to say like hey yeah this is using the same basic idea of the technology but it's not that technology that's really hard to do and i feel like you could probably find it's not exactly coming to my head right now but i bet there are examples of i mean even like bob dylan playing electric guitar for the first time you know like there are probably examples of of technology disrupting or being scary or maybe being implemented really poorly in the beginning that ends up being cool like maybe even autotune",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.71566775,
+      "endSec": 1472.6156677499998,
+      "text": "in like the mid 2000s or something like that versus you know hyperpop and the cool applications i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1472.6156677499998,
+      "endSec": 1472.81566775,
+      "text": "Hmm",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1472.81566775,
+      "endSec": 1490.26566775,
+      "text": "don't know maybe there's something there but it is uh it's a weird it is a weird time and i agree with you that probably the first step is to be introspective and look at the human side and grow that and then you can you can augment it with technology or push it with technology rather than replace it with technology",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1490.81166775,
+      "endSec": 1492.31166775,
+      "text": "Absolutely. Yeah, I'm with you there.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1492.31166775,
+      "endSec": 1506.01166775,
+      "text": "All right, you interrupt this very important broadcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot, dot, dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1506.01166775,
+      "endSec": 1519.11166775,
+      "text": "Under there, it says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms and all this stuff to share it out with the world. I know that it's a lot to ask, but if you could please, please, please, just please just hit those.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1519.11166775,
+      "endSec": 1533.9676677500001,
+      "text": "three dots than a five star would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on YouTube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode Yeah. So I want to talk more about microtonality. So we talked",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1533.9676677500001,
+      "endSec": 1534.2176677500001,
+      "text": "Sure.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1534.2176677500001,
+      "endSec": 1546.86766775,
+      "text": "about the octave, we talked about the history, we talked about the discussion. How do you propose slicing and dicing? Why, we say 31, why do you come up with that number? As somebody that is a pretty novice micro, I'm curious,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1547.06766775,
+      "endSec": 1547.16766775,
+      "text": "Yeah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1547.16766775,
+      "endSec": 1549.66766775,
+      "text": "but yeah, take me over the mountain.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1549.66766775,
+      "endSec": 1550.2676677499999,
+      "text": "Sure.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1550.2676677499999,
+      "endSec": 1550.7176677500001,
+      "text": "Invert me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1550.7176677500001,
+      "endSec": 1573.02166775,
+      "text": "So every tuning system on the planet, I mean, any way you slice and dice it is going to be a compromise of some kind, 12 tone equal temper. temperament within itself is a compromise for just intonation you know it allows us to do multiple key changes and still be in tune it avoids an interval called the wolf interval so you might have heard of wolf",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1573.02166775,
+      "endSec": 1575.12166775,
+      "text": "I think, yeah, tell me more about the wolf.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1575.12166775,
+      "endSec": 1575.72166775,
+      "text": "the wolf",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1575.72166775,
+      "endSec": 1575.9216677499999,
+      "text": "Pause",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1575.9216677499999,
+      "endSec": 1576.27166775,
+      "text": "it's",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1576.27166775,
+      "endSec": 1576.72166775,
+      "text": "the wolf.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1576.72166775,
+      "endSec": 1603.8256677499999,
+      "text": "just it's essentially a consequence of just intonation so if we go back to Pythagoras we're stacking true genuine perfect fifths you you get something something that sounds absolutely perfect in one key. So like if you're in C major, it sounds great. But what happens is that when you switch to other keys, because of how that harmonic relationships exist, it creates some intervals which sound very, very squirrely.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1603.8256677499999,
+      "endSec": 1611.5453106071427,
+      "text": "And personally, I love the wolf fifth. I love how it sounds. But historically speaking, we've always wanted to temper out the wolf.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1611.5453106071427,
+      "endSec": 1644.9256677499998,
+      "text": "And so tempering essentially fixes the little bit of errors that are created when you make a justly intonated perfect system and I won't bore you with the math but essentially 12-tone equal temperament kind of spreads everything out so it's very equal so that we have the capacity to play in any key whatsoever so that is really good in terms of like practicality is I can sit down with you and be like you know I can call something in G minor and then I can call something in like D flat or whatever and you know we're not gonna have any problems",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1645.3076677499998,
+      "endSec": 1663.3507711982757,
+      "text": "So that's great. That's fantastic. But that comes at the expense of having some super really in tune intervals, right? Which is part of what 31 fixes. 31 gives doesn't it doesn't make your intervals justly intonated, but it gets so damn close that you get the feeling of them being justly intonated.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1663.3507711982757,
+      "endSec": 1668.5191763706896,
+      "text": "In addition to that, it gives you new intervals, right? A lot more new intervals.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1668.5191763706896,
+      "endSec": 1697.17766775,
+      "text": "And the way I like to explain this and um you know maybe we can put in some examples here is that we have in 12 tone equal temperate we have our minor chords we have our major chords those are you know we have a bunch of other chords but those are our basic but bread and butter uh with 31 we get three new flavors we get sub minor which means that your minor third can be a little bit flat of your minor chord and it gets it's a lot more darker kind of feeling you have your super major chords which mean if you take your major chord you",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1697.0196677499998,
+      "endSec": 1722.7696677499998,
+      "text": "chord and you take your third and you bump it up a little bit that's your super major tonality so you have your root super major third fifth that's going to be super major chord and then finally we have our neutral chord so that's going to be perfectly in between a major and a minor so we have three absolutely new chord cool chord qualities to compose with and to create with so it's like different shade i like to think of it as different shadings of uh of the chord so it kind of lets us",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1722.90766775,
+      "endSec": 1751.70766775,
+      "text": "expand and contract the harmonies that we we are are used to hearing so a lot of this stuff in 31 I think of as an extension of 12 because you can actually model 12 within 31 you know I can have a diatonic scale that's going to sound completely familiar to you and it's in 31 and you might not even notice that it's in 31 the really attractive part for me is that like I've been you know spending almost all of my life playing you know in instruments in 20",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1751.61166775,
+      "endSec": 1761.9616677499998,
+      "text": "and 12 so it's really great way to like kind of dip your toe in the water but not like go head first you can do all this kind of stuff now 31 you might say like why specifically 31 why not like is",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1761.9573355,
+      "endSec": 1779.5073355,
+      "text": "if it's all about having different shadings in between there why not go like to 53 which is a uh you know like the the turkish tuning system is based off of 53 notes or you know like why not go crazy i saw someone doing something in 144 ito the other day and i'm like oh my god your piano would be",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1761.9616677499998,
+      "endSec": 1762.36166775,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1779.5153355,
+      "endSec": 1781.7653355,
+      "text": "be my long before you get to your",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1781.7653355,
+      "endSec": 1783.3153355,
+      "text": "playing this on a violin you're like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1784.1873355,
+      "endSec": 1804.6373354999998,
+      "text": "Right, right. Yeah. And it's like, it's at that point, you're like at the continuum and it's like, just grab it for Alice, dude, just grab it for Alice. So 31 is, is also a compromise as all tuning systems are. But I believe it's a compromise that gives you more notes to be interesting and expressive in new ways, but not too many notes that it's like, what's the point or that's too scary.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1804.6373354999998,
+      "endSec": 1804.6873355,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1804.6873355,
+      "endSec": 1809.0373355,
+      "text": "I don't want to learn how to play giant steps and all 144 keys. You know what I mean?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1809.0373355,
+      "endSec": 1810.9113355,
+      "text": "Yeah, yeah, yeah, yeah. Very",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1810.9113355,
+      "endSec": 1811.1613355,
+      "text": "So",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1811.1613355,
+      "endSec": 1811.2613354999999,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1811.2613354999999,
+      "endSec": 1832.3113354999998,
+      "text": "that's basically the reason why 31 is good. And so like once we've established that's what we're going to be working in, then it's time to like really dive into the bread and butter. And that's basically been my mission for the last like two years is there is historical precedent for 31 being used in the Renaissance period.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1832.3113354999998,
+      "endSec": 1838.6113355,
+      "text": "There was a composer named Vincentino who actually built an organ. I believe it's called the Archi Sembalo.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1838.6113355,
+      "endSec": 1864.9193355,
+      "text": "follow probably butchering the pronunciation it's actually a 30 you know a 31 tuned keyboard and right and so he had some madrigals and some other some other pieces written for it so so there's actually historical precedent for it as well as a couple other composers so that's that's neat to kind of like oh we have a canon a very very small canon but a canon nonetheless that we can kind of rest on and stand on to to innovate further beyond that there's not",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1865.2753355,
+      "endSec": 1874.915534011166,
+      "text": "a whole lot of innovation in terms of music theory in 31. There's a lot of things that happen which don't have concrete names that everyone agrees on, like we have in 12-step.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1874.915534011166,
+      "endSec": 1892.3253355,
+      "text": "Basically, we have what we have, and it's a consequence of a lot of history and a lot of theorists butting their heads and a lot of common practice and a lot of like, okay, we're here because of everything that happened before, and it's pretty standardized across the board. There's not a whole lot of standardization in 31.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1892.3253355,
+      "endSec": 1905.4673355,
+      "text": "So that's kind of what I've been working on is to kind of come up with terms which describe some of the things that tends to happen in 31 compositions, which might be a good time to move us into the chorus effect.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1905.6673354999998,
+      "endSec": 1917.7673355,
+      "text": "Absolutely. Absolutely. I do. I think before we get to the chorus effect, though, I want to throw something at you just to see how you respond. What about the harmonic series as a bass player? You know, you play a low note.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1917.7673355,
+      "endSec": 1933.4313355,
+      "text": "there's a series of different notes that naturally appear above above them how does that integrate or like does it does it justify 31 more does it justify 12 tone more or is it completely irrelevant is how does that factor into this conversation of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1933.4313355,
+      "endSec": 1953.8793354999998,
+      "text": "Yeah, so that's, I would say that's like a more higher level meta discussion, generally speaking. I tend to not go too much into that, but if you're talking about the harmonic series, the seventh harmonic series, Seventh harmonic is really where 12 tone kind of breaks and we're not able to really reproduce that sound because it's basically a quarter tone off.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1953.8793354999998,
+      "endSec": 1971.6793355,
+      "text": "31 will be able to approximate that seventh harmonic better. Like we have harmonic seventh chords in 31 that we can't do in 12. And that's the other really cool thing, particularly in the jazz context is like it doesn't we don't just open up with brand new, you know, sub minor super major and neutral chords.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1971.6793355,
+      "endSec": 1997.5073355,
+      "text": "we also have different seventh extensions that we can do and different ninth extensions different you know all these different things it's like well we've got options you know to kind of subtly move our extensions in one way or the other which is really cool because you can get into some really cool voice leading stuff and micro voice leading with within that so we can in terms of like justifying it through the harmonic series we can get closer in 31 to being able to produce more",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 1997.9153354999999,
+      "endSec": 2007.4153354999999,
+      "text": "uh like pure sounding um justly intonated harmonic series based chords of course you know as you keep going up it it falls apart a little bit and",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2007.4153354999999,
+      "endSec": 2007.7653355,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.7653355,
+      "endSec": 2025.2153355,
+      "text": "uh eventually you get to the point where it's like okay well this can't handle let's go to like 99 you know let's go to um ito by the way is uh equally uh distance octave it's another word for counter tone equal temperament a lot of microtonal musicians i don't know why they base there's a very subtle distinction but they basically mean the same thing",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2025.2433354999998,
+      "endSec": 2031.6433355,
+      "text": "thing so I always like to use Ido and but a lot of people are like what's Ido I've never heard of that it's just equally dishonest",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2031.6433355,
+      "endSec": 2033.2193355,
+      "text": "Yeah, cool. Thanks.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2033.2193355,
+      "endSec": 2039.2193355,
+      "text": "So you could keep going higher and higher and higher eventually you get to the continuum and it's like well You might as well just use just intonation at that",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2039.2193355,
+      "endSec": 2039.9693355,
+      "text": "point. Yeah, yeah, yeah. Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.9693355,
+      "endSec": 2040.0693354999999,
+      "text": "Yeah",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2040.0693354999999,
+      "endSec": 2040.4193354999998,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2040.4193354999998,
+      "endSec": 2059.2073354999998,
+      "text": "So I don't think about that too much as a composer and as a musician that like never when I sit down in the studio I'm not thinking about that, right? I'm thinking about like oh god, I gotta catch this I mean I gotta catch this figure. I'm usually playing a fretless So it's like be in tune, you know that that's more of my concern when I'm actually going in producing stuff",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2059.3073354999997,
+      "endSec": 2087.8573355,
+      "text": "absolutely i find that really interesting because i i don't think about it much as a player but i do think about it as a recording engineer like mix engineer because i'm constantly working with harmonics and like second order and third order primarily so like mostly in tune but i'm also do some stuff in melodyne where you can go in and you can edit the harmonic series and i do that for like a lot like weird spatial effects and stuff like that where you can carve out and you could do comb frequencies um or like if you wanted that seventh order harmonics uh you could pump that and lower the other harmonics is it like does weird stuff to you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2087.6113354999998,
+      "endSec": 2103.2113355,
+      "text": "stuff the human voice and stringed instruments and flutes in particular because they have such like a rich weird harmonic series and and those those harmonics are high enough that you can create all sorts of weird things especially if you're just like a transition or whatever that's that's what i reach into that weird bag",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2103.2113355,
+      "endSec": 2118.0113355,
+      "text": "I think it's also like when you realize, you know, everyone goes through their microtonal journey and they realize like, oh, the loudness and the peaks and the valleys of the harmonic series is what is what. what affects and is directly linked to the timbre of a given instrument right",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2118.0113355,
+      "endSec": 2118.5113355,
+      "text": "it's Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2118.5113355,
+      "endSec": 2139.9113355,
+      "text": "like each instrument will have their own kind of like um a photograph like sonic photograph of like oh this is this is generally you know we have like a very quiet fundamental here and a very loud second you know order harmonic or whatever here and that defines this instrument so to go in and mess with it it kind of it changes the instrument in some really weird ways and um",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2140.4113355,
+      "endSec": 2151.5113355,
+      "text": "There's a guy named Bill Sifaris who did a lot of study into this area and then he kind of came up with these different ideas of dissonance curves and whatnot.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2151.5113355,
+      "endSec": 2171.9373355,
+      "text": "He invented this instrument called the hyper piano which the strings are segmented cuts of different strings and you set them together in a way that like maximizes their like harmonic potential basically as a piano and so it's very very interesting sounding really cool. Cool. I didn't know you could do that in Melodyne. I don't have Melodyne.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2171.9373355,
+      "endSec": 2173.3373355,
+      "text": "yeah it's cool it's worth it it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2173.3373355,
+      "endSec": 2175.1873355,
+      "text": "Now I'm gonna have to get it. I'm just i'm",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2175.1873355,
+      "endSec": 2175.3873355,
+      "text": "development",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2175.3873355,
+      "endSec": 2175.4873355,
+      "text": "interested",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2175.4873355,
+      "endSec": 2175.6373355,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2175.6373355,
+      "endSec": 2176.0373355,
+      "text": "in that.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2176.0373355,
+      "endSec": 2194.9873355,
+      "text": "i got i got to that point place because i got melodyne for formant shifting which is like the shape of the mouth for like weird monster effects and stuff like that and then i saw this little tab of them i was like what does that do and uh it's so cool to be able to basically turn your voice into a synthesizer without using the normal like voice to midi voice to synth",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2195.0033355,
+      "endSec": 2210.8533355,
+      "text": "advanced tools it is purely just manipulating the harmonic series that already exists in your voice and then transforming it into a flute or flute like instrument or some weird special effect um but yeah it's cool definitely recommend that one so let's let's talk about let's talk about that chorus",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2210.8533355,
+      "endSec": 2221.9533355,
+      "text": "yeah for sure so the the idea for the video was essentially i was really interested in the chorus pedal and specifically i was looking at this boss chorus pedal the ce2 which is kind of like where",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2222.1073355,
+      "endSec": 2247.9073355,
+      "text": "they're we're mostly all started i think there's a few different circuits and you know they're based off of leslie's before that but it's you know it's got this really cool iconic sound and i was wondering like since chorus is mostly i know it's it's not all but mostly it's uh just about take like duplicating the signal um and then kind of modulating it with like an lfo or something so that it has been changed slightly so what you're hearing is kind of like a fatter sound",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2248.4433355,
+      "endSec": 2260.1433355,
+      "text": "that's created by taking the original signal and then copying it pasting it and then pitch shifting it slightly right i was thinking like it's pitch shifted subtly enough that like you're not going",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2260.8273355,
+      "endSec": 2281.9273355,
+      "text": "the past 100 cents and 100 cents in 12-tone equal temperament is going to be your semitone it's more like going into the 30 you know 20 cent value and you know that you can obviously change that with with one of the knobs and so because I noticed that I was like wait a minute could I replicate a chorus effect using 31 tone equal temperament",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2282.2673354999997,
+      "endSec": 2293.0673355,
+      "text": "Right. And this goes back to also gamelan. Balinese gamelan is the term that's usually described to reference their percussive ensemble is shimmer, right?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2293.0673355,
+      "endSec": 2310.5673355,
+      "text": "And so the traditional word is ombak, which describes a practice where you take two pairings of instruments that they would have and detune one slightly so they get this beating effect where you're tuned just so close but it's kind of got this wah wah wah wah wah wah wah wah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2310.5673355,
+      "endSec": 2323.4053355,
+      "text": "wobble effect which is really nice if you ask someone who listens to this music regularly so you know like an Indonesian native they'll they'll describe it as kind of like the life force of of the ensemble and",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2323.4053355,
+      "endSec": 2323.9053355,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2323.9053355,
+      "endSec": 2336.6053355,
+      "text": "and tones that don't have this wobble this court of this natural chorus effect are usually considered to be dull and lifeless is usually how they're described so it's really interesting kind of like perspective on something we would",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2336.5073355,
+      "endSec": 2347.6573355,
+      "text": "You would consider in the West to be like, oh that might be a little out of tune It's like oh no it it needs to be like that. Otherwise the music it doesn't sing right and so this is where I got to turn shimmer",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2348.5073355,
+      "endSec": 2364.765729660584,
+      "text": "And I used it for shimmer chords to describe replicating what's happening in a chorus pedal with 31 tone equal temperament. So if you take the smallest step of 31, it's called the dices. It's I think it's about 38, 39 cents. It gives you this shimmer effect.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2364.765729660584,
+      "endSec": 2400.6233355,
+      "text": "And so essentially what shimmer chords are is taking a three note triad, whatever it is, and then adding a shimmer tone, this dices either on, you know, on any of your chord tones so you can do it on your root on your third or on your fifth you could shimmer up which would be called the like shimmering or rising diocese you could shimmer down so shimmering or falling diocese and you can do this in any number of patterns and ways so essentially what happens is you you get six different fundamental ways to shimmer a chord so right there just just by trying to model something that we see in real life taking",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2400.9553355,
+      "endSec": 2416.8553355,
+      "text": "and a fact which you know might exist to model something like Domilon and then we're trying to model technology itself through acoustic synthesis and through acoustic means so that's that's the basic idea of what we're doing with shimmer chord in the chorus video",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2417.0553355,
+      "endSec": 2427.934456379121,
+      "text": "That's so cool. I love that idea too. And for the listeners that might be like, whoa, that's out of my depth. I feel like you could just picture blur or like Gaussian blur or something like that, like blurring the edges.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2427.934456379121,
+      "endSec": 2464.3493355,
+      "text": "is because that's that's what it like feels like to me just when I'm when you're describing and watch the video as well as like that feeling of like chorus chorus kind of gives you like a double image sort of sense to the to the music i use it a ton on my guitar and it's really it's a great tool for headphones because you're able to determine how separate each ear feels like the width of a signal using pitch is really impactful i was in the studio with alan parsons once like my coolest session and he had me play my guitar sharp 10 cents in one ear and flat 10 cents in the other and he said in the middle it'll sound like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2464.1553354999996,
+      "endSec": 2476.0553354999997,
+      "text": "sound like it's in tune and it was like i was thinking of that of so you could because that was his version of like you know 60s 70s chorus you could do the same thing though in some really interesting ways if you were",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2476.6673355,
+      "endSec": 2502.4673355,
+      "text": "not only thinking about those shimmer tones in terms of like being within an individual bundle of instruments but in terms of like stereo picture placement i could even see like a weird weird uh sensation because like you're saying these are tools where if you put those shimmer tones on one part of your head and it led into another section or something like that maybe it could create a really dynamic headphone listening experience just through pitch without like effects just pitch itself",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2502.9393354999997,
+      "endSec": 2509.4893355,
+      "text": "Absolutely. And it's worth mentioning that I feel like it's a distinct effect separate from chorus because most",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2509.4893355,
+      "endSec": 2509.9893355,
+      "text": "Well, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2509.9893355,
+      "endSec": 2530.0393354999997,
+      "text": "choruses do other things, right? It's because you're also delaying the time in which the note is being delivered, which shimmer doesn't do. So the cool thing I think about shimmer in this whole concept is that, you know, a chorus kind of applies an effect indiscriminately to an object. So if you're playing your guitar.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2530.0393354999997,
+      "endSec": 2536.4573354999998,
+      "text": "or you hit the chorus pedal no matter what you play every bit of the chord is going to be shimmered in the same way through that chorus",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2536.4573354999998,
+      "endSec": 2536.7573355,
+      "text": "effect Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2536.7573355,
+      "endSec": 2552.9073355,
+      "text": "so by approaching it from like the music theory lens of like let's see if we can model this with within a 31 tone equal temperament with microtonality what happens is you embed the effect within the composition tool itself treat the shimmer tone",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2553.6913354999997,
+      "endSec": 2567.3913355,
+      "text": "as its own independent voice which can move in various ways and then i can i can affect just part of the object if i want to or the whole thing and then i can like you say you can you can move it around if you want to do that",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2567.3913355,
+      "endSec": 2567.4413354999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2567.4413354999997,
+      "endSec": 2579.7413355,
+      "text": "there was part of the uh the composition of that video um which i didn't talk about but it's something i was i was messing with umbrella which is you know umbrellas in reference to shadow which is",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2579.8993355,
+      "endSec": 2608.3493355,
+      "text": "uh in a similar way that we do this we can kind of you can play a a series of notes you know you can have like a quarter note thing and then apply the shimmer tone offset which is like an eighth note or something or another quarter note what kind of does is it creates a almost like a pitch reverb delay if you do it right and so you know it's all it's all about just taking these these tools and then like creatively using them in in ways that like are unfamiliar but also are familiar just",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2608.3153355,
+      "endSec": 2615.0653355,
+      "text": "just found through different means and you can find a lot of I think a lot of beauty in doing that certainly a lot of curiosity for sure",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2615.0653355,
+      "endSec": 2636.1153354999997,
+      "text": "absolutely no it's fun you're opening doors and because like music is fundamentally not a lot of things it's like you have frequency you have time dynamics how loud you're playing it is like do stuff with that and luckily there's a lot you can do with that but opening up more on the frequency side because we got a lot of like effects we got a lot of time-based effects we got a lot of dynamic instruments and microphone",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2636.0273355,
+      "endSec": 2645.7273354999998,
+      "text": "microphones that can pick up dynamics in really great ways now it's nice to be thinking about like hey maybe there are innovations left maybe there are new doors to open that's fun",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2646.2673354999997,
+      "endSec": 2653.5173354999997,
+      "text": "Yeah, definitely. Like I said, there's really not a lot of continuity when it comes to certain ones theory.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2653.61700325,
+      "endSec": 2670.96700325,
+      "text": "It's not something that's been set in stone. It's something that people a lot of folks are actively working on. And you know, 31 is just a very small subset in the vast landscape of different microtonal tunings, you know, like maybe maybe you could be the person who figures out 85 tone equal temperament or something.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2671.16700325,
+      "endSec": 2671.76700325,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2672.02700325,
+      "endSec": 2683.22700325,
+      "text": "And I genuinely feel like each one has its own, you know, personality, has its own sound and its own, you know, utility for people to mess around with.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2683.70700325,
+      "endSec": 2711.80700325,
+      "text": "yeah this is really exciting i want to turn now to implementation and like how to actually compose with this this is exciting for me i'm a pop musician who loves like super symmetric scales and still in 12 tone but like the octatonic like stack diminish but the reason why i like it so much is i don't compose entirely in it but i can use that as a like weird bag or like i'm in space now kind of trick or like the same thing with the harmonic series and melodyne like all of those are like just a lever that i can pull when i want it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2711.70700325,
+      "endSec": 2714.45700325,
+      "text": "want to throw in like a dash of cayenne and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2714.45700325,
+      "endSec": 2714.70700325,
+      "text": "Yeah",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2714.70700325,
+      "endSec": 2739.75700325,
+      "text": "so now i'm starting to think of like okay 31 that could be a really interesting way that maybe the entire piece isn't quote-unquote microtonal but it can borrow from some of these techniques to like have a final chorus that makes it go like wow why did that last chorus hit so hard or feel so different or like or if you have a turn in a second verse that has got a really personal emotional feel maybe you do some of those falling tones or what was what was the one",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2739.70700325,
+      "endSec": 2741.95700325,
+      "text": "one called where the um the super minor sub",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2741.95700325,
+      "endSec": 2743.50700325,
+      "text": "Sub-minor. Sub-minor, yeah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2743.50700325,
+      "endSec": 2760.00700325,
+      "text": "minor like maybe maybe maybe minor's not enough you need to you know this one goes to 11 kind of energy um how do you actually go about doing this you have to have specialized instruments are you doing this with certain uh synthesizer tools a different type of like midi piano roll like how are you going about actually making compositions",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2760.35700325,
+      "endSec": 2770.16900325,
+      "text": "Yeah, so this is, I would say like the biggest barrier to entry into microtonality is actually not to fear anything it's it's a it's a physical implementation right",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2770.16900325,
+      "endSec": 2770.71900325,
+      "text": "That's why",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2770.71900325,
+      "endSec": 2770.96900325,
+      "text": "right it",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2770.96900325,
+      "endSec": 2771.21900325,
+      "text": "I think it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2771.21900325,
+      "endSec": 2771.41900325,
+      "text": "you know",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2771.41900325,
+      "endSec": 2771.51900325,
+      "text": "scary.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2771.51900325,
+      "endSec": 2788.21900325,
+      "text": "you know like like instrument manufacturers have been making stuff in 12 for you know so long that at first it seems a little daunting to to get into and to actually implement in a way that's practical and i'm all about like there's no point in doing anything um any of this music theory if you can't actually practically implement it right",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2788.21900325,
+      "endSec": 2788.31900325,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2788.31900325,
+      "endSec": 2788.61900325,
+      "text": "you know",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2788.61900325,
+      "endSec": 2788.76900325,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2788.76900325,
+      "endSec": 2804.88700325,
+      "text": "i'm a big believer in in music theory is a lot of things but first and foremost i think it's It's a way to describe actual practice, right? It's descriptive. It's not prescriptive. So we hear a cool sound. We need a cool way to actually like describe it. But the playing must come first,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2804.88700325,
+      "endSec": 2804.93700325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2804.93700325,
+      "endSec": 2820.89900325,
+      "text": "right? A couple different things. I play mostly a fretless bass. A fretless instrument is going to help you a lot. If you're a guitarist, they also have, let me see if I have it here. It's called fretlets. So you can get these little things and they're tiny little baby frets. perhaps",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2820.89900325,
+      "endSec": 2821.84900325,
+      "text": "Oh, I see. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2821.84900325,
+      "endSec": 2822.74900325,
+      "text": "yeah yeah and",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2822.74900325,
+      "endSec": 2822.99900325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2822.99900325,
+      "endSec": 2825.49900325,
+      "text": "so you can just tape this onto your bass or",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2825.49900325,
+      "endSec": 2825.69900325,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2825.69900325,
+      "endSec": 2826.29900325,
+      "text": "onto your yeah give",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2826.29900325,
+      "endSec": 2826.64900325,
+      "text": "Yeah?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2826.64900325,
+      "endSec": 2827.54900325,
+      "text": "me one second",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2827.54900325,
+      "endSec": 2827.79900325,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2827.79900325,
+      "endSec": 2832.29900325,
+      "text": "so this is this will be a bass that has some of those on there",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2832.29900325,
+      "endSec": 2832.44900325,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2832.44900325,
+      "endSec": 2832.99900325,
+      "text": "i don't know if you can see it",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2832.99900325,
+      "endSec": 2833.19900325,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2833.19900325,
+      "endSec": 2833.29900325,
+      "text": "yeah",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2833.29900325,
+      "endSec": 2833.84900325,
+      "text": "-huh. I see.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2833.84900325,
+      "endSec": 2848.02700325,
+      "text": "so that so those are just glued on there because i know they're going to be permanent and this is kind of just a cheap little acoustic ukulele bass this is also an option this is a fully super tonal micro",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2848.02700325,
+      "endSec": 2848.32700325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2848.32700325,
+      "endSec": 2872.77700325,
+      "text": "fret bass that you can i can move all of these in each direction uh to get any kind of tuning i want i can pop them out there's uh you can get some that to to pop in there that are straight metal bars which are turn it fretless for just a small period of the of the actual bass and it's just like something that's just it's just the neck fully installable",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2872.77700325,
+      "endSec": 2872.87700325,
+      "text": "Just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2872.87700325,
+      "endSec": 2873.12700325,
+      "text": "on",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2873.12700325,
+      "endSec": 2874.04300325,
+      "text": "the neck, yeah. That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2874.04300325,
+      "endSec": 2874.44300325,
+      "text": "well absolutely",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2874.44300325,
+      "endSec": 2875.04300325,
+      "text": "great because bolt",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2875.04300325,
+      "endSec": 2875.29300325,
+      "text": "absolutely",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2875.29300325,
+      "endSec": 2877.84300325,
+      "text": "-on neck is like a perfect use case for that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2877.84300325,
+      "endSec": 2882.49300325,
+      "text": "and then of course like good old this is what I'm using most of the time",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2882.49300325,
+      "endSec": 2882.69300325,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2882.69300325,
+      "endSec": 2883.04300325,
+      "text": "you",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2883.04300325,
+      "endSec": 2883.34300325,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2883.34300325,
+      "endSec": 2895.29300325,
+      "text": "know it's just a frontless bass and it's funny because like most people uh most people will sit there practicing with a with a metronome I should be as well but in honesty I practice with a tuner so",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2895.29300325,
+      "endSec": 2896.74300325,
+      "text": "Yes, that's so cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2896.74300325,
+      "endSec": 2900.37900325,
+      "text": "that that's so you can get in terms of basis uh",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2900.37900325,
+      "endSec": 2900.62900325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2900.62900325,
+      "endSec": 2925.92900325,
+      "text": "in terms of pianos piano you know you can you can fully micro tune piano as well if you know how to do that i'm a trained piano tuner that for for a lot of years so i maybe i say this you know like you can you can do it but maybe you want to call your piano technician to actually get it done to do it right uh so you do uh fretless instruments uh like this guy over here this is you know it can be a violin but this is a artist who they've healed",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2926.29900325,
+      "endSec": 2927.89900325,
+      "text": "It's an old Renaissance instrument.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2927.89900325,
+      "endSec": 2932.29900325,
+      "text": "Cool. I love period renaissance performances. That is like one of my like.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2932.98700325,
+      "endSec": 2953.968972559463,
+      "text": "Yeah, yeah. And they're not going to be in, if they're done right, they're not done in 12, I'll tell you that. So, you know, you have those options, most other instruments are going to be able to micro-tune in some way, shape or form. Vocals, obviously, you can micro-tune. In terms of like DAWs, I use Logic.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2953.968972559463,
+      "endSec": 2963.71300325,
+      "text": "I've heard that Reaper gives you a fully editable piano roll, so you can actually construct a like a microtonal piano roll in in reaper i",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2963.71300325,
+      "endSec": 2964.21300325,
+      "text": "Oh, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2964.21300325,
+      "endSec": 2986.4130032499997,
+      "text": "haven't tried it so i'm not i'm not i've been told that i'm not 100 sure how it works or how good it is um but i find that you know just using a piano roll on logic just one to stop to 12 it works pretty pretty okay it could definitely be a be a lot more streamlined but once you kind of get used to it and kind of get used to working with it it seems to do all right for me",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2986.68300325,
+      "endSec": 2992.43300325,
+      "text": "so like are you doing the piano roll and then you're like clicking on a note and making it sharp or flat or something is that like basically how okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2992.43300325,
+      "endSec": 2997.53300325,
+      "text": "Yeah, I'll load in microtonal tunings. So you think there's some like contact players,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 2997.53300325,
+      "endSec": 2997.78300325,
+      "text": "got it cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2997.78300325,
+      "endSec": 3015.13300325,
+      "text": "almost every contact instrument is going to have like an editable tab. You can either input a script for whatever tuning system you want, or it'll allow you to kind of change the tuning on like a micro tuning page. There's some, I use a lot of...",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3015.13300325,
+      "endSec": 3037.39300325,
+      "text": "plugins which accept Scala files so Scala is going to be your tuning files and you can create those you know like with a free web player I think it's called Scala Workshop you just can you know punch in the set values or the harmonic ratios you want export it and just drop it in and then boom your synth is in you know whatever microtonal tuning system you want I",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3037.39300325,
+      "endSec": 3037.84300325,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3037.84300325,
+      "endSec": 3047.09700325,
+      "text": "use a lot of subsects so for 31 it can it can still be a lot to deal with you know that for that 31 and then and then then you have another octave so",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3047.09700325,
+      "endSec": 3047.5470032499998,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3047.5470032499998,
+      "endSec": 3062.39700325,
+      "text": "what I do is is subsets which is just selecting different notes from the larger tuning system putting them into its own file and then using them kind of like a diatonic approach so I would say like all of those things kind of coalesce",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3062.39700325,
+      "endSec": 3062.44700325,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3062.44700325,
+      "endSec": 3064.14700325,
+      "text": "to how I make music",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3064.14700325,
+      "endSec": 3083.31900325,
+      "text": "love it. I love it. It's just, it sounds like it definitely makes music more of an organizational problem. of you have so much more putty it's like yeah thinking thinking the way that you do and then also being able to apply that technologically definitely seems like kind of like two very separate challenges but both",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.96300325,
+      "endSec": 3102.010567719914,
+      "text": "requirements yes For sure. It's definitely like I like to get a good blend of working in the DAW, working on a piano role, and then also like having something physical in my hands that I can actually play and then I can actually engage with the music in a more deep and meaningful way.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3102.010567719914,
+      "endSec": 3111.76300325,
+      "text": "You know, I'd love to have just like a whole band at my beck and call that like, all right, guys, we're going to play this tuning system, but it's like takes a while, especially if you're on front list, it takes a while to.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3111.76300325,
+      "endSec": 3135.74500325,
+      "text": "to get used to a 31 note tuning system and to you know like the you're not like this you're like you're a lot you're a lot closer together with a lot of the notes so it takes time to internalize that and to really be able to to play effectively in that tuning system and because of that the barrier of entry is a little bit you know it's it's harder to get for a physical instrument but once you get over that hump it is it is as smooth as playing in 12.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3135.94500325,
+      "endSec": 3147.37500325,
+      "text": "Cool. How does that work in terms of ensemble work? Like, are you having to make more decisions off of it? Like how I'm trying to picture like a jazz instrument, like, you know, improvisational setup.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3148.09100325,
+      "endSec": 3148.74100325,
+      "text": "uh yeah",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3148.74100325,
+      "endSec": 3149.29100325,
+      "text": "31 yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3149.29100325,
+      "endSec": 3167.94100325,
+      "text": "so um for the most part i just i've been doing everything myself when it comes yeah to when it comes to 31 i genuinely don't have a lot of experience because again you know i kind of live out in the middle of nowhere there's no it's not it's not if i want to play with someone in 31 i'm gonna have to spend a while teaching them how to play in 31 you know um",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3167.94100325,
+      "endSec": 3184.36700325,
+      "text": "totally i'm just curious like conceptually what do you how do you think that would work i i totally understand that it makes sense as as a solo composer performer that makes total sense of like you can you can go rabbit hole as far as you want to go yeah i'm curious even if it was just with one other player yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.36700325,
+      "endSec": 3184.41700325,
+      "text": "Yeah,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3184.41700325,
+      "endSec": 3184.76700325,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.76700325,
+      "endSec": 3187.01700325,
+      "text": "yeah. So I do occasionally bring in singers for",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3187.01700325,
+      "endSec": 3187.86700325,
+      "text": "yeah okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3187.86700325,
+      "endSec": 3193.96700325,
+      "text": "my videos and stuff. And I find that singers can adapt extremely quickly, you know, because",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3194.9710032499997,
+      "endSec": 3222.32100325,
+      "text": "I'd say like when I'm singing I'm not thinking you know I'm not looking down at a piano when I play piano I'm sitting down and I'm playing and by looking down at the keys I'm reinforcing this idea of 12 same thing when I'm playing a fretted guitar or a fretted bass I'm kind of reinforcing this idea of 12 I don't have that conception at all when I'm singing right and I'm not very great singer but I don't I don't really think about that I'm using I'm going purely off ear purely off muscle memory and so when I bring in singers I",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3222.3950032499997,
+      "endSec": 3248.34500325,
+      "text": "I tend to find that they can latch onto the micro tonal sounds a lot quicker than other instruments and that that might might be because of that I'm not exactly sure but usually what it involves is before they get into the studio I send them a track of like what this what it's supposed to sound like so like a guide track of like of you know like some sort of MIDI or something doing the singing part and be like this is it's some very interesting intonation",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3248.37900325,
+      "endSec": 3274.82900325,
+      "text": "passion um my personality scares a lot of people so sometimes i won't even mention that it's an it's microtonal it's just like hey we're doing a cool project and these are the notes you need to sing and then people are like oh okay and then suddenly they can sing it really well but i find a lot of times you're going to you bring them in we're going to be like okay we're working in orwell nine um you're i'm going to need you to hit this you know super sub minor whatever the heck and they're like uh and then they can't do it",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3275.13100325,
+      "endSec": 3280.78100325,
+      "text": "It's like it's like you you got you also have to step back and be like, okay I'm I'm a producer in this role So",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3280.78100325,
+      "endSec": 3281.18100325,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3281.18100325,
+      "endSec": 3302.93100325,
+      "text": "it's my job to make them feel comfortable enough so that they can give their best performance And so that's a lot of like the how it works in studio is like I'm not theory heavy at all I kind of throw it under and then it's more of like oh Can you hit this but just a little bit sharper, you know that kind of stuff So it's a lot more like that with singers",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3303.61100325,
+      "endSec": 3317.16100325,
+      "text": "I haven't really collaborated with too many people who play fretless instruments. I've collaborated with a couple of people who play Lumatone, done virtual collaborations, which is like this huge hexagonal microtonal",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3317.16100325,
+      "endSec": 3318.06100325,
+      "text": "Yeah, yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3318.06100325,
+      "endSec": 3330.21100325,
+      "text": "keyboard. But often when I'm playing with people, you know, like who do Lumatone stuff, I'm the one who's like lacking on the theory. I'm like, they understand this way better than I do. So, you know, they take up that burden.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3331.22700325,
+      "endSec": 3331.77700325,
+      "text": "I love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3331.77700325,
+      "endSec": 3331.8770032499997,
+      "text": "Yeah.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3331.8770032499997,
+      "endSec": 3337.02700325,
+      "text": "So I've got one last question for you. It's the same question I ask every guest. Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3338.65100325,
+      "endSec": 3364.65100325,
+      "text": "you know you ask a musician like oh like what what are you what are your hobbies outside of work and it's always like what are you talking about it's just music you know it's like i feel like a lot of musicians maybe more than any other craft um we live it we breathe it we are music so it's like why do i love music it's you know i just love being alive you know it's it's really there's not that much of a difference between who levi is and",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3365.27500325,
+      "endSec": 3368.07500325,
+      "text": "you know what what the music I produce is",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3369.42500325,
+      "endSec": 3374.61500325,
+      "text": "Beautifully said. I really like them. I've heard a lot of people answer. I haven't heard that one before.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3375.61500325,
+      "endSec": 3386.41500325,
+      "text": "But that is one of the reasons why I like asking it is because it is so difficult because it is really like trying to disconnect two fully enmeshed things, the musician and the music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3386.61500325,
+      "endSec": 3388.51500325,
+      "text": "Has anyone asked you why you love music?",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3388.51500325,
+      "endSec": 3389.61500325,
+      "text": "Oh yeah, all the time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3389.61500325,
+      "endSec": 3389.96500325,
+      "text": "Okay,",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3389.96500325,
+      "endSec": 3390.16500325,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3390.16500325,
+      "endSec": 3390.36500325,
+      "text": "gotcha.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3390.36500325,
+      "endSec": 3391.56500325,
+      "text": "change my answer every time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3392.76500325,
+      "endSec": 3396.21500325,
+      "text": "Maybe that's the answer. It's fluid. It's fluid.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3396.21500325,
+      "endSec": 3396.6030032500003,
+      "text": "Very much. It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3396.6030032500003,
+      "endSec": 3396.75300325,
+      "text": "You",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3396.75300325,
+      "endSec": 3396.90300325,
+      "text": "just killing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3396.90300325,
+      "endSec": 3409.968109359325,
+      "text": "know, there's so many different aspects to everything is, you know, like if you asked me that a different day, I would have probably had a different answer, right? Because the way we engage with music every day changes a little bit.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3409.968109359325,
+      "endSec": 3434.66700325,
+      "text": "It changes a little bit based off of, you know, like what I ate for breakfast, how I treated the cashier at, you know, when I went to the gas station to, you know, grab a drink or whatever. And just going back to the, you know, the Greeks and Pythagoras, everything is genuinely connected. And yeah, I think it's really beautiful and great and important necessary to acknowledge that.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3434.76700325,
+      "endSec": 3452.55900325,
+      "text": "Can't step in the same river twice. you know for sure yeah it's it's a it's a crazy thing and it is a wonderful thing and you know maybe maybe my answer today would be the reason why i love music is i get to talk to such cool people it just connects it is such an instant like oh we're both into this let's go",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3453.95900325,
+      "endSec": 3464.75900325,
+      "text": "right right yeah yeah it it opens it up so that like we can have a you know there's no pretense there's we can just we can just jump into it and you know have something that's real",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3465.56300325,
+      "endSec": 3467.1630032499997,
+      "text": "So where can people get in touch,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3467.21300325,
+      "endSec": 3478.81300325,
+      "text": "watch your videos, listen to your music? You can look up Levi McClain music theory on YouTube. I should know my YouTube handle. I think it's either Levi McClain or Levi McClain music.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3478.81300325,
+      "endSec": 3491.46300325,
+      "text": "I'll put the link in the bio too. Yeah, yeah, click on the link. You can find me there. You can find me on Instagram. I just put up a song for the first time ever. It's a song from that video.",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3491.46300325,
+      "endSec": 3499.05300325,
+      "text": "Yeah, yeah, yeah. uh the the it's it's just a little one minute uh music theory example that like i got like",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3499.05300325,
+      "endSec": 3516.6030032500003,
+      "text": "a Yeah. thousand comments saying to put it up on spotify because i never put up anything because i'm just like i'm so busy teaching i'm like i know i know i'm communicating this stuff so you guys can make really cool music with it but um uh i was i was beaten down enough to where i'm like okay fine released it on spotify so i guess i have some music on spotify now",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3516.8530032500003,
+      "endSec": 3523.75300325,
+      "text": "Fantastic. I will put it in my playlist. Awesome. Well, thank you so much for all the time. I loved love chatting",
+      "speaker": "Levi McClain"
+    },
+    {
+      "startSec": 3524.00300325,
+      "endSec": 3525.00300325,
+      "text": "Yeah, it was great meeting you.",
+      "speaker": "Levi McClain"
+    }
+  ],
+  "correctionsApplied": []
+}

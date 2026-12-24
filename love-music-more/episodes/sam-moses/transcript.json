@@ -1,0 +1,2880 @@
+{
+  "schemaVersion": "v1",
+  "slug": "sam-moses",
+  "title": "Filtering The Final Brick with Sam Moses (Kesha, Dolly Parton, Morgan Wade)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Filtering-The-Final-Brick-with-Sam-Moses-Kesha--Dolly-Parton--Morgan-Wade-e339v4v",
+  "contentStartSec": 169.812,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T02:49:26.656Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 169.812,
+      "endSec": 178.062,
+      "text": "What's good, everybody? Welcome back to Love Music More. I am Scoobert Doobert and joined with Sam Moses from Moses Mastering. Welcome to the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 178.262,
+      "endSec": 179.562,
+      "text": "Hi, thank you for having me.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 179.662,
+      "endSec": 191.652,
+      "text": "I'm so excited to talk about mastering and talk about your take on finishing records, putting that final polish on and just kind of... the ways that it looks song to song because i'm sure that you get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 191.652,
+      "endSec": 191.852,
+      "text": "Yeah.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 191.852,
+      "endSec": 195.202,
+      "text": "things that are super smashed super quiet everything",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 195.202,
+      "endSec": 195.402,
+      "text": "Yep.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 195.402,
+      "endSec": 200.402,
+      "text": "in between what's it look like just in terms of that initial workflow when you have a song hit your inbox yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 200.402,
+      "endSec": 213.752,
+      "text": "Well, at this stage, this will just be my opinion and observation of the last like 14 years. And then specifically once COVID hit, labels too and kind of everybody moved to this like very much single release and then social media kind of testing.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 213.752,
+      "endSec": 233.336,
+      "text": "of ideas so tiktok instagram has become huge for artists and labels to you know tease a song we're working on this song blah blah blah and then if it gets traction they'll they'll end up cutting it or sometimes spoiled magic it's already done and they're just building buzz which is smart because",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 233.336,
+      "endSec": 233.536,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 233.536,
+      "endSec": 238.186,
+      "text": "marketing is a lot of this industry but yeah so most of the time i say that because",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 238.932,
+      "endSec": 252.232,
+      "text": "most people are releasing singles and then i know at some point they're going to wrap that into an ep most likely then i know at some point they're going to wrap that into a record at some point and then i know at some point they'll probably do a deluxe record",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 252.53199999999998,
+      "endSec": 253.232,
+      "text": "Yes!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 253.232,
+      "endSec": 264.932,
+      "text": "so there's kind of this cycle like i'm in the process of the deluxe of a few different records right now that they started releasing this record a year and a half ago cycle of their plan was you know single",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 265.684,
+      "endSec": 293.98400000000004,
+      "text": "the single marketing single marketing okay now ep now we tour that okay momentum single single okay here comes the record okay now we've got momentum features on the deluxe okay here's the deluxe i say all that too because my main focus whether i get now at this stage a single or a record is to know that i need to make every song reach its full potential from day one and then also i need to keep in mind",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 294.452,
+      "endSec": 318.552,
+      "text": "that these will probably all end up on the same record and also end up being from different mixers, producers, etc, etc. So I have to keep in mind that sometimes I know that every song can't reach the same end potential as maybe the few sonically better songs. If you've mastered, worked in audio, you'll probably learn you can...",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 318.552,
+      "endSec": 340.88599999999997,
+      "text": "You can push certain songs and when I say push it's like compression or overall loudness. If it's really well put together, sourced, mixed, then it doesn't distort, it doesn't kind of fall apart when I push it a bit more or give it some saturation. When I get a song, it's always in the context of this will probably end up next to 10 to 15 other songs. And so I have to keep that in mind.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 340.88599999999997,
+      "endSec": 349.786,
+      "text": "I always have tons of notes in my sessions, you know, of what I did and kind of where we landed for loudness and compression, dynamic range,",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 349.786,
+      "endSec": 349.936,
+      "text": "What",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 349.936,
+      "endSec": 350.186,
+      "text": "and true",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 350.186,
+      "endSec": 352.58599999999996,
+      "text": "peak. does that look like? Are you putting those notes within the notes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 352.58599999999996,
+      "endSec": 352.83599999999996,
+      "text": "It's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 352.83599999999996,
+      "endSec": 352.936,
+      "text": "section",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 352.936,
+      "endSec": 353.13599999999997,
+      "text": "all in",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 353.13599999999997,
+      "endSec": 353.38599999999997,
+      "text": "of tools tracks?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 353.38599999999997,
+      "endSec": 359.186,
+      "text": "logic. And I have a unique workflow. So I started in a band and then that moved into.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 359.186,
+      "endSec": 385.29,
+      "text": "like the post-production into producing mixing and mastering kind of accidentally happened this was 15 16 years ago and my workflow for mastering became very much how I approached like mixing you know which is to me very creative busing aux parallels effects and when I got mastering and when I started we started sending stuff off when I was just producing or mixing",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 386.388,
+      "endSec": 411.4471606714629,
+      "text": "It just felt like there was such a disconnect in the creativity to me of like every other process stage of making a song felt creative, collaborative, communal. When it got to mastering, it just felt transactional. It was kind of how a lot of people feel like it's a mystery or like it's, you know, a fairy duster. It's whatever. And I really just think that equals it's misunderstood.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 411.4471606714629,
+      "endSec": 421.58,
+      "text": "And it's misunderstood because, in my opinion, the word mastering has been hijacked, which is kind of an extreme word, but hijacked and watered down to two bus processing.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 422.03000000000003,
+      "endSec": 422.48,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 422.48,
+      "endSec": 434.18,
+      "text": "So when we watered it down to that and more so when plug-in companies started saying this is mastering, meaning a limiter equals mastering, that really got us going down.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 434.18,
+      "endSec": 460.914,
+      "text": "kind of the confusing route of what a great master engineer can offer which to me is bringing peace of mind being able to listen to a mix having consumed so many records that are finished records that are out you know if you've studied those records and I think if you've done due diligence which I've learned over my career a lot of master engineers kind of stumble into it and then they kind of just like have massive imposter syndrome their whole career of like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 461.62,
+      "endSec": 474.52,
+      "text": "They don't really know why it's better. They don't know how to call something done. They don't have a process. They just kind of go with their gut and sometimes it works and sometimes it doesn't. And for me, I was just like, my brain likes to have systems.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 475.316,
+      "endSec": 495.71599999999995,
+      "text": "So I looked at other industries and thought, well, other industries have ways to call something done. And I've talked about either making a pizza before, depending on the type of pizza you want to make, there's a recipe in context. If you want to make Neapolitan, it's double O flour. Usually it's X amount of, you know, days to rise. It's a special water.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 495.71599999999995,
+      "endSec": 513.174,
+      "text": "It's a special temperature. If you follow that, you will indeed get the Neapolitan. Pizza, if you want deep dish, it's usually, you know, organic bread flour, it's a different method, different tomatoes, that'll get you that style. And so with art, I think for a long time.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 513.174,
+      "endSec": 534.9359999999999,
+      "text": "people have always done like well how do you actually know something's done how do i know when my song's done and really i simplified it to well if you're wanting to compete in the commercial market then we know the end product goal like the end goal is to compete in the commercial market they want to make money they want to make a living off of it okay so you got to play the game and the game is the commercial market usually",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 535.572,
+      "endSec": 555.572,
+      "text": "you can accept that that's what it is or you can try to do it another route the other route usually isn't profitable for people and that's not good or bad that's kind of the reality like i'm in the music industry an industry a billion multi-billion dollar industry it's about entertainment art and making money and the money you know funds all that so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 556.404,
+      "endSec": 569.654,
+      "text": "For me, I just started looking at commercially successful records many years ago, studying them more in depth than pretty much any master engineer I know at this stage, to be honest, like when I've talked to who were kind of mentor from afar and now peers,",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 569.804,
+      "endSec": 591.232,
+      "text": "I just broke everything down into studying what does 50 hertz and below do on all these records and 50 to 100 and 100 to 200 and, you know, here's the top 10 records and here's where the kick actually lives. Here's where the vocal lives. Here's where. You know, dynamic ranges, here's where loss is, here's where RMS is, here's where true peak is.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 591.232,
+      "endSec": 618.88,
+      "text": "and how those four correlate heavily into the end product you get and there are definite patterns within those four numbers when you're at final volume that definitely determine how well a song sounds how big it sounds how it's perceived and how it's going to translate i'm not really ready to share it on a podcast but like i have the sam meter workflow in logic which circles back to why do i work in logic",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 619.636,
+      "endSec": 628.286,
+      "text": "Because of my workflow, I cannot create the system and the way I blend parallel and or almost mix at mastering the",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 628.286,
+      "endSec": 628.536,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 628.536,
+      "endSec": 640.536,
+      "text": "tracks together, you know, and use my meter system that basically paints a picture without me really even needing to listen, which I never do. I love listening. That's why I got into this because I love records.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 640.536,
+      "endSec": 640.886,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.086,
+      "endSec": 652.202,
+      "text": "But at this stage, I have it so dialed in, especially if I can look at a frequency chart or an analyzer with it. To pretty much, I could tell you what a song sounds like and how compressed it is.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 652.202,
+      "endSec": 679.38,
+      "text": "and you know whether it's bass heavy or not or how dense it is by just looking at my meters and knowing how songs look you know with five or six numbers especially when I can look at the mix and that's how I get to the finished product it's as simple as every song starts at point a and we need to get to point b point b is the finished product that's coming out commercially to the world so point a mix I mean this is going to be the most simple way you can think about mastering",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 679.732,
+      "endSec": 685.132,
+      "text": "and you'll have the exclusive of it because i've probably never broken it down like this publicly yet it's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 685.132,
+      "endSec": 685.5319999999999,
+      "text": "fantastic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 685.5319999999999,
+      "endSec": 686.632,
+      "text": "in my book i'm writing actually",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 686.632,
+      "endSec": 687.0319999999999,
+      "text": "great cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 687.0319999999999,
+      "endSec": 688.832,
+      "text": "that's coming out um",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 688.832,
+      "endSec": 694.232,
+      "text": "usually we do the plugs at the end but where do people find where do people find the book like you got a website or on your instagram or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 694.232,
+      "endSec": 698.0319999999999,
+      "text": "you'll know on my instagram so it's called finishing records um",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 698.0319999999999,
+      "endSec": 698.632,
+      "text": "love it great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 698.632,
+      "endSec": 698.982,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 698.982,
+      "endSec": 699.432,
+      "text": "title yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 699.432,
+      "endSec": 718.746,
+      "text": "in it is the final chapter is how i master and i you know i've written it a thousand different ways but i simplified it to The mix starts at point A. We've got to get to point B, which is finished. People go, well, how do I know it's finished? Finished is the commercial market genre you're working in for 99% of people. It's Justin Bieber",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 718.746,
+      "endSec": 718.996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 718.996,
+      "endSec": 728.596,
+      "text": "song. It's Katy Perry. It's whoever you want it to be. So I measure mix A and I look at DR, Lust, True Peak, RMS.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 729.364,
+      "endSec": 742.914,
+      "text": "you know those things you know you can read those numbers and when i talk lust really i'm just doing momentary in the course on average because that's usually the loudest part and then you can measure um you know point b your your hit song you're chasing which",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 742.914,
+      "endSec": 743.164,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 743.164,
+      "endSec": 745.164,
+      "text": "everybody's chasing a song usually even",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 745.164,
+      "endSec": 745.464,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 745.464,
+      "endSec": 750.214,
+      "text": "if they're like we don't have any references i'll send it back like well we actually wanted it to be like this you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 750.214,
+      "endSec": 750.464,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 750.464,
+      "endSec": 750.614,
+      "text": "know",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 750.614,
+      "endSec": 751.0640000000001,
+      "text": "Yeah, right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 751.0640000000001,
+      "endSec": 751.264,
+      "text": "that",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 751.264,
+      "endSec": 751.414,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 751.414,
+      "endSec": 752.264,
+      "text": "would have been great",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 752.264,
+      "endSec": 752.664,
+      "text": "That would have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 752.664,
+      "endSec": 752.714,
+      "text": "to",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 752.714,
+      "endSec": 752.764,
+      "text": "helped.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 752.764,
+      "endSec": 753.264,
+      "text": "know from so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 753.264,
+      "endSec": 753.514,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 753.514,
+      "endSec": 756.884,
+      "text": "i always do deals i'm like are you sure there's no references and they're",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 756.884,
+      "endSec": 757.184,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 757.184,
+      "endSec": 760.134,
+      "text": "like oh yeah well we were jamming this 12 song playlist you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 760.134,
+      "endSec": 760.534,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 760.534,
+      "endSec": 760.884,
+      "text": "know but",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 760.884,
+      "endSec": 761.3340000000001,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 761.3340000000001,
+      "endSec": 762.284,
+      "text": "like great thank you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 762.284,
+      "endSec": 792.132,
+      "text": "Yeah. I've got some big news everybody. My vinyl record is out. We didn't make a ton of these so these guys are going to sell out and I'd love for you to get your hands on one of them because they're so dope and it comes with a whole bunch of like liner notes and pictures and you know special stuff the things that really went into making this record and I want you to get your hands on it so go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the show notes or the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 801.72700125,
+      "endSec": 808.67700125,
+      "text": "So thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 809.45700125,
+      "endSec": 828.8570012499999,
+      "text": "But anyway, you know, you get a measurement of the final product. So now it's a matter of how do we go from A to B. And that's where to me the skill set of mastering comes in and the actual technical side of, well, you know, how does compression impact RMS? How does, you know, EQ impact all those things, RMS loss, you know, true peak.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 828.8570012499999,
+      "endSec": 835.40700125,
+      "text": "And so there's a lot more that goes into it that I explain in the book and we don't have time today, but essentially I have honestly.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 836.27300125,
+      "endSec": 853.6550012499999,
+      "text": "made mastering into a very simple process that if you can figure out where you start and you know where you need to end which everybody pretty much does and you kind of do the due diligence of measuring and then you learn the skill set which is the hard part the 10 000 hours to",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 853.6550012499999,
+      "endSec": 854.1550012499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 854.1550012499999,
+      "endSec": 879.85500125,
+      "text": "get you from a to b it really makes a lot of sense to me and it's not very complicated 14 15 years into it i say that's not very complicated you know i kind of approach mastering and that's circling back to like the first question of you know when a song comes in a single whatever it's it's keeping all that in mind so the first song that comes in from an artist i make those measurements where's it at dr rms lofts true peak you know",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 880.46500125,
+      "endSec": 893.56500125,
+      "text": "and i'll write that down in logic and then that becomes kind of like our starting point you know i'll have a conversation up front are there more singles do you think it's going to roll into an ep you know a record and usually they're like oh yeah we yeah that's our goal you know",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 893.56500125,
+      "endSec": 893.61500125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 893.61500125,
+      "endSec": 899.61500125,
+      "text": "we may not have the money or we don't know what that looks like but yes you know almost every artist of course they want to keep making records you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 899.61500125,
+      "endSec": 899.96500125,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 899.96500125,
+      "endSec": 918.6388700164042,
+      "text": "know why not that's why they're doing it So, you know, that becomes kind of like for me that context and boundaries are rules in which I know I need to stay within. So we get that first song through the door. It's usually very close to the reference they were chasing and then I'll write that down and then that becomes my point A and B.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 918.6388700164042,
+      "endSec": 923.17700125,
+      "text": "So anything else that comes in, I know, OK, I don't want to overshoot point B, but",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 923.17700125,
+      "endSec": 923.7270012500001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 923.7270012500001,
+      "endSec": 926.4770012500001,
+      "text": "next song that comes in, I'm not going to make even louder.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 927.21700125,
+      "endSec": 927.21700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 927.21700125,
+      "endSec": 927.66700125,
+      "text": "like you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 927.66700125,
+      "endSec": 928.21700125,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 928.21700125,
+      "endSec": 951.66700125,
+      "text": "know we're not gonna make it super bassy when the first one's not unless there is very specifically sometimes you will have artists and this is kind of shifting where they just don't care because we really do live in a a playlist type of like industry there's this kind of wrestling right now i see where people are making records again where it's like top to bottom intentionality meaning they hit they want you to hit play and go through all 12 songs you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 952.24100125,
+      "endSec": 972.51900125,
+      "text": "But then there's also this rub of like, well, the consumer, usually we have a lot of data, they don't listen that way. They do playlists, they do curated playlists, you know, they're going Spotify and Spotify will say whatever, you know, your mood or here's your songs and it's 30 random artists. and that's how we know usually new artists get discovered is",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 972.51900125,
+      "endSec": 972.91900125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 972.91900125,
+      "endSec": 973.76900125,
+      "text": "via or you know organic",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 973.76900125,
+      "endSec": 979.86900125,
+      "text": "Has that affected the way that you think about mastering? Especially if you look back across this 15-year career,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 979.86900125,
+      "endSec": 980.01900125,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 980.01900125,
+      "endSec": 982.41900125,
+      "text": "that wasn't really the case 15 years ago.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 982.41900125,
+      "endSec": 982.71900125,
+      "text": "right correct",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 982.71900125,
+      "endSec": 990.76900125,
+      "text": "It very much is the case now. Has that changed any amount of just like the way that you think about it or listening to it in that like 12-song playlist maybe of references?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 990.76900125,
+      "endSec": 1009.9250012499999,
+      "text": "yeah i mean it it changes in that most people Whether they know what they're saying or not, at the end of the day, they want the song to be very competitive and loud, you know, and whether that's good or bad. And when we say loud, we're just talking about compression. We're saying a song is more loud more often on average.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1009.9250012499999,
+      "endSec": 1033.37500125,
+      "text": "That is essentially what compression is doing. It's lowering the peaks and it's raising the valleys to more of a brick. That is compression. It's not really volume. It's actually at the end of the day, compression and or limiting is making it quieter because it's lowering that peak that what was loud up here is now down here. It's just we all use makeup gain or auto gain so then it cranks it back up.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1033.37500125,
+      "endSec": 1040.17500125,
+      "text": "So then we think it's louder, but what's really it's just all more louder and more consistent all",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1040.17500125,
+      "endSec": 1041.2250012499999,
+      "text": "Across an",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1041.2250012499999,
+      "endSec": 1042.27500125,
+      "text": "of here. Sorry.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1042.27500125,
+      "endSec": 1043.2250012499999,
+      "text": "average,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1043.2250012499999,
+      "endSec": 1043.4750012499999,
+      "text": "Right.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1043.4750012499999,
+      "endSec": 1044.12500125,
+      "text": "yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1044.12500125,
+      "endSec": 1075.79300125,
+      "text": "So technically it's actually quieter, but that's another day. and that's all fine like i'm not i make really compressed records all the time that's what i grew up on listening didn't have a problem with it before i knew what that was you know so it's not a problem now i always honor the art if they want dynamics and they know kind of what that means we do that if they want to blend i know where that lands you know if they want compression i know where that lands they want loudness so to answer your question yes i usually lean more compressed and loud because it's probably going to end up on a playlist",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1076.01700125,
+      "endSec": 1094.19100125,
+      "text": "that is also by usually other engineers or mixers that have already compressed it because people like the way that sounds they like the energy they like the consistency it's what they grew up listening to a lot like me and so anything that's way far different often feels quote unquote wrong it's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1094.19100125,
+      "endSec": 1094.44100125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1094.44100125,
+      "endSec": 1117.24100125,
+      "text": "not wrong but for someone growing up who listened to lots of compressed records and for a lot of time like i listened to illegal downloads you know just the worst encoding so like distortion is just how i thought songs sounded and then social media really reinforced that especially tiktok because early on in tiktok and i should measure this again it's been a while but tiktok would just auto gain your your song when you would use it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1117.6490012499999,
+      "endSec": 1124.49900125,
+      "text": "So I genuinely have this theory where I think TikTok actually shaped the distorted hyper pop 808 sound because",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1124.49900125,
+      "endSec": 1124.79900125,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1124.79900125,
+      "endSec": 1146.3990012499999,
+      "text": "when people started uploading their songs that were not distorting in the bottom end when TikTok started, you would play it back on TikTok and it would automatically just fuzz out because they added like a gain clipper to enhance it or something. And I genuinely think like that. This would have been like six, seven years ago. There was a dramatic shift to where I think people were so unaware.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1146.3990012499999,
+      "endSec": 1175.45900125,
+      "text": "that songs can sound different from your social media to if you listen to it if you have the original wave it's not distorting but on social media it's distorting so then they go well that's cool so now i want my 808s to distort so then they distort it in that then it go through tiktok again so now you've got like distortion on distortion and that really i think shaped where we are with like hyper pop and a lot of kind of the low-end 808 distortion sounds that are in pop and rap i genuinely have this like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1175.88900125,
+      "endSec": 1194.75700125,
+      "text": "It's conspiracy slash I feel like proven theory that TikTok has shaped sonically the record. so you know i believe you know most people have the best chance when we compress the record so when i think about where they're gonna be consuming records or the audience it's probably going to be on spotify and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1194.75700125,
+      "endSec": 1195.2070012499998,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1195.2070012499998,
+      "endSec": 1216.56500125,
+      "text": "it's always so funny because my clients like 99 of them only talk about spotify like never not never rarely apple or youtube even though youtube is like i'm gonna this will be probably a misquote but i thought i read somewhere like youtube was actually the most consumed to place for music like in the world because of internationally it's easier to get youtube than spotify you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1216.56500125,
+      "endSec": 1239.11500125,
+      "text": "I understand that. know people are always concerned about spotify so i feel like i've become an expert in spotify and what it does you know in the coding process of normalization and how that interacts and you know they're always shifting things so i'm always measuring things you know i think that's all important that's part of a master engineer's job is to know these things in order to bring peace of mind to the client that when their song comes out",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1239.05700125,
+      "endSec": 1241.60700125,
+      "text": "out it's gonna still be intact and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1241.60700125,
+      "endSec": 1241.85700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1241.85700125,
+      "endSec": 1265.4570012499998,
+      "text": "represent as close as possible to what we were all hearing and knowing what that algorithm is probably going to do to their song and when i earn the trust and explain that to people you know they're cool with it and then it comes out and they're like you're absolutely right like sounds great it's louder than most which it technically isn't but it's just i know how to make songs pop out and i want to say too at the same time",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1266.1290012499999,
+      "endSec": 1284.02900125,
+      "text": "i have plenty of big songs that are quiet you know like it's important but not important and i always tell the client like the most important thing is a are you stoked on the song like because if you're not you're not going to sell it like you've got to be confident in the song so that's always my number one goal is like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1284.52900125,
+      "endSec": 1311.52900125,
+      "text": "you know confidence over like sonic perfection so in my gut if i'm like oh it's a little muddy but like oh my gosh it's exactly how i want it this is the song it's good it sounds great everywhere in all my systems you know then i am stoked and in my gut i'm thinking you know yeah where it is it's gonna sound good pretty much everywhere it's their art i'm just the medium i want them to be stoked on it and you know then they'll sell it and then outside of that it's you know you got to have great marketing",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1312.36900125,
+      "endSec": 1322.9190012499998,
+      "text": "You know, great marketing, pushing the song always. I will always take like a great marketing plan and a decent song over, you know, a great song with no marketing.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1323.1690012499998,
+      "endSec": 1323.76900125,
+      "text": "interesting i've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1323.76900125,
+      "endSec": 1324.76900125,
+      "text": "If you want.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1324.76900125,
+      "endSec": 1331.4190012499998,
+      "text": "seen a lot of people spend a lot of money on some pretty bad songs i feel like there's a there's at least a a floor that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1331.4190012499998,
+      "endSec": 1331.46900125,
+      "text": "Yeah.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1331.46900125,
+      "endSec": 1341.31900125,
+      "text": "you have to meet like an entry fee of the song needs to be at least at least not necessarily like great in the like it could stand up against hotel california or something like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1341.0730012499998,
+      "endSec": 1341.0730012499998,
+      "text": "right",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1341.0730012499998,
+      "endSec": 1341.17300125,
+      "text": "like it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1341.17300125,
+      "endSec": 1341.3230012499998,
+      "text": "right",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1341.3230012499998,
+      "endSec": 1344.42300125,
+      "text": "a classic it doesn't have to be like that it can be goofy as hell but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1344.42300125,
+      "endSec": 1344.67300125,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1344.67300125,
+      "endSec": 1348.37300125,
+      "text": "it has to have an it factor to the song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1348.37300125,
+      "endSec": 1348.5730012499998,
+      "text": "it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1348.5730012499998,
+      "endSec": 1348.67300125,
+      "text": "something",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1348.67300125,
+      "endSec": 1368.22300125,
+      "text": "has to have something sticky or marketable i would almost be like well they probably then had bad marketing because like a lot of money doesn't equal good marketing we know that yeah you could drop 100 grand into a song and it go nowhere but you spent it with a bad pr company you put it all in a music video that wasn't important instead of doing 100 five second tiktoks like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1369.2330012500001,
+      "endSec": 1398.13300125,
+      "text": "to me money doesn't always uh equivalent to good marketing you could have great marketing with a thousand bucks that can go a long way especially knowing social media is free you know to create the content so but yeah i mean it's got to be got to be something that the general public would be interested in and that usually does i mean at the end of the day there's something cool about it if it's sonically or there's a catchy lyric or it's viral or it's shocking that's a lot of shock you know we",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1397.9370012499999,
+      "endSec": 1400.23700125,
+      "text": "you know we've we've moved into a lot of lyric shock you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1400.23700125,
+      "endSec": 1400.48700125,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1400.48700125,
+      "endSec": 1400.58700125,
+      "text": "know",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1400.58700125,
+      "endSec": 1400.6370012500001,
+      "text": "think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1400.6370012500001,
+      "endSec": 1400.78700125,
+      "text": "over time",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1400.78700125,
+      "endSec": 1405.9370012499999,
+      "text": "those shock songs though are pretty ephemeral it can launch somebody it can it can turn them into a career but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1405.9370012499999,
+      "endSec": 1406.4370012499999,
+      "text": "100",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1406.4370012499999,
+      "endSec": 1412.28700125,
+      "text": "like somebody that like lil nas x somebody might say is shock but like those are good songs produced",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1412.28700125,
+      "endSec": 1412.9370012499999,
+      "text": "oh great song",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1412.9370012499999,
+      "endSec": 1415.3870012500001,
+      "text": "in interesting ways and like you know what i mean like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1415.3870012500001,
+      "endSec": 1417.48700125,
+      "text": "yeah i'm not saying shock is negative all",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1417.48700125,
+      "endSec": 1418.08700125,
+      "text": "yeah i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.08700125,
+      "endSec": 1418.28700125,
+      "text": "of them",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1418.28700125,
+      "endSec": 1418.3870012500001,
+      "text": "am",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.3870012500001,
+      "endSec": 1418.48700125,
+      "text": "are shock",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1418.48700125,
+      "endSec": 1418.6370012500001,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.6370012500001,
+      "endSec": 1421.71100125,
+      "text": "was I'm not here to it's not my art I'm",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1421.71100125,
+      "endSec": 1422.21100125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1422.21100125,
+      "endSec": 1429.6110012499998,
+      "text": "just one little medium filter in which hopefully to bring peace of mind to tell you when your art comes out it's going to sound good everywhere that's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1429.6110012499998,
+      "endSec": 1430.1110012499998,
+      "text": "Love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1430.1110012499998,
+      "endSec": 1430.71100125,
+      "text": "my only goal",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1430.71100125,
+      "endSec": 1430.8610012499998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1430.8610012499998,
+      "endSec": 1436.6110012499998,
+      "text": "whether you want to say I mean there are times where I've drawn the line where for me I'm like it's a razor yeah yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1436.6110012499998,
+      "endSec": 1437.21100125,
+      "text": "Yeah. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1437.21100125,
+      "endSec": 1437.41100125,
+      "text": "and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1437.41100125,
+      "endSec": 1437.76100125,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1437.76100125,
+      "endSec": 1447.64100125,
+      "text": "in my gut or sexist thing where I'm like I can't like I'm not gonna do that so I just I don't even comment though like I just say you it's not a good fit find",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1447.64100125,
+      "endSec": 1448.14100125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1448.14100125,
+      "endSec": 1449.24100125,
+      "text": "someone else",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1449.24100125,
+      "endSec": 1449.39100125,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1449.39100125,
+      "endSec": 1450.19100125,
+      "text": "i would get that i",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1450.19100125,
+      "endSec": 1450.39100125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1450.39100125,
+      "endSec": 1463.5410012500001,
+      "text": "don't i have a mantra in my life that has taken me very far in all of life but mastering which is like engage or manage so i've filtered everything through engage or manage do i want to engage in this which means like heavy investment",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1464.24100125,
+      "endSec": 1483.94100125,
+      "text": "you know reconnoissance question or do i just need to manage this meaning like it's a top view i'm not emotionally invested i'm not judging and 99 of the time everything is managed like rarely do you need to engage and bring in your personal in my opinion my my personal beliefs at the end of the day 99.9 of the time do not play a factor until",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1483.94100125,
+      "endSec": 1484.39100125,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1484.39100125,
+      "endSec": 1491.87100125,
+      "text": "something comes across the desk which is only like three or four times in 14 years where it's like I can't touch that like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1491.87100125,
+      "endSec": 1492.3210012499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1492.3210012499999,
+      "endSec": 1499.20500125,
+      "text": "it is so far offensive or insensitive. that i just i can't support that and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1499.20500125,
+      "endSec": 1499.80500125,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1499.80500125,
+      "endSec": 1522.80500125,
+      "text": "it's probably still art to somebody but at this stage like point zero zero zero zero zero one percent you know of what's come across my desk most what comes across my desk is awesome and the people are awesome there's nothing cooler than music well than art because these songs don't exist and then they appear like out of the abyss people pull them out of the ether or from the lord or the universe or wherever they believe it comes from",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1522.83300125,
+      "endSec": 1522.83300125,
+      "text": "um",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1522.83300125,
+      "endSec": 1522.83300125,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1522.83300125,
+      "endSec": 1542.1330012499998,
+      "text": "that they're pulling things that didn't exist then we you know tangibly put music to instrumentation and then i get to be a part of that and then it's like you know as far as i know it's it's just always there forever it's eternal and to play a part in that whether it's a brand new artist or a bigger artist now like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1542.89700125,
+      "endSec": 1555.14700125,
+      "text": "every song to me is so so so special that I get to participate in that creation process and know that forever and even now I have two kids like it's they'll get to know like these are the records dad worked on",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1555.14700125,
+      "endSec": 1555.24700125,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1555.24700125,
+      "endSec": 1569.69700125,
+      "text": "you know and and like that is very special and I think it's important to participate in things like that in the creation process I think gives a lot of fulfillment to me and others and that's why I still get stoked like 14 years into this",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1570.25700125,
+      "endSec": 1570.60700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1570.60700125,
+      "endSec": 1575.10700125,
+      "text": "you know a lot of people ask like what are you so excited to work on and I'm like anything anything",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1575.10700125,
+      "endSec": 1575.4070012500001,
+      "text": "Dude,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1575.4070012500001,
+      "endSec": 1575.60700125,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1575.60700125,
+      "endSec": 1579.95700125,
+      "text": "that's one of the things I'm most jealous about for a mastering engineer such as yourself.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1579.95700125,
+      "endSec": 1580.25700125,
+      "text": "oh",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1580.25700125,
+      "endSec": 1583.30700125,
+      "text": "You're able to work on so much music. You have like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1583.30700125,
+      "endSec": 1584.05700125,
+      "text": "yeah absolutely that's yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1584.05700125,
+      "endSec": 1585.30700125,
+      "text": "best perch imaginable",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1585.30700125,
+      "endSec": 1585.80700125,
+      "text": "it's kind of",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1585.80700125,
+      "endSec": 1585.9070012500001,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1585.9070012500001,
+      "endSec": 1586.10700125,
+      "text": "crazy",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1586.10700125,
+      "endSec": 1586.20700125,
+      "text": "music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1586.20700125,
+      "endSec": 1599.46300125,
+      "text": "it's just I love finishing things so like i i can see it now like when i was a kid i loved like checklists and like school is just like i would beg the teachers can you give me a syllabus for a whole year like just let me just plow through that",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1599.4160024999999,
+      "endSec": 1599.6660024999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1599.6660024999999,
+      "endSec": 1619.9960025,
+      "text": "you know most of them wouldn't but you need to you know go through i'm like no just give me every book every project like and in six weeks i'll be done like let me just be done and some when i got to college teachers were more like here's the year syllabus and i'd be like sweet see in two months like the whole year is going to be done outside of tests And some like group group projects that I can't do on my own.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1619.9960025,
+      "endSec": 1620.5460025,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1621.3500025,
+      "endSec": 1630.2500025,
+      "text": "you know when i got into mastering i was like it's probably a dopamine hit on some level for sure of like oh i get to be at the end and finish a record every day and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1630.2500025,
+      "endSec": 1630.7500025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.7500025,
+      "endSec": 1647.8660025,
+      "text": "then it's like it's something new it's a new team every day and over the years like i built up consistent clients and labels so there's similar teams but you know the personnel behind it changes new producer new writer new artist new songwriter and yeah for me it's like never boring there's never a dull day in mastering like it's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1647.8660025,
+      "endSec": 1648.3660025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1648.3660025,
+      "endSec": 1648.5660025,
+      "text": "always",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1648.5660025,
+      "endSec": 1648.9160024999999,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1648.9160024999999,
+      "endSec": 1670.8660025,
+      "text": "shifting it's always you know i feel like i've always got to be doing due diligence of studying the records that are out and and one of the biggest joys as i've done this longer because i'm like an old fart now it feels like because i'm i turned 37 which is young but i'm old in music years especially for artists a lot of time you know there's so many clients i have that were like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1671.6860025,
+      "endSec": 1693.2360025,
+      "text": "you know 10 years old when i started you know they didn't exist like i tell people that all the time within my business you know like you get really concerned you know it's important to build a client list an artist and blah blah but like at some point seven years ago i went through this transition where like a lot of my clients just quit they had made their three",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1693.2360025,
+      "endSec": 1693.3360025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1693.3360025,
+      "endSec": 1693.9860025,
+      "text": "records they",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1693.9860025,
+      "endSec": 1694.3860025,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1694.3860025,
+      "endSec": 1695.6860025,
+      "text": "were 37 it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1695.6860025,
+      "endSec": 1696.0860025,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1696.0860025,
+      "endSec": 1703.3620025,
+      "text": "worked as far as they wanted to they had kids and they're done and then i was like oh wait a second i see this kind of like ripple and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1703.3620025,
+      "endSec": 1704.1120025,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1704.1120025,
+      "endSec": 1726.2620024999999,
+      "text": "even studio shutting down not even because they went out of business just when i met the guys they were 50 and now they're 62 and they're retiring you know so they shut that's a whole book gone of business so now a lot of my clients you know like i didn't know them five years ago and they weren't even making records like some of the young belmont students that i love working with they're 18 you know like that's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1726.2620024999999,
+      "endSec": 1726.7120025,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1726.7120025,
+      "endSec": 1729.0120024999999,
+      "text": "great like i can almost be their parent you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1729.0120024999999,
+      "endSec": 1729.4120025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1729.4120025,
+      "endSec": 1729.6120025,
+      "text": "know",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1729.6120025,
+      "endSec": 1729.8120025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1729.8120025,
+      "endSec": 1734.4120025,
+      "text": "i'm like i am what 19 years older than them which is crazy to say out loud",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1734.4120025,
+      "endSec": 1734.4620025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1734.4620025,
+      "endSec": 1750.0620025,
+      "text": "but you know like these young young they're adults young adults i hate calling kids because they're not they're smart and smarter than i was it keeps me young on some level but keeps me having to do due diligence and they're always sending me references this is what's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1750.0620025,
+      "endSec": 1750.1120025,
+      "text": "The",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1750.1120025,
+      "endSec": 1750.2120025,
+      "text": "fun",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1750.2120025,
+      "endSec": 1751.4020025,
+      "text": "best. best yes the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1751.4020025,
+      "endSec": 1751.8020025,
+      "text": "i'm",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1751.8020025,
+      "endSec": 1751.9520025,
+      "text": "best",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1751.9520025,
+      "endSec": 1752.1520025,
+      "text": "like who's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1752.1520025,
+      "endSec": 1752.4020025,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1752.4020025,
+      "endSec": 1756.6520025,
+      "text": "that you know like who's you know when i talk about hyper pop i'm like so deep",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1756.6520025,
+      "endSec": 1756.7020025,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1756.7020025,
+      "endSec": 1757.1020025,
+      "text": "in hyper pop",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1757.1020025,
+      "endSec": 1757.3520025,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1757.3520025,
+      "endSec": 1775.6520025,
+      "text": "you know it's kind of relatively new and it's gained speed and then it's kind of bled into all the genres but you know i discovered a lot of that six seven years ago via tiktok via some young clients that i got connected with and forever grateful because it's always just like oh wow i didn't know that was possible you know i never thought about",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1776.2620024999999,
+      "endSec": 1789.5620025,
+      "text": "and they're doing it on accident pushing into digital clipping or whatever plug you know there's no rules ever really i mean there's techniques that seem to yield a certain end product so that's kind of good to know but then out of that it's like go create yes",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1789.5620025,
+      "endSec": 1794.8120025,
+      "text": "yeah well and and luckily those techniques that yield that end product are fairly flexible like you can incorporate",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1794.8120025,
+      "endSec": 1795.1120025,
+      "text": "they",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1795.1120025,
+      "endSec": 1795.1620025,
+      "text": "a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1795.1620025,
+      "endSec": 1795.5120024999999,
+      "text": "are yes",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1795.5120024999999,
+      "endSec": 1797.5120024999999,
+      "text": "digitally clipped 808 and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1797.5120024999999,
+      "endSec": 1797.8620025,
+      "text": "yes",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1797.8620025,
+      "endSec": 1811.2100025,
+      "text": "then like have a really crisp vocal too and it's like hey this now this sounds like top 40 like before it might not have and that sounds like i've been watching the hyper pop where it almost is less of a genre now and just is part of pop like it just like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1811.2100025,
+      "endSec": 1811.4600025,
+      "text": "yes",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1811.4600025,
+      "endSec": 1812.4100025,
+      "text": "the beast swallowed it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1812.4100025,
+      "endSec": 1833.8880024999999,
+      "text": "i mean i love what i do i still love what i do talking about mastering i just adore it like it's i wake up every day just so so so dang grateful to have work to have anything come across the desk and i've been doing this long enough now too where some of the bigger artists you know or some things that have won awards like I started with those artists when they were zero,",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1833.8880024999999,
+      "endSec": 1841.0880025,
+      "text": "Yeah, you cool. know, like they were that came across the desk, no following, no, no first song.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1841.8300024999999,
+      "endSec": 1856.1300025,
+      "text": "you know and they do a song and then they do three and then we do an ep and they're gaining oh and now a label's entering now distribution and then six years later you know the record's gold the record platinum blah blah now they're nominated and now they're writing co-writing so now their circle you know and we've kind of all done",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1856.1300025,
+      "endSec": 1856.2800025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1856.2800025,
+      "endSec": 1867.1300025,
+      "text": "this together and the mixers we've all done this that's why i get excited about anything that comes across it's almost like a lottery ticket every day i like work on something like oh there's another i just bought another ticket you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1867.1300025,
+      "endSec": 1867.2300025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1867.2300025,
+      "endSec": 1867.6800025,
+      "text": "know like you just never",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1867.6800025,
+      "endSec": 1867.8800025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1867.8800025,
+      "endSec": 1871.8800025,
+      "text": "know there's some songs that you know got real big that I'm like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1871.8800025,
+      "endSec": 1872.0800024999999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1872.0800024999999,
+      "endSec": 1872.5300025,
+      "text": "I would never",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1872.5300025,
+      "endSec": 1872.8800025,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1872.8800025,
+      "endSec": 1875.8300024999999,
+      "text": "pin that to be that way not",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1875.8300024999999,
+      "endSec": 1876.0300025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1876.0300025,
+      "endSec": 1880.0540025,
+      "text": "a negative way just like it is so unpredictable for",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1880.0540025,
+      "endSec": 1880.5040024999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1880.5040024999998,
+      "endSec": 1886.1040025,
+      "text": "the most part of what will pop off and that to me is kind of fun i think for artists that frustrates the heck",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1886.1040025,
+      "endSec": 1886.1540025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1886.1540025,
+      "endSec": 1886.6040025,
+      "text": "out of them and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1886.6040025,
+      "endSec": 1886.7540024999998,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1886.7540024999998,
+      "endSec": 1903.7040025,
+      "text": "i try to help my clients i think that's why my clients come back they they know i'm playful you know like i'm curious about the process i'm always learning i'm always engaging i'm always like yeah let's think about that let's try that let's dial that in uh you know i always tell my clients know like the no leads the yes that's my other mantra of like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1904.1020025,
+      "endSec": 1928.3520025,
+      "text": "if you want to run a v3 with more bass we're doing it and if you go back and go no v2 was it or v1 was it you know sometimes i had it today my client was like oh i'm sorry for being such a pain in the butt i want v1 and we ran v3 you know three and i said no to know that we ran went down those routes and i and i tell everybody like v1 when i send it back like i'd be so proud for it to come out",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1928.6780025,
+      "endSec": 1928.9780025,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1928.9780025,
+      "endSec": 1939.4280025,
+      "text": "I will not send something back that I am unsure on because to me, like if you are guessing, you're not mastering. Like I really believe that and that kind of.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1939.4280025,
+      "endSec": 1965.0600024999999,
+      "text": "confuses people sometimes like well how do i start then and it's like well start studying records like start doing the work you know so you're not guessing how do you not guess on any other thing in life you do the work you start putting in the reps you talk to people you learn you fail if we do like a v3 and we circle back to v1 like with a client day she said i'm such a pain in the butt i'm so sorry no absolutely not like this is the fun part that's the other thing i'm always like we're at like 98",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1966.1500025,
+      "endSec": 1966.1500025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1966.1500025,
+      "endSec": 1988.1500025,
+      "text": "like I get to be a part of this fun two percent or sometimes it's like 15 percent but most time it's like we're pushing it a little bit and you know I always tell the client like this is the fun taste this is you know in food I love food I love cooking like what type of salt are we using you know is it tasting salt is it coarse salt is it sea salt because it all pushes it a different direction your experience and taste",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1989.0620025,
+      "endSec": 1999.1120025,
+      "text": "and that's to me a bit of like i deliver v1 that i'm stoked on i feel like it is showing off the mixes doing well i feel like it translates and competes and then from there we're tasting we're",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 1999.1120025,
+      "endSec": 1999.4120025,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1999.4120025,
+      "endSec": 2005.9620025,
+      "text": "and sometimes like what if it's a little more spicy i'm like great and they're like oh it's way spicy you blew out my palate you know like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2006.7580025,
+      "endSec": 2015.2080025,
+      "text": "step back or you know actually i don't want this song to be spicy we'll go back to so anyway that's where my brain goes there's a high correlation of food and and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2015.2080025,
+      "endSec": 2015.6580024999998,
+      "text": "It's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2015.6580024999998,
+      "endSec": 2016.6080025,
+      "text": "music for me",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2016.6080025,
+      "endSec": 2032.8580025,
+      "text": "I see the through lines. Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2032.8580025,
+      "endSec": 2059.2900025,
+      "text": "screen right you click on the dot dot dot on spotify under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all this stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.5900025,
+      "endSec": 2066.7900025,
+      "text": "Thank you so much. And here's the rest of the episode. So you can't dangle out the carrot of studying Spotify without me picking that up at some",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2066.7900025,
+      "endSec": 2066.9900024999997,
+      "text": "Yeah,",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2066.9900024999997,
+      "endSec": 2067.2900025,
+      "text": "point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2067.2900025,
+      "endSec": 2067.4900024999997,
+      "text": "right",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2067.4900024999997,
+      "endSec": 2088.1900025,
+      "text": "I'm really curious about, you don't have to give any secrets or anything necessarily, but the mindset, the methodology, like how do you go about saying, okay, just like probably somebody who's writing for chamber music went into the chambers and listened to their music. It's like, okay, this is what I probably should do for my next composition or whatever. The analogous thing, how do you go about it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2088.1900025,
+      "endSec": 2091.9880024999998,
+      "text": "What have you been, what is it that's like differentiated?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2091.9880024999998,
+      "endSec": 2117.7380025,
+      "text": "you know shout out in theory to iStop like RX11 came out with stream preview and I was part of that beta testing and and giving ideas to that and I brought a large body of work and education to that testing of saying like hey and Bill we had him on my old podcast he's a big fan of kind of the work I was doing and whatnot you know I love Bill he's awesome and he helps develop amazing tools and then",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2117.5420025,
+      "endSec": 2124.2920025,
+      "text": "And then brought me on for beta in this latest stream preview. I brought a lot of my, you know, 14 years of observations, you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2124.2920025,
+      "endSec": 2130.2420025,
+      "text": "Yes. know, because I really grew up on a Spotify. most my music's on spotify not on cd like or vinyl so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2130.2420025,
+      "endSec": 2130.6420024999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2130.6420024999998,
+      "endSec": 2147.8920024999998,
+      "text": "digital is really my expertise on some level i just brought to the table to them like when i measure this song on a playlist it's measuring this but on the artist page it measures this and on the single release it measures this it is not linear normalization is not linear",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2148.7100025,
+      "endSec": 2159.4100025,
+      "text": "And then when you get into third-party apps that don't even have normalization, you throw in a curveball. So that's like TV, you know, web apps, Sonos. There's so many third-party apps that don't even do normalization.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2159.4100025,
+      "endSec": 2183.7380025,
+      "text": "so that really should make you at the end of the day go i'm gonna run this song essentially as hot to zero as i feel comfortable doing which is usually to zero and then i'm going to compress it so it's more loud more often so when it is on all those very public devices like restaurants grocery stores sonos it doesn't use normalization so like if you are subscribing to kind of",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2184.2940025,
+      "endSec": 2204.3940025,
+      "text": "a lot of the the noise that has been on the internet about master to this level and this or even if you unfortunately if you follow spotify's guidelines because they'll say like we play back negative 14 fs try to do that and try to not over do negative two db true peak if you turn in songs that way",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2205.0620025,
+      "endSec": 2213.4120025,
+      "text": "at that level and don't let them normalize it down to that level so you know your song's gonna be like probably anywhere from eight to ten db lower you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2213.4120025,
+      "endSec": 2213.9120025,
+      "text": "Whoa.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2213.9120025,
+      "endSec": 2215.1620025,
+      "text": "know playback instantly",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2215.1620025,
+      "endSec": 2215.6620025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2215.6620025,
+      "endSec": 2218.8120025,
+      "text": "if you were to follow any of the loud voices on the internet like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2218.8120025,
+      "endSec": 2219.3620025,
+      "text": "Right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2219.3620025,
+      "endSec": 2219.4120025,
+      "text": "just",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2219.4120025,
+      "endSec": 2219.4620025,
+      "text": "into",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2219.4620025,
+      "endSec": 2219.6120025,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2219.6120025,
+      "endSec": 2220.9620025,
+      "text": "the background of that restaurant.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2220.9620025,
+      "endSec": 2221.1620025,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2221.1620025,
+      "endSec": 2222.0620025,
+      "text": "You don't exist anymore.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2222.0620025,
+      "endSec": 2239.8500025,
+      "text": "and unfortunately that happened um and there's a lot of fear around those sorts of marketing you know type of things people selling plugins and ideas but i feel like sometimes honestly honestly spotify doesn't even understand its own normalization um you know and what it's doing and you know how it impacts songs but you know with rx11 stream preview",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2241.1260025,
+      "endSec": 2260.1260025,
+      "text": "The long story short of that is I was observing all these things and told them and they kind of implemented that and then Dale Becker was doing some similar work with that and I had reached out to him and we kind of all connected the dots to each other and connected each other. There's something happening here that's nonlinear I'm observing.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2260.1260025,
+      "endSec": 2269.3760025,
+      "text": "So I say all that because I noticed that was happening. So your song could be in a playlist one spot and sound louder than the others and the next playlist sound quieter.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2269.3760025,
+      "endSec": 2293.7960025,
+      "text": "lighter than the surrounding songs or in the artist page for single page so that kind of impacts just a framework for clients so sometimes clients will say hey on this playlist i'm on my song sounds quieter than these or louder than this if they're really studying i always kind of know like i let's first let's validate that concern yes you want your song to be loud and competitive like i get it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2294.3740024999997,
+      "endSec": 2301.4240025,
+      "text": "if i had that happen to me i'd kind of be like what the heck happened here but at the end of the day i know like it's within like one loss like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2301.4240025,
+      "endSec": 2301.9740025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2301.9740025,
+      "endSec": 2306.8740024999997,
+      "text": "like the normalization is really good at the end of the day it really is pretty accurate",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2307.6220025000002,
+      "endSec": 2314.7220025,
+      "text": "And then I also know that they are in their own echo chamber of songs or the playlist that they've created. And",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2314.7220025,
+      "endSec": 2314.8220025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2314.8220025,
+      "endSec": 2321.7720025,
+      "text": "then when they say, well, it's louder than this song or quieter than this song, I also know they're not actually A being in a list.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2321.7720025,
+      "endSec": 2321.9220025,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2321.9220025,
+      "endSec": 2339.2680025,
+      "text": "They're hitting play, stopping. you know going to the next course of that song hitting play stopping then going to there is hitting play you know moving it to 232 and it's that's such an inaccurate way to really go is it louder and then usually it comes down to something specific well the vocal is louder",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2339.2680025,
+      "endSec": 2339.3180025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2339.3180025,
+      "endSec": 2342.3180025,
+      "text": "or the drums hit harder so then it's a reframe",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2342.3180025,
+      "endSec": 2343.9680025,
+      "text": "Or a different arrangement or something",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2343.9680025,
+      "endSec": 2344.1180025,
+      "text": "yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2344.1180025,
+      "endSec": 2344.1680025,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2344.1680025,
+      "endSec": 2357.5760025,
+      "text": "different that. arrangement or like I could then go, you know, early on I would help educate a bit more and now I have a template in my email that really explains it well, so it still gets asked, you know, once a month. I could go to the song, they're like, well, this song, Lil Nas X.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2357.5760025,
+      "endSec": 2366.5900025,
+      "text": "louder here you know and compared to my song and then I could go through that Lil Nas X song and be like but your song is actually louder here than his song so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2366.5900025,
+      "endSec": 2367.7400024999997,
+      "text": "Cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2367.7400024999997,
+      "endSec": 2381.0400025,
+      "text": "we can't that's almost always how it is you know they are hyper focused echo chamber to themselves and it's valid because they want it to compete which is what I want I want to compete so I always help them reframe well it is competing",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2382.0220025,
+      "endSec": 2387.4220025,
+      "text": "for these 30 seconds you're beating little knot sacks as far as loudness are you unwilling to acknowledge that like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2387.4220025,
+      "endSec": 2387.8720025000002,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2387.8810037499998,
+      "endSec": 2406.08100375,
+      "text": "oh i never thought about you know and then i reframe too like i've said before we have a history of songs that range in such a wide you know almost like an eight db of dynamic range for the last 15 years of hit songs you know they're drastically different in final level and compression",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2407.16300375,
+      "endSec": 2430.66300375,
+      "text": "And so I say all that to kind of give context to how I view Spotify and with Spotify there is a diminishing return to how loud you make something or how bright you make something or how dynamic you make something and what you will gain off their final peak output. And this is all in the context of you have normalization on in the normal default setting.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2430.66300375,
+      "endSec": 2434.92700375,
+      "text": "so if you move it to loud or soft that all of its data gets shifted and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2434.92700375,
+      "endSec": 2435.12700375,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2435.12700375,
+      "endSec": 2439.62700375,
+      "text": "it's really weird then but i think the data something like 80 some percent yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2439.62700375,
+      "endSec": 2440.52700375,
+      "text": "Don't touch it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.52700375,
+      "endSec": 2448.0770037499997,
+      "text": "don't you know it's default normalization normal playback blah blah so that's what i always i always default to what are most people doing in",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2448.0770037499997,
+      "endSec": 2448.37700375,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2448.37700375,
+      "endSec": 2452.12700375,
+      "text": "the industry i am in that's where i want to put all my energy i don't want to",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2452.12700375,
+      "endSec": 2452.17700375,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2452.17700375,
+      "endSec": 2459.5970037499997,
+      "text": "i'm not interested in spending 90 of my energy on the fringe one person who listens on the super loud and they're messing with messing with the eq curve",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2459.5970037499997,
+      "endSec": 2459.64700375,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2459.64700375,
+      "endSec": 2461.89700375,
+      "text": "like that's just not my concern at",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2461.89700375,
+      "endSec": 2462.0970037499997,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2462.0970037499997,
+      "endSec": 2463.69700375,
+      "text": "the end of the day so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2463.69700375,
+      "endSec": 2464.0970037499997,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2464.0970037499997,
+      "endSec": 2470.7470037499997,
+      "text": "you know that's the context of this normalization normal so it's playing back at negative 14 ifs in theory and then",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2471.35500375,
+      "endSec": 2499.95500375,
+      "text": "with a dynamic range so almost all of us are uploading songs that are way beyond that luffs you know so like a lot of pop stuff is like negative seven negative six luffs you know and usually the dynamic range coincides or correlates very closely to that and the rms will be which is total voltage of a song root mean squared rms is really impacted by low end luffs really impacted by top end dynamic range is really impacted by mid-range and so between those three you can see a ratio usually of",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2499.7710037499996,
+      "endSec": 2523.87100375,
+      "text": "way of how a song will sound without even hearing it if you study records i'm giving away all the sauce here but anyway you know knowing that then i could study records and i'm not going to give away all the sauce but you can see patterns and things and when you hear a song that's extra loud you can measure it and be like oh they have this relationship see when i measure you need to measure with normalization off so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2523.87100375,
+      "endSec": 2524.4210037499997,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2524.4210037499997,
+      "endSec": 2533.4830037499996,
+      "text": "you actually get the full Right. audio now for anyone out there who's going to be frustrate with me i know that spotify's encoding adds some gain to it like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2533.4830037499996,
+      "endSec": 2533.9830037499996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2533.9830037499996,
+      "endSec": 2553.83300375,
+      "text": "it's going from your wave to basically an mp3 in that encoding process it's adding gain basically over samples clipping and so what i'm measuring in theory isn't still the true wave form but it's pretty darn close and i'm okay with that once again i'm okay with that it's very close it's not perfect",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2554.61900375,
+      "endSec": 2570.2345300657894,
+      "text": "So through that, you know, you measure with normalization off, then you can really see what a song is doing. You can see where their compression was within the dynamic range, you can see the RMS level, you can see, you know, the LUFS, and then you can see true peak. You know, most commercial songs, including mine, are true peaking over zero.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2570.2345300657894,
+      "endSec": 2588.19500375,
+      "text": "That's because the encoding process, we're not following Spotify's recommendation, because most people like distortion at the end of the day. And so even on Spotify's... faq i think it's the section called like my uh my song's not as loud as others or something literally like the section you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2588.19500375,
+      "endSec": 2588.64500375,
+      "text": "it's probably",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2588.64500375,
+      "endSec": 2588.89500375,
+      "text": "can go look",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2588.89500375,
+      "endSec": 2589.0950037499997,
+      "text": "one of the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2589.0950037499997,
+      "endSec": 2589.14500375,
+      "text": "it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2589.14500375,
+      "endSec": 2589.19500375,
+      "text": "most",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2589.19500375,
+      "endSec": 2589.3450037499997,
+      "text": "up",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2589.3450037499997,
+      "endSec": 2589.39500375,
+      "text": "clicked",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2589.39500375,
+      "endSec": 2610.0950037499997,
+      "text": "yeah and it's always changing like i've been reading the faq in spotify for like 10 years and like every six months they change a little bit a little language a little little thing a little word and now they do say if you're basically running your song up to basically zero zero you're not following our true peak you're gonna have distortion distortion does impact how we perceive loudness in the overall",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2609.8830037499997,
+      "endSec": 2610.68300375,
+      "text": "the overall energy so",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2610.68300375,
+      "endSec": 2611.58300375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2611.58300375,
+      "endSec": 2619.8830037499997,
+      "text": "a song that can read the same almost on rmsdr andlus but one true peaks that say like plus one",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2620.66700375,
+      "endSec": 2648.06700375,
+      "text": "you know because it's not doing any true peak and but then you have the same song with true peak on meaning it's basically limiting the limit it's basically limiting the samples that are going over it's going to sound quieter by almost a db you know same song just true peak on true peak off because the other one's not only is flying over zero but now it's distorting which is adding even more energy perceived loudness than the other one that might sound or dull in comparison so i take all that within spotify i say all that because the diminishing",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2648.09100375,
+      "endSec": 2659.74100375,
+      "text": "return is really i messed around with this a lot of uploading songs that i'm never going to tell what they are because they're all pulled already but experimenting same song at different levels outputs ranges dynamic range lust and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2659.74100375,
+      "endSec": 2660.14100375,
+      "text": "and actually",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2660.14100375,
+      "endSec": 2660.4410037499997,
+      "text": "just uploading",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2660.4410037499997,
+      "endSec": 2660.89100375,
+      "text": "try it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2660.89100375,
+      "endSec": 2661.0410037499996,
+      "text": "it yeah",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2661.0410037499996,
+      "endSec": 2662.14100375,
+      "text": "to spotify to be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2662.14100375,
+      "endSec": 2662.64100375,
+      "text": "yeah able under",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2662.64100375,
+      "endSec": 2662.84100375,
+      "text": "to get it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2662.84100375,
+      "endSec": 2673.09100375,
+      "text": "an artist name that nobody knows about but like two people and just measuring i've done years and years and what i found is if the big conclusion is if you",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2673.81900375,
+      "endSec": 2692.21900375,
+      "text": "it's not a sexy answer if you try to play the system and game it and try to make a really dynamic song or really push the top end in hopes of perceived loudness if you get outside of like a few db range of competitive you do not see any benefit your song is just quiet like i wish it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2693.33900375,
+      "endSec": 2719.63900375,
+      "text": "i don't even wish that's just how it is Yeah. so a lot of times people are like oh make it more dynamic it's going to be louder yes it is louder it is true it is peaking with normalization on louder but it's those peaks are only like five percent of the total song so it's a snare hit in the course but then 95 percent of the other time that song is quieter than the brick say you have a scale between zero and ten this is just sam's fake numbers",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2719.96300375,
+      "endSec": 2728.91300375,
+      "text": "zero and ten units and I have a really compressed song that on average is at seven it's just at seven like pretty",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2728.91300375,
+      "endSec": 2729.41300375,
+      "text": "whole way",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2729.41300375,
+      "endSec": 2750.91100375,
+      "text": "much seven the whole time you know six to seven six to seven and then I have a really dynamic song that now can take advantage essentially of Spotify's normalization output so say that song goes to nine you know but in the verses it's a five So it's lower in theory than the other song most of the time.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2750.91100375,
+      "endSec": 2759.9010037499997,
+      "text": "so you've got like two songs running see this video the same race let's say this is the loud one it starts louder intro",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2759.9010037499997,
+      "endSec": 2760.2510037499997,
+      "text": "Yeah, intro,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2760.2510037499997,
+      "endSec": 2761.05100375,
+      "text": "first one loud",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2761.05100375,
+      "endSec": 2761.9010037499997,
+      "text": "intro chorus,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2761.9010037499997,
+      "endSec": 2762.30100375,
+      "text": "here",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2762.30100375,
+      "endSec": 2762.7510037499997,
+      "text": "yeah, why not?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2762.7510037499997,
+      "endSec": 2765.6510037499997,
+      "text": "we go we're just doing this and chorus hits oh boom",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2765.6510037499997,
+      "endSec": 2765.85100375,
+      "text": "Boom.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2765.85100375,
+      "endSec": 2769.95100375,
+      "text": "but then it does that you know so they're doing this you know and",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2769.95100375,
+      "endSec": 2770.30100375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2770.30100375,
+      "endSec": 2793.62700375,
+      "text": "it's most the time lower where this one's not moving really it's doing this and this one's under here and then it goes like that you know so a lot of those people on the internet go well look at this look at this it's 40 db louder look at this your song is down here look at this it's like it's you're correct 100 true can't deny it but then go five seconds later look at this look",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2793.62700375,
+      "endSec": 2794.2270037499998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2794.2270037499998,
+      "endSec": 2806.12700375,
+      "text": "at that you know and that's what's happening that's the confusion of all that loudness and and normalization and what's happening and more dynamic songs are louder and it's like sometimes yes but most of the time no",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2806.71500375,
+      "endSec": 2829.8650037499997,
+      "text": "I say all that within the normalization for people listening is you can learn a lot by just doing our Celebin stream preview that is like so many people's research beyond me in a nutshell like it's worth the money just to then study records because you can upload your wave in there it'll spit it out in Spotify's normal playback and you can then measure you can even play that out of RX 11 right next to Spotify and see",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2830.68300375,
+      "endSec": 2833.58300375,
+      "text": "How it's going to compete against X, Y, and Z song in",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2833.58300375,
+      "endSec": 2833.8830037499997,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2833.8830037499997,
+      "endSec": 2842.43300375,
+      "text": "theory. But the problem is if you go from playing that song on Spotify from playlist to album mode to single, it's going to do that a bit.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2842.43300375,
+      "endSec": 2843.1330037499997,
+      "text": "That's bizarre.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2843.1330037499997,
+      "endSec": 2843.43300375,
+      "text": "I",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2843.43300375,
+      "endSec": 2843.58300375,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2843.58300375,
+      "endSec": 2843.78300375,
+      "text": "say",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2843.78300375,
+      "endSec": 2844.08300375,
+      "text": "so what crazy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2844.08300375,
+      "endSec": 2844.68300375,
+      "text": "I want to really",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2844.68300375,
+      "endSec": 2845.08300375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2845.08300375,
+      "endSec": 2849.35900375,
+      "text": "wrap that up into is. At the end of the day, none of it really matters.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2849.35900375,
+      "endSec": 2850.3090037499996,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2850.75900375,
+      "endSec": 2860.7090037499997,
+      "text": "I went down the weeds, the rabbit hole, found the other hole of the rabbit, you know, I just kept going down. And even in this RX thing, like.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2861.37100375,
+      "endSec": 2867.32100375,
+      "text": "it's important but i really summarize it as like i found like wow normalization is pretty pretty great it",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2867.32100375,
+      "endSec": 2867.82100375,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2867.82100375,
+      "endSec": 2887.74300375,
+      "text": "is doing a really good job and it gets it seems to get a little bit better with the way it does it between songs and playlists and whatever and i'm asking them to do an insane thing like the infinite variables normalization has to calculate of sourcing the fact that it does get it within like one most the time is bonkers.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2887.79300375,
+      "endSec": 2888.29300375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2888.29300375,
+      "endSec": 2892.60700375,
+      "text": "And then I always tell people the consumer doesn't care. For the most part, they",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2892.60700375,
+      "endSec": 2893.00700375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2893.00700375,
+      "endSec": 2893.85700375,
+      "text": "are your",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2893.85700375,
+      "endSec": 2894.10700375,
+      "text": "20",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2894.10700375,
+      "endSec": 2894.3070037499997,
+      "text": "music",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2894.3070037499997,
+      "endSec": 2895.0570037499997,
+      "text": "%, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2895.0570037499997,
+      "endSec": 2896.25700375,
+      "text": "is background music.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2896.25700375,
+      "endSec": 2897.10700375,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2897.10700375,
+      "endSec": 2898.3070037499997,
+      "text": "I don't say it in a negative way,",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2898.3070037499997,
+      "endSec": 2898.35700375,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2898.35700375,
+      "endSec": 2898.60700375,
+      "text": "but like",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2898.60700375,
+      "endSec": 2898.75700375,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2898.75700375,
+      "endSec": 2906.25700375,
+      "text": "my wife is a perfect consumer. She plays it on headphones and it stops and looks at a social media video and it's in the car and then it's on a JBL Bluetooth speaker",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2906.25700375,
+      "endSec": 2907.5570037499997,
+      "text": "Yeah, right. Jump",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2907.5570037499997,
+      "endSec": 2908.00700375,
+      "text": "and calls",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2908.00700375,
+      "endSec": 2908.25700375,
+      "text": "around.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2908.25700375,
+      "endSec": 2915.6570037499996,
+      "text": "her or texts her, pauses song. I've never met a consumer who goes, well, I listen to the chorus of this song and the chorus of this song and that one's louder.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2915.6570037499996,
+      "endSec": 2916.8070037499997,
+      "text": "Right, yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2917.62700375,
+      "endSec": 2920.5770037499997,
+      "text": "that's That's true. never been Yeah. and there could be a subconscious thing Yeah.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2920.5770037499997,
+      "endSec": 2927.92700375,
+      "text": "of like you Yeah. know That well course really hit. Yeah. yeah it really hits that's why they love it and yeah i'd be like yeah there's probably validity to",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2927.92700375,
+      "endSec": 2941.60100375,
+      "text": "Yes. that not an idiot but we get stuck so often in mastering mixing artists in this echo chamber of our side of the world and we all want for the most part to be consumed by the consumer",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2941.60100375,
+      "endSec": 2941.9010037499997,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2941.9010037499997,
+      "endSec": 2942.20100375,
+      "text": "who's",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2942.20100375,
+      "endSec": 2942.5010037499997,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2942.5010037499997,
+      "endSec": 2943.20100375,
+      "text": "going to pay to",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2943.20100375,
+      "endSec": 2944.85100375,
+      "text": "Yep. In the best possible way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2944.85100375,
+      "endSec": 2966.6510037499997,
+      "text": "the tour the subscription the patreon and so we need to blend but i always try to tell people now especially the more label work i do and seeing how focused they are on consumer and that's spotify is all about consumer how do i keep you on the platform longest your focus should be heavily if you want to make money in this industry and whether this is good or bad i don't know or disrespectful to art or the nature of art",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2967.19500375,
+      "endSec": 2976.24500375,
+      "text": "that's how it works currently and if you don't want to participate in that that's fine but you have to accept the reality that you are going against a very uphill",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2976.24500375,
+      "endSec": 2976.74500375,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2976.74500375,
+      "endSec": 2994.54500375,
+      "text": "like it's it's rough if you don't want to try and participate in that game i want people to make records how they want to make it go study records i'll use audio hijack i don't get paid by them at all maybe if they listen but i use audio hijack for all my measuring because i can load all my plugins and routing to my meters",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 2995.2270037499998,
+      "endSec": 3001.67700375,
+      "text": "and you can play back spotify and run your meters on it but measure songs and learn where the the hit records actually land because",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3001.67700375,
+      "endSec": 3002.27700375,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3002.27700375,
+      "endSec": 3011.17700375,
+      "text": "even when i talk to other bass engineers they might be like oh this song sounds so loud and i'm like yeah it's a negative 5 dr they're like what's dr it's like you don't know what dynamic range is like you mean",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3011.17700375,
+      "endSec": 3011.27700375,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3011.27700375,
+      "endSec": 3011.62700375,
+      "text": "loud okay",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3011.62700375,
+      "endSec": 3019.12700375,
+      "text": "We always have one final question that I have to ask all of my guests. So this show is called Love Music More. And this is the final question I'd like to ask you. Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.57100375,
+      "endSec": 3040.57100375,
+      "text": "I love music because of the community and the creation process, as I described earlier, like that is what I like. There is nothing more for me in my life and experience like spiritual divine communal life giving than participating in something that didn't exist in theory or maybe it existed somewhere and someone grabbed it being",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3040.57100375,
+      "endSec": 3041.1210037499995,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3041.1210037499995,
+      "endSec": 3050.7090037499997,
+      "text": "that come into tangible and then seeing that impact lives. Turn the frown upside down, you know with with the it's the power of music as cheesy as that is",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3051.25900375,
+      "endSec": 3077.90900375,
+      "text": "but that's why i love it that is why i love it why i still get passionate about it because there's so much power in it to impact people especially stuff i work on i feel like will be around forever it's on hard drives it's on networks it's on dsbs you know of like i the work i've worked on is eternal and maybe bajillion years from now none of it exists we're all gone but for the foreseeable thousand years it will probably like the work i worked on will probably be around",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3078.39500375,
+      "endSec": 3093.44500375,
+      "text": "And I think that's really cool. And the final thing I'll say about it is for me as I get older, like every song and record is a timestamp and it's really special to me to be able to look back and with most people you can attach a moment or an emotion and as I get older I get nostalgic.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3093.44500375,
+      "endSec": 3115.4990037499997,
+      "text": "I'm like, oh man, that was that first label record or that was that one time that did something or that was that one artist that sent me cookies or something, you know, like. That is the power of music. It's like the power in the song and then it has this giant ripple effect into your life forever and being able to participate that in every day and get paid for it. It's crazy.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3115.4990037499997,
+      "endSec": 3140.48900375,
+      "text": "People pay me. So thank you, people out there. I love you. As cheesy as it is, I posted a while ago, like, you pay for like my children and I'm forever grateful that like you keep the tubes warm, you keep the fridge full. And I do not take that lightly. That is a massive responsibility when someone gives me their hard earned money to help them cross the finish line with a record.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3140.48900375,
+      "endSec": 3150.29900375,
+      "text": "It is always special. It always gets 110%. And there's no greater joy for me pretty much than to participate in that. And that is why I love music. Okay.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3150.29900375,
+      "endSec": 3153.04900375,
+      "text": "Well put, Sam. Thank you so much for joining the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3153.04900375,
+      "endSec": 3153.3490037499996,
+      "text": "Of course.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3153.3490037499996,
+      "endSec": 3154.5990037499996,
+      "text": "Where can people find you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3154.8490037499996,
+      "endSec": 3176.5730037499998,
+      "text": "The best place to find me is on Instagram, Moses Mastering. You will find me. I am there. That's where I'm most active. I post five times a week usually. I respond to my DMs, but just go there. And then usually people that know I have talk, so we'll email or whatever. Just, you know, I'm a talker, so that's why you can't tell",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3176.5730037499998,
+      "endSec": 3180.5230037499996,
+      "text": "It was great. We're all the beneficiaries. Well, thank you so much, Sam.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3180.5230037499996,
+      "endSec": 3181.12300375,
+      "text": "Of course.",
+      "speaker": "Sam Moses"
+    },
+    {
+      "startSec": 3181.12300375,
+      "endSec": 3182.4230037499997,
+      "text": "Until next time, my friend.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3182.5730037499998,
+      "endSec": 3183.87300375,
+      "text": "Thank you. It's been a gift.",
+      "speaker": "Sam Moses"
+    }
+  ],
+  "correctionsApplied": []
+}

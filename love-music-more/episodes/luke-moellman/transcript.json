@@ -1,0 +1,3797 @@
+{
+  "schemaVersion": "v1",
+  "slug": "luke-moellman",
+  "title": "Mixing and Production with Luke Moellman (Great Good Fine Ok)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Mixing-and-Production-with-Luke-Moellman-Great-Good-Fine-Ok-e1ev3go",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T00:16:20.637Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0,
+      "endSec": 22.55,
+      "text": "Hey, everybody. Welcome back to Music 101. I am joined with a very special guest, Luke from Great Good Fine Ok, as well as many other things that I am excited to dig into. And we're going to talk about all the things that we talk about on this podcast, production, making music, being in a band right now, going on tour. So without further ado, Luke, how are you doing? Thanks for joining.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 22.55,
+      "endSec": 24.75,
+      "text": "I'm doing good, Scoob. Thanks for having me on.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 24.75,
+      "endSec": 28.25,
+      "text": "For sure, man. I hear you have a tour coming up. That's super exciting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 29.748,
+      "endSec": 38.048,
+      "text": "yeah um so with with my band Great Good Fine Ok we're going out uh for like pretty much most of the month of april so",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 38.048,
+      "endSec": 38.448,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 40.148,
+      "endSec": 43.248000000000005,
+      "text": "kind of just getting everything starting to get things ready for that yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 43.248000000000005,
+      "endSec": 45.248000000000005,
+      "text": "That's awesome. Get the rehearsals going.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 45.248000000000005,
+      "endSec": 45.397999999999996,
+      "text": "yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 45.397999999999996,
+      "endSec": 50.198,
+      "text": "I saw you had a set list post asking for people to chip in songs they want to hear on tour. I love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 50.748000000000005,
+      "endSec": 61.814,
+      "text": "trying to tap into the hive mind a little bit um because it's definitely like you know at this point we just have way more stuff than we can fit into even an hour and a half set",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 61.814,
+      "endSec": 62.513999999999996,
+      "text": "Of course.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 62.814,
+      "endSec": 73.214,
+      "text": "so we're just trying to find the sweet spot of like you know new things from from the past year that we've put out plus everyone's favorites from the last like six seven years",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 73.66399999999999,
+      "endSec": 78.314,
+      "text": "Love it. Your debut is in 2013. So yeah, you got almost 10 years of.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 79.316,
+      "endSec": 81.416,
+      "text": "Yeah, we've been at it for a minute here.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 81.566,
+      "endSec": 88.21600000000001,
+      "text": "Love it. That's awesome. Well, excited to talk about that. I think maybe we should start just talking about what actually goes into.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 89.108,
+      "endSec": 92.808,
+      "text": "preparing for a tour because i feel like most people just kind of see the end product they see",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 92.808,
+      "endSec": 92.908,
+      "text": "Mm",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 92.908,
+      "endSec": 93.358,
+      "text": "the band come through",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 93.358,
+      "endSec": 93.458,
+      "text": "-hmm.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 93.458,
+      "endSec": 114.108,
+      "text": "and they see the show but they don't like think about all of the different decisions from you know they like you guys are a duo but then you have additional musicians come play maybe like we could talk about the rehearsals the the experience of like inviting more people into a sound um like for example i'm a solo artist but i want to play with people live it expands things um how do you kind of go about like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 115.092,
+      "endSec": 126.992,
+      "text": "finding that fit finding the people that you want to take with you on tour or deciding like are we going to do a duo thing are we going to do a four piece like how how do you kind of like go about like thinking that through yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 126.992,
+      "endSec": 143.09199999999998,
+      "text": "Yeah, so I guess when John and I started the project in 2013, you know, after we kind of just made one song together and we were like, this is cool, we should keep doing this and see what else happens.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 144.148,
+      "endSec": 152.748,
+      "text": "And we sort of got to a point where it was like, you know, starting to gain some traction and things are doing well on Hype Machine.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 153.652,
+      "endSec": 153.952,
+      "text": "oh yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 153.952,
+      "endSec": 154.152,
+      "text": "remember",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 154.152,
+      "endSec": 154.302,
+      "text": "oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 154.302,
+      "endSec": 155.00199999999998,
+      "text": "that thing that",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 155.00199999999998,
+      "endSec": 156.452,
+      "text": "yeah i remember that thing that was like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 156.452,
+      "endSec": 156.552,
+      "text": "like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 156.552,
+      "endSec": 156.75199999999998,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 156.75199999999998,
+      "endSec": 156.952,
+      "text": "totally",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 156.952,
+      "endSec": 160.702,
+      "text": "godsend when you're like oh we're trending ai machine yeah that was it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 160.702,
+      "endSec": 165.202,
+      "text": "it's like it feels like it was it was easier to put music out back then because you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 165.202,
+      "endSec": 165.452,
+      "text": "agree it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 165.452,
+      "endSec": 166.152,
+      "text": "know you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 166.152,
+      "endSec": 166.302,
+      "text": "was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 166.302,
+      "endSec": 169.75199999999998,
+      "text": "weren't just at the whims of spotify editorial playlists",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 169.802,
+      "endSec": 180.702,
+      "text": "it was like it was both broader if people don't know what it is like you had like all these different blogs that would post about you and if you got on enough blogs it would aggregate it and then you'd be trending as like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 180.692,
+      "endSec": 192.24200000000002,
+      "text": "like somebody that you like it had that it had that sense of if you connect with a larger community and then it can pipeline you up to you know people that are just trend watchers it was right a benefit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 192.24200000000002,
+      "endSec": 192.292,
+      "text": "and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 192.292,
+      "endSec": 192.392,
+      "text": "of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 192.392,
+      "endSec": 192.542,
+      "text": "i think",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 192.542,
+      "endSec": 192.892,
+      "text": "worlds you yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 192.892,
+      "endSec": 203.342,
+      "text": "know the way we had done it is we knew someone at one specific blog that was particularly influential and a lot of other blogs looked to this blog sort",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 203.342,
+      "endSec": 203.842,
+      "text": "yeah yeah for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 203.842,
+      "endSec": 205.142,
+      "text": "of as like a tastemaker and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 205.142,
+      "endSec": 205.342,
+      "text": "sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 205.342,
+      "endSec": 220.22,
+      "text": "uh you know once we got picked up by them like all these other people started to see it and then yeah it just started taking off on hype machine um so yeah it was it was good to get some some eyes and ears on it right from the get-go but",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 220.22,
+      "endSec": 220.77,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 220.77,
+      "endSec": 241.85600000000002,
+      "text": "um we so that was in like you know maybe august or september of 2013 if i'm remembering it correctly and then uh we We got selected to play at South by Southwest the following March, and that was going to be like the debut of, you know, the live show and everything.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 241.85600000000002,
+      "endSec": 242.35600000000002,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 242.70600000000002,
+      "endSec": 259.606,
+      "text": "And we decided that we, you know, we wanted it to be a band in some way. John and I had both played in, you know, various other bands coming up before that. So we knew we wanted it to be more than just the two of us on stage with like tons of tracks going.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 259.606,
+      "endSec": 260.30600000000004,
+      "text": "Exactly. Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 261.108,
+      "endSec": 272.808,
+      "text": "um you know we've always had backing tracks in the live show but we wanted it to be you know something where most of the parts were being covered by actual humans um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 272.808,
+      "endSec": 273.208,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 273.208,
+      "endSec": 279.008,
+      "text": "and yeah i mean the the band originally was a five piece",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 279.008,
+      "endSec": 280.18,
+      "text": "Oh, really? Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 280.18,
+      "endSec": 293.28000000000003,
+      "text": "Yeah, it's now a four piece. A couple people have shifted in and out. But yeah, the current iteration of the band, we've been playing with these guys for probably four or five years at this point.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 293.28000000000003,
+      "endSec": 293.93,
+      "text": "That's awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 294.33,
+      "endSec": 300.73,
+      "text": "Yeah. And they're just, you know, they're just homies. They're just guys that I went to music school with.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 300.73,
+      "endSec": 330.466,
+      "text": "I love it. I love it. How do you go about, like... so i know that this is a hard thing for a lot of musicians and also music fans like i think have a sometimes like a hard time grappling with the idea of tracks like some people are like morally opposed to it other people have like a really hard time even knowing what's in a track or like what's going on how do you like go through that that idea that like process of being like okay this should be a part or this should be adapted or even ignored but this part is so supportive",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 330.932,
+      "endSec": 342.582,
+      "text": "like a like an arpeggiator or something that like needs to be super locked to the click or I don't know something like that like how do you decide what gets thrown to a musician or gets thrown into the track the backing track on the computer",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 343.53200000000004,
+      "endSec": 352.87800000000004,
+      "text": "That's a great question. I think, I mean, there's even some instances where like. things will sort of be coming from both",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 352.87800000000004,
+      "endSec": 353.12800000000004,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 353.12800000000004,
+      "endSec": 353.478,
+      "text": "um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 353.478,
+      "endSec": 354.82800000000003,
+      "text": "yeah, yeah, yeah. That's a good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 354.82800000000003,
+      "endSec": 356.57800000000003,
+      "text": "just for like reinforcement or",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 356.57800000000003,
+      "endSec": 356.928,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 356.928,
+      "endSec": 367.978,
+      "text": "you know because the thing is like you just want it to sound or at least for me in this setting you know i just i just want it to sound really good and tight and you know full um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 367.978,
+      "endSec": 368.32800000000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 368.32800000000003,
+      "endSec": 380.106,
+      "text": "i guess the biggest challenge for us is um john does a lot of falsetto vocals and you know those tend to be pretty low volume coming",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 380.106,
+      "endSec": 380.45599999999996,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 380.45599999999996,
+      "endSec": 386.106,
+      "text": "into a microphone and this microphone is also on a stage with an actual drum set you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 386.106,
+      "endSec": 386.20599999999996,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 386.20599999999996,
+      "endSec": 399.242,
+      "text": "know sometimes only like five feet behind him so it's like this it ends up just being a room mic for the drum set Yes. um so you know Just to make sure like the vocals cut through enough,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 399.242,
+      "endSec": 399.392,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 399.392,
+      "endSec": 399.692,
+      "text": "we do",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 399.692,
+      "endSec": 399.792,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 399.792,
+      "endSec": 408.67,
+      "text": "have like, you know, a fair bit of those on the track, especially on just choruses or things where it's supposed to be, you know. super in your face um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 408.67,
+      "endSec": 423.77000000000004,
+      "text": "i i hear that like do you also think of like stereo for those kind of sections like that's something that i i always am curious with some some people are mono tracks and people stereo tracks i feel like sometimes one of the beauties of choruses just to make them feel like the a chorus even is like it opens up it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 423.77000000000004,
+      "endSec": 436.78000000000003,
+      "text": "yeah and i think totally um you know that's interesting because some clubs you get into and it's the system is totally mono like like there's there's just no stereo um so",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 436.78000000000003,
+      "endSec": 437.98,
+      "text": "been there yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 437.98,
+      "endSec": 448.98,
+      "text": "actually you know i think the initial versions of everything was uh a little less refined and you know we were just doing tracks out of one stereo output um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 448.98,
+      "endSec": 449.98,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 449.98,
+      "endSec": 456.73,
+      "text": "but now we do it where we have like a stereo pair of vocals a stereo pair of track which is",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 456.73,
+      "endSec": 456.93,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 456.93,
+      "endSec": 457.43,
+      "text": "just everything",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 457.43,
+      "endSec": 457.53000000000003,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 457.53000000000003,
+      "endSec": 468.102,
+      "text": "else and then um a mono bass track And then if there's any like stereo information that's in the base of the song, I'll just kind of like bit",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 468.102,
+      "endSec": 468.752,
+      "text": "filter it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 468.752,
+      "endSec": 469.002,
+      "text": "side",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 469.002,
+      "endSec": 469.052,
+      "text": "or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 469.052,
+      "endSec": 469.202,
+      "text": "that",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 469.202,
+      "endSec": 469.352,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 469.352,
+      "endSec": 473.102,
+      "text": "so that it's just like the sides are going into the tracks channels.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 473.102,
+      "endSec": 475.352,
+      "text": "got it yeah has",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 475.952,
+      "endSec": 480.752,
+      "text": "And that, yeah, just that way the front of house engineer can kind of adapt",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 480.752,
+      "endSec": 481.602,
+      "text": "some control yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 481.602,
+      "endSec": 481.952,
+      "text": "things.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 481.952,
+      "endSec": 490.652,
+      "text": "that's a good point what do you use uh in terms of like like splitting that and and feeding it out to the board um like to be able to have all those different stereo outputs",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 491.828,
+      "endSec": 493.878,
+      "text": "so it's all it's all running out of Ableton um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 493.878,
+      "endSec": 494.428,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 494.428,
+      "endSec": 516.928,
+      "text": "and you know every song is a little bit different in terms of like what what's within the Ableton session that I have access to to be able to turn up and down sometimes it's like you know we're in the tech rehearsal before the tour and it's like I'm literally sitting there uh printing out just what should be in the track and it just comes out you know as a two track you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 517.844,
+      "endSec": 526.744,
+      "text": "But other times I have like a little more control where I have just various stems that I'm kind of rebalancing and then sending out of those outputs.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 528.5440000000001,
+      "endSec": 537.844,
+      "text": "very cool and then the actual like hardware that you use like coming out of ableton on a computer obviously coming out of ableton and then sending it out to the board do you have like a audio interface or something like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 537.844,
+      "endSec": 537.894,
+      "text": "Yeah,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 537.894,
+      "endSec": 538.4440000000001,
+      "text": "that works out",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 538.4440000000001,
+      "endSec": 543.744,
+      "text": "so we use this thing, it's called the iConnectivity.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 544.532,
+      "endSec": 544.932,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 545.032,
+      "endSec": 552.082,
+      "text": "What's the name of it? It's sort of like specifically built for, you know, doing live stuff",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 552.082,
+      "endSec": 552.6320000000001,
+      "text": "Oh, neat.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 552.6320000000001,
+      "endSec": 565.8820000000001,
+      "text": "because it has a redundant USB input. So you can actually have two computers plugged into it at once. And as soon as it, you know, loses connection to one, it just flips over to the other.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 565.8820000000001,
+      "endSec": 567.68,
+      "text": "Dang, that's awesome. How cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 567.68,
+      "endSec": 567.83,
+      "text": "So,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 567.83,
+      "endSec": 568.18,
+      "text": "is that?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 568.18,
+      "endSec": 568.63,
+      "text": "so,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 568.63,
+      "endSec": 569.18,
+      "text": "I love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 569.18,
+      "endSec": 569.23,
+      "text": "you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 569.23,
+      "endSec": 569.38,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 569.38,
+      "endSec": 569.63,
+      "text": "know, yeah,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 569.63,
+      "endSec": 571.98,
+      "text": "Yeah, look that up because I'm totally going to steal that from you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 572.83,
+      "endSec": 576.28,
+      "text": "we don't, we don't use that. We don't use that feature of it, but it's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 576.28,
+      "endSec": 578.43,
+      "text": "Yeah, totally. But it's cool. Like play audio,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 578.43,
+      "endSec": 581.63,
+      "text": "the icon activity play audio 12. So it just says",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 581.63,
+      "endSec": 581.73,
+      "text": "12.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 581.73,
+      "endSec": 583.98,
+      "text": "12, 12 mono outputs.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 583.98,
+      "endSec": 593.23,
+      "text": "That's awesome. That's awesome. I'll have to check that out. Speaking of Ableton, I want to talk a little bit about DAWs because I just had some people kind of hitting me up on Reddit.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 595.124,
+      "endSec": 601.0740000000001,
+      "text": "shout out to um people that message each other on reddit which is like not a very large community",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 601.0740000000001,
+      "endSec": 601.424,
+      "text": "Yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 601.424,
+      "endSec": 623.174,
+      "text": "like i have like you know like seven followers or something on reddit maybe a little more than that but those are like holy crap i have reddit followers who call each other on reddit um but anyway uh some people were sliding in my dms asking me about where they should start going into audio production and wanting to look at a digital audio workstation DAW",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 624.852,
+      "endSec": 631.952,
+      "text": "what's what's your take on it obviously ableton has got some some benefits for live i'm loving what they're doing with like the community and the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 631.952,
+      "endSec": 632.202,
+      "text": "Mm",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 632.202,
+      "endSec": 632.4019999999999,
+      "text": "ability",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 632.4019999999999,
+      "endSec": 632.602,
+      "text": "hmm.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 632.602,
+      "endSec": 639.352,
+      "text": "to like quickly build plugins and stuff like that so i kind of feel like ableton might be the future but i just wanted to pick your brain on it what do you use",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 639.352,
+      "endSec": 639.802,
+      "text": "Yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 639.802,
+      "endSec": 640.752,
+      "text": "what do you prefer different",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 640.752,
+      "endSec": 640.852,
+      "text": "I",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 640.852,
+      "endSec": 641.252,
+      "text": "things for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.252,
+      "endSec": 641.452,
+      "text": "use,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 641.452,
+      "endSec": 641.752,
+      "text": "different situations",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.752,
+      "endSec": 643.752,
+      "text": "I use Studio One.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 644.252,
+      "endSec": 645.452,
+      "text": "cool sweet",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 645.452,
+      "endSec": 657.9879999999999,
+      "text": "I've switched over to that in 2018 from using Logic for probably 10 years. And I've always kind of used Pro Tools off and on in",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 657.9879999999999,
+      "endSec": 658.338,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 658.338,
+      "endSec": 658.588,
+      "text": "the background.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 658.588,
+      "endSec": 659.538,
+      "text": "-huh. For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 660.4879999999999,
+      "endSec": 665.438,
+      "text": "I think the first one I ever used was a combination of Fruity Loops and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 665.438,
+      "endSec": 665.838,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 665.838,
+      "endSec": 667.3879999999999,
+      "text": "Acid Pro music.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 667.3879999999999,
+      "endSec": 670.2379999999999,
+      "text": "Yeah, I had Acid Pro music. That was my first doctor.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 670.2379999999999,
+      "endSec": 678.994,
+      "text": "Yeah, yeah, loop town. so i would like use the the demo of fruity loops to like export loops because",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 678.994,
+      "endSec": 679.594,
+      "text": "Oh, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 679.594,
+      "endSec": 683.144,
+      "text": "there there was no restriction for that you just couldn't like save a song you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 683.144,
+      "endSec": 683.594,
+      "text": "That's funny.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 683.594,
+      "endSec": 687.694,
+      "text": "know and then i would kind of construct them in ableton or",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 687.694,
+      "endSec": 688.244,
+      "text": "I love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 688.244,
+      "endSec": 688.344,
+      "text": "acid",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 688.344,
+      "endSec": 714.8000000000001,
+      "text": "how all those weird, like... product demo or like software demo things end up creating like i do the same thing where like i have this i think it's called twang strum and it's a spring reverb and it's ridiculously expensive but it lets you demo it and then like bounce things out but every once in a while i'll just have like this epic white noise swell i just think it's so funny how like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 715.508,
+      "endSec": 720.408,
+      "text": "like i think i actually snuck one of those white noise swells into one of the songs is like that is hilarious of this like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 720.408,
+      "endSec": 733.6419999999999,
+      "text": "Oh, it's not just a burst. It's like it's like an ocean wave. yeah totally that just kill it like takes over all of your audio but i think it's funny how those things end up like on like definitely not intended but they end up sparking creative workarounds",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 733.6419999999999,
+      "endSec": 745.7919999999999,
+      "text": "Right. that's Yeah. kind of fun cool that's cool so so definitely um i'm mostly a pro tools guy but i'm probably switching after this record probably to ableton just from what i've been seeing from my friends but yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 745.7919999999999,
+      "endSec": 754.864,
+      "text": "Yeah. Ableton does seem really cool. I guess I've only really used it as a way to drive our live show.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 754.914,
+      "endSec": 761.464,
+      "text": "That's the only way I've used it too is I've only used it in like the actual Ableton live capacity like yeah Yes,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 761.464,
+      "endSec": 771.5640000000001,
+      "text": "Right. Yeah. So I, you know, I feel like I know it pretty well, but I haven't, you know, I don't think I've really taken it through its paces in a creative sense.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 773.164,
+      "endSec": 781.12,
+      "text": "yeah You know, I'm not. I'm not so hip to just like all the kind of sound mangling possibilities that exist there.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 781.12,
+      "endSec": 790.304,
+      "text": "Oh yeah, it's pretty incredible and it seems a little bit more... i don't know like geared towards super fast workflows and um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 790.304,
+      "endSec": 798.554,
+      "text": "Mm like hmm. i they have like really nice search bars and stuff like that for for plugins and things which i find kind of attractive instead of like on pro tools i'm like going through",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 800.15693875,
+      "endSec": 806.55693875,
+      "text": "so studio one is has all of that stuff you're talking about like it has all the search it's very uh drag and drop",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 806.55693875,
+      "endSec": 819.5769387500001,
+      "text": "Nice. it's it has melodyne integrated into the interface so that's fun you can literally click like you know any region that you want to melodyne hit command m and it just pops up",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 820.12693875,
+      "endSec": 830.96693875,
+      "text": "oh that's nice that's really nice can you um so for people that don't know melodyne is like auto-tune but um a lot more uh control at least in my experience",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 830.96693875,
+      "endSec": 840.46693875,
+      "text": "yeah yeah so that's a lot more hands-on yeah yeah and and you can also do like crazy stuff with it i've i've been really enjoying playing with formants in melodyne like yes",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 840.46693875,
+      "endSec": 847.21693875,
+      "text": "that whole the whole thing down at the bottom where you can you know adjust the structure of all the levels of the individual harmonics",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 847.21693875,
+      "endSec": 851.86693875,
+      "text": "crazy that stuff exactly thing has some pretty nuts like sound design possibilities",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 852.16693875,
+      "endSec": 880.33493875,
+      "text": "totally i did um so i have a hyperpop song that i did with did with my friend called 5g baby and like literally the entire song is just a like pad that was created out of like a chant and people playing in a playground and stuff but like pitched it into the key and then messed with the formant and the harmonics and stuff like that and then it turned into it's a weird synthesizer um it's very unsettling but because it's hyper pop that's kind of what you want i guess",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 880.33493875,
+      "endSec": 888.40293875,
+      "text": "Yep, exactly. so anyway i want to talk about um like creative workflow and like production arranging kind of stuff like that um sure so",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 888.40293875,
+      "endSec": 899.95293875,
+      "text": "um how do you usually you know start a song does it come from different paths um like how do you kind of get into that mode of experimentation and you have a blank session how do you start to fill that up same",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 901.25293875,
+      "endSec": 915.8789387500001,
+      "text": "man it's it's kind of different every time i yeah think same for me yeah it's like i'll just it'll be whatever i'm kind of into at that moment like you know",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 915.8789387500001,
+      "endSec": 931.42893875,
+      "text": "do you feel like you like this is this kind of my my process like i all have some nucleus i don't know what it'll be it might be rhythm might be synth might be a guitar part a vocal line whatever and then i'll just kind of like dance around that that nucleus do you have kind of like a similar process or do you like plan things out more and more pre-pro",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 933.19893875,
+      "endSec": 952.8989387500001,
+      "text": "sometimes you know i will if i know i'm kind of like going into a uh you know concerted writing effort time period i'll uh i'll sort of just like set some stuff up for myself like give myself some parameters like maybe build a template to use",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 952.8989387500001,
+      "endSec": 957.29893875,
+      "text": "what does that what does that look like like a template in terms of like form or kind of like just the different tracks",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 957.29893875,
+      "endSec": 965.75293875,
+      "text": "like more just like uh these are the synths i'm going to use like here's a bunch of like tracks with like weird vocal effects that i can just like you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 965.75293875,
+      "endSec": 971.15293875,
+      "text": "Okay. know throw a vocal down onto it and it'll like do something fun um Okay. That's fun.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 972.5529387500001,
+      "endSec": 988.65293875,
+      "text": "yeah but just like you know a few of like the synths that i that i'm using most um and then yeah that that way like you know when i sit down to actually just come up with stuff i sort of have a bunch of stuff ready to go",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 988.65293875,
+      "endSec": 1009.2549387500001,
+      "text": "Nice. you Um, yeah. that's cool so you're basically like taking some of the like production and like arranging like workflows and separating them a little bit so you can be more creative on the actual part writing while making some of the creative decisions ahead of time in terms of like at least starting sounds just starting sounds",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1009.2549387500001,
+      "endSec": 1017.39493875,
+      "text": "So I guess like to give you a little context, yeah the way that it's usually happening. is like you know i'll be in the room with",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1017.39493875,
+      "endSec": 1028.9449387500001,
+      "text": "Mm-hmm. uh with john with Yeah. other writers as well um Cool. and so there's you know it's usually just like okay cool like what are you guys feeling today you know",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1028.9449387500001,
+      "endSec": 1040.3949387500002,
+      "text": "Yeah. um sometimes like someone will just throw out like a feeling or like you know any kind of thing to just sort of inform what the vibe is sometimes i'll just be sitting around you know",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1041.16693875,
+      "endSec": 1044.96693875,
+      "text": "playing different patches and someone would be like whoa that's really cool let's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1044.96693875,
+      "endSec": 1058.76693875,
+      "text": "Nice. uh make something out of that Cool. and Yeah. Yeah. it just sort of you know once you like once something gets sort of thrown out that everyone sort of grabs onto um i feel like you just kind of take that and run with it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1058.76693875,
+      "endSec": 1064.41693875,
+      "text": "Love it. That kind of sparks, sparks that like collaboration. yeah exactly yeah Um,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1065.19893875,
+      "endSec": 1077.89893875,
+      "text": "then moving on from there so like say you you like wrote a song you have kind of a demo a general kind of vibe maybe not everything is all fleshed out how do you take that to that next level like that pre-mixing but like that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1077.89893875,
+      "endSec": 1078.69893875,
+      "text": "Are we talking finishing?",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1078.69893875,
+      "endSec": 1094.14893875,
+      "text": "that the finishing like that is before the polishing that that that kind of super fascinating to me because like i a lot is talked about about like mixing and mastering a lot is talked about songwriting but what about that that middle gap like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1094.73493875,
+      "endSec": 1105.1849387500001,
+      "text": "how do you take it from there to there yeah So you mean like after you have sort of the whole song mapped out more",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1105.1849387500001,
+      "endSec": 1113.33493875,
+      "text": "so like or less? like like that that that like kind of liminal area of like you have the song form you have the lyrics you have the melody you have most things tracked",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1114.35093875,
+      "endSec": 1127.40093875,
+      "text": "and now it's kind of like time to add in the sweeteners add in maybe like a bass track or finalize some things you know like maybe there's some stuff that's like oh that's a demo synth like i want to dig deeper into that sound that moment",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1127.40093875,
+      "endSec": 1133.15093875,
+      "text": "yeah where it goes oh from being a demo to being like a record like the thing that switches it over to being like real",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1133.15093875,
+      "endSec": 1144.69493875,
+      "text": "i wish i wish that that was just like a moment like that that just happened it's uh it's uh more often than not like just a lot of hard work",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1144.69493875,
+      "endSec": 1163.49493875,
+      "text": "Yeah. a lot of experimentation a lot of like you know sometimes in the in the initial session i'll get lucky and i'll pick some good sounds that i can really just sort of run with until it's done um but yeah i mean",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1164.14293875,
+      "endSec": 1174.04293875,
+      "text": "i feel like most of the time it's sort of like okay this is really good but it could be you know better and just kind of have more of a purpose uh",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1174.04293875,
+      "endSec": 1187.34693875,
+      "text": "Mm-hmm. sonically and you know just be more of the right sound because i feel like uh you know it's really easy to just fall into the trap of like trying to keep mixing something and tweaking the sound",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1187.34693875,
+      "endSec": 1197.6469387500001,
+      "text": "Yep. you know with eqs and everything like that until it works right but i feel like uh the easy the the more direct route is just to figure out the right sound",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1198.59693875,
+      "endSec": 1206.24693875,
+      "text": "That's a really great point and something that I did want to talk to you about. I think the hardest thing for me is synth design. I know that might be...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1206.73493875,
+      "endSec": 1235.08493875,
+      "text": "one of your greatest strengths can you talk about like the reason why it's hardest for me is because it is so easy to change at least with software sense i feel like that might be one of the benefits for analog sense but like it's so easy to be like no completely different like fundamentally changing the waveform the even like everything about the processing choosing a different software center just like infinite possibility how do you like when you're doing synth design try and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1235.82293875,
+      "endSec": 1243.87293875,
+      "text": "make that process like more uh less sporadic or like how do you find how do you find like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1243.87293875,
+      "endSec": 1251.47293875,
+      "text": "Yeah, that's right. the sound or do you just kind of like hunt and then end up stumbling on something or is it like way more intentional i'm always curious all",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1251.47293875,
+      "endSec": 1258.0229387499999,
+      "text": "All of the above, honestly. of the above yeah totally totally Yeah, it's sometimes I'll be, you know, I'll need.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1259.02293875,
+      "endSec": 1264.77293875,
+      "text": "i'll have a section of a song that just you know needs like a really specific kind of sound maybe",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1264.77293875,
+      "endSec": 1269.52293875,
+      "text": "Mm-hmm. there's like you know some reference that i'd really like and For you sure.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1269.52293875,
+      "endSec": 1274.57293875,
+      "text": "know kind of geeking out trying to get something to just fit in sort of the same way Okay, and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1274.57293875,
+      "endSec": 1281.4729387500001,
+      "text": "yeah. um yeah like a lot of times i'll just sort of rapid fire make like a bunch of different versions of",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1281.4729387500001,
+      "endSec": 1302.37293875,
+      "text": "Okay, it sort that's smart. of That's like copy cool. the track down and just try it on a different synth try it with a different patch like try it you know what i mean and then um go through and edit after the fact like take a break from it come back and then be like maybe you know one of these by itself is the best one or maybe like this one with like a tiny bit of this one under it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1302.37293875,
+      "endSec": 1316.30693875,
+      "text": "Great. um maybe it doesn't need like these other layers so Yes. like that's one approach another one is just uh you know being like i'm gonna do this with the juno Cool. like i'm gonna do it with the profit",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1316.30693875,
+      "endSec": 1325.70693875,
+      "text": "Right. and just sort of like zoning in maybe a lot of times i'll have the midi sending out to the actual hardware synth",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1325.70693875,
+      "endSec": 1331.48093875,
+      "text": "Okay. so that i can then be um you know adjusting the envelopes and the filters in real time",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1331.48093875,
+      "endSec": 1344.88093875,
+      "text": "Great way to do it. Yep. and i think that sort of gives you it's it always is going to give you something that's a little more human um even if it's like a super quantized part if you're there like actually moving the knobs um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1344.88093875,
+      "endSec": 1352.7989387500002,
+      "text": "Yes You know, you're kind of like helping it to breathe with, Mm hmm. you know, the vocals or whatever it's accompanying.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1353.0489387500002,
+      "endSec": 1365.34893875,
+      "text": "Yeah, I like I like that, too, because you're kind of just like you were talking about with those like arranging songwriting sessions, finding moments to kind of separate out the process. I find that really valuable, too, where it's like, OK, I got the part.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1365.34893875,
+      "endSec": 1375.9349387500001,
+      "text": "let's get the sound and then you can route that MIDI over to an actual analog synth or something like that where you can start like tactilely that it unlocks something for sure.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1375.9349387500001,
+      "endSec": 1385.4349387500001,
+      "text": "Yeah, I think having just having the right part is a big that's like the most important thing having the right notes.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1388.11093875,
+      "endSec": 1393.96093875,
+      "text": "like making sure the notes are like taking up the right like if the voicing of the chord is like off in",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1393.96093875,
+      "endSec": 1401.66093875,
+      "text": "Yeah. like too high or too low that can throw things off if it's like too spread out when it needs to be more clustered together",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1401.66093875,
+      "endSec": 1412.56093875,
+      "text": "Yeah. that can throw things off Yes. um but that's yeah it's just all down to like how that part fits in against like you know whatever else is going on the bass and the vocals and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1413.6469387500001,
+      "endSec": 1420.29693875,
+      "text": "That's something I also want to talk about. I've only recently started to consider myself a mixing engineer.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1420.91093875,
+      "endSec": 1434.5609387499999,
+      "text": "Mm hmm. I mean, like I've always done, I've been doing production for the last 10-15 years or something crazy, but I always hand it off my productions to somebody else to clean it up to do the adult work.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1435.36093875,
+      "endSec": 1439.96093875,
+      "text": "Right. Like, go ahead and make it real, make it sound better, make things not step on each other.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1440.66093875,
+      "endSec": 1446.71093875,
+      "text": "Last two or three years, I've been really trying to focus more on mixing and last like year and a half in particular.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1446.71093875,
+      "endSec": 1475.41893875,
+      "text": "um and i feel like it's changed my sound and like the way i approach arranging and i want to see if this is kind of similar to you because just what i'm getting from your answer is it kind of give me that vibe but now i think more in terms of frequencies even the notes sometimes like like you're talking about like those glue tones like the the things that are going to be like reacting to the other instruments and like sitting well in a mix and filling up the sonic spectrum all that kind of stuff you i love what what you do in your band of like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1478.06293875,
+      "endSec": 1503.11293875,
+      "text": "the feeling of being incredibly full and then cutting it more sparse i feel like you do a great job with a contrast and your level of fullness is higher than i think um some people are able to get to like because then it sounds cluttered i never feel like your stuff sounds cluttered it just sounds bigger like you have like curtains that open up and it's like wider now and it's brighter and it's got more things going on when you're arranging do you think",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1503.95093875,
+      "endSec": 1513.8509387499998,
+      "text": "slightly from that mixing engineer side and do you think that like your your time on the technical side has influenced like your musical creative arranging brain yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1514.00093875,
+      "endSec": 1532.66093875,
+      "text": "I think, yeah, they definitely both sort of influence each other because there's a lot of crossover between the two. So I actually I have a background in, you know. writing music for a big band jazz",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1532.66093875,
+      "endSec": 1537.46093875,
+      "text": "Cool. big band Cool. and I didn't know that. That's uh awesome. and some like orchestra writing i did that in college a",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1537.46093875,
+      "endSec": 1551.58693875,
+      "text": "Awesome. bunch and Yeah. uh yeah so i guess that that sort of just got me thinking about like okay we have these different sort of sections you know you have five saxophones you have four trombones you have four trumpets um they",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1551.58693875,
+      "endSec": 1564.28693875,
+      "text": "Yeah, all have different like ranges there's like different things that sound good together you can have like maybe two saxophones a trombone and a trumpet doing something and like you know split up the band into all these different groups",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1564.28693875,
+      "endSec": 1574.2789387500002,
+      "text": "for sure. But yeah, I think doing that and like just maybe even more so with my background as a keyboardist,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1574.2789387500002,
+      "endSec": 1584.47893875,
+      "text": "Okay. you know, you just you start to hear like when just you start to learn those harmonic sort of relationships,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1584.47893875,
+      "endSec": 1591.22893875,
+      "text": "Okay. like how what's the lowest you can play this kind of a voicing.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1591.3138775,
+      "endSec": 1592.2138775,
+      "text": "Okay. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1592.2138775,
+      "endSec": 1596.9138775000001,
+      "text": "it starts sounding muddy you know like what's how far can you push that",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1596.9138775000001,
+      "endSec": 1597.0638775,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1597.0638775,
+      "endSec": 1597.3638775,
+      "text": "um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1597.3638775,
+      "endSec": 1597.4638775,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1597.4638775,
+      "endSec": 1606.8158775,
+      "text": "and i think that's that goes a long way into into like you know helping things be feel big or small yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1606.8158775,
+      "endSec": 1629.6158775000001,
+      "text": "It's a good point. That's a really good point. I am a bit obsessed with the idea of scale. I think it's one of the most interesting parts of arranging and mixing and the way that they fit in together. What do you think about like in terms of the way bass plays into that? I always kind of feel like that's for me at least is like that's my scale button. It's like whether or not the bass guitar is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1629.6158775000001,
+      "endSec": 1629.6658775,
+      "text": "totally",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1629.6658775,
+      "endSec": 1630.1158775000001,
+      "text": "in it that I fix",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.1158775000001,
+      "endSec": 1630.1658775,
+      "text": "well",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1630.1658775,
+      "endSec": 1630.7658775,
+      "text": "it super it's loud.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.7658775,
+      "endSec": 1637.7778775,
+      "text": "sort of like it sort of informs um how high above it you can build in",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1637.7778775,
+      "endSec": 1638.0778775,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1638.0778775,
+      "endSec": 1638.3778775,
+      "text": "a way you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1638.3778775,
+      "endSec": 1639.0778775,
+      "text": "that's interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1639.0778775,
+      "endSec": 1639.5778775,
+      "text": "know what i",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1639.5778775,
+      "endSec": 1651.2278775,
+      "text": "mean I'd like to hear more on that. How so? Is a foundational thing like the whole tower will collapse if you don't have that foundation? Or is it something more about the harmonic series that it opens up?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1651.5778775,
+      "endSec": 1657.7858775,
+      "text": "yeah i mean i think it's just well it's like how loud how loud and how low is the bass",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1657.7858775,
+      "endSec": 1657.9858775,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1657.9858775,
+      "endSec": 1671.7558775,
+      "text": "and um you know how much what kind of a bass is it too like do you need to hear the harmonics of it like does it need is it like a super clean like 808 sub bass where",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1671.7558775,
+      "endSec": 1672.3058775,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1672.3058775,
+      "endSec": 1688.7058775,
+      "text": "you sort of need to like leave a lot of space above that frequency wise so that it cuts through when you hear Yeah. it or is it like a more rich like electric bass with a pick that's that's gonna cut through more and you can sort of use it almost as a percussion instrument",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1688.7058775,
+      "endSec": 1689.2558775,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1691.7778775,
+      "endSec": 1698.4778775,
+      "text": "Yeah, I feel like what the bass is and what it's doing is going to inform a lot of the things about the mix.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1698.8778775,
+      "endSec": 1718.6778775,
+      "text": "That's a great point. I totally agree. I'm doing a weird thing arranging wise that I think it works for me. I'm not sure if it would work for other people who are like in a more collaborative setting, but I'm recording the bass last, like even after final vocal. Sometimes I'll have like a ghost bass in there, but oftentimes I'm just like kind of flying blind dropping the bass as like the ultimate.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.6778775,
+      "endSec": 1723.5718775,
+      "text": "ultimate glue guy because i feel like that's you know i like i'm a more of a fretted guy like fretted",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1723.5718775,
+      "endSec": 1723.7718775,
+      "text": "Yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1723.7718775,
+      "endSec": 1725.5218775,
+      "text": "like guitar bass guy and that that's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1725.5218775,
+      "endSec": 1725.6218775,
+      "text": "Yep.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1725.6218775,
+      "endSec": 1735.2718775,
+      "text": "i guess my equivalent to like what you're saying on keys is like at the very end then i have more of a perspective like oh this needs picked bass or this needs palm That mute on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1735.2718775,
+      "endSec": 1735.3718775,
+      "text": "makes",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1735.3718775,
+      "endSec": 1735.4218775,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1735.4218775,
+      "endSec": 1735.4718775000001,
+      "text": "a",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1735.4718775000001,
+      "endSec": 1735.5718775,
+      "text": "last",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1735.5718775,
+      "endSec": 1735.7718775,
+      "text": "lot of",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1735.7718775,
+      "endSec": 1735.8218775,
+      "text": "note",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1735.8218775,
+      "endSec": 1736.0718775,
+      "text": "sense because,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1736.0718775,
+      "endSec": 1736.4718775000001,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1736.4718775000001,
+      "endSec": 1741.5218775,
+      "text": "you know, I feel like you sneak a lot of melodic action into your bass parts.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1741.8718775,
+      "endSec": 1747.1658775,
+      "text": "want it to be like quasi counterpoint with some of my bass parts like i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1747.1658775,
+      "endSec": 1747.7158775,
+      "text": "yeah yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1747.7158775,
+      "endSec": 1753.7158775,
+      "text": "want it to dance with the melody i don't think i always pull it off but that is at least my goal 100",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1753.9158775,
+      "endSec": 1776.3518775,
+      "text": "right i mean i think i spent a lot of time thinking about that too sort of in like a you know especially when you like listen to like you know james jamerson or some of that like yeah motown stuff it's like just the way that the base serves the melody i think is super important and can just totally change the feeling of a song.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1776.4018775,
+      "endSec": 1783.9518775000001,
+      "text": "totally and it and it opens you up i think to be simpler in other like domains when the bass is being that supportive",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1785.2518775,
+      "endSec": 1791.3018775,
+      "text": "um yeah i love how like i don't know there's there's this there's this like sense of like at least one of the things i'm trying to get to is like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1792.1618775,
+      "endSec": 1820.0118775,
+      "text": "sampling music i'm trying to inform my own music by the way that people sample other people's music like trying to be recursive about that like think about like how would i sample myself and then like how do i part right around those kind of ideas i feel like that's a similar conversation to that like mixing arranging conversation the conversation with like other genres and stuff like that like can you talk about maybe places you draw influences places that um like songs that you're into are you even just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1819.9058775,
+      "endSec": 1825.9058775,
+      "text": "or even just playing like some stuff on on your spotify that i sounded pretty cool and before we started recording you talk",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1825.9058775,
+      "endSec": 1825.9558775,
+      "text": "Oh,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1825.9558775,
+      "endSec": 1826.3558775000001,
+      "text": "about some like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1826.3558775000001,
+      "endSec": 1826.4058775,
+      "text": "yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1826.4058775,
+      "endSec": 1832.7058775,
+      "text": "some of the like maybe places that would surprise people be like oh you know i'm like really into like 18th century polka or something yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1833.1058775000001,
+      "endSec": 1837.4558775,
+      "text": "My number one favorite band of all time is Steely Dan.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1837.8558775000001,
+      "endSec": 1838.6558775,
+      "text": "awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1840.6058775000001,
+      "endSec": 1862.0258775,
+      "text": "It's, you know, being like a jazz head, it's sort of. it's uh you know it's jazzy but it's also like just super precise and um you know they they really like spared no expense and just getting like the absolute best band and performance for every single track on every single album",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1862.0258775,
+      "endSec": 1862.6258775000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1863.2338775,
+      "endSec": 1863.6838775,
+      "text": "um yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1863.6838775,
+      "endSec": 1870.1838775,
+      "text": "I'm more, I think I'm a Gaucho guy. I think that's my number one. Where do you fall in terms of nice?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1870.1838775,
+      "endSec": 1882.2338775,
+      "text": "i would i think i would agree i think that it just seems like sort of the arrival point of it you know i'm definitely a big fan of like the the fag and solo stuff also from the 80s",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1882.2338775,
+      "endSec": 1882.6338775,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1882.6338775,
+      "endSec": 1886.2838775,
+      "text": "uh the night fly specifically",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1886.3838775,
+      "endSec": 1888.4338775,
+      "text": "Awesome. Super good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1889.8578775,
+      "endSec": 1891.4078775,
+      "text": "yeah i mean i love asia too",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1891.4078775,
+      "endSec": 1891.4578775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1891.4578775,
+      "endSec": 1891.9078775,
+      "text": "asia",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1891.9078775,
+      "endSec": 1892.0078775,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1892.0078775,
+      "endSec": 1892.2078775,
+      "text": "and asia",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1892.2078775,
+      "endSec": 1892.6078775,
+      "text": "sure yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1892.6078775,
+      "endSec": 1893.3578775,
+      "text": "and gaucho yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1893.3578775,
+      "endSec": 1895.5078775,
+      "text": "cool cool same page here it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1895.5078775,
+      "endSec": 1896.8578775,
+      "text": "nice",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1896.8578775,
+      "endSec": 1906.4078775,
+      "text": "like i mean bernard purdy is the reason why i started to try and play drums i'm still not really a drummer but um he's he's at least the person to blame for my my yeah ambitions",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1906.4078775,
+      "endSec": 1911.8578775,
+      "text": "i mean yeah couldn't yeah he's he's just the best",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1911.8578775,
+      "endSec": 1932.6218775,
+      "text": "totally totally um so yeah i'm i'm with all that let's talk a little bit more about kind of that mixing process now so like you got you got the tracks down you got the sounds locked in um obviously there i don't know i mean obviously do you have some mixing along the way like are you kind of like shaping these things along the way or do you just kind of come to it fresh at the end yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1932.6218775,
+      "endSec": 1941.6218775,
+      "text": "yeah no i think you know even starting on the first day like as the demo is going down it's i'm mixing it i'm mastering it you know",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1941.6218775,
+      "endSec": 1942.3758775000001,
+      "text": "cool you're cool you're right yeah you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1942.3758775000001,
+      "endSec": 1942.4758775,
+      "text": "i'm",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1942.4758775,
+      "endSec": 1942.8258775,
+      "text": "got like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1942.8258775,
+      "endSec": 1942.9258775,
+      "text": "just like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1942.9258775,
+      "endSec": 1943.1258775000001,
+      "text": "limit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1943.1258775000001,
+      "endSec": 1943.2758775,
+      "text": "what does",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1943.2758775,
+      "endSec": 1943.3758775000001,
+      "text": "on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1943.3758775000001,
+      "endSec": 1951.6758775,
+      "text": "this the sound like when it's loud am i is it like yeah because that that'll tell you right away if like you know your bass is too loud or like something's just really out of whack",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1951.7258775,
+      "endSec": 1953.9758775,
+      "text": "that's a good point that's a really good point",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1954.6578775,
+      "endSec": 1957.8578775,
+      "text": "Yeah, so I like to throw that, you know, just ozone thing",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1957.8578775,
+      "endSec": 1958.3078775,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1958.3078775,
+      "endSec": 1965.1078775,
+      "text": "on there and do like the autopilot feature and have it just do whatever, you know, the robots think should happen.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1965.1078775,
+      "endSec": 1965.3578775,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1965.3578775,
+      "endSec": 1965.7078775,
+      "text": "A",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1965.7078775,
+      "endSec": 1965.9578775,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1965.9578775,
+      "endSec": 1970.0578775,
+      "text": "lot of times I throw things up onto Lander, which is another AI",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1970.0578775,
+      "endSec": 1970.5078775000002,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1970.5078775000002,
+      "endSec": 1991.2198775000002,
+      "text": "mastering service that's actually quite good, I think, you know. sometimes it's it's not like perfectly what you want but it it'll always sort of give me some information like you know your mid-range is maybe a little too clustered or you know things that i should maybe take another look at",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 1991.2198775000002,
+      "endSec": 1991.3698775,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1991.3698775,
+      "endSec": 2006.2198775000002,
+      "text": "um so yeah in a way that those things sort of uh just save me time of you know things that i might realize if i like took a month off from the song and then came back to it or if i you know sent it to a friend and had them listen to it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2006.7538775,
+      "endSec": 2006.7538775,
+      "text": "helps",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2006.7538775,
+      "endSec": 2007.1038775000002,
+      "text": "it's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2007.1038775000002,
+      "endSec": 2009.1038775000002,
+      "text": "you get that like kind of new perspective yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2009.1038775000002,
+      "endSec": 2010.3538775000002,
+      "text": "yeah it helps you get",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2010.3538775000002,
+      "endSec": 2010.4538775,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2010.4538775,
+      "endSec": 2013.0038775,
+      "text": "some some objectivity to it that's uh",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2013.0038775,
+      "endSec": 2020.7538775,
+      "text": "a good way to look at it i like that a lot actually um my my first few records are released with lander masters they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2020.7538775,
+      "endSec": 2022.5538775,
+      "text": "hey i mean i'm yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2022.5538775,
+      "endSec": 2038.0758775,
+      "text": "don't sound great i think they're like it sounds fine i don't think anybody's gonna be but there there is like a noticeable i have a song called moving to canada and everything after that like instantly sounds better because i'm using a real mastering engineer here for the rest but yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2038.0758775,
+      "endSec": 2038.3258775,
+      "text": "there",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2038.3258775,
+      "endSec": 2038.5258775,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2038.5258775,
+      "endSec": 2041.9258775,
+      "text": "are Great Good Fine Ok songs that have been lander sometimes",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2041.9258775,
+      "endSec": 2044.3258775,
+      "text": "love it i love it sometimes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2044.3258775,
+      "endSec": 2046.1758775,
+      "text": "sometimes it sometimes it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2046.1758775,
+      "endSec": 2046.3758775000001,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2046.3758775000001,
+      "endSec": 2047.7258775,
+      "text": "just wins i don't know it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2047.7258775,
+      "endSec": 2048.7758775,
+      "text": "i agree i agree i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2048.7758775,
+      "endSec": 2048.8258775,
+      "text": "depends",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2048.8258775,
+      "endSec": 2049.0258775,
+      "text": "always",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2049.0258775,
+      "endSec": 2049.0758775,
+      "text": "a",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2049.0758775,
+      "endSec": 2049.3758775,
+      "text": "i lot always",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2049.3758775,
+      "endSec": 2049.4258775,
+      "text": "on",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2049.4258775,
+      "endSec": 2049.5758775,
+      "text": "ap",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2049.5758775,
+      "endSec": 2050.9258775,
+      "text": "like what you put into it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2050.9258775,
+      "endSec": 2051.0758775,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2051.0758775,
+      "endSec": 2051.3758775,
+      "text": "i",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2051.3758775,
+      "endSec": 2051.6758775,
+      "text": "true that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2051.6758775,
+      "endSec": 2052.1758775,
+      "text": "think yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2052.1758775,
+      "endSec": 2064.0198775,
+      "text": "that's the whole thing right is like i i think um I think one of the most interesting things about like mastering chains in particular, do you do your own mastering or at least kind",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2064.0198775,
+      "endSec": 2064.2198775,
+      "text": "I",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2064.2198775,
+      "endSec": 2064.6698775,
+      "text": "of some of it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2064.6698775,
+      "endSec": 2068.6698775,
+      "text": "do. Yeah, I mean, a lot of the things that I mix for other people, I also master",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2068.6698775,
+      "endSec": 2068.7698775,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2068.7698775,
+      "endSec": 2069.1698775,
+      "text": "with",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2069.1698775,
+      "endSec": 2070.5198775,
+      "text": "That makes sense. I feel like a lot of people do that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2070.5198775,
+      "endSec": 2074.0198775,
+      "text": "Great Good Fine Ok stuff. I like to get it mastered by someone else",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2074.0198775,
+      "endSec": 2074.1198775000003,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2074.1198775000003,
+      "endSec": 2074.3698775000003,
+      "text": "since",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2074.3698775000003,
+      "endSec": 2076.3198775,
+      "text": "same. Same. I'm on the same it page.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2076.3198775,
+      "endSec": 2078.2198775,
+      "text": "spent so much time with it, you know.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2078.2198775,
+      "endSec": 2095.8578775,
+      "text": "Totally. I think it's so interesting how like. I don't know. I've gotten, I've developed like a really good relationship. Riley Knapp is the guy who masters my stuff. He has a, he has a, or he had a project, RKCB. That's really cool. And he's making other music too. He",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2097.3138774999998,
+      "endSec": 2106.0638774999998,
+      "text": "he's like has a certain vibe that like now i find that mixing for like i hear like okay this is what he will kind of do i have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2106.0638774999998,
+      "endSec": 2106.1138775,
+      "text": "Oh,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2106.1138775,
+      "endSec": 2106.5138775,
+      "text": "kind of a it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2106.5138775,
+      "endSec": 2106.7638775,
+      "text": "interesting.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2106.7638775,
+      "endSec": 2110.8638775,
+      "text": "almost like i'm mixing to his mastering chain somehow you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2110.8638775,
+      "endSec": 2111.0138775,
+      "text": "Cool.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2111.0138775,
+      "endSec": 2124.5378775,
+      "text": "know it's like after a year and a half or something like that you start to like get a get a vibe i feel like the same thing with lander like after you put stuff in the lander after a while you start to like think like oh no that shaker is going to be too loud if i lander this this or you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2124.5378775,
+      "endSec": 2124.6878775,
+      "text": "yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2124.6878775,
+      "endSec": 2125.0378775,
+      "text": "something you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2125.0378775,
+      "endSec": 2125.5878775,
+      "text": "exactly right",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2125.5878775,
+      "endSec": 2125.9378775,
+      "text": "know right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2125.9378775,
+      "endSec": 2128.5378775,
+      "text": "you get an idea of like how things are going to come back so",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2128.5378775,
+      "endSec": 2145.1378775000003,
+      "text": "yeah yeah for sure um on the mixing process do you do you like to like solo stuff listen to things on their own things in groups i know everybody's kind of got their own like some people leave the vocal on the entire mixing session do you have any sort of like preferences",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2145.1378775000003,
+      "endSec": 2150.7798775,
+      "text": "i guess this question really would only have to do with like things that i that i get just",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2150.7798775,
+      "endSec": 2151.2298775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2151.2298775,
+      "endSec": 2151.3298775000003,
+      "text": "you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2151.3298775000003,
+      "endSec": 2151.6298775,
+      "text": "yeah exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2151.6298775,
+      "endSec": 2152.8298775000003,
+      "text": "know as just a mixer right um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2152.8298775000003,
+      "endSec": 2154.5798775000003,
+      "text": "as a mixing engineer right that makes sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2156.9298775,
+      "endSec": 2171.0798775000003,
+      "text": "yeah i guess you know usually i try to get the drums sounding good for sure i think that you know just really sets the vibe of of the record uh drums",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2171.0798775000003,
+      "endSec": 2171.4798775,
+      "text": "do you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2171.4798775,
+      "endSec": 2171.7798775,
+      "text": "and bass",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2171.7798775,
+      "endSec": 2171.8798775,
+      "text": "do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2171.8798775,
+      "endSec": 2172.0298775,
+      "text": "and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2172.0298775,
+      "endSec": 2172.1798775,
+      "text": "you do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2172.1798775,
+      "endSec": 2172.2298775,
+      "text": "vocals",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2172.2298775,
+      "endSec": 2178.8738775,
+      "text": "drums like all at the same time or do you like go super hard on like kick snare and then bring everybody in or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2178.8738775,
+      "endSec": 2194.2738775,
+      "text": "it it sort of just depends on the song like if it's if it's like a actual kit with multiple mics you know there's like things i'll do with like gates and stuff like that just to clean it up a little bit um and for that i will probably solo things",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2194.2738775,
+      "endSec": 2195.7238775,
+      "text": "yeah for sure same",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2198.2738775,
+      "endSec": 2202.3738775,
+      "text": "yeah i mean if it's if it's like an electronic like just a bunch of samples and stuff",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2203.1058775,
+      "endSec": 2203.1058775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2203.1058775,
+      "endSec": 2209.6058775,
+      "text": "yeah maybe it's just like a balancing thing or like slight eqs um i actually i'll show you this thing so",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2209.6058775,
+      "endSec": 2210.8058775,
+      "text": "go for it oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2213.8558775,
+      "endSec": 2219.4058775,
+      "text": "this is this is what i use like when i'm just sitting down and like doing a mix soft",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2219.4058775,
+      "endSec": 2221.4558775,
+      "text": "cool that's awesome dope",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2221.4558775,
+      "endSec": 2230.3918775,
+      "text": "tube console one so the top part is kind of just like uh you know All the components of a channel strip from",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2230.3918775,
+      "endSec": 2230.8918775,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2230.8918775,
+      "endSec": 2250.2418775,
+      "text": "any console. So you have like the, you know, input gain, high cut, low cut. The first dynamic section, which has like sort of like a transient designer thing, like attack and, you know, decay and a gate as well.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2250.2418775,
+      "endSec": 2250.3918775,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2250.3918775,
+      "endSec": 2257.2938775000002,
+      "text": "And then EQ, compressor. And then there's a there's a drive knob,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2257.2938775000002,
+      "endSec": 2257.4938775,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2257.4938775,
+      "endSec": 2272.1438775,
+      "text": "which will depending on what type of like console you have loaded into it, sort of like, you know, emulates whatever sort of harmonic distortion or saturation you would have gotten from, you know, using an SSL or a Neve or whatever.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2272.1438775,
+      "endSec": 2272.7438775,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2274.2938775000002,
+      "endSec": 2280.7178775,
+      "text": "And yeah, I think that using that just. really helped me kind of get faster um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2280.7178775,
+      "endSec": 2281.2678775,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2281.2678775,
+      "endSec": 2290.2178775,
+      "text": "i feel like before i started using that you know it was harder for me to do a mix in one day uh",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2290.2178775,
+      "endSec": 2290.6678775,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2290.6678775,
+      "endSec": 2301.1338775,
+      "text": "yeah but but now i feel like you know it's just so hands-on you're just you know making decisions and before you know it it's like wow this this is starting to come together",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2301.1338775,
+      "endSec": 2315.8838775,
+      "text": "yes i love that that like you're saying it's not quite a switch but you feel that like the tides start to turn you know there's always there's at least for me there tends to be a dip where it's like what have i done like i need to start like and then it all kind of comes together it flips over in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2315.8838775,
+      "endSec": 2316.0338775,
+      "text": "like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2316.0338775,
+      "endSec": 2316.0838775,
+      "text": "a bit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2316.0838775,
+      "endSec": 2317.1838775,
+      "text": "the uncanny valley yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2317.1838775,
+      "endSec": 2323.9338775,
+      "text": "yeah totally i i end up there a lot um but you know that's okay there's there is a there's a value of living there every once in a while too",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2325.2178775,
+      "endSec": 2325.2178775,
+      "text": "Totally.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2325.2178775,
+      "endSec": 2343.0678775,
+      "text": "um yeah i i uh i i think it's so interesting like talking to people that are involved in every stage of that process and then also people that are have moments of isolation like i'm doing that too now where i'm just mixing people and it's such an interesting like kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2344.1618775,
+      "endSec": 2358.1618775,
+      "text": "brain bender to an extent at least for me of like well i wouldn't have made that decision but like do i want to now force this synthesizer into like my world and like saturate the hell out of it or anything like that or like let it be its own thing like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2359.5218775000003,
+      "endSec": 2371.3718775,
+      "text": "How do you approach that as a mixing engineer? Are you just trying to like make the song like the best it possibly can be? Or do you feel like you're kind of putting your own thumbprint on it? I feel like I'm putting my own thumbprint on it, like just to be honest.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2371.3718775,
+      "endSec": 2372.8718775,
+      "text": "yeah i think i",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2372.8718775,
+      "endSec": 2373.6718775,
+      "text": "A transparent",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2373.6718775,
+      "endSec": 2374.0718775,
+      "text": "think it's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2374.0718775,
+      "endSec": 2374.2218775,
+      "text": "mixing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2374.2218775,
+      "endSec": 2374.4718775,
+      "text": "yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2374.4718775,
+      "endSec": 2374.8218775,
+      "text": "engineer.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2374.8218775,
+      "endSec": 2382.4718775,
+      "text": "it depends on like it depends on the song it depends on like how it was recorded it depends on the artist just",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2382.4718775,
+      "endSec": 2382.7718775000003,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.7718775000003,
+      "endSec": 2395.87081625,
+      "text": "and i think like and i think like but you're probably right a lot of that is like what you know how does it affect me like what does it make me think what does it make me like want to change about it but",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2395.87081625,
+      "endSec": 2396.87081625,
+      "text": "right right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2396.87081625,
+      "endSec": 2407.1528162500003,
+      "text": "um yeah i mean i do i do spend a lot of time uh a being with the rough mix that",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2407.1528162500003,
+      "endSec": 2407.20281625,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2407.20281625,
+      "endSec": 2407.6528162500003,
+      "text": "came to me",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2407.6528162500003,
+      "endSec": 2407.7528162500003,
+      "text": "smart.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2407.7528162500003,
+      "endSec": 2407.95281625,
+      "text": "because",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2407.95281625,
+      "endSec": 2408.9028162500003,
+      "text": "Yeah, totally. I do that too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2408.9028162500003,
+      "endSec": 2421.7528162500003,
+      "text": "um you know i feel like everybody spends a lot of time on their stuff before you get it and uh you just want to make sure that you're not um taking away any of the magic that",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2421.7528162500003,
+      "endSec": 2422.0028162500003,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2422.0028162500003,
+      "endSec": 2422.0528162500004,
+      "text": "was",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2422.0528162500004,
+      "endSec": 2422.1528162500003,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2422.1528162500003,
+      "endSec": 2425.31281625,
+      "text": "there Just for the sake of like cleaning things up or",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2425.31281625,
+      "endSec": 2425.41281625,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2425.41281625,
+      "endSec": 2425.7128162500003,
+      "text": "whatever.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2425.7128162500003,
+      "endSec": 2440.1128162500004,
+      "text": "exactly exactly that um on that point tom mics are always really tricky for me because like on a real live drum kit there's so much bleed in a tom mic and you maybe hit the tom twice in the whole song so i my instinct",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.1128162500004,
+      "endSec": 2440.41281625,
+      "text": "Yeah,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2440.41281625,
+      "endSec": 2440.66281625,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.66281625,
+      "endSec": 2443.2628162500005,
+      "text": "Tom mics kind of just generally don't sound good",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2443.66281625,
+      "endSec": 2457.35081625,
+      "text": "totally that's my instinct to just clip that off and then we're good but every once in a while especially if they didn't have like a room mic or they didn't have something like that right you clip it off you're like oh it's so clean now um and you're not sure if that's what they were they were looking for so one of one of the things i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2457.35081625,
+      "endSec": 2457.4008162500004,
+      "text": "Yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2457.4008162500004,
+      "endSec": 2475.94881625,
+      "text": "want to talk to say to the listeners is like at least from my perspective don't be scared to process your stuff or like make decisions before the mixing engineer like it's so much easier like from my perspective if if somebody sent me their drum track and they clipped out the toms they're like okay that's what they wanted great that's what they're looking for if they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2475.94881625,
+      "endSec": 2476.29881625,
+      "text": "Totally.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2476.29881625,
+      "endSec": 2494.2488162500003,
+      "text": "have the room mics turned on or off this is a big deal for me is like when our room mics on um like just like you were talking about with tracks like the backing vocal like coming in on a chorus it makes it feel more like a chorus sometimes having a room mic completely changes the dynamic of how the drum kit is interacting with everybody",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2494.69881625,
+      "endSec": 2500.1648162500005,
+      "text": "Yep. Yeah, I mean. yeah like send us less tracks like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2500.1648162500005,
+      "endSec": 2500.31481625,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2500.31481625,
+      "endSec": 2500.56481625,
+      "text": "make decisions",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2500.56481625,
+      "endSec": 2500.9648162500002,
+      "text": "yeah exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2500.9648162500002,
+      "endSec": 2501.6648162500005,
+      "text": "you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2501.6648162500005,
+      "endSec": 2501.8648162500003,
+      "text": "people",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2501.8648162500003,
+      "endSec": 2502.4148162500005,
+      "text": "know yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2502.4148162500005,
+      "endSec": 2511.7148162500002,
+      "text": "are scared and i i was too and i get it because you don't want to like mess up because you think okay the mixing engineer knows more and yeah a lot of times they will in terms of like very specific technical things yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2511.7148162500002,
+      "endSec": 2514.31481625,
+      "text": "but you also know like what sounds good",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2514.31481625,
+      "endSec": 2514.7148162500002,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2515.60481625,
+      "endSec": 2516.9048162500003,
+      "text": "If it sounds good, it is good.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2516.9048162500003,
+      "endSec": 2530.10481625,
+      "text": "Yeah, that's it. Hyperpop has been really fascinating to me because it is like the ultimate expression of if it sounds good to you, it's good. Like my mastering engineer friend, he said that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2530.10481625,
+      "endSec": 2548.3408162500004,
+      "text": "he was sent something that was clipping the like um not unlimited it was clipping the logic thing by like 24 db or something like that and he's like that's what he wanted so then he mastered that and it sounds unlike anything i've ever heard because it is intentionally insane and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2548.3408162500004,
+      "endSec": 2548.4408162500004,
+      "text": "Yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2548.4408162500004,
+      "endSec": 2551.8408162500004,
+      "text": "there's some there's something there it's like kind of punk rock i like it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2552.46881625,
+      "endSec": 2553.71881625,
+      "text": "totally yeah yep",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2553.71881625,
+      "endSec": 2568.1688162500004,
+      "text": "yeah so like yeah make decisions um and your mastering engineers will uh will know which path because there's there are like infinite paths for us to take it's it's good for you to point us in the right direction because oh man doesn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2568.1688162500004,
+      "endSec": 2568.4188162500004,
+      "text": "yeah i",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2568.4188162500004,
+      "endSec": 2570.6688162500004,
+      "text": "suck when you're like no you gotta do it all over",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2571.6688162500004,
+      "endSec": 2577.85281625,
+      "text": "sometimes though like you know your job is to like kind of mute things here and there",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2577.85281625,
+      "endSec": 2577.9028162500003,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2577.9028162500003,
+      "endSec": 2578.2528162500003,
+      "text": "like are",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2578.2528162500003,
+      "endSec": 2578.35281625,
+      "text": "true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2578.35281625,
+      "endSec": 2578.60281625,
+      "text": "there",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2578.60281625,
+      "endSec": 2578.6528162500003,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2578.6528162500003,
+      "endSec": 2584.60281625,
+      "text": "too many things going on maybe they didn't realize that like this part by itself could sound as good as it does",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2584.60281625,
+      "endSec": 2585.45281625,
+      "text": "That's a good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2585.45281625,
+      "endSec": 2585.7528162500003,
+      "text": "um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2585.7528162500003,
+      "endSec": 2586.20281625,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.20281625,
+      "endSec": 2589.95281625,
+      "text": "and like you know there's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2589.95281625,
+      "endSec": 2590.8028162500004,
+      "text": "Nope, I like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2590.8028162500004,
+      "endSec": 2591.1528162500003,
+      "text": "there's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2591.1528162500003,
+      "endSec": 2591.3028162500004,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2591.3028162500004,
+      "endSec": 2593.60281625,
+      "text": "like a lot of it's like every song is just totally different",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2593.70281625,
+      "endSec": 2605.5568162500003,
+      "text": "So true. It's so true. And that I feel like that for me is summed up why mixing is fun. is it's always different and it's way more creative than I gave it credit for.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2606.8068162500003,
+      "endSec": 2609.3568162500005,
+      "text": "yeah it's it's fun i think because it's hard",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2609.3568162500005,
+      "endSec": 2609.4568162500004,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2609.4568162500004,
+      "endSec": 2609.9068162500002,
+      "text": "it's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2609.9068162500002,
+      "endSec": 2610.5568162500003,
+      "text": "it's super hard.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2610.5568162500003,
+      "endSec": 2619.1568162500002,
+      "text": "like if you're the type of person who likes trying to get better at hard things then like mixing is is",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2619.1568162500002,
+      "endSec": 2620.1568162500002,
+      "text": "Mixing is for you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2620.1568162500002,
+      "endSec": 2621.6068162500005,
+      "text": "right up there yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2622.6068162500005,
+      "endSec": 2625.7068162500004,
+      "text": "Enjoy. Enjoy a life of pain and pleasure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2626.9968162500004,
+      "endSec": 2630.79681625,
+      "text": "Right, but it's like, you know, once you get through the painful part and it just and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2630.79681625,
+      "endSec": 2631.04681625,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2631.04681625,
+      "endSec": 2632.1468162500005,
+      "text": "you have that moment where it clicks",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2632.1468162500005,
+      "endSec": 2633.8468162500003,
+      "text": "it's all worth it again. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2633.8468162500003,
+      "endSec": 2634.1468162500005,
+      "text": "Yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2634.1468162500005,
+      "endSec": 2650.19681625,
+      "text": "Not so true. I'm trying to think of anything else that we haven't covered that you'd like to speak on a bit. Talked about the tour, talked about synths, bass arranging, songwriting, mixing,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2650.19681625,
+      "endSec": 2650.3468162500003,
+      "text": "Yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2650.3468162500003,
+      "endSec": 2651.44681625,
+      "text": "a little bit of mastering.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2652.7248162500005,
+      "endSec": 2656.8248162500004,
+      "text": "I do some graphic design stuff as well.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2656.8248162500004,
+      "endSec": 2674.02481625,
+      "text": "Let's talk through that. Yeah, the visual component. That's really fun. Yeah, I see you do a lot of like 3D and kind of like immersive kind of feeling like world building kind of stuff. Can you talk about like, how did you end up working it with graphic design? Like, how do you feel like that's an extension of music? It's fascinating.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2675.1748162500003,
+      "endSec": 2681.1888162500004,
+      "text": "Well, I guess, you know. initially it was you know being in bands even like back in high school it's",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2681.1888162500004,
+      "endSec": 2681.2888162500003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2681.2888162500003,
+      "endSec": 2683.9388162500004,
+      "text": "like okay we need a poster for this thing coming up okay",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2683.9388162500004,
+      "endSec": 2684.3388162500005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2684.3388162500005,
+      "endSec": 2701.9388162500004,
+      "text": "i have a computer i'm gonna figure out how to do it um i don't know i was always sort of into that stuff i remember even back in like third grade i was like the kid who knew how to make uh those giant banners on the dot matrix printer you know where like it would just keep spooling out",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2702.83681625,
+      "endSec": 2712.48681625,
+      "text": "um love those things so like the rest of the class would be doing like a math lesson and she's like hey luke go make us a the flyer the for this thing we need a banner i'm",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2712.48681625,
+      "endSec": 2712.58681625,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2712.58681625,
+      "endSec": 2713.08681625,
+      "text": "like okay sweet",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2713.08681625,
+      "endSec": 2713.1868162500004,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2713.1868162500004,
+      "endSec": 2734.06281625,
+      "text": "um but yeah then the 3d stuff i just kind of started messing with it um you know driving around on being on tour with the band and kind of sitting in the backseat of the van needing something to do you So I just kind of started teaching myself how to do it.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2734.2128162500003,
+      "endSec": 2734.7128162500003,
+      "text": "Cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2735.8628162500004,
+      "endSec": 2747.4628162500003,
+      "text": "And it's, you know, there's a lot of similarities with music and mixing and producing with, you know, making 3D renderings. It's.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2749.33281625,
+      "endSec": 2754.9328162500005,
+      "text": "there's like a technical challenge to it but it's also it's very rewarding when everything kind of starts coming together um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2754.9328162500005,
+      "endSec": 2755.3828162500004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2755.3828162500004,
+      "endSec": 2773.7828162500005,
+      "text": "one of the things that that's really fascinating to me about it is just like you know you can build this environment or you know an object in three dimensions and then start placing lights and then you know shoot it with a virtual camera and then the software will just calculate you know",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2774.7408162500005,
+      "endSec": 2779.4908162500005,
+      "text": "based on all of the you know physical properties of the objects in your scene Mm sort",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2779.4908162500005,
+      "endSec": 2779.5908162500004,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2779.5908162500004,
+      "endSec": 2782.3408162500004,
+      "text": "of like what happens to those light rays is",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2782.3408162500004,
+      "endSec": 2782.9908162500005,
+      "text": "Love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2782.9908162500005,
+      "endSec": 2789.5408162500003,
+      "text": "this a super shiny object or is it like you know is it is it refractive is",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2789.5408162500003,
+      "endSec": 2789.64081625,
+      "text": "the Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2789.64081625,
+      "endSec": 2791.2408162500005,
+      "text": "light going to bend when it goes through it",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2791.2408162500005,
+      "endSec": 2791.2908162500003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2791.2908162500003,
+      "endSec": 2799.64081625,
+      "text": "and once you once you start seeing all that magic happen it's just like yeah it's super fun",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2799.9908162500005,
+      "endSec": 2807.1708162500004,
+      "text": "I love that. It's almost like a... similar to like how reverb kind of like a good ir reverb",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2807.1708162500004,
+      "endSec": 2807.5208162500003,
+      "text": "Right.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2807.5208162500003,
+      "endSec": 2808.3208162500005,
+      "text": "is all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2808.3208162500005,
+      "endSec": 2808.8208162500005,
+      "text": "Yeah.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2808.8208162500005,
+      "endSec": 2812.0708162500005,
+      "text": "the reflections and dropping your head into a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2812.0708162500005,
+      "endSec": 2812.12081625,
+      "text": "Yep.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2812.12081625,
+      "endSec": 2817.8208162500005,
+      "text": "space that's really cool speaking of which i love the reverbs on your music i think you do a wonderful job of space",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2817.8208162500005,
+      "endSec": 2818.62081625,
+      "text": "Oh, creating thanks.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2818.62081625,
+      "endSec": 2823.47081625,
+      "text": "and it's it's one of my favorite things is when the reverb goes away oh i love that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2823.9208162500004,
+      "endSec": 2829.0008162500003,
+      "text": "Right. Yeah. Because if there's always reverb, it's like. Yeah, there's no contrast.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2829.0008162500003,
+      "endSec": 2855.6508162500004,
+      "text": "exactly i love contrast um so that's that's a really interesting point with like you know virtual cameras i know that that's like yeah obviously that's the secret sauce about these 3d renderings is what you can actually do with it once you're you know moving things around um how about like like animations or like like movement within those spaces like how do you approach that or like think about that um especially like the subtle ones i really think that's cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2856.1488162500004,
+      "endSec": 2864.29881625,
+      "text": "yeah i mean some of it it's you you just sort of look at the scene and you're like okay what can i what can be animated about this",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2864.29881625,
+      "endSec": 2864.54881625,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2864.54881625,
+      "endSec": 2864.8488162500003,
+      "text": "like",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2864.8488162500003,
+      "endSec": 2865.29881625,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2865.29881625,
+      "endSec": 2877.4988162500003,
+      "text": "what can what can move around um a lot of it is uh like you know just sort of like uh these dynamics simulations where it's like you know",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2878.29281625,
+      "endSec": 2884.49281625,
+      "text": "this object has mass and there's gravity and then it's going to be affected by colliding with this other object um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2884.49281625,
+      "endSec": 2885.64281625,
+      "text": "Cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2885.64281625,
+      "endSec": 2889.99281625,
+      "text": "and so it's just sort of like you set up these constraints and then hit play and",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2889.99281625,
+      "endSec": 2890.5928162500004,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2890.5928162500004,
+      "endSec": 2899.1928162500003,
+      "text": "it kind of just automatically it does it and it looks amazing um the same thing with like you know fluid simulations like smoke or water",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2899.1928162500003,
+      "endSec": 2899.29281625,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2899.29281625,
+      "endSec": 2899.49281625,
+      "text": "things",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2899.49281625,
+      "endSec": 2899.9428162500003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2899.9428162500003,
+      "endSec": 2900.39281625,
+      "text": "like that um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2900.39281625,
+      "endSec": 2902.8428162500004,
+      "text": "Yeah, exactly. It's a great point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2903.60481625,
+      "endSec": 2908.75481625,
+      "text": "those those are a bit more time consuming just because it takes the computer a super long time to calculate",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2908.75481625,
+      "endSec": 2908.85481625,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2908.85481625,
+      "endSec": 2913.2048162500005,
+      "text": "you know especially when you get into like millions and millions of particles flying around",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2913.2048162500005,
+      "endSec": 2913.4548162500005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2913.4548162500005,
+      "endSec": 2925.6928162500003,
+      "text": "um but yeah i mean once you once you just Get all the right initial conditions for that simulation and you get the look that you want, it's definitely super satisfying.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2925.6928162500003,
+      "endSec": 2937.54281625,
+      "text": "yeah it sounds super rewarding really really cool and um starting to dip into some of that but that's more my buddy max um horwich who's doing um some stuff in unity and some kind of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2938.45281625,
+      "endSec": 2947.85281625,
+      "text": "360 music videos they were doing where i'm filming on a green screen and then we're putting it in like different environments using like basically which unity is like a game engine vr engine yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2947.85281625,
+      "endSec": 2952.0528162500004,
+      "text": "Right. Yeah. I mean, I think that's that's where all this stuff is really heading.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2954.7728162500002,
+      "endSec": 2959.62281625,
+      "text": "the the angle that i'm kind of coming at it from is like it's definitely less real time um",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2959.62281625,
+      "endSec": 2960.2228162500005,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2960.2228162500005,
+      "endSec": 2967.07281625,
+      "text": "like you know it'll take anywhere from 20 seconds to like 10 minutes just to render a single frame sometimes",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2967.07281625,
+      "endSec": 2967.57281625,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2967.57281625,
+      "endSec": 2976.0888162500005,
+      "text": "depending on what's in it um and a lot of times you can get something that looks pretty much as good as that out of unreal or unity that",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2976.0888162500005,
+      "endSec": 2976.63881625,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2976.63881625,
+      "endSec": 2980.4388162500004,
+      "text": "plays in real time and you can you know you can like walk around it yeah",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 2980.4388162500004,
+      "endSec": 2993.8388162500005,
+      "text": "Yeah, it's insane. And we're doing the same stuff with the, you know, position of the sun or the virtual lights and stuff like one of the one of the things we just released a few weeks ago has got like a disco ball.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2993.8388162500005,
+      "endSec": 3019.8028162500004,
+      "text": "in the middle and just like the way the thing is accurately refract off of this disco ball um that alone is like mind-blowing to me i i feel like it's easy to sometimes consume some of these things and just be like yeah it looks like world but then taking that step back and being like no this is like kind of remarkable that we have gotten so accustomed to like virtual things feeling somewhat realistic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.8208162500005,
+      "endSec": 3024.3208162500005,
+      "text": "yeah i mean it's just we're starting to get desensitized to it a little bit",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3024.3208162500005,
+      "endSec": 3026.3208162500005,
+      "text": "is that weird it's bizarre but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3026.3208162500005,
+      "endSec": 3026.4208162500004,
+      "text": "totally",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3026.4208162500004,
+      "endSec": 3035.0708162500005,
+      "text": "but that's also kind of a fun challenge i think and i think your art in particular does a really good job of like ripping them back out like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3035.0708162500005,
+      "endSec": 3056.04681625,
+      "text": "yeah i mean it's i don't know i feel like when i'm making those things it's just sort of like you know you sort of lose i feel like it's the same as like working on any kind of art where you just sort of get in the flow and you're just totally engrossed in what you're doing you know i just kind of lose myself a bit totally",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3056.04681625,
+      "endSec": 3067.69681625,
+      "text": "Yeah. Isn't that weird that some people have never felt that? I feel like that I want to change that. I would like everyone to feel that feeling.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3067.8468162500003,
+      "endSec": 3072.3468162500003,
+      "text": "yeah it's definitely an essential part of of being a human",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3072.3468162500003,
+      "endSec": 3072.54681625,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3072.54681625,
+      "endSec": 3072.79681625,
+      "text": "i think",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3072.79681625,
+      "endSec": 3079.8108162500002,
+      "text": "agree. I agree. So listeners. it doesn't matter what it is but try try and find",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3079.8108162500002,
+      "endSec": 3080.01081625,
+      "text": "Make",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3080.01081625,
+      "endSec": 3080.1108162500004,
+      "text": "that feeling",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3080.1108162500004,
+      "endSec": 3080.3608162500004,
+      "text": "stuff.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3080.3608162500004,
+      "endSec": 3087.1108162500004,
+      "text": "make stuff and lose yourself in it and um you'll get addicted to it because look at the two of us clearly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3087.1108162500004,
+      "endSec": 3087.2108162500003,
+      "text": "Yep.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3087.2108162500003,
+      "endSec": 3094.9108162500006,
+      "text": "we're we're junkies for um whatever that thing is that flow state it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3094.9108162500006,
+      "endSec": 3095.1108162500004,
+      "text": "I",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3095.1108162500004,
+      "endSec": 3095.3108162500002,
+      "text": "this where",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3095.3108162500002,
+      "endSec": 3095.4608162500003,
+      "text": "think",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3095.4608162500003,
+      "endSec": 3095.5608162500002,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3095.5608162500002,
+      "endSec": 3095.6108162500004,
+      "text": "you",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3095.6108162500004,
+      "endSec": 3095.7108162500003,
+      "text": "end up",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3095.7108162500003,
+      "endSec": 3097.9608162500003,
+      "text": "can, there's so many different ways to get there.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3097.9608162500003,
+      "endSec": 3114.8828162500004,
+      "text": "yeah i agree like even even like simple things can bring you there it doesn't even need to be like making a high scale art or something like that like i think so many there there are so many paths of that mountain Um, so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3114.8828162500004,
+      "endSec": 3115.2328162500003,
+      "text": "Yep.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3115.2328162500003,
+      "endSec": 3117.78281625,
+      "text": "just, just take them, just try and find them for you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3117.78281625,
+      "endSec": 3118.18281625,
+      "text": "That's right.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3118.58281625,
+      "endSec": 3128.7328162500003,
+      "text": "Um, and with that, I feel like that's, that's probably a good, good place for us to wrap up heartwarming little, um, send off for everybody that made it to the end of this pod. Um,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3128.7328162500003,
+      "endSec": 3128.8828162500004,
+      "text": "Yep.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3128.8828162500004,
+      "endSec": 3132.08281625,
+      "text": "so Luke, thank you so much for chatting with me. Um,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3132.08281625,
+      "endSec": 3132.3828162500004,
+      "text": "Yeah,",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3132.3828162500004,
+      "endSec": 3132.53281625,
+      "text": "and,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3132.53281625,
+      "endSec": 3133.18281625,
+      "text": "of course. Anytime.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3133.18281625,
+      "endSec": 3140.33281625,
+      "text": "and check out your website. Um, you want to plug anything else? Got the tour coming up. Definitely go check out Luke on tour.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3141.14081625,
+      "endSec": 3142.64081625,
+      "text": "Yeah. Yeah. Come on out.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3142.9408162500004,
+      "endSec": 3142.9908162500005,
+      "text": "And",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3142.9908162500005,
+      "endSec": 3144.1908162500004,
+      "text": "See if we're playing in your city.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3144.1908162500004,
+      "endSec": 3146.8408162500004,
+      "text": "your websites are just great, good, fine, okay.com?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3147.1908162500004,
+      "endSec": 3147.6908162500004,
+      "text": "Yep.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3147.6908162500004,
+      "endSec": 3147.9908162500005,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3147.9908162500005,
+      "endSec": 3153.64081625,
+      "text": "Yeah. And we're on, yeah. Got all the social media. Great. Good Fine Ok on Instagram.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3153.89081625,
+      "endSec": 3154.2908162500003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3155.14081625,
+      "endSec": 3157.0408162500003,
+      "text": "I'm Luke Moellman on Instagram.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3158.64081625,
+      "endSec": 3159.64081625,
+      "text": "Check them out.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3160.2128162500003,
+      "endSec": 3161.0128162500005,
+      "text": "Check them out.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3161.0128162500005,
+      "endSec": 3178.16281625,
+      "text": "It'll be worth it. And if you want to hit me up, slide in my Reddit DMs. You can be my eighth Reddit follower. You go to scoobertdoobert.pizza. You can find all of my links there. Feel free to hit us up and send us any questions. Slide in our DMs. All that good stuff. Thanks so much, Luke. Really appreciate it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3179.0128162500005,
+      "endSec": 3180.2628162500005,
+      "text": "Sounds good. See you next time.",
+      "speaker": "Luke Moellman"
+    },
+    {
+      "startSec": 3180.2628162500005,
+      "endSec": 3180.91281625,
+      "text": "See you next time.",
+      "speaker": "Luke F. Walton"
+    }
+  ],
+  "correctionsApplied": []
+}

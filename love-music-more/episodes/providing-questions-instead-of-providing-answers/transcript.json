@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "v1",
+  "slug": "providing-questions-instead-of-providing-answers",
+  "title": "Providing Questions Instead Of Providing Answers",
+  "kind": "solo",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Providing-Questions-Instead-Of-Providing-Answers-e3911je",
+  "contentStartSec": 59.21,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "whisper",
+    "model": "faster-whisper:base",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T10:03:56.478Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 59.21,
+      "endSec": 86.93,
+      "text": "What's good everybody welcome back to love music more. I am Scoobert Doobert todayI want to talk about asking great questions"
+    },
+    {
+      "startSec": 87.25,
+      "endSec": 118.25,
+      "text": "So I think in music oftentimes because it's a very collaborative process we feel like we need to have answersBut I found some of my favorite work has come from asking questions in music and otherwise and so I just want to cover thatWhat I mean by that and how could you actually practically use that in whatever creative workflow or music specific workflow you have going on soinstead ofhaving to always have theanswers"
+    },
+    {
+      "startSec": 118.25,
+      "endSec": 136.53,
+      "text": "You can put it back on other people and actually empower them in the processSo something that I've enjoyed as a mix engineer and also working with other mix engineers is not necessarily saying hey at 205 the vocals too loudBut then it to 22 the vocals to quiet I say"
+    },
+    {
+      "startSec": 137.17,
+      "endSec": 168.3,
+      "text": "Do you feel good about the way the vocal is being ridden throughout or do you think that you could do another pass just in terms ofLike the way the vocal is sitting in the mix just some simple one 2db automation tweaksSo you're giving likeDirectually what you want to doBut you are putting it back on the expert to implement it and then to think creativelyso you might have heard the"
+    },
+    {
+      "startSec": 168.9,
+      "endSec": 180.9,
+      "text": "Pokiness at you know the two minute mark and then the quietness at the other markBut if you turn it aroundMaybe the mix engineer will hear a few other moments that you know they were focused on other things"
+    },
+    {
+      "startSec": 181.62,
+      "endSec": 200.34553846153847,
+      "text": "And you know mix one a lot of what mix one is is just making sense of some of the chaos because naturally as you're takingMusic from one phase to the next say you've recorded a bunch of tracksYou've produced it a little bit and now you want it mix itMaybe you forgot to give some of the tracks."
+    },
+    {
+      "startSec": 200.34553846153847,
+      "endSec": 221.5,
+      "text": "Maybe some of the tracks were too quietMaybe the ways that the mix engineer routed it was wrong Or they were just having to deal with a hundred tracks at onceAnd so they didn't put full attention on to something that you want them to put more attention on to and so the process of going fromMix one to mix two often times is two in the weeds"
+    },
+    {
+      "startSec": 221.5,
+      "endSec": 233.78,
+      "text": "It is too focused on hey make this micro change. Hey think about this differentlyInstead of saying okay great. I see where you're goingAnd if it's great. It's great. Just take it"
+    },
+    {
+      "startSec": 234.58,
+      "endSec": 253.7,
+      "text": "And say okay, this is what I'd like you to focus more on or do you feel this is developed enough or I really like the way that thebackgrounds are hittingIs there another way that we could carve out some more space for them and really make them pop even furtherLike those kind of notes are creative notes"
+    },
+    {
+      "startSec": 254.42,
+      "endSec": 281.62,
+      "text": "And I think a lot about that just in terms of like leadership is the best leaders are those that don't don't actually do that muchThere's a book called the best CEOs are lazyI kind of subscribe to that wisdom of you areYou are like the CEO of your career or if you're in businessJust maybe the CEO of your line of work or even the CEO of the companyBut as a music artist you are the CEO of your project"
+    },
+    {
+      "startSec": 282.58,
+      "endSec": 301.30770053475936,
+      "text": "You might hire other people like a producer and engineer mastering engineerDesigner whatever thatOur experts in their fieldAnd the worst CEOs are the ones that don't let the experts be expertsThe worst CEOs are the ones that are too busy. They're busy bodiesThey are not asking questions."
+    },
+    {
+      "startSec": 301.30770053475936,
+      "endSec": 313.20377951460307,
+      "text": "They are providing too many answersAnd what that does is it turns off people's reigns It makes them go right into executional mode right into yes sir modeAnd nobody likes to be there."
+    },
+    {
+      "startSec": 313.20377951460307,
+      "endSec": 332.66,
+      "text": "I don't like to be thereYou know, I don't like being a worker be and I don't provide the most value when I am a worker beI am better when somebody throws something over to my side and says you figure it out Same thing can happen in a dynamic with a band like if you're a music director or you're just"
+    },
+    {
+      "startSec": 333.62,
+      "endSec": 358.42,
+      "text": "Maybe you're taking your songs that you wrote on acoustic guitar and you're playing them with a band for the first timeIf you said to the drummerHey play this beat instead or you go boom boom gap boom boom gap that's fineBut that's kind of like level one if you instead went to the drummer and said heyI really like the way that this song feelsBut the chorus something just isn't quite right"
+    },
+    {
+      "startSec": 358.66,
+      "endSec": 374.82,
+      "text": "I'm okay with moving away from what the recording is what do you think our group should beOr go to the bassist and say heyYou played the wrong noteOr you could say hey are you looking to mix it up in this section or"
+    },
+    {
+      "startSec": 375.86,
+      "endSec": 382.8756401384083,
+      "text": "Do you feel like what you're doing is locking with the kick drum in the way that you want it toSo now they're thinking of solutions."
+    },
+    {
+      "startSec": 382.8756401384083,
+      "endSec": 403.86,
+      "text": "They're not just thinking of like oopsYou know, I did something wrong like it's a testThey're instead acting like partners and you're unlocking their brains I found that part of the reason why simple music brings out the best in players is that they're not having to think about the musicitselfSometimes when you have two complex of phrases or chords or whatever"
+    },
+    {
+      "startSec": 404.74,
+      "endSec": 425.06,
+      "text": "You can hear the musicians thinking even if they're very good musiciansBut if you leave a little bit of roomIt's part of the reason why the bestrecording sessions that I've been in haven't had too much sheet musicOne, I'm not very good at reading sheet musicOne of myWeakest suits in music and not not none existed, but not not very existant"
+    },
+    {
+      "startSec": 425.78,
+      "endSec": 430.1,
+      "text": "Everybody's got to have weaknesses for sure. That's definitely one of mine, but the"
+    },
+    {
+      "startSec": 431.62,
+      "endSec": 450.9362059620596,
+      "text": "Best sessions have not just moved because people are about as sheet reading sheet musicI've been with some really good players that are good at reading sheet musicBut they only write the figures that are required the rest is just some chord patterns or maybe some rhythms they leaveRoom for interpretationYou're not like from an AI perspective."
+    },
+    {
+      "startSec": 450.9362059620596,
+      "endSec": 464.63008074633177,
+      "text": "You're not overprompting You're not saying hey, you do this then that you say this is what I'm trying to achieveThis is vaguely how I want to achieve itThese are some of the things that I've tried before that works doesn't work."
+    },
+    {
+      "startSec": 464.63008074633177,
+      "endSec": 475.1403576198687,
+      "text": "Here's an example you go trySame thing with human beingsBecause AI stuff is just like managing people, but they're bizarroAnd kind of have dementia, but I digress All of those things though."
+    },
+    {
+      "startSec": 475.1403576198687,
+      "endSec": 498.02,
+      "text": "I think that they're super important to justInnavigating creativity, navigating teams, then also navigating this new weird world of artificial intelligenceI think it's all the same skills And it's maybe one of the best skills for you to develop across the board is how to ask great questionsHow to use questions that are empowering rather than micromanagingAnd inspiring rather than deflating"
+    },
+    {
+      "startSec": 499.14,
+      "endSec": 510.74,
+      "text": "Because a great question isn't a gotchaI've seen that too much believe me my boss is in my day jobWhere they are using the questions to show how smart they are"
+    },
+    {
+      "startSec": 513.02,
+      "endSec": 529.26,
+      "text": "Instead using a question to highlight something that hasn't been fully flushed outOr to change perspectiveOr to alter the state of the listenerTo one that isn't defensive but is rather proactive"
+    },
+    {
+      "startSec": 531.71,
+      "endSec": 552.59,
+      "text": "So yeah short pod today, but I just wanted to get that concept out there because I think it's really important for interactingWith anybody honestly in the entire economyBut especially in creative arts because there's no real right answerAnd if you have a clear thing that you want to do of course go do itBut sometimes you want to save that for later on in the phasesLike that's why I'm focusing on mix one to mix two"
+    },
+    {
+      "startSec": 552.59,
+      "endSec": 570.83,
+      "text": "You know when you're mixed three mix four and you're hearing something that's persistentIt's like okay, yeah point that out and fix itbut early onI think it's you can show humility by saying IYes, this is my song, but I hired you for a reasonI want to hear what you got"
+    },
+    {
+      "startSec": 571.79,
+      "endSec": 587.79,
+      "text": "And I want to point you in the directions of maybe areas that you haven't focused onBut ultimately this is your jobnot mineSo what are you gonna do to my music that might open up new doors that I didn't even seeAnd then later down the line if you don't like it just fix it"
+    },
+    {
+      "startSec": 588.67,
+      "endSec": 610.27,
+      "text": "But at the very least the mix engineer I think is going to be appreciative because I know I wouldFor feeling less like a tool or an instrument and more like a collaboratorAnd I have a lot of great clients to do thatI'm not not saying this because I don'tIt's actually it's it's inverted as I've gotten deeper into my mixing careerI have more clients that have worked with me for years"
+    },
+    {
+      "startSec": 610.43,
+      "endSec": 620.35,
+      "text": "And it's changed and it's really really fun and I'm really excitedI hope I can do this for you know decades100 more years of mixing if my ears don't give out"
+    },
+    {
+      "startSec": 623.2,
+      "endSec": 645.84,
+      "text": "But the the early on that that was a lot of it or new clients that can be a lot of thisAnd I do think it gets in people's waysBecause I work with a lot of people that are starting out or smallNothing wrong with that I've so been there more times that I'd like to a bitUhBut in order to get out of that I think you need helpI think everybody in this world needs help"
+    },
+    {
+      "startSec": 645.84,
+      "endSec": 666.88,
+      "text": "And knowing how to ask for help and knowing how to do it in a way that doesn't bring people downUhCan really pay off in both directionsIt can make life more fun too work doesn't have to be miserable work can be really enjoyableYou just have to structure it rightAnd a lot of people don't structure it rightIt's part of the reason why I don't like corporations is that it's just the incentive structures are weird"
+    },
+    {
+      "startSec": 667.44,
+      "endSec": 681.04,
+      "text": "And music at least our incentive structure is we want to make something coolThat we all want to put our name on and share out into the world laterSomething that you want we want to show your grandkids and be like I made this songThat's what I'm here forum"
+    },
+    {
+      "startSec": 681.92,
+      "endSec": 701.92,
+      "text": "Something that brings you passion and energy rather than something that just brings you a paycheckObviously you want to get paidBut I do think the passion leads leads somewhereEspecially if if the passion helps you finish the work then you're finishing more work therefore you're gonna get paid moreAnd the questions for me help me"
+    },
+    {
+      "startSec": 702.56,
+      "endSec": 721.6218591549296,
+      "text": "Drive to a finish line that I'm proud of and then when I'm more proud of it than I want to promote it moreIt's just like a positive flywheel versus the corporate world. Everyone's scaredNo one wants to lose their jobEveryone's trying to position themselves politicallyNo one wants to say or do the wrong thingNo one wants to be too loud."
+    },
+    {
+      "startSec": 721.6218591549296,
+      "endSec": 743.6,
+      "text": "They just want to Exist as a cog in a machine that is strong enough to get promotedBut not too bright to be the nail that the hammer falls down uponAnd uhIf that sounds like your jobMusic is a good outlet believe me take it from meumBut also if you ever become a boss or are a boss"
+    },
+    {
+      "startSec": 744.64,
+      "endSec": 749.36,
+      "text": "Like think about your employees as the beings of infinite creativity that they are"
+    },
+    {
+      "startSec": 750.32,
+      "endSec": 758.56,
+      "text": "And think about your collaborators in that way and if you think about them that wayWith the hard lives and the things that everybody's got going on"
+    },
+    {
+      "startSec": 759.84,
+      "endSec": 777.211951807229,
+      "text": "Stuff that you don't know and treat them with their respect enough to ask them a question to put it back on themTo say I don't have all the answers. That's what you're here forThey'll be more impassioned."
+    },
+    {
+      "startSec": 777.211951807229,
+      "endSec": 801.98,
+      "text": "They'll get more stuff doneYou'll have more timeYou'll spend less energyAnd you'll be surprised more oftenThat's another thing that I find reallyinspiring andThat something that drives to more output isSurprise If you just do the same thing over and over againThat's again part of the reason why corporate structures are tough is that there's such rigidity"
+    },
+    {
+      "startSec": 802.14,
+      "endSec": 815.1885436893203,
+      "text": "People specialize and then they do the same thing for the rest of their livesAnd in music even if you're specialized even if you're a mastering engineer or something like that every song is totally differentEvery voice is totally different."
+    },
+    {
+      "startSec": 815.1885436893203,
+      "endSec": 839.1,
+      "text": "I work withMana and Kanna from CHAI andThey're voice just sounds so different the twinsSo naturally they should sound similar but their voices sound so different track track Year to year and it's so fun to be likeI don't know the challenge is always evolving keeps it freshAnd that's what questions can do to keep things fresh keep things creativeIt can be accounting it can be marketing it can be music"
+    },
+    {
+      "startSec": 840.7,
+      "endSec": 847.9,
+      "text": "Hopefully you take something away with thisUh next week you'll hear a guest pod so you won't just hear me talking but"
+    },
+    {
+      "startSec": 849.18,
+      "endSec": 854.54,
+      "text": "It's fun to have these little platforms these little moments to wax poetically on something as simple as"
+    },
+    {
+      "startSec": 855.66,
+      "endSec": 873.18,
+      "text": "Providing questions instead of providing answers especially to your mix engineersI hope you enjoyed this if you want to hear my musicUm, I invite you to check out scoobertdoobert.pizza where you can hear all my stuffPlease subscribe five stars share with your friends and I'll see you next week"
+    }
+  ],
+  "correctionsApplied": [
+    {
+      "id": "fuzzy-host-name",
+      "count": 1,
+      "note": "Fuzzy host name (rapidfuzz) (84.84848484848484%): 'scoobert dooberts' -> 'Scoobert Doobert'"
+    }
+  ]
+}

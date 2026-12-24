@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "v1",
+  "slug": "the-signal-shifting-shape-of-plug-ins",
+  "title": "The Signal-Shifting Shape of Plug-ins",
+  "kind": "solo",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/The-Signal-Shifting-Shape-of-Plug-ins-e3r2nbj",
+  "contentStartSec": 53.59,
+  "publishedAt": "2026-10-31",
+  "source": {
+    "provider": "whisper",
+    "model": "faster-whisper:small",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-10-31T23:07:00.108Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 53.59,
+      "endSec": 81.45,
+      "text": "What's good everybody? Welcome back to Love Music More. I am Scoobert Doobert today. I don't want to convince you that music is math because I don't really actually believe that too much. But I do think that recording is math. I do think that the math of taking a sound, pulling it from the stuff you're playing, and putting it into your speakers for people to hear it forever and ever and ever, that is definitely math."
+    },
+    {
+      "startSec": 81.45,
+      "endSec": 109.69,
+      "text": "I think the music is magic. But you need a little bit of math to put the magic onto Spotify. So what I want to talk to you about today is how we actually take these synthesizers, change them, the math that we have behind these very simple sounds, and then how we can put them on top of each other through a thing called convolution. So let's start with a sine wave."
+    },
+    {
+      "startSec": 109.69,
+      "endSec": 131.35990291262135,
+      "text": "Just a simple frequency that's going up and down, this is more or less a sine wave. From there you can do all sorts of cool stuff with it, like you can add another note. So when you actually look at the waveform, like picture rolling waves, if you've seen it in math class, that up and down smooth or waves in the ocean."
+    },
+    {
+      "startSec": 131.35990291262135,
+      "endSec": 160.85,
+      "text": "When you have the one sound, it's very smooth when you add in another one, it gets a little less smooth. The more clustered and crazy it gets, you're able to get more rub, more dissonance, and the waveform, when you're looking at it visually and when you're looking at it mathematically, gets a little bit more jagged. You can also control the waveform of an individual sound."
+    },
+    {
+      "startSec": 160.85,
+      "endSec": 194.46,
+      "text": "So say for example, we've got this, I'm not changing the note that I'm playing on the piano, but I am playing with the wave shape on my synthesizer. So that's one thing that we can do. We can lay audio on top of each other that takes on some sort of summation, some sort of addition of the different component parts. They become one new part. So you have two parts, this, you play them together, now it's a new wave."
+    },
+    {
+      "startSec": 194.46,
+      "endSec": 216.64,
+      "text": "From two there is one. One basic idea of what we can do on synthesizers is we can change the way that these waves are shaped. We can change the way that these waves have harmonics, like the things that kind of emerge from them. It's the reason why this synthesizer sounds different than my guitar. That sounds different from a violin, sounds different from an oboe."
+    },
+    {
+      "startSec": 216.64,
+      "endSec": 231.80689075630252,
+      "text": "They all have different kind of fingerprints, timbral structures, different notes that can emerge above or below the note that you're actually playing. Then your ear picks up all of this as does your microphone, and then it gets replicated back out through your speakers."
+    },
+    {
+      "startSec": 231.80689075630252,
+      "endSec": 255.44,
+      "text": "This is the way that we are converting this analog signal, the thing that I'm calling music is magic, into recording is math, because it needs to be replicated. With digital audio especially, you're kind of taking a sample of it. It is not a perfectly continuous thing because it would blow up your computer because it would basically be infinite. What is the distance between two steps?"
+    },
+    {
+      "startSec": 255.44,
+      "endSec": 275.64,
+      "text": "It's like, well, you can cut that in half, but you can cut that in half. You can cut that in half again, and suddenly you find out you're never able to walk anywhere because everything is too far because there's infinite space in between every step, which is stupid. But that is the way that your computer can think about the waveforms if you are not doing something called sampling in between each of those."
+    },
+    {
+      "startSec": 275.64,
+      "endSec": 297.46,
+      "text": "It is an approximation of what the audio actually is in the same way that a movie. It's a series of moving pictures, just individual frames, but your brain is able to reconstruct that and see a movie. You don't even start, you know, you don't think, oh yeah, the frame rate of this, unless you're like a real movie buff, you just watch a movie."
+    },
+    {
+      "startSec": 297.46,
+      "endSec": 323.76,
+      "text": "But once you go from the world of continuous waves, you start to break them down, you turn them into math, you can start to do some crazy stuff just like I was doing, fiddling with the wave shape. But you can also create artificial reverbs. So there's this process called convolution, and that's a fancy word, but one of the cool ways that you can convolve something is you can use something called an impulse response."
+    },
+    {
+      "startSec": 323.76,
+      "endSec": 342.6082093663912,
+      "text": "So an impulse response is like picture a clap in a room. If you clap in an elevator, then you clap in a hallway, then you clap in a cathedral, then you clap outside. The echoes, the kind of energy of those delays and the decay of your clap kind of give the sense of that space."
+    },
+    {
+      "startSec": 342.6082093663912,
+      "endSec": 366.28,
+      "text": "Now if you subtract out the clap, all you have is the space, and you could apply that same kind of mathematical formula to any, you know, just plain old dry wave form. So you can take this synthesis and you can add in like a whole bunch of reverb or you can put it into the Taj Mahal."
+    },
+    {
+      "startSec": 366.28,
+      "endSec": 383.8257142857143,
+      "text": "Of course, this isn't perfect, and it is all a representation, so you're stacking one representation onto another, but because you've kind of gone from the world of analog and infinite into the world of mathematics and recording and digital, you can have so much more control."
+    },
+    {
+      "startSec": 383.8257142857143,
+      "endSec": 406.74,
+      "text": "And you can start to ask other questions of, wait, if I'm able to take my dry audio and put it in to the Sistine Chapel, what if I took my dry audio and instead put it inside of the body of an acoustic guitar? So now my synthesizer is running through an acoustic guitar as a reverb chamber. What if you think even weirder?"
+    },
+    {
+      "startSec": 406.74,
+      "endSec": 435.2,
+      "text": "What if I took my voice and then I used that to convolve a synthesizer or vice versa and you get a vocoder? That's a little, you know, a little bit more stuff is going on, but that's the basic concept of you can put one things like a room or essential like audio, the qualities of one form of audio and you can tuck it into another."
+    },
+    {
+      "startSec": 435.2,
+      "endSec": 456.98,
+      "text": "The same way that you can have these two notes playing together, you can also take those two notes and put them in a room or put them into the tambourine or like audio spectrum. Like if you've ever seen a spectrograph, you can take some of that and give some of that quality through convolution from one into the other. Essentially you're transforming audio, but I want to be more specific."
+    },
+    {
+      "startSec": 456.98,
+      "endSec": 483.24,
+      "text": "So you're transforming audio with convolution in the time domain. So like when I'm saying I clap and then boom, it explodes into the reverb or I play my synth and it goes into the chambers of the acoustic guitar. That is the time. So something happens. There's an impulse. There's the clap and then it decays or it has a series of delays or whatever."
+    },
+    {
+      "startSec": 483.24,
+      "endSec": 508.3,
+      "text": "You can do the same thing to the actual frequencies because like what is music other than frequencies, time and amplitude, how intense are those frequencies? And also, you know, everything adds up. So you have a pure sine wave, but even if you record that pure sine wave into a really cool preamp, that preamp or the thing that is amplifying the sine wave can impart some of its character."
+    },
+    {
+      "startSec": 508.3,
+      "endSec": 529.08,
+      "text": "So now we're in the world of the Fourier transform. Don't have to remember all these vocab words, but basically the same idea of convolution like an impulse response, sticking something into a fake room or sticking something into another thing that shouldn't be there. You can do the same thing with frequency transformations. So you can transform things like the phase."
+    },
+    {
+      "startSec": 529.08,
+      "endSec": 548.59488,
+      "text": "So phase is if you picture the sine wave going up and down, it goes up and then it goes down. You can flip that. You can invert it. I've talked about this a lot on the podcast. And that's how you get noise canceling headphones is you have the external space that's red with a very fast microphone."
+    },
+    {
+      "startSec": 548.59488,
+      "endSec": 572.18,
+      "text": "And then it plays the opposite of that external space and it cancels out that sound because if you have two things that are perfectly flipped, this is part of the reason why noise cancellation can have trouble with certain environments and be great at others, like an airplane, a static airplane, airplane sound is kind of the ideal, the platonic ideal of dealing with external audio."
+    },
+    {
+      "startSec": 572.18,
+      "endSec": 595.0190930787589,
+      "text": "Phase flipping the hum of the engine. But a sudden screaming baby that's very sharp, very transient, has a lot of attack that can poke through suddenly through your noise cancellation in the same way that the math can go wrong or it can accidentally amplify something because it didn't flip the phase. But these are, you know, controls that we have."
+    },
+    {
+      "startSec": 595.0190930787589,
+      "endSec": 616.4944644320165,
+      "text": "And it's kind of fun that recording really does distill down to these really small things. It's like we can deal with up and down in terms of the frequency, we can deal with the time and the decay and like what's going on when that frequency happens and when that frequency stops. And we can deal with transforming that frequency."
+    },
+    {
+      "startSec": 616.4944644320165,
+      "endSec": 639.9870483466425,
+      "text": "So intensity, the amplitude, the frequency, the actual notes that we're playing and then the time domain, like every frequency is happening on a timeline, otherwise it's not music. So how do we actually do that? I don't want to get super heavy into the math, but there are incredible ways to transform the frequencies."
+    },
+    {
+      "startSec": 639.9870483466425,
+      "endSec": 665.24,
+      "text": "So you can make it so that it sounds like you're recording through, say, the Beatles, um, Abbey Road, uh, recording desk. It's not perfect. It's an approximate approximation, but you can take each individual circuit. You can take each, um, there are either, um, Schematics that you can read or you can actually run just like we're talking about like a clap. You can run a sine wave."
+    },
+    {
+      "startSec": 665.24,
+      "endSec": 681.0751923076923,
+      "text": "You have the perfect sine wave on the front end. You run it through, uh, given piece of gear and you check and see what changed mathematically. You just subtract what you started with and then you see what are the deltas and you can apply those deltas to other things."
+    },
+    {
+      "startSec": 681.0751923076923,
+      "endSec": 710.62,
+      "text": "You can make it more intense too, as you can track that over time because say, for example, uh, guitar pedals, one of the things that can be really cool about guitar pedals is that they can have non, um, linear, uh, voltages, voltages. So a guitar pedal, one of the reasons why people, um, like to use batteries is sometimes they can get something special right as that battery is dying."
+    },
+    {
+      "startSec": 710.62,
+      "endSec": 736.24,
+      "text": "Sounds crazy, but it's very true, especially with distortion and fuzz pedals. Um, and so my power supply that I have on my pedal board actually has like a guitar pedal setting that acts as though it's giving the non linear voltage that a dying battery would to a given guitar pedal. So you can get that all the time again, an approximation, but you can play with that in the recording space too."
+    },
+    {
+      "startSec": 736.24,
+      "endSec": 757.34,
+      "text": "These are all just kind of tools in the toolkit. And I bring this up because this is what's going on with plugins. This is what's going on with guitar pedals, especially, um, the digital ones is somebody is sitting down and figuring out the math and applying that math to the given signal. And it is, I think really powerful when you kind of strip it down to that."
+    },
+    {
+      "startSec": 757.34,
+      "endSec": 780.04,
+      "text": "This is a lot of things that try and make you kind of get seduced by the plugin, like a beautiful graphic user interface or something that's like a really funny, um, there's like this one called sausage fattener. There's this weird little mascot that got like angrier and angrier as he turned it up, but like what's really going on. It's going into like a clipping circuit."
+    },
+    {
+      "startSec": 780.04,
+      "endSec": 800.7305641025641,
+      "text": "It's going in through some distortion, basically the people that created that plug and made a bunch of mathematical decisions that affect your source audio and you pay them for that math and the simplicity of having it in your DAW. And same thing with, um, like I really like universal audio. I use a bunch of their stuff."
+    },
+    {
+      "startSec": 800.7305641025641,
+      "endSec": 819.4362276669833,
+      "text": "They go into all these recording studios and try their best to grab a real representation or as close of a representation as possible to enter, uh, something that I cannot afford, like a great compressor or great EQ that has what somebody would call like more musical controls."
+    },
+    {
+      "startSec": 819.4362276669833,
+      "endSec": 841.76,
+      "text": "It sounds less digital because they're essentially taking all of that time domain stuff, the convolution and then the frequency domain stuff, the Fourier transform and doing their best to make it very efficient and clean and then apply it to your audio signal. So you can take that wherever you go. It's also very convenient and there's a kind of funny thing."
+    },
+    {
+      "startSec": 841.76,
+      "endSec": 865.271961722488,
+      "text": "I think that happened right around 2010 ish, maybe a little bit later, like 2012, 2013, you can really start to hear the computers get good enough at this math. So one of the challenges with digital, and I also think like you launch a new technology and people try to go really far on that technology. So like digital comes out, people wanted to be very clean."
+    },
+    {
+      "startSec": 865.271961722488,
+      "endSec": 888.08,
+      "text": "And, uh, also the computers, uh, were much better at just replicating a source, very sterile kind of way. And a lot of people like that because they, they're getting away from tape. They want a more modern sound. Now we don't want that at all. We want a tape sound. And so I put a bunch of fake tape and all sorts of things onto my, um, you know, my inserts to make my music sound like my music."
+    },
+    {
+      "startSec": 888.08,
+      "endSec": 901.9056684491978,
+      "text": "And also I can't afford all the tape machine. Also, I want to be able to make music on an airplane or on a train or touring or whatever, whatever I'm doing. I want to be able to make music. And so I don't want to be held up where it's like, oh, I'm not in the perfect studio environment. So I can't make music."
+    },
+    {
+      "startSec": 901.9056684491978,
+      "endSec": 922.1,
+      "text": "It is, uh, it is great to be able to have access to these tools and a computer that's strong enough to be able to run them. But one of the cool things about these, um, these mathematicians is they figured out ways to make them faster and faster and faster and put them onto different parts of your computer so that it can run all of this stuff at one time."
+    },
+    {
+      "startSec": 922.1,
+      "endSec": 946.84,
+      "text": "I mean, you should see some of my mixing sessions, especially for artists that asked me to kind of put a little more sauce on it. Uh, there can be hundreds of different combinations of exactly what I'm talking about, frequency domain, time domain, and amplitude stuff going on all over the place in some crazy, crazy ways. And it's kind of a miracle that my computer can keep up."
+    },
+    {
+      "startSec": 946.84,
+      "endSec": 958.9123979591837,
+      "text": "This is the first computer that I've ever had that could actually keep up with me and it doesn't always, but it's close. But anyway, credit to the engineers. It's a really cool thing."
+    },
+    {
+      "startSec": 958.9123979591837,
+      "endSec": 979.2298356323139,
+      "text": "And I also think it gives us more, I don't know, ability to interact or evaluate or even build when we recognize that the recording process is distinct from the music making process in that the recording is a representation of the music that we're playing, not a perfect, um, not a perfect one."
+    },
+    {
+      "startSec": 979.2298356323139,
+      "endSec": 989.7356410413136,
+      "text": "And every choice you have across that recording process is another choice of representation, which can be used to be way cooler than the source audio, the microphone that you choose."
+    },
+    {
+      "startSec": 989.7356410413136,
+      "endSec": 1021.36,
+      "text": "Thinking the microphone like a bunch of different types of ears, the cabling that the microphone uses, the preamp that you choose, all of the digital signal processing that you choose, those are all decisions with huge, huge, uh, impacts into the final state in the same way that transforming this to this, that's all, that's all basically what we're doing, we're affecting the waveform, we're affecting the"
+    },
+    {
+      "startSec": 1021.36,
+      "endSec": 1043.3,
+      "text": "transformation of that waveform, how loud it is, how clipped it is, uh, how it attacks, decays, sustains, releases. If you can think of almost every musical decision you make in the recording process, almost through the lens of a synthesizer, I think you're going to make better decisions without being paralyzed. You know, there are, there are infinite right answers."
+    },
+    {
+      "startSec": 1043.3,
+      "endSec": 1067.92,
+      "text": "So I think it simplifies it, at least for me to be like, okay, when I'm recording, I'm basically taking my source audio, turning it into math, manipulating it in a very small set of ways, through a bunch of different techniques, plugins, and engineers' works. If you enjoyed this, I'd like to invite you to like and subscribe, tell your friends, you can check out my music at scoobertdoobert.pizza."
+    },
+    {
+      "startSec": 1067.92,
+      "endSec": 1088.75,
+      "text": "And I've also got some crazy stuff on there. I made a video here, kind of thing. So go check out scoobertdoobert.pizza. And we've got some more, um, awesome guests coming on next, next week. Pretty much here every week. And I don't know what else to say. Go learn math, I guess."
+    }
+  ],
+  "correctionsApplied": [
+    {
+      "id": "fourier-foia",
+      "count": 1,
+      "note": "Fourier transform misheard as FOIA"
+    },
+    {
+      "id": "fourier-foyer",
+      "count": 1,
+      "note": "Fourier transform misheard as foyer"
+    },
+    {
+      "id": "scooberduber-url",
+      "count": 1,
+      "note": "Outro URL ASR typo"
+    },
+    {
+      "id": "scooberdubert-url",
+      "count": 1,
+      "note": "Outro URL ASR typo"
+    },
+    {
+      "id": "scubert-dubert",
+      "count": 1,
+      "note": "Host intro name ASR typo (small model)"
+    }
+  ]
+}

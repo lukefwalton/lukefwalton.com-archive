@@ -1,0 +1,2526 @@
+{
+  "schemaVersion": "v1",
+  "slug": "geneva-harrison",
+  "title": "Layers Behind The Curtain with Geneva Harrison (Nu Deco Ensemble, Y La Bamba, Rachel Goodrich)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Layers-Behind-The-Curtain-with-Geneva-Harrison-Nu-Deco-Ensemble--Y-La-Bamba--Rachel-Goodrich-e3egsos",
+  "contentStartSec": 130.58,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T20:33:31.843Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 130.58,
+      "endSec": 136.73000000000002,
+      "text": "Welcome back to Love Music More. I am Scoobert Doobert, and I am joined with Geneva Harrison. Welcome to the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 137.492,
+      "endSec": 139.69199999999998,
+      "text": "Thanks for having me. It's a pleasure to be here.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 139.69199999999998,
+      "endSec": 156.59199999999998,
+      "text": "Yeah, I'm super excited. I think the thing that I want to dive into first is Brazilian music, because I've been listening to a lot of Gilberto Gil, and it just puts me in like the right place. And I don't know enough about like, why it does the things that it does to me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 156.59199999999998,
+      "endSec": 163.692,
+      "text": "Like, I want to understand the cultural reasons, I want to understand like the rhythms. And I also want to understand kind of your your relationship to it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 164.276,
+      "endSec": 169.476,
+      "text": "Yeah, for sure. I mean, first, I do I have I have to like, throw the caveat out",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 169.476,
+      "endSec": 169.726,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 169.726,
+      "endSec": 195.8714825870647,
+      "text": "there that I am no scholar, certainly no authoritative voice on Brazilian music by any stretch, but I do love it a lot. And I've been listening to it for a very long time. I mean, that's, you know, Brazilian music is such a wide, wide range of music styles. It's constantly evolving. It's really incredible and overwhelming how much there really is.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 195.8714825870647,
+      "endSec": 207.642,
+      "text": "And, you know, while I have studied Brazilian music, it is, you know, I just got it for that comment out there. I'm not I am not the be all voice, but I can tell you how I feel about it.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 208.642,
+      "endSec": 213.392,
+      "text": "For me, I started listening to Brazilian music when I was fairly young. Our household.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 214.132,
+      "endSec": 231.632,
+      "text": "was like kind of always full of jazz and Latin and Brazilian music growing up and probably in my like late childhood early adolescence I really started gravitating a lot towards you know Latin and Brazilian music.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 231.632,
+      "endSec": 259.254,
+      "text": "which is around the time that I started playing percussion as well so you know those kind of I think maybe go a little hand in hand because there is so much percussion in both of those styles of music there's so much rhythm so it's just kind of this endless world of possibilities and explorations rhythmic explorations and you know different cultural significances behind all of it which I'm still still downloading in my life I mean there's just",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 259.284,
+      "endSec": 289.838,
+      "text": "just you know there's just so much um and I think you know something about Brazilian music in particular that I think feels so good is there is a sense of this freeing but calming but super energized feeling about it and I think that there's something extremely dreamy about it whether it's something that's melancholy or really joyful,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 290.038,
+      "endSec": 296.401475177305,
+      "text": "you know, on either end of that spectrum. There's just this very dreamlike kind of quality to it.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 296.401475177305,
+      "endSec": 326.142,
+      "text": "You know, I think there's probably a lot of cultural reasons why it feels that way or what maybe what the affinity is I don't know but I can say that I you know I went to Brazil for the first time I can't believe it took me this long to go but last year and that feeling is very palpable at least in Rio where I was around a lot of music like at all times that feeling is very palpable",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 326.548,
+      "endSec": 350.548,
+      "text": "in the real like around you it's not just when you're listening to music it's just kind of there it's present i think if if we wanted to get down to the anthropological sort of breakdowns um of what it is about brazilian music you know samba is kind of at the root of so much brazilian music and the the",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 351.796,
+      "endSec": 366.19599999999997,
+      "text": "The cultural and, you know, like kind of, I don't know if societal is the right word, but the cultural significance of samba is that it is a kind of music that came out of resistance to...",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 366.932,
+      "endSec": 399.846,
+      "text": "Union powers. Essentially, it was born out of slaves escaping their plantations and finding a home where they could be with one another to create and express themselves musically. That was a big part of it. So a lot of the root of Brazilian music is sort of this kind of righteous reclaiming of joy. And I really think that that is so intrinsic to what Brazilian music is.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 399.846,
+      "endSec": 424.024,
+      "text": "And so I think there's kind of this expression and this outcry of really claiming joy and, you know. I think turning something that is very painful into something to celebrate, you know, life being alive, being with your people. And, you know, I mean, music is such a great channel for all of that.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 424.024,
+      "endSec": 432.67400000000004,
+      "text": "And I also think that, you know, a very special, beautiful thing about Brazilian music particular is it takes tradition and root.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 432.67400000000004,
+      "endSec": 461.894,
+      "text": "of tradition and is also constantly innovating and recreating and you know without losing that honor for tradition but also keeping things fresh and new and reflective of the current time I mean I think there's kind of like an active there's it feels like there's like a very active like desire for that or or intention for that you know So, yeah, in a nutshell,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 462.04400000000004,
+      "endSec": 468.04400000000004,
+      "text": "some of the things I really, really love about Brazilian music, you know.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 468.844,
+      "endSec": 499.21,
+      "text": "Yeah, and I find it so fascinating too to think about like you have history and then energy and then you have music where it's like music is part of all of that separate from all of that it's it's both and i think that's a beautiful interesting thing of like you get to have kind of a conversation with ancestors with your history with your place and sometimes i worry that we step outside of that a little bit too far when we're thinking like very commercially or we're thinking not to say that commercial music's bad i make a lot of it but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 499.476,
+      "endSec": 510.476,
+      "text": "Sometimes it's easy to lose focus on like kind of what you're doing, what you're engaging with, the shoulders of the giants that you're standing on because you're just trying to make something that could fit on a Spotify playlist.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 511.676,
+      "endSec": 524.676,
+      "text": "Yeah, yeah, I feel you. I think there's, you know, I think in our modern world, I think there's a, you know, a bit of that push and pull of what keeps you in tune with what you really connect to.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 524.676,
+      "endSec": 554.1999999999999,
+      "text": "in music at its core or even you know what what brought you to it in the first place and how do you continue to reconnect with that versus you know also needing to make a living and and trying to find those opportunities where you can you can do that you know yeah it's a bit of a it's it's a beast to grapple with in in the career as a musician you know and then there's it's also a blessing to have the opportunities to",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 554.004,
+      "endSec": 579.7040000000001,
+      "text": "is to continue to engage with the things that really get you going, you know. Or even finding those spaces within commercial opportunities, you know, to find those moments where you can feel that connection or maybe, you know, put it into what you're doing, even if it's just a moment, you know. Yeah, yeah, for sure.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 580.34,
+      "endSec": 604.44,
+      "text": "I'm super curious, too, about the heartbeat of music, because like people are probably familiar with a metronome or a click track, but I don't know if everybody's familiar with like the other types of heartbeats that are beyond just like click, click, click, click, like talking, you know, we're talking samba, we're talking like clave patterns, like things like that where, yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 604.5400000000001,
+      "endSec": 612.006,
+      "text": "the beats can be a little bit less rigid or they you can have. have something else at the center. Could you explain, you know, maybe like Eli5 style?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 614.2059999999999,
+      "endSec": 639.326,
+      "text": "I mean, I, you know, I do, I find that so interesting in a couple of different capacities, you know, there's, there's sort of like the, the one example of, you know, recording not to a click and maybe live with a band versus recording to a click and maybe overdubbing and stuff like that. You know, those bring very different, I think, not just essences, but they can really guide.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 639.326,
+      "endSec": 666.072,
+      "text": "how you are perceiving the music and feeling the music in the moment, you know. I mean, I think anything having to do with timing, rhythm, stuff like that can really lays with your very in the moment presence with the art, you know. And so there's, you know, there's that one example or layer of how we interface with.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 666.072,
+      "endSec": 695.192,
+      "text": "with the heartbeat of music because it can be very elastic and then there's also you know in some in some musical traditions or types of music from other parts of the world take samba for example great example you know the heartbeat is the sort of which are the the low bass drums and you know all of that music if you're talking about traditional or like Rio style carnival Samba,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 695.342,
+      "endSec": 704.342,
+      "text": "you know, there's while there might be an acknowledgement of tempo markings and stuff like that.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 704.342,
+      "endSec": 731.03,
+      "text": "are certain ranges of tempo that you ideally want the music to fall into you know you might have someone leading the hipiki section with a call to bring everyone in and once everyone comes in you know those 150 200 250 drummers once they all come in that music is flying like you know that hipiki player might might",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 730.996,
+      "endSec": 736.696,
+      "text": "might call something off right here at this tempo and once everyone else comes in it's like it's like it's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 736.696,
+      "endSec": 737.0459999999999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 737.0459999999999,
+      "endSec": 737.346,
+      "text": "gone and",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 737.346,
+      "endSec": 737.7959999999999,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 737.7959999999999,
+      "endSec": 762.2320000000001,
+      "text": "I mean that's that's something that I think you know some people might scoff at being like oh they're rushing but that's not that's actually it's actually part it's part of it that that urgency and that excitement is part of it and that's that you know For everybody involved the audience the musicians see the dancers, you know, it's it's an explosion.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 762.2320000000001,
+      "endSec": 789.9858832116788,
+      "text": "It's a blast of energy and you just go on for the roller coaster ride, you know and I think that that's You know, that's so key to the experience because, you know, I mean, yeah, Carnival Samba's 50, 60 years ago were much slower. There was a very different kind of experience in that regard. There's different reasons why it's faster nowadays than it was then, aside from people just getting excited.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 789.9858832116788,
+      "endSec": 817.8924251698968,
+      "text": "But yeah, I think that that elasticity, that, you know, lack of needing to adhere to very... you know, rigid timing or tempo, I think brings a very different experience along, you know. I mean, then, you know, we can also talk about elasticity within just a particular feel, you know.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 817.8924251698968,
+      "endSec": 825.2819999999999,
+      "text": "Yeah, I mean, you know, you can have very literal kind of senses of feeling rhythm and then",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 826.132,
+      "endSec": 840.9319999999999,
+      "text": "Something that I think is really beautiful and I think I'll always be challenging myself to master in my lifetime is the ability to push and pull, you know, even the idea of a 16th note,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 841.02512475,
+      "endSec": 859.41112475,
+      "text": "a triplet, you know, a quintuplet where certain partials can fall without. overthinking the you know the literal rhythmic breakdown of it you know and and doing it with with feeling I think that you know drummers like Chris Dave you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 859.41112475,
+      "endSec": 859.96112475,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 859.96112475,
+      "endSec": 881.69712475,
+      "text": "know production like J Dilla you know these monsters of music that we have you know I think all been trying to emulate for a good 15 20 years at this point yeah I think that That kind of musicality as a drummer in particular is really like the chef's kiss,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 881.79712475,
+      "endSec": 901.573230360561,
+      "text": "you know, and, you know, we don't have as much of the maybe the history that like a saxophonist or, you know, a flute player violinist or something might have with the years and years and years of examples of rhythmic push and pull that maybe reflects a vocal performance.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 901.573230360561,
+      "endSec": 917.63712475,
+      "text": "you know in in a way that like seemingly drummers can't do but of course we can it's just a I think it's a bit of a different I mean we kind of have to break the rules a little bit I think to a certain degree to get to that point you know yeah I don't know if I answered your question",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 917.63712475,
+      "endSec": 917.78712475,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 917.78712475,
+      "endSec": 917.98712475,
+      "text": "I kind",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 917.98712475,
+      "endSec": 918.03712475,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 918.03712475,
+      "endSec": 919.03712475,
+      "text": "of meandered around there a",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 919.03712475,
+      "endSec": 919.18712475,
+      "text": "i little liked",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 919.18712475,
+      "endSec": 919.28712475,
+      "text": "bit",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 919.28712475,
+      "endSec": 934.59112475,
+      "text": "it i liked it just to reflect some of it back i think one of the it's fun to think about drums like vocals because a lot of people like think of drums as the grid which they can be and that's great too but like steady drum machine style like blocks",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 934.59112475,
+      "endSec": 935.09112475,
+      "text": "Yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 935.09112475,
+      "endSec": 953.19112475,
+      "text": "but it is fun to be able especially as a percussionist because a lot of what you're doing is pushing and pulling and like conversing with the other percussionist or with the drum kit in a way that is not necessarily like everybody's falling on the exact same beat at the exact same time because that's so square you're trying to dance dance with each other",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 953.96512475,
+      "endSec": 958.11512475,
+      "text": "Yeah, totally, totally. Yeah, I'm definitely drawn more and more to that as",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 958.11512475,
+      "endSec": 958.61512475,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 958.61512475,
+      "endSec": 959.21512475,
+      "text": "time goes on,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 959.21512475,
+      "endSec": 959.56512475,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 959.56512475,
+      "endSec": 959.81512475,
+      "text": "you nice know,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 959.81512475,
+      "endSec": 959.91512475,
+      "text": "times.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 959.91512475,
+      "endSec": 982.31512475,
+      "text": "I mean, I've been drawn to it for a while, but that that concept of even just like in a band, everyone kind of finding their flow together and what that kind of means for that particular group of people or that particular, you know, set of music or, you know, and it like, while I do certainly value, you know, putting your time in practicing and",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 982.66912475,
+      "endSec": 1004.96912475,
+      "text": "getting as good at your instrument as as you can be or you know getting the song down as tight as it can be I think there's so much room for what that means that doesn't need to be bound so tightly to like perfect you know rigid time I mean it really depends on what the music is right but",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1006.41312475,
+      "endSec": 1010.76312475,
+      "text": "you know in some styles of music the guitarist really needs you to just be locked in hard",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1010.76312475,
+      "endSec": 1011.01312475,
+      "text": "Totally,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1011.01312475,
+      "endSec": 1011.51312475,
+      "text": "you know",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1011.51312475,
+      "endSec": 1012.26312475,
+      "text": "totally true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1012.26312475,
+      "endSec": 1025.28312475,
+      "text": "what I mean or or whatever it is but um but yeah I think that's such a That's the most, I think, human expression of the collective experience within a band, you know, that's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1025.28312475,
+      "endSec": 1025.53312475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1025.53312475,
+      "endSec": 1047.17712475,
+      "text": "a beautiful place, I think, to be. I've gone in and out through my music career of being on both ends of that spectrum, you know, some gigs playing with a click, you know, others like definitely not wanting to because it just kind of kills something a little bit. Or you end up being in a different headspace, you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1047.17712475,
+      "endSec": 1047.62712475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1047.62712475,
+      "endSec": 1058.35312475,
+      "text": "know, that takes you out of that organic sort of. feeling or development of the you know the musical motifs and whatnot yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1058.35312475,
+      "endSec": 1079.80312475,
+      "text": "totally totally and sometimes even when you're playing with a click it's fun to do a click that is not just a standard quarter note or does something that's a little bit different like one of the things i love doing if i'm like say for example if i'm starting a song on guitar and i don't want it to be a demo i want to actually use my guitar is like figuring out either drum beat or some sort of weird click or some sort of other like rhythmic element like a ostinato",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1079.91712475,
+      "endSec": 1086.21712475,
+      "text": "synth kind of thing even if i'm not going to leave that in the song but just something to like kind of like groove against and play with rather",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1086.21712475,
+      "endSec": 1086.3671247500001,
+      "text": "Yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1086.3671247500001,
+      "endSec": 1109.09112475,
+      "text": "than just being like i'm in this sterile little box and i have to play pop rhythms and it's all going to be quantized anyway you know like it i know it does unlock something even psychologically metronomes are great practice with them a lot but uh like when you're trying to create and lay down something that's actually going to be on a record i don't know I think it's more fun to not more than do it, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1109.09112475,
+      "endSec": 1126.69112475,
+      "text": "Yeah, yeah. Oh, definitely. I think I mean, yeah, I think especially when you're yeah, when you're starting from, you know, guitar, bass, any like any it's it's really, really nice to have some sort of rhythmic ostinato, you know, figure of something, even if you end up scrapping it",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1126.69112475,
+      "endSec": 1126.89112475,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1126.89112475,
+      "endSec": 1136.69912475,
+      "text": "and you end up putting something completely different in there. You know, it's just it's you know, it's nice to. To just have some kind of loop going, you know,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1136.69912475,
+      "endSec": 1136.74912475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1136.74912475,
+      "endSec": 1143.19912475,
+      "text": "and I find that having, yeah, having like a rhythmic loop of some kind is very helpful, you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1143.19912475,
+      "endSec": 1143.74912475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1143.74912475,
+      "endSec": 1148.46912475,
+      "text": "know, yeah, it gives you that bed to just kind of. riff off of you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1148.46912475,
+      "endSec": 1148.56912475,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1148.56912475,
+      "endSec": 1148.91912475,
+      "text": "know yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1148.91912475,
+      "endSec": 1173.36912475,
+      "text": "yeah totally and like you're saying like the push and pull sometimes i like to do like a long hi-hat pattern or something that i'm playing it's even if there's no kick or snare with this human that's like you feel that hi-hat kind of doing this and the entire song kind of does this with the hi-hat and you just have something to listen to and like oscillate with and you can always lay on layer on electronic drums later if you wanted to like snap it to grid heavy but then the whole band has kind of got this little sway",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1173.35712475,
+      "endSec": 1183.10712475,
+      "text": "sway to it that even if the hi-hat like goes away having that maintain i don't know there's the little moments that i really i think they add up and make you move you know yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1183.10712475,
+      "endSec": 1201.04912475,
+      "text": "Yeah, yeah, yeah, yeah. I totally, yeah, I totally agree. Yeah, it's pretty, I mean, it doesn't surprise me at all that it does impact us so much. We do have our own internal rhythm, you know, I mean, we do, and it oscillates depending on our mood. and you know like our heartbeat our",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1201.04912475,
+      "endSec": 1201.39912475,
+      "text": "How much",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.39912475,
+      "endSec": 1201.44912475,
+      "text": "heart",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1201.44912475,
+      "endSec": 1201.64912475,
+      "text": "sodium?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1201.64912475,
+      "endSec": 1223.94912475,
+      "text": "rate yeah yeah yeah totally how much sleep you did or didn't have maybe how many drinks you had the night before uh whatever it might be yeah I mean there's so many things that affect our own perception of of life and a lot of that I do think is very much I mean think about like you know if you're trying to process how you feel about something",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1224.74912475,
+      "endSec": 1253.6491247499998,
+      "text": "you know or how something has made you feel I think one of the most acute things that you can express about how you physically feel has to do with your heart rate you know what I mean like if you're if you're nervous about something your your heart is going to race if you're like you know I don't know feeling really exhausted you're maybe gonna be like your heart rate might be extremely slow but heavy you know and those are things that I think we're actually",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1254.41312475,
+      "endSec": 1273.26312475,
+      "text": "more attuned to than we realize and I think that really reflects how we feel it's affected by how we react to certain experiences and and then bouncing off of our whole you know cycle is a whole other layer with that you know but",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1273.26312475,
+      "endSec": 1273.56312475,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1273.56312475,
+      "endSec": 1273.9631247500001,
+      "text": "yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1273.9631247500001,
+      "endSec": 1286.32312475,
+      "text": "No, I totally agree. And all of those things, they all work together. And I mean, I think one of the things that I've been trying to work on is my i sometimes my diaphragm or whatever gets like excited like because i'm in a moment and so your",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1286.32312475,
+      "endSec": 1286.47312475,
+      "text": "Mm",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1286.47312475,
+      "endSec": 1286.82312475,
+      "text": "heart rate",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1286.82312475,
+      "endSec": 1286.92312475,
+      "text": "-hmm.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1286.92312475,
+      "endSec": 1307.22312475,
+      "text": "elevates a little bit your diaphragm constricts a little bit and then you don't have your full access to like communication singing whatever but at the same time those moments are special because you're excited like you're flowing in something you're trying to make something happen it makes me think of the the you know increasing pace of drums where it's like you're on the edge this precipice of something",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1307.75712475,
+      "endSec": 1318.50712475,
+      "text": "And even though it might not be technically perfect in the same way that like I might not be able to hold as long of a note, you might hear something in the vocal cords that might be like you might sympathetically catch that excitement.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1319.45712475,
+      "endSec": 1339.03512475,
+      "text": "Yeah, sure. Oh, definitely. Yeah. I mean, I think that's such a special part of, you know, singing and vocals is just, I mean, that extremely vulnerable and very nuanced it's a very nuanced instrument that is",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1339.03512475,
+      "endSec": 1339.33512475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1339.33512475,
+      "endSec": 1368.30712475,
+      "text": "totally based off of our relationship to the human voice you know I mean every you know everyone has most people have a relationship to the human voice that they don't I mean that relationship doesn't necessarily exist with other instruments in that way so it allows it allows for a very you know rich palette of you know what can affect you know the audience's perception of it and everything very cool and",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1368.30712475,
+      "endSec": 1368.65712475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1368.65712475,
+      "endSec": 1378.45712475,
+      "text": "yeah I mean I think in that sense it's it is one of the most fun challenging and exciting things to practice as a drummer is",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1378.45712475,
+      "endSec": 1378.65712475,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1378.65712475,
+      "endSec": 1382.00712475,
+      "text": "like transcribing vocals or",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1382.00712475,
+      "endSec": 1382.15712475,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1382.15712475,
+      "endSec": 1391.50712475,
+      "text": "like and applying it to drums or or percussion perhaps you know I mean I think hand drums especially in a lot of ways have always felt",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1392.3971247499999,
+      "endSec": 1408.8471247500001,
+      "text": "uh like the the closest you know the closest thing to like a human voice as far as you know like like a percussionist hand drummer taking a solo or something there's something about it even though it's very you know transient heavy it's very attack heavy and it's very",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1409.54912475,
+      "endSec": 1437.59912475,
+      "text": "host there's something that you know in it that can I think kind of tap into some sort of vocal expression emotively in a lot of ways but but yeah but like practicing and transcribing vocal lines melodies rhythms can really I think expand your musicianship as a drummer and there's I think there's some singers who are even better than others too",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1438.63712475,
+      "endSec": 1443.03712475,
+      "text": "transcribe but because it's really interesting where vocalists will place things",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1443.03712475,
+      "endSec": 1443.13712475,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1443.13712475,
+      "endSec": 1443.73712475,
+      "text": "against the",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1443.73712475,
+      "endSec": 1443.98712475,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1443.98712475,
+      "endSec": 1444.1871247499998,
+      "text": "beat you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1444.1871247499998,
+      "endSec": 1444.6871247499998,
+      "text": "yeah. Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1444.6871247499998,
+      "endSec": 1463.08712475,
+      "text": "know what I mean yeah and if it's a really good challenge for a drummer to get off of that grid thing so much and to really play musically and it that kind of exercise will like force you to to really like get loose you know",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1463.08712475,
+      "endSec": 1463.1871247499998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1463.1871247499998,
+      "endSec": 1463.48712475,
+      "text": "you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1464.2051247499999,
+      "endSec": 1464.2051247499999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1464.2051247499999,
+      "endSec": 1464.55512475,
+      "text": "Yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1464.55512475,
+      "endSec": 1488.5807001975702,
+      "text": "it's really cool. I actually have heard that kind of stuff from different drummers of organic things to transcribe, which I always find so fascinating. I love the drummer percussionist mind because I try to be, but I'm bad. I'm a guitarist. But like one of my drummer friends, he was like transcribing like the washing machine, just like these like random things like birdsong rhythms.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1488.5807001975702,
+      "endSec": 1505.8791247499998,
+      "text": "Like, what are you doing? He's like. like believe me like this matters and like this is so fascinating it's such an interesting way to like just take the input of the world and then i started putting like bird song in my my songs and stuff not just because it's cute but because it's like it's organic it's different it loops in a weird way i don't know it's evocative",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1506.47712475,
+      "endSec": 1522.0771247500002,
+      "text": "Yeah, yeah. Yeah, I totally, yeah, I definitely agree. I mean, I think there's, it really, stuff like that, like really just pushes you to conceive of rhythm in different ways because like bird songs, for example, I mean, I don't know, you know, I'm not, I'm not a, what is it, ornithologist",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1522.0771247500002,
+      "endSec": 1522.47712475,
+      "text": "A birder,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1522.47712475,
+      "endSec": 1522.67712475,
+      "text": "or,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1522.67712475,
+      "endSec": 1523.5771247500002,
+      "text": "a bird yeah, watcher. Oh yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1523.5771247500002,
+      "endSec": 1523.62712475,
+      "text": "or",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1523.62712475,
+      "endSec": 1525.47712475,
+      "text": "I don't know that fancy word.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1525.47712475,
+      "endSec": 1532.5247769239131,
+      "text": "whatever it is, you know, like bird has its kind of set of melodies that it speaks, right, or that it sings.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1532.5247769239131,
+      "endSec": 1558.669812137711,
+      "text": "and usually there aren't like necessarily a ton of pitches that they hit there's like a few different pitches and then there's a certain set of rhythms that those typically fall under but the you know the construct of their sentence or their paragraph or whatever it is that they're creating or expressing It's not, you know, it's not following like a, you know, a click.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1558.669812137711,
+      "endSec": 1582.68312475,
+      "text": "It's not, there's, it's just little kind of spurts and interjections here and there of these different melodies, rhythmic melodies. And, you know, I think, yeah, being, again, being able to stretch being the grid and to really take your rhythm, your rhythmic sensibility, I think with confidence as a drummer.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1582.68312475,
+      "endSec": 1592.51712475,
+      "text": "you know, that stuff can really help you. And then taking that and applying it to the grid is groove, you know. Oh man, we could get super deep on this.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1592.51712475,
+      "endSec": 1610.81712475,
+      "text": "yeah but i think these these are the fun things because so i have i have some people in my life that uh always tell me like you should make really simple music and i'm like you don't really understand what that what that means whereas like i get where you're coming from like simple music successful music like i understand the through line but it's like a lot of this quote-unquote simple music",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1610.79712475,
+      "endSec": 1615.94712475,
+      "text": "music is so so complicated or it's got so much little nuance of like talking",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1615.94712475,
+      "endSec": 1616.09712475,
+      "text": "Mm",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1616.09712475,
+      "endSec": 1616.19712475,
+      "text": "about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1616.19712475,
+      "endSec": 1616.3971247499999,
+      "text": "-hmm.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1616.3971247499999,
+      "endSec": 1628.19712475,
+      "text": "groove like the the dynamic fluctuation of just a 16th note hi-hat even if there's no feel change throughout the entire song to be able to cook the listener and have that 16th note hi-hat",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1629.03712475,
+      "endSec": 1653.33712475,
+      "text": "writing along with the vocal and everybody playing together even if it's got three chords i don't know i think that groove complexity even for the quote-unquote simple rhythms is just i don't know just underappreciated maybe in the popular sense but um that's part of the reason why i think the pop music deserves to be in the pantheon of all the other things because there's a lot of quiet complexity",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1654.28512475,
+      "endSec": 1662.58512475,
+      "text": "Oh, man. Yeah, I think that is sort of the secret sauce of really good pop music is the subtle nuance of.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1662.58512475,
+      "endSec": 1689.17912475,
+      "text": "variation and variation change maybe unexpected sort of even like harmonic information that's happening like this isn't necessarily my world but I find it really fascinating when you either dissect like a really good pop song you dissect pop song and find all these layers behind you know the curtain of even just like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1689.6622495,
+      "endSec": 1711.4622494999999,
+      "text": "a really subtle percussion kind of thing, for example, that is so faint in the mix that you, you almost, you do not even recognize it. But then if it's taken out, you're like, whoa, this, this feels a little more flat and you, and you wouldn't have known why if you hadn't kind of peeled the curtain back.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1711.4622494999999,
+      "endSec": 1711.8122495,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1711.8122495,
+      "endSec": 1711.9622494999999,
+      "text": "And",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1711.9622494999999,
+      "endSec": 1712.3122495,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1712.3122495,
+      "endSec": 1727.9142495,
+      "text": "I think that really good pop music is. has that in there and that's that is sort of the yeah the secret weapon of of it is you know how how do you add these elements these voices these moments that don't take over",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1729.0222495,
+      "endSec": 1743.5222495,
+      "text": "you know they don't take over the mix they don't take over the focus and are still adding a lot like I think that that's that's such a fascinating thing to me and I was hanging with a friend a few years ago this guy Luke Melman I don't know if you know him",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1743.5222495,
+      "endSec": 1745.5222495,
+      "text": "Yeah, I know he's great he's been on pod totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1745.5222495,
+      "endSec": 1770.9782495,
+      "text": "yeah Luke he's oh man he's the best talk about pop master you know like I don't remember what we were I don't remember if we were recording something that I was playing percussion or maybe he was helping me with a mix or something like that and I had you know it was just like this wall of sound super fun cool thing that I was working on but he you know he sat down with me and I was just like what would you do like what you know I'm just curious like how you would treat this mix",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1771.7742495,
+      "endSec": 1790.9742495,
+      "text": "It was really interesting to see what he did with it and one of the things was he took some of that rhythmic information and he really dialed it down which at first I was like oh no I'm gonna miss it and then I was like no no no actually yeah genius I mean he tucked it away and it's still there but it it's not like in your face",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1790.9742495,
+      "endSec": 1791.0742495,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1791.0742495,
+      "endSec": 1797.0242495,
+      "text": "slamming everything and it's okay it'll still be there you know it",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1797.0242495,
+      "endSec": 1797.3742495,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1797.3742495,
+      "endSec": 1803.2462495,
+      "text": "doesn't need to be in the forefront. And it created so much more depth in",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1803.2462495,
+      "endSec": 1803.6962495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1803.6962495,
+      "endSec": 1813.1962495,
+      "text": "the mix. There were things replaced in such an incredible way that it helped you to experience the song even better.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1813.1962495,
+      "endSec": 1813.2962495,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1813.2962495,
+      "endSec": 1828.5302495,
+      "text": "I find that also just fascinating, the mixing process and how that can. change every i mean that can really like affect obviously the perception of the song but just like whether a song is is good or not in some ways you know yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1828.5302495,
+      "endSec": 1845.6802495,
+      "text": "Totally, totally. Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go onto the podcast screen, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1845.6802495,
+      "endSec": 1873.5582494999999,
+      "text": "You click on the dot dot dot on Spotify under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all that stuff to share it out with the world I know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on YouTube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1873.8862495,
+      "endSec": 1873.8862495,
+      "text": "Yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1873.8862495,
+      "endSec": 1879.5022495,
+      "text": "No, it's amazing. And just like it is so much of mixing is focal point. like you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1879.5022495,
+      "endSec": 1880.1522495,
+      "text": "Mm-hmm.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1880.1522495,
+      "endSec": 1904.5022495,
+      "text": "can do whatever you want to sounds and compression and stuff like that like ultimately it's mixing is deciding what is the loudest thing right now what is the listener focusing on what's foreground what's background how where are things placed in the width like one of my favorite things is like a the beatles uh super loud tambourine that would come in just like smack you up upside the face and like you have that contrasted with like the tiniest little egg shaker",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1904.8302495,
+      "endSec": 1905.3302495,
+      "text": "you know like these",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1905.3302495,
+      "endSec": 1905.4802495,
+      "text": "Yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1905.4802495,
+      "endSec": 1905.7302495,
+      "text": "like little",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1905.7302495,
+      "endSec": 1905.9802495,
+      "text": "yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1905.9802495,
+      "endSec": 1906.1802495,
+      "text": "those little",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1906.1802495,
+      "endSec": 1906.3302495,
+      "text": "yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1906.3302495,
+      "endSec": 1930.7302495,
+      "text": "moments you can apply to modern music um and i think have those like sparks like you're saying like unexpected it's something that's simple maybe like a really simple tambourine part but the volume or the just like general sonics of that simple thing end up elevating or focusing the song in a really fun way um but yeah it's fun you just have all these little levers with mixing you have all these levers with music and then it's choosing like what are you going to deploy what are you going to use",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1930.7822495,
+      "endSec": 1951.9822494999999,
+      "text": "at a given moment what's the journey of the song because it's a linear art form and I think that's so cool and the thing that I really want to talk to you about is how do you dance to the music because I think that's like a missing part and one of my favorite things I think as a producer as an artist whatever so even if it's not has a traditional dance associated to it it's like there's always a part of your body",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1952.8622495,
+      "endSec": 1973.1862495,
+      "text": "that you remove in pop music at least or in whatever like music with a pulse but most music has a pulse like there's a part of your body that you're going to naturally move in a certain way from the song and are you like I don't know, like, do you like that? If not, how are you going to change the rhythm? I think that that's like a conversation that I want to have more, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1973.1862495,
+      "endSec": 1977.9362495,
+      "text": "Yeah, big time. I mean, again, you're talking to a drummer, so dance is,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1977.9362495,
+      "endSec": 1978.0362495,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1978.0362495,
+      "endSec": 1982.2862495,
+      "text": "I mean, that's, you know, that is like ancient connection is,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 1982.2862495,
+      "endSec": 1982.3362495000001,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1982.3362495000001,
+      "endSec": 2003.8402495,
+      "text": "you know, vocals, drumming and dancing, you know, that's those are just like the three most innate, you know, kind of kinds of expressions we have, even if even if you're Even if you're just clapping, you know. It's funny, I grew up dancing. That was like something that I did as a kid. I started at a very young age tap dancing, like at the age of like two or three.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2003.8902495,
+      "endSec": 2003.9402495,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2003.9402495,
+      "endSec": 2004.3902495,
+      "text": "My mom started",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2004.3902495,
+      "endSec": 2004.6402495,
+      "text": "awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2004.6402495,
+      "endSec": 2006.2402495,
+      "text": "me hella young. Yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2006.6902495,
+      "endSec": 2007.1402495,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.1402495,
+      "endSec": 2017.9902495,
+      "text": "And my young childhood was full of dancing. So you asked a great question for me because it's great foundational. I actually don't, I don't think I would have.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2017.9902495,
+      "endSec": 2037.8182495,
+      "text": "been a drummer if I hadn't started as a dancer piano was my first instrument but I think you know I think I pushed towards percussion at a certain age but you know around that time I was listening to a lot of Latin music how you want your body to feel amidst that is is pretty crucial to like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2038.4622494999999,
+      "endSec": 2045.5122495,
+      "text": "you know what that song is going to sound like I mean sure yeah I definitely am drawn to styles of music that are all about moving yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2045.5122495,
+      "endSec": 2065.8022495,
+      "text": "totally but i think that's part of what's missing is like we always talk or in the popular culture there's a lot of conversation of like what does the song make me feel but like equally or maybe more important is like how does it make me move and i think that's where the like make it sound more green kind of comes from is it's not like the the classic funny note to a mix or whatever i think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2065.8022495,
+      "endSec": 2066.0022495,
+      "text": "Yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2066.0022495,
+      "endSec": 2091.4022495,
+      "text": "a lot of that is just trying to find the language of movement and like culture and like where it's taking you and so you throw it out like with a random color or effect but a lot of that is is like hey it's not making me necessarily it's not necessarily an emotion that i'm trying to get you out like more happy or sad it's like i'm trying to find something else that makes my body move that makes me viscerally react in a way that isn't just emotional and the like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2091.8702494999998,
+      "endSec": 2092.6202494999998,
+      "text": "Verbal sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2093.0702495,
+      "endSec": 2098.8202495,
+      "text": "Yeah, I mean, I think that is why I love, you know, this idea of kind of elastic groove,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2098.8202495,
+      "endSec": 2099.1702495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2099.1702495,
+      "endSec": 2116.9202495,
+      "text": "elastic rhythm so much is because I have found spaces where music like that makes me move in really interesting ways that I enjoy expressing my physical self as. And I think that's maybe what.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2116.9202495,
+      "endSec": 2131.7162495,
+      "text": "super super drew me towards like J Dilla and you know Chris Dave's playing and a lot of hip-hop and you know beat based music is It's so fun to dance to because",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2131.7162495,
+      "endSec": 2132.1162495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2132.1162495,
+      "endSec": 2152.6162495,
+      "text": "it breaks it breaks open kind of these new like parts of your body that can move along with those sounds. What a rich, colorful way to express, you know, yet I think the relationship between rhythm, body movement is so incredibly key.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2152.6162495,
+      "endSec": 2168.7662495,
+      "text": "at least to how i want to feel in the world you know um and i and i mean as a drummer i i will never feel as good about what i'm doing as when i'm making people dance",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2168.7662495,
+      "endSec": 2168.9662495000002,
+      "text": "No",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2168.9662495000002,
+      "endSec": 2176.4162495,
+      "text": "like if people are moving then that's all you that's all you need you know like that's you know that's like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2177.2462495,
+      "endSec": 2186.1462495,
+      "text": "pretty crucial people aren't moving then it's probably you probably got to go practice a little more or something you know I don't know you know saying this to myself but like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2186.1462495,
+      "endSec": 2187.5462495,
+      "text": "yeah well yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2187.5462495,
+      "endSec": 2189.7962495,
+      "text": "maybe that's not the groove for this one I don't know yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2189.7962495,
+      "endSec": 2192.0462495,
+      "text": "sometimes it depends on where you're playing there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2192.0462495,
+      "endSec": 2193.2462495,
+      "text": "this is this",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2193.2462495,
+      "endSec": 2193.6462495,
+      "text": "are some cities",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2193.6462495,
+      "endSec": 2193.9462495,
+      "text": "is very",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2193.9462495,
+      "endSec": 2194.0962495,
+      "text": "that are",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2194.0962495,
+      "endSec": 2194.1462495,
+      "text": "true",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2194.1462495,
+      "endSec": 2194.5462495,
+      "text": "a little more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2194.5462495,
+      "endSec": 2207.2462495,
+      "text": "yeah that's that's so true that is so true oh that's man that's another I mean that's another layer to it too you know like what what places are you know what places are a little more open and free with",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2207.2462495,
+      "endSec": 2207.6962495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2207.6962495,
+      "endSec": 2208.4962495,
+      "text": "moving their body",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2208.4962495,
+      "endSec": 2208.7462495,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2208.7462495,
+      "endSec": 2211.3962495,
+      "text": "and you know and some places will surprise you I've",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2211.3962495,
+      "endSec": 2211.4962495,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2211.4962495,
+      "endSec": 2214.0462495,
+      "text": "had some yeah. wild shows in the middle of nowhere you know like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2214.0462495,
+      "endSec": 2214.5962495,
+      "text": "Oh, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2214.5962495,
+      "endSec": 2214.9962495,
+      "text": "some",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2214.9962495,
+      "endSec": 2215.4462495,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2215.4462495,
+      "endSec": 2229.4962495,
+      "text": "of the best you know you're just like oh you'd think the people in the city would be a little more rowdy I definitely there's certain places that I enjoy playing more than others because of that you know just like oh man people can cut loose they're having a good time yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2229.4962495,
+      "endSec": 2229.8962495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2229.8962495,
+      "endSec": 2230.4462495,
+      "text": "yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2230.4462495,
+      "endSec": 2231.9662495000002,
+      "text": "Yeah, exactly. Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2231.9662495000002,
+      "endSec": 2259.6142495,
+      "text": "Yeah, for sure. Yeah, I've lived a lot in my life in Miami, Florida, and dance is such a huge, such a huge part of culture down there, whether it's, you know, from traditional like ends of things or just the nightlife scene there, you know, I think they kind of go hand in hand maybe in a lot of ways. uh there's so much dancing happening you know um",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2259.6142495,
+      "endSec": 2259.8642495,
+      "text": "yeah makes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2259.8642495,
+      "endSec": 2264.6142495,
+      "text": "which really lends to a lot of music centered around dance being um",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2264.6142495,
+      "endSec": 2264.9142495,
+      "text": "total sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2264.9142495,
+      "endSec": 2265.0142495,
+      "text": "pretty",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2265.0142495,
+      "endSec": 2265.2142495,
+      "text": "sounds",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2265.2142495,
+      "endSec": 2275.3642495,
+      "text": "prominent but yeah it's such a great place if anyone in the states wants to travel somewhere in the states to go find a lot of that that's a great place to go yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2275.3642495,
+      "endSec": 2284.5142495,
+      "text": "great to me sounds awesome as a percussionist um are you and also as a dancer are you watching the dancers like especially if somebody's like maybe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2284.4462495,
+      "endSec": 2301.3462495,
+      "text": "maybe a professional or like accompanying you how how does that work from your perspective like i know what it's like as a musician like i'm watching the drummer or i'm listening to the bassist or i'm checking the mds for cues or whatever is there a similar relationship to the dancer how does that how does that kind of look from your chair",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2302.6222495,
+      "endSec": 2319.8222495,
+      "text": "Yeah, that's a great question. For me and my experience, I mean, I think it depends on the style of music and maybe what your function is in the music as the musician. I mean, I definitely thrive off of in whatever context, if there's kind of like hive motion, if like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2319.8222495,
+      "endSec": 2320.2722495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2320.2722495,
+      "endSec": 2334.4962495,
+      "text": "the room is going, you know, that certainly is, I think, a pretty. Like I feed off of that energy. I think with like particular dancers, yeah, maybe depends depends on the music or the artistic context.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2334.4962495,
+      "endSec": 2355.3222495,
+      "text": "You know, in some in some styles of Latin music, which I, you know, styles that I'm not necessarily like like Bomba from Puerto Rico, I barely scratched the surface of any of that stuff. But that's a style of music where the drummer and the dancer are literally cuing. each other to play or dance certain things it's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2355.3222495,
+      "endSec": 2355.4222495,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2355.4222495,
+      "endSec": 2373.1222495,
+      "text": "really that the dancer is cuing the drummer like certain dance moves cue particular rhythms so you have to be really quick on your toes with that stuff I've never done that personally I've been shown and taught like some rhythms but not in the context with a dancer being present I think that takes like a really long time",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2373.1222495,
+      "endSec": 2373.2722495,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2373.2722495,
+      "endSec": 2373.5222495,
+      "text": "to like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2373.5222495,
+      "endSec": 2373.7722495,
+      "text": "I bet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2373.7722495,
+      "endSec": 2375.4222495,
+      "text": "get down yeah like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2375.4222495,
+      "endSec": 2375.8222495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2375.8222495,
+      "endSec": 2378.4722495,
+      "text": "you got to be ready for it you know",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2378.4722495,
+      "endSec": 2385.3162494999997,
+      "text": "Yeah. visual communication while you're doing auditory stuff man that's like that sounds like a ton to juggle yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2385.3162494999997,
+      "endSec": 2388.4162495,
+      "text": "Yeah, and anticipation. Oh, yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2388.4162495,
+      "endSec": 2388.5162495,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2388.5162495,
+      "endSec": 2388.9162495,
+      "text": "for sure.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2388.9162495,
+      "endSec": 2389.1662495,
+      "text": "so right sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2389.1662495,
+      "endSec": 2398.7942494999998,
+      "text": "I mean, yeah, I mean, talk about that, talk about that sort of amoebic kind of flow that you might have in a band. That is, I think, probably. like hella true in",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2398.7942494999998,
+      "endSec": 2399.0942495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2399.0942495,
+      "endSec": 2400.1942495,
+      "text": "that context you know",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2400.1942495,
+      "endSec": 2400.2942494999998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2400.2942494999998,
+      "endSec": 2422.3442495,
+      "text": "yeah and I mean I've also seen like some Sabar drumming and Senegalese dance and stuff and it's kind of similar sort of similar I don't know that there's I don't know at all if there's like certain movements that trigger rhythms or vice versa but they're but in a lot of you know traditional kinds of music where a hand drummer is present with dancers there's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2422.3442495,
+      "endSec": 2422.8442495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2422.8442495,
+      "endSec": 2453.8182495,
+      "text": "certainly It's soloing. as a percussionist is very much driven by the dancer and in that kind of context I'm speaking very broadly right now there are specific examples of this some Afro-Cuban music you know I believe the the sabar drumming and from Senegal even even in like you know samba or some like northern or Bahian styles of music when a particular dancer is like going off the percussionist the soloist is",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2453.6622495,
+      "endSec": 2457.3622495,
+      "text": "This is going off and you're kind of vibing on each other's energy, you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2457.3622495,
+      "endSec": 2457.5622495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2457.5622495,
+      "endSec": 2475.6882495,
+      "text": "know, you're kind of self-expressing based on each other's. where you're both at having a conversation, you know, the context that I've probably done a good bit of that, like on a performance level, you know, in front of an audience and stuff like that is actually in the context of like contemporary and modern dance where,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2475.7382495,
+      "endSec": 2491.4902495,
+      "text": "and I've done it in different contexts where there's sort of a very set track of what you're playing to the movement that is, you know, being performed on stage. But the creative process of how you land there is very organic. and just kind of like especially",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2491.4902495,
+      "endSec": 2491.9402495,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2491.9402495,
+      "endSec": 2510.3682495,
+      "text": "as a percussionist can be super super fun because it might be very It might be very abstract where you're using color and texture with percussion more so than rhythm per se to sort of express sound based on the movement.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2510.6182495,
+      "endSec": 2511.1182495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2511.3182495,
+      "endSec": 2514.4182495,
+      "text": "And then sometimes there might be more kind of rhythmic oriented.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2514.4182495,
+      "endSec": 2515.7682495,
+      "text": "Sweet. Love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2515.7682495,
+      "endSec": 2516.2182494999997,
+      "text": "Yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2516.2182494999997,
+      "endSec": 2516.4182495,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2516.4182495,
+      "endSec": 2519.1182495,
+      "text": "there's there's so many that that's such a broad,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2519.1182495,
+      "endSec": 2519.1682495,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2519.1682495,
+      "endSec": 2525.8182495,
+      "text": "again, abstract broad sort of palette to work with. I find that choosing your instruments wisely.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2526.08537425,
+      "endSec": 2526.58537425,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2526.58537425,
+      "endSec": 2546.3253742499996,
+      "text": "your set of instruments so you don't like I'll always come into something like that with so many options and then very quickly I'll be like like I can't do all this I need to I need to hone it down you know like find my yeah find my palette you know find my um yeah you know it's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2546.3253742499996,
+      "endSec": 2546.52537425,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2546.52537425,
+      "endSec": 2546.62537425,
+      "text": "like okay",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2546.62537425,
+      "endSec": 2546.77537425,
+      "text": "do always",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2546.77537425,
+      "endSec": 2547.02537425,
+      "text": "we're gonna go",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2547.02537425,
+      "endSec": 2547.0753742499996,
+      "text": "get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2547.0753742499996,
+      "endSec": 2547.27537425,
+      "text": "pastels",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2547.27537425,
+      "endSec": 2547.7253742499997,
+      "text": "a kick I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2547.7253742499997,
+      "endSec": 2548.0753742499996,
+      "text": "here yep",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2548.0753742499996,
+      "endSec": 2557.2253742499997,
+      "text": "get a kick out of the percussionists that have got like 30 different instruments their brain's like what is that they got two in each hand and they're going to Congo it's great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2557.42537425,
+      "endSec": 2578.42737425,
+      "text": "yeah that's I I try to tell myself that as I go along I get better about not going too ham on that kind of thing and then sometimes I will show up to a gig with way too much stuff and I'll just be like man I really didn't need like maybe 20 of these instruments but or maybe",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2578.42737425,
+      "endSec": 2578.67737425,
+      "text": "That",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2578.67737425,
+      "endSec": 2584.17737425,
+      "text": "I used I used this one thing one time but I'll tell you what it was worth it",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2584.17737425,
+      "endSec": 2586.17737425,
+      "text": "was worth it. It was worth it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.60737425,
+      "endSec": 2586.60737425,
+      "text": "Yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2586.60737425,
+      "endSec": 2596.10737425,
+      "text": "I saw somebody they performed and they brought out a theremin for one song and just like got wheeled away. I'm like, that is awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2597.0713742499997,
+      "endSec": 2602.02137425,
+      "text": "Oh my gosh, you know? Hey man, if you're down to bring it, you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2602.02137425,
+      "endSec": 2602.0713742499997,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2602.0713742499997,
+      "endSec": 2602.1713742499996,
+      "text": "know?",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2602.1713742499996,
+      "endSec": 2607.12137425,
+      "text": "it's like a gong right like you're not gonna play a gong on every song but every once in a while",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2608.02137425,
+      "endSec": 2621.87137425,
+      "text": "That'd be kind of hilarious if you did it the right way every time, but like to just, if there was something kind of tongue-in-cheek about it, you know? But yeah, I don't know. Do you know this percussionist's name is Ciro Baptista? Do you know this guy?",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2622.4213742499996,
+      "endSec": 2624.17537425,
+      "text": "super familiar Uh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2624.17537425,
+      "endSec": 2626.57537425,
+      "text": "He he's played with so many",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2626.57537425,
+      "endSec": 2626.9753742499997,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2626.9753742499997,
+      "endSec": 2628.02537425,
+      "text": "different people over the years,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2628.02537425,
+      "endSec": 2628.32537425,
+      "text": "okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2628.32537425,
+      "endSec": 2634.9753742499997,
+      "text": "but he I think probably one of the most common gigs that maybe commercially like playing with fish.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2634.9753742499997,
+      "endSec": 2635.67537425,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2635.9753742499997,
+      "endSec": 2651.57537425,
+      "text": "But I yeah, he's he's he's a an incredible madman of so many different sounds and the way he I haven't seen him with fish, but I have seen him in a couple of other contexts live.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2651.57537425,
+      "endSec": 2671.04137425,
+      "text": "sort of in like like jazz kind of like with Jeff Parker and Will Blades but like in that kind of context and and it's so great because he's so free with how he plays he'll play groove but for like a like a little bit on like one instrument and then he'll just like switch to another there's something very",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2672.33537425,
+      "endSec": 2678.33537425,
+      "text": "flowy and organic and kind of just like oh man what's he pulling out of Mary Poppins bag now like kind",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2678.33537425,
+      "endSec": 2678.5353742499997,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2678.5353742499997,
+      "endSec": 2690.63537425,
+      "text": "of you know it's very entertaining um and it's super cool and he's just floating on his his feeling in that moment of like oh this would be fun to explore right now",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2690.63537425,
+      "endSec": 2690.6853742499998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2690.6853742499998,
+      "endSec": 2691.23537425,
+      "text": "you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2691.23537425,
+      "endSec": 2691.98537425,
+      "text": "Yeah. Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2691.98537425,
+      "endSec": 2704.2053742499997,
+      "text": "know and I it's such a great not enough people do that with percussion honestly I think I think it's very common that people just kind of like they'll stick to their like I got my verse got my shaker you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2704.2053742499997,
+      "endSec": 2704.5553742499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2704.5553742499997,
+      "endSec": 2726.86937425,
+      "text": "know oh we're going to the chorus okay I'll play hand drums this time maybe next time we go to the chorus I'll I'll amplify that a little bit with something else but but he's just man he's just like on a great stream of consciousness exploration it's just like too it's too good and he's so good you know But yeah, anyway.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2727.11937425,
+      "endSec": 2749.26937425,
+      "text": "It's such a such a special place. And then also just what percussion can do to the vibe of any groove, elevate it, take it in a totally different place. One of my favorite things ever, ever, ever as a guitarist is soloing with a percussionist because the amount of ideas that I can come up with just like 10 X's because I have another.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2749.26937425,
+      "endSec": 2774.23737425,
+      "text": "kind of person to play off of like i'm always playing off the drummer right like like the bassist is kind of the cradling me and and moving up and down depending on what i'm doing but then to have a percussionist and it's like now i'm fighting this hi-hat and i'm also fighting with this percussionist and they're changing the texture now i can go in a different direction it's so much more than just like now we're going to the ride now which is awesome and satisfying but it at least as a soloist oh my god",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2775.08737425,
+      "endSec": 2777.9373742499997,
+      "text": "so much fun completely changes the vibe and it opens",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2777.9373742499997,
+      "endSec": 2778.1873742499997,
+      "text": "Oh,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2778.1873742499997,
+      "endSec": 2778.4373742499997,
+      "text": "up this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2778.4373742499997,
+      "endSec": 2778.5373742499996,
+      "text": "yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2778.5373742499996,
+      "endSec": 2780.58737425,
+      "text": "launch pad to all these different places it's so cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2780.73737425,
+      "endSec": 2781.73737425,
+      "text": "Yeah, yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2781.73737425,
+      "endSec": 2782.08737425,
+      "text": "such",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2782.08737425,
+      "endSec": 2785.48737425,
+      "text": "it's a such fun. It's a fun world of color, colors,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2785.48737425,
+      "endSec": 2785.58737425,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2785.58737425,
+      "endSec": 2787.83737425,
+      "text": "textures and rhythm, you know, yeah.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2787.83737425,
+      "endSec": 2789.13737425,
+      "text": "totally totally totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2789.13737425,
+      "endSec": 2789.23737425,
+      "text": "It",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2789.23737425,
+      "endSec": 2789.48737425,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2789.48737425,
+      "endSec": 2793.9373742499997,
+      "text": "can animate things in a very interesting way.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2793.9373742499997,
+      "endSec": 2800.58737425,
+      "text": "yeah i agree i agree and it's fun i don't know i think i think part of it's because i've spent so much more time as producer mixer",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2800.94337425,
+      "endSec": 2827.9933742499998,
+      "text": "um i'm you know came up as a guitarist but now every time i'm playing i'm still i cannot like leave that behind i'm still i'm so focused on the bigger picture or the larger perspective i'm like a little bit less like i want to get technical i want to show off it's a little bit more like where where is this like amoeba like you're saying going and how can i add a spice of color um even if it's simple or even or if it's complex i'll do it but like the percussionist can allow you to see",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2828.7833742499997,
+      "endSec": 2837.6113742499997,
+      "text": "almost like yeah you can open a window or you can go down a bizarre corridor that you didn't know was there wouldn't have ever explored without somebody to be like Come on over.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2837.96137425,
+      "endSec": 2865.56137425,
+      "text": "yeah yeah totally I mean yeah there's so many tones you know so many wildly different tones you know I think every instrument you know can can lend to that for sure and I but obviously like you know we we play so many different instruments and you know like and the tones the multiple tones that you can get from each of those little instruments or whatever you know it's just yeah it's a very wide world cornucopia of sound you know",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2865.61537425,
+      "endSec": 2867.91537425,
+      "text": "Oh, and I'm glad it tickles people, you know,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2867.91537425,
+      "endSec": 2868.06537425,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2868.06537425,
+      "endSec": 2868.41537425,
+      "text": "it's, it's,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2868.41537425,
+      "endSec": 2868.71537425,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2868.71537425,
+      "endSec": 2868.81537425,
+      "text": "it's,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2868.81537425,
+      "endSec": 2869.31537425,
+      "text": "It does.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2869.31537425,
+      "endSec": 2873.71537425,
+      "text": "it's not too hard to, it's not too hard to like get people's attention. It's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2873.71537425,
+      "endSec": 2873.7653742499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2873.7653742499997,
+      "endSec": 2876.36537425,
+      "text": "also like a, because it's such a physical thing,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2876.36537425,
+      "endSec": 2876.5153742499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2876.5153742499997,
+      "endSec": 2892.75537425,
+      "text": "people see doing it. Yeah. And I think that that's something that's so beautiful about percussion as well is that I think it is, you know, it can be very inviting to people who aren't necessarily professional percussionists. I mean, I think ultimately at the core of it, it's something that we can. that we can all do and",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2892.75537425,
+      "endSec": 2893.40537425,
+      "text": "Yeah, agreed.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2893.40537425,
+      "endSec": 2915.85537425,
+      "text": "I think that that's something that's super cool about it I mean I feel this way about singing too I mean I really do think that everyone can sing to some degree you know what I mean and can certainly can use their voice and I think the more we free all of ourselves to realizing that you know whether it's singing or whether it's you know playing shaker or some drum or something like that I think it's",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2916.4953742499997,
+      "endSec": 2922.89537425,
+      "text": "I love that I sit in a world where someone can come up to me after a gig and I can be like, yeah, yeah, hit the thing, you know, like,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2922.89537425,
+      "endSec": 2923.19537425,
+      "text": "yeah cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2923.19537425,
+      "endSec": 2924.34537425,
+      "text": "oh, I don't know, you know,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2924.34537425,
+      "endSec": 2924.4953742499997,
+      "text": "it's that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2924.4953742499997,
+      "endSec": 2933.94537425,
+      "text": "like, no, like, just just hit it, you know, like literally anyone can like, you know, even if you don't have hands, you could like use your foot and like kick it, whatever, you know.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2933.94537425,
+      "endSec": 2935.4953742499997,
+      "text": "yeah right yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2935.4953742499997,
+      "endSec": 2938.7453742499997,
+      "text": "Yeah. Whereas like maybe playing French horn, that's not the case.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2938.7453742499997,
+      "endSec": 2960.2873742499996,
+      "text": "yeah true exactly exactly that's a good point and that's also interesting to think about yeah yeah the um the viscerality or like the accessibility of an instrument and then the music that it produces sometimes can uh you know be influenced by that where it's like yeah if you have to the oboe is such a crazy instrument like the amount of effort that you have to put in to be able to just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2960.91137425,
+      "endSec": 2973.26137425,
+      "text": "have the read and put outs out it's like of course you're gonna have some pretty elevated like we're gonna think through the notes are gonna play we're gonna write this out because like i only have so much time on this read i don't want to do it again oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2973.26137425,
+      "endSec": 2995.35737425,
+      "text": "yeah yeah exactly i mean i think it's you know it's it's very easy to get discouraged with instruments like that you know you have to be so so persistent to uh which you know mad kudos to anyone who plays any of those instruments you really have You have to dedicate yourself to not the immediate instant gratification of it, you know,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2995.35737425,
+      "endSec": 2995.55737425,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2995.55737425,
+      "endSec": 2995.90737425,
+      "text": "like,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 2995.90737425,
+      "endSec": 2996.55737425,
+      "text": "a long road",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2996.9573742499997,
+      "endSec": 3017.5753742499996,
+      "text": "yeah, it's really about the long road and like more power to you, you know, I think, you know, I'm kind of like a vibraphone is such a, that's like one of those instruments that I mean, anyone can have a blast touching because you really, as long as you're not hitting on the node. it's gonna sound good you know",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3017.5753742499996,
+      "endSec": 3017.62537425,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3017.62537425,
+      "endSec": 3018.17537425,
+      "text": "I mean like",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3018.17537425,
+      "endSec": 3018.27537425,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3018.27537425,
+      "endSec": 3019.62537425,
+      "text": "it's gonna sound like a vibraphone",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3019.62537425,
+      "endSec": 3019.7253742499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3019.7253742499997,
+      "endSec": 3025.06337425,
+      "text": "you know and I think that that's like Such a fun, cool thing about it.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3025.06337425,
+      "endSec": 3025.1133742499997,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3025.1133742499997,
+      "endSec": 3028.2633742499997,
+      "text": "Yeah, it can break down barriers like right away,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3028.2633742499997,
+      "endSec": 3028.46337425,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3028.46337425,
+      "endSec": 3028.6133742499997,
+      "text": "you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3028.6133742499997,
+      "endSec": 3028.66337425,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3028.66337425,
+      "endSec": 3028.8633742499997,
+      "text": "know.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3028.8633742499997,
+      "endSec": 3043.71337425,
+      "text": "that's so true that's so true it's a linear instrument it's fairly easy to understand and then unlimited potential with oh my god the the technical acumen of having four mallets is just so cool to me it's so so cool i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3043.71337425,
+      "endSec": 3044.2633742499997,
+      "text": "Yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3044.2633742499997,
+      "endSec": 3044.3633742499997,
+      "text": "love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3044.3633742499997,
+      "endSec": 3047.5133742499997,
+      "text": "weird watching little it fingers, weird little appendages, you know.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3047.5133742499997,
+      "endSec": 3052.63737425,
+      "text": "totally it feels like one of those like uh you invented an instrument in a dream kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3052.63737425,
+      "endSec": 3052.83737425,
+      "text": "Yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3052.83737425,
+      "endSec": 3053.2873742499996,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3053.2873742499996,
+      "endSec": 3053.33737425,
+      "text": "yeah,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3053.33737425,
+      "endSec": 3057.88737425,
+      "text": "like how who came up with that but it works and it's beautiful and it's amazing yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3057.88737425,
+      "endSec": 3073.5373742499996,
+      "text": "I don't know, you know, there was a time in my younger years when there was kind of this joke going around about how we needed to make mallet fingers, like things that you could like stick on your fingers so you could have mallets on each finger,",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3073.5373742499996,
+      "endSec": 3073.98737425,
+      "text": "oh that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3073.98737425,
+      "endSec": 3074.38737425,
+      "text": "which is kind",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3074.38737425,
+      "endSec": 3074.63737425,
+      "text": "sounds like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3074.63737425,
+      "endSec": 3074.83737425,
+      "text": "of",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3074.83737425,
+      "endSec": 3078.6493742499997,
+      "text": "some downstairs at NAMM With people with the knowledge fingers, that sounds great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3078.99937425,
+      "endSec": 3081.19937425,
+      "text": "You know like why doesn't that exist?",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3081.19937425,
+      "endSec": 3081.49937425,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3081.49937425,
+      "endSec": 3081.79937425,
+      "text": "I don't",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3081.79937425,
+      "endSec": 3081.8993742499997,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3081.8993742499997,
+      "endSec": 3082.29937425,
+      "text": "know I",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3082.29937425,
+      "endSec": 3083.04937425,
+      "text": "get it. I get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.04937425,
+      "endSec": 3083.09937425,
+      "text": "you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3083.09937425,
+      "endSec": 3083.24937425,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.24937425,
+      "endSec": 3085.34937425,
+      "text": "probably get some really strong finger muscles doing",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3085.34937425,
+      "endSec": 3085.49937425,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3085.49937425,
+      "endSec": 3085.74937425,
+      "text": "that",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3085.74937425,
+      "endSec": 3102.09937425,
+      "text": "yeah, totally. Just terrible arthritic hands. This is a great segue into my favorite little segment of this show. The show is called Love Music More. Segment is called Love Music Why. I want to ask, why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3103.75937425,
+      "endSec": 3137.21937425,
+      "text": "Oh, wow. I was just having this conversation the other day. I mean, I think about it often and it evolves over time, but I think, you know, something that's always resonated with me, but is super at the fore of my mind these days, I really love that not just as someone who is a practitioner of music, but the core of it was from listening to music. I love. that music puts me in a place where I can dream.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3137.21937425,
+      "endSec": 3147.5193742499996,
+      "text": "And I think it is so incredibly important in our lives to get away from these systems that force us into",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3148.7833742499997,
+      "endSec": 3172.0333742499997,
+      "text": "a particular way of living our lives how we think we have to live them and and maybe we do because we need to survive but I really love the space that it can put you in as a listener as you know a creator of feeding into this part of reflecting on yourself",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3173.00737425,
+      "endSec": 3199.60737425,
+      "text": "and sharing that with other people and experiencing that from other people having that sort of cyclical sharing you know that is happening as listener and creator you know I think it's so incredibly tied to who we are as people and for me the the medium and the art form that really gets me going is music you know and I think you know I think a lot of people really love music you",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3199.75937425,
+      "endSec": 3222.15937425,
+      "text": "But I think it's this experiential in the moment activity that I think really drives home, you know, what's important in our lives as abstract as that can sometimes be and as literal as that can be going to a show, being in a room with a bunch of other people and being moved.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3222.15937425,
+      "endSec": 3231.1473742499998,
+      "text": "together all collectively connecting to something maybe for different reasons but together yeah and that that's one large",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3232.3993742499997,
+      "endSec": 3259.34937425,
+      "text": "Part of it, and always and forever always, I love the cultural depth of music and learning about people different from me, the same as me, whatever that means in so many different ways. I think that it's, for me, it's the great connector in my life to, yeah, just learning about other people and having empathy for other people. Yeah, I think those are the most.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3259.34937425,
+      "endSec": 3263.5193742499996,
+      "text": "important things for me of why I love music, why I think it's important.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3264.7693742499996,
+      "endSec": 3269.7053742499997,
+      "text": "So where can people get in touch, hire you? So see you play easy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3269.7053742499997,
+      "endSec": 3273.85537425,
+      "text": "I have a website, GenevaHarrison.com, super, super simple.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3273.85537425,
+      "endSec": 3274.5553742499997,
+      "text": "Yeah, it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3274.5553742499997,
+      "endSec": 3293.5553742499997,
+      "text": "I also have an Instagram, it's g.meeves, N-E-E-V-S. And those are, that's the only social media I really use. But either of those places you can find either what I'm doing currently, what I have done. I'm not like the most active on social media as far as posting and stuff goes.",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3293.85537425,
+      "endSec": 3294.40537425,
+      "text": "not a bad thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3294.6713742499996,
+      "endSec": 3323.5713742499997,
+      "text": "but i'm but i'm out there yeah yeah yeah it's you know talk about push and pull you know having to do the thing but you know also not wanting to take up all your time yeah those are probably the best places i currently live in phoenix arizona um been here for a little over a year so if anyone's in phoenix hit me up um doing doing a lot of recording and producing these days and composing and stuff like that um also touring a bit with a band called Y La Bamba been doing that a bunch",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3323.37537425,
+      "endSec": 3348.6753742499995,
+      "text": "a bunch for the past like year and some change so you might see me out on the road with them at some point um and then yeah other than that i'm out and about in different places playing for random different reasons but by any stretch hit me up anywhere i love connecting with folks even if it's just to grab a drink or talk you know whatever it is so yeah",
+      "speaker": "Geneva Harrison"
+    },
+    {
+      "startSec": 3349.48737425,
+      "endSec": 3351.68737425,
+      "text": "Well, thank you so much for the conversation. Really enjoyed it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3352.13737425,
+      "endSec": 3354.13737425,
+      "text": "Yeah, thanks, Gubrick. It's been a pleasure.",
+      "speaker": "Geneva Harrison"
+    }
+  ],
+  "correctionsApplied": []
+}

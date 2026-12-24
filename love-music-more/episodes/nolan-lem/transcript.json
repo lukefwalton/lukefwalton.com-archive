@@ -1,0 +1,3623 @@
+{
+  "schemaVersion": "v1",
+  "slug": "nolan-lem",
+  "title": "Of Signals and Systems with Nolan Lem (Sound Researcher and Auditory Artist)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Of-Signals-and-Systems-with-Nolan-Lem-Sound-Researcher-and-Auditory-Artist-e2tm7iq",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T01:28:58.757Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0,
+      "endSec": 1.9000000000000001,
+      "text": "we actually do have an anechoic chamber at the department but",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1.9000000000000001,
+      "endSec": 2.1000000000000005,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2.1000000000000005,
+      "endSec": 2.3500000000000005,
+      "text": "it's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2.3500000000000005,
+      "endSec": 2.6000000000000005,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2.6000000000000005,
+      "endSec": 2.8500000000000005,
+      "text": "just too",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2.8500000000000005,
+      "endSec": 3.45,
+      "text": "I've never gotten",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3.45,
+      "endSec": 3.55,
+      "text": "bad",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3.55,
+      "endSec": 3.7,
+      "text": "out",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3.7,
+      "endSec": 3.8,
+      "text": "of yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3.8,
+      "endSec": 4,
+      "text": "those.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4,
+      "endSec": 5.75,
+      "text": "it's oh you've never gone",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 5.75,
+      "endSec": 5.85,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 5.85,
+      "endSec": 6.1,
+      "text": "in there oh",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 6.1,
+      "endSec": 8.05,
+      "text": "I've never gone in an echo chamber. It's for the listeners.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 8.05,
+      "endSec": 8.15,
+      "text": "yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 8.15,
+      "endSec": 16.5,
+      "text": "Yeah, it's like the craziest spaces in the universe. Can you talk about what that is? You probably actually even know how the math works. I don't know how the math works. It's just a bunch of little.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 17.2,
+      "endSec": 25.4,
+      "text": "i don't know if i think that designing them is probably like yeah it's really complex but i mean the general idea is that you just it's a room where there's no acoustic reflections ideally",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 26.292,
+      "endSec": 26.542,
+      "text": "Oh",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 33.3,
+      "endSec": 58.05,
+      "text": "Good, everybody. Scoobert Doobert here about to have a great conversation with Nolan Lem. So Nolan's work is honestly super hard to describe because it is this combination of engineering, technology, and music. It's immersive. It's large scale. It's interactive. It's all about the networks of sonic machinery, which if that sounds nebulous, you got to listen to the whole podcast because it's so dope.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 58.05,
+      "endSec": 81.69062814070352,
+      "text": "He's premiered his work and research at a number of different spaces. including the Museum of Modern Art Buenos Aires, and the Danish National Museum of Music. He's got residencies all over the world. He holds degrees in saxophone performance and electrical engineering, and he received his MFA at Columbia University, where he studied at the Computer Music Center.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 81.69062814070352,
+      "endSec": 104.446,
+      "text": "He received his PhD at Stanford, where he studied at the Center for Computer Research in Music and Acoustics, which is like one of... One of the spots for just like thinking about the way that the brain and music and acoustics all intersect and intertwine. And he's coming to us on this conversation from Copenhagen. Is that even how you say it? That's how uncultured I am. Copenhagen, Denmark.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 104.446,
+      "endSec": 127.29599999999999,
+      "text": "Nolan is not. Nolan is cultured. Nolan is actually really, he's actually super down to earth and really a great conduit for this kind of conversation about something that is very, you know, high minded and artistic, but also very visceral and human and of this world and able to, you know, kind of sink your teeth into. And so having a foot in both of those worlds as a person.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 127.29599999999999,
+      "endSec": 154.744,
+      "text": "as a musician as an artist is just so fascinating so i love the conversation i think it opened up new avenues as to what music can even be in my mind before we get to that conversation though i would like to introduce our title sponsor distro kid distro kid makes music distribution fun and easy it actually does with unlimited uploads and artists get to keep 100 of royalties and earnings i use it and you can too if you go to distro kid.com slash vip",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 154.58,
+      "endSec": 182.88000000000002,
+      "text": "VIP slash love music more all one word you'll get 30% off you'll support your career and support the pod a million plus artists rely on district to get their music onto Spotify Apple music YouTube TikTok title Instagram and all the other major streaming services they're constantly adding new services like stuff I have never even heard of but apparently like hey this one's really big in Indonesia so yeah I want my music on that you know what I'm saying so go to district kid comm slash VIP slash love music more to get your music out there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 182.772,
+      "endSec": 188.772,
+      "text": "there too. And yeah, join the party. So I hope you enjoyed this conversation with Nolan.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 189.652,
+      "endSec": 196.452,
+      "text": "What's good, everybody? Welcome back to Love Music More. I'm Scoobert Doobert and I am joined with Nolan Lem. Nolan, welcome to the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 196.802,
+      "endSec": 200.152,
+      "text": "Yeah, thanks so much for having me. Yeah, it's a pleasure to be here and chat with you.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 200.152,
+      "endSec": 214.85199999999998,
+      "text": "I'm so excited to chat and I mean, you have such an incredibly diverse background of everything that you've done within music, within art and your studies and I just can't wait to kind of dig into your journey and tell the people what you've been up to.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 215.152,
+      "endSec": 217.25799999999998,
+      "text": "Yeah, sounds great. yeah wonderful so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 217.25799999999998,
+      "endSec": 230.208,
+      "text": "awesome so my first question is so do you started with with jazz was it and then was that like how did you get your your foot in the door just because i want i want to paint the picture of this entire career arc to you know get to where you are today how did it all begin cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 230.208,
+      "endSec": 238.208,
+      "text": "i mean i've always been like a huge jazz fan i mean i still am i actually still play it's always been a huge passion so i went to jazz school um university of miami",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 238.208,
+      "endSec": 254.37,
+      "text": "what sparked the interest what got what caught you at a young age because i think there are still some people that might even be listening to this show that love music but still haven't like understood jazz or have like taken that first step to be like i get it what was what was the thing at a younger age that like hooked you into that world",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 255.028,
+      "endSec": 260.828,
+      "text": "Yeah, I mean, that's a good question. I mean, to be honest, I can't remember a time in my life when I didn't like it.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 260.828,
+      "endSec": 261.02799999999996,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 261.02799999999996,
+      "endSec": 274.778,
+      "text": "I think even from a young age, it was something I was just drawn to and I really loved the sound of saxophone and drums. So at like a really young age, I really wanted to play saxophone or drums. Yeah, I chose saxophone. And yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 274.778,
+      "endSec": 275.428,
+      "text": "You started in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 275.428,
+      "endSec": 275.728,
+      "text": "and alto I was",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 275.728,
+      "endSec": 278.028,
+      "text": "or tenor? How did you start with saxophone?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 278.178,
+      "endSec": 279.628,
+      "text": "starting, yeah, an alto,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 279.628,
+      "endSec": 279.77799999999996,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 279.77799999999996,
+      "endSec": 281.128,
+      "text": "as one does,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 281.128,
+      "endSec": 281.228,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 281.228,
+      "endSec": 289.184,
+      "text": "and my mom had to beg. the like one of the local music teachers to take a student that was like much younger than they normally take",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 289.184,
+      "endSec": 289.284,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 289.284,
+      "endSec": 312.934,
+      "text": "for saxophone so she went in and like really kind of like harassed him to like I think I was I think I was nine nine or ten and I think normally they he take people 12 or older so but I'm really glad she did so then I got like an early start I guess but I played piano since five so I I play a lot of piano as well improvised music in general and I played like rock you know I played other things",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 312.788,
+      "endSec": 320.688,
+      "text": "other things too i played classical piano jazz was really what was doing it for me and yeah that's kind of what led me to go to music school so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 321.088,
+      "endSec": 331.238,
+      "text": "Awesome. Great answer. And I love the focus on improvisation. So from the beginning, you were always drawn to that improvisation and writing live and all that kind of stuff. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 331.924,
+      "endSec": 347.974,
+      "text": "yeah absolutely i mean i i think maybe i get bored easily or i just add or whatever it is and improvisation is kind of a natural way that i find stimulating and engaging and in a way that uh other music i mean i find engaging as well but just in different ways so yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 347.974,
+      "endSec": 364.244,
+      "text": "No, I totally appreciate that. So you go to music school, focus on jazz, and then do you go from there to touring and touring in Europe and stuff like that? Or when do you start kind of taking that jump into professional saxophone player?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 364.34400000000005,
+      "endSec": 374.59400000000005,
+      "text": "So I stayed in Miami for a year after and was just playing gigs, you know, there's a scene down there for especially for performing musicians and for gigging and whatnot. And then",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 375.7,
+      "endSec": 388.95,
+      "text": "Let's see, you know, I met a lot of people I still collaborate with now when I was down there. And so I'd met some people at the university that I kind of kept in contact with. And then I had actually moved back to Kansas. I'm from Kansas City.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 388.95,
+      "endSec": 389.25,
+      "text": "Cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 389.25,
+      "endSec": 403.46000000000004,
+      "text": "So I moved back there, started going to Italy to play with a group with Joe Raymer, who was at UM as well. And he had moved out there. And just because it was really healthy seen in Italy for jazz, you know, they love jazz.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 403.46000000000004,
+      "endSec": 403.61,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 403.61,
+      "endSec": 404.06,
+      "text": "There's all these festivals",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 404.06,
+      "endSec": 404.36,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 404.36,
+      "endSec": 415.41,
+      "text": "and stuff and it's just really respected and they and it's like a wonderful culture and everything. So that was really a big part in establishing kind of, I guess, early on an interest in doing stuff abroad.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 415.41,
+      "endSec": 416.76,
+      "text": "Cool. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 417.876,
+      "endSec": 432.52599999999995,
+      "text": "And then we, yeah, we did festivals and then we got signed to Cam Jazz, which is a Italian jazz label. So we made a couple of records with them. But yeah, anyways, in the interim, I had moved back to Kansas. I had actually started going to back to school for electrical engineering because",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 432.52599999999995,
+      "endSec": 432.976,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 432.976,
+      "endSec": 441.52599999999995,
+      "text": "I'd kind of started getting into around that same time, I guess more like experimental music, experimental improvised music kind of composition",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 441.52599999999995,
+      "endSec": 441.57599999999996,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 441.57599999999996,
+      "endSec": 460.396,
+      "text": "with electronics. And then I felt like it was kind of a nice balance between just exploring kind of intellectual curiosities, academic curiosities with kind of things that I could maybe relate to a future in music in some way through things like audio engineering or kind of creative programming in general.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 460.546,
+      "endSec": 460.846,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 460.846,
+      "endSec": 464.396,
+      "text": "So, yeah, that's that's kind of what provoked that.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 464.396,
+      "endSec": 477.52799999999996,
+      "text": "When you go back to school for electrical engineering. And you have that kind of clarity of like, this is what I want out of it. How did you approach your classes? How did you approach kind of like the way you were building your own educational experience for the outcome you were looking for?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 477.828,
+      "endSec": 481.52799999999996,
+      "text": "Yeah, that's a really good question. To be honest, I think there's a component of doing",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 482.356,
+      "endSec": 495.706,
+      "text": "a degree in engineering that's almost like a safety thing because it's it's it is a good degree to have and you know that if you know you need to have a day job or you want to do something that's um you know outside of just making creative work for a living then you have that",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 495.706,
+      "endSec": 495.806,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 495.806,
+      "endSec": 508.706,
+      "text": "um i felt like it was a nice balance because i think i had known people that were able to kind of get into things in tech you know doing research and development in audio that i felt like was interesting and kind of like a nice balance between the two so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 508.706,
+      "endSec": 508.806,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 508.806,
+      "endSec": 509.056,
+      "text": "so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 508.948,
+      "endSec": 509.048,
+      "text": "Oh, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 509.298,
+      "endSec": 514.398,
+      "text": "I just knew going in that if I could finish engineering school that it would just open up a ton of opportunities and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 514.398,
+      "endSec": 514.7479999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 514.7479999999999,
+      "endSec": 523.298,
+      "text": "especially as someone that has kind of like a music background I think it especially back then it kind of differentiated you from other people that normally have those sorts of roles and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 523.298,
+      "endSec": 523.898,
+      "text": "Was it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 523.898,
+      "endSec": 524.7479999999999,
+      "text": "it's in a good way yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 524.7479999999999,
+      "endSec": 531.2479999999999,
+      "text": "hard to go from such a right brain to a left brain kind of approach to study in academics?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 532.532,
+      "endSec": 536.8820000000001,
+      "text": "yeah yeah it was hard I mean I think I was always pretty decent at math",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 536.8820000000001,
+      "endSec": 537.2320000000001,
+      "text": "but Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 537.2320000000001,
+      "endSec": 539.2320000000001,
+      "text": "just like you haven't been doing",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 539.2320000000001,
+      "endSec": 539.3820000000001,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 539.3820000000001,
+      "endSec": 551.282,
+      "text": "that for a long time like it really takes some time to get back into it and yeah it was like a struggle because I think when you have this natural trajectory when you're doing it from like you know like a lot of people do straight out of high school",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 551.282,
+      "endSec": 551.432,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 551.432,
+      "endSec": 551.7320000000001,
+      "text": "like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 551.7320000000001,
+      "endSec": 551.8820000000001,
+      "text": "It's very",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 551.8820000000001,
+      "endSec": 551.9820000000001,
+      "text": "the much",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 551.9820000000001,
+      "endSec": 552.082,
+      "text": "sequential",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 552.082,
+      "endSec": 552.4820000000001,
+      "text": "more yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 552.4820000000001,
+      "endSec": 554.032,
+      "text": "and yeah, exactly. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 554.58,
+      "endSec": 567.4300000000001,
+      "text": "so i had to like yeah it was it was a challenge yeah a lot of just doing problem sets and boring stuff not always boring well i mean you know it was personally challenging and and rewarding in different ways so yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 567.4300000000001,
+      "endSec": 585.274036036036,
+      "text": "I feel like this happens to a lot of musicians as well, where you start to feel like, okay, I want to add in this other skill set as my backup or as my fail safe. And then that ends up creeping into your music and then setting you on a path that you never would have imagined before. It was only a glint in your eye.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 585.274036036036,
+      "endSec": 598.834,
+      "text": "So you graduate, you graduate from this, and then how do you start to establish kind of your next steps in your career, like where you want to go now that you have this new skill set of electrical engineering, in addition to your touring experience, recording experience, experience in Italy,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 598.934,
+      "endSec": 609.034,
+      "text": "and all of that starting to bundle up and become the person that you are. Where do you go from there in that moment in time? What were you feeling and how did you kind of take the next step?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 609.364,
+      "endSec": 623.364,
+      "text": "So when I was in engineering school, I was also still getting into more experimental forms of music, I guess, new music and 20th century music composition, which was a lot of like, you know, very technical and very sometimes very mathy, let's say.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 623.364,
+      "endSec": 640.788,
+      "text": "any any composers or or figures that you would you'd recommend for somebody that might be interested in kind of getting into that that world i know i know it's like it's like so scary i think to a lot of people or prickly because they see it and they're like like mathy or new age or not easy listening so to speak you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 640.788,
+      "endSec": 640.988,
+      "text": "Right.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 640.988,
+      "endSec": 641.138,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.538,
+      "endSec": 653.9570871369294,
+      "text": "I think I was always into the forms of music back then that was technical, but that the technical approaches actually had perceptual outcomes that were interesting.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 653.9570871369294,
+      "endSec": 672.4879999999999,
+      "text": "So like, I was always drawn to someone like you know, Ligeti or Lars Anakis, because I felt like the things that they're doing were not just technical in a purely theoretical way, but they had actually really cool outcomes that were perceivable and meaningful and as opposed to something that's more just like strict serialism. And",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 672.4879999999999,
+      "endSec": 672.838,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 672.838,
+      "endSec": 686.524,
+      "text": "so yeah, I was always drawn to their kind of work in the mid 20th century. um and then and then that like kind of initiating a lot of computer music and electronic music so yeah i mean i i guess i was kind of getting into that stuff i also got into analog circuit design so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 686.524,
+      "endSec": 686.974,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 686.974,
+      "endSec": 703.484,
+      "text": "i was building analog circuits that made audio and kind of designing modular synths and that was like a huge kind of game changer for me working with physical computing and in a way and designing things that make sound and interacting with them and then it was kind of just like a slippery slope before i wanted to i mean",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 703.484,
+      "endSec": 704.334,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 704.334,
+      "endSec": 721.834,
+      "text": "it's way but it felt like it just a slippery slope before i kind of wanted to make let's say stuff that is considered more sound art um installation based work or stuff that wasn't necessarily like performance oriented then yeah it just kind of concurrent with that i was i was interested in",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 722.58,
+      "endSec": 733.23,
+      "text": "a lot of like outgrowths of computer music mixed with improvisation so yeah i wanted to go to master's programs and i was looking at a few and then i went to columbia because it was kind of a nice mixture between the things that i wanted to do",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 733.48,
+      "endSec": 736.696,
+      "text": "And I mean, you have the computer music center too. um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 736.696,
+      "endSec": 736.846,
+      "text": "Right.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 736.846,
+      "endSec": 746.146,
+      "text": "could you speak on kind of what that is a little bit of its history i know it dates back to like the 50s kind of i don't know the role that it might have had in shaping kind of your career arc as well cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 746.146,
+      "endSec": 765.286,
+      "text": "Yeah, it's like a really historic place because it started out as the, what was it, Columbia, Princeton Computer Music Center because they have like this RCA mark too, I think, and it's like the first analog synth in the northern hemisphere and it's all actually no transistors, it's all tube amps. of the",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 765.286,
+      "endSec": 765.386,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 765.386,
+      "endSec": 775.836,
+      "text": "i mean it's gigantic and it's still there but really worked i guess like at one point it kind of worked but it's just like when you go in the room it feels like this alien i mean it feels like almost out of a movie but it's a real piece",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 775.836,
+      "endSec": 776.286,
+      "text": "I love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 776.286,
+      "endSec": 776.486,
+      "text": "of work",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 776.486,
+      "endSec": 776.636,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 776.636,
+      "endSec": 776.786,
+      "text": "it's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 776.786,
+      "endSec": 781.786,
+      "text": "Dude, I love that like space age just aesthetic. I just I want more of that back in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 781.786,
+      "endSec": 781.836,
+      "text": "totally",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 781.836,
+      "endSec": 783.786,
+      "text": "in the modern era, right? Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 783.786,
+      "endSec": 792.036,
+      "text": "it's it's also like become the most instagrammable like thing to as a computer like guy to like go and stand in front of it and take a photo",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 792.036,
+      "endSec": 792.786,
+      "text": "Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 793.236,
+      "endSec": 811.986,
+      "text": "Yeah, they just have, you know, they have an amazing composition program. So some of the like really, really good composers from around the world go to study there. The Computer Music Center is a part of the School of Music, but it's situated at the School of the Arts building. So you're actually interacting in that building with a lot of visual artists.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 811.986,
+      "endSec": 812.086,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 812.086,
+      "endSec": 823.422,
+      "text": "And so when I did the Sound Arts program there, it was the first year it started. And I think it's like a really visual arts oriented kind of program, even though people are dealing with sound in some capacity.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 823.422,
+      "endSec": 823.972,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 823.972,
+      "endSec": 829.022,
+      "text": "So I think I did start branching out and started making more physical things there.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 829.022,
+      "endSec": 829.3720000000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 829.3720000000001,
+      "endSec": 843.772,
+      "text": "I learned a lot more about fabrication, kind of like computer aided design. And I just I had an amazing teacher named Douglas Rapeto who was teaching there when I was there and he was just really into kinetic work and got me interested in working with motors.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 844.1220000000001,
+      "endSec": 844.5,
+      "text": "Yeah. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 844.5,
+      "endSec": 844.6,
+      "text": "designing",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 844.6,
+      "endSec": 845.05,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 845.05,
+      "endSec": 849.55,
+      "text": "things that move and that was a big turning point for me was working in that department for sure.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 850.05,
+      "endSec": 857.65,
+      "text": "makes a ton of sense. I'm also I'm really curious about your perspective on kind of like digital versus analog, you know, people set them up as these like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 858.388,
+      "endSec": 877.3380000000001,
+      "text": "opposite poles or something like that but it seems like in a lot of your work you were thinking of it just holistically like how can I use the best of both worlds how can I yeah use fabrication in the digital realm to be able to create an analog thing could you speak on kind of the philosophy of that a little bit and maybe help break down kind of those walls in people's minds between digital analog yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 877.3380000000001,
+      "endSec": 885.882,
+      "text": "To be honest, most of my work that I make now that deals with sound almost all the time its sound is being produced purely just mechanically so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 885.882,
+      "endSec": 886.082,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 886.082,
+      "endSec": 887.132,
+      "text": "like an acoustic sound so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 887.132,
+      "endSec": 887.5319999999999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 887.5319999999999,
+      "endSec": 893.832,
+      "text": "and i'm using mostly like digital means to carry out the control of things that make sound",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 893.832,
+      "endSec": 893.982,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 894.01566675,
+      "endSec": 918.16566675,
+      "text": "like in my mind just the work that I'm making it's it's never been like a huge distinction like oh this is like a digitally like a digital synthesizer versus like an analog one I know people that are really into that sort of thing and actually now I'm getting more into kind of doing mixed media work where I'm incorporating both but I just kind of treat them like I would any other sound and any other tool I guess I don't do a ton of stuff with just pure analog synthesis",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 918.41166675,
+      "endSec": 918.41166675,
+      "text": "this anymore",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 918.41166675,
+      "endSec": 918.81166675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 918.81166675,
+      "endSec": 918.96166675,
+      "text": "i",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 918.96166675,
+      "endSec": 919.31166675,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 919.31166675,
+      "endSec": 936.96166675,
+      "text": "guess probably if i ever interact with sound it's usually through like a coding language like super lighter or max ms p and so that that would all be you know like a digital type of sound output yeah i guess i just don't have a huge stake in the whole the divide absolutely",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 936.96166675,
+      "endSec": 954.06166675,
+      "text": "Yeah, no, and I appreciate that. And I also I like that, you know, it's like, use the tool for the goal that you're going for, like, you're talking so much about outputs. And I really appreciate that because I feel the same way as recording engineer and stuff. It's like, I don't really care. It's like, I know what I'm trying to get to whatever I need to do to get there, I'm gonna do. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 954.06166675,
+      "endSec": 961.66166675,
+      "text": "I'm really curious on ideation. And because I feel like a lot of people will see immersive works or like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 961.70766675,
+      "endSec": 985.90766675,
+      "text": "or like go to a space and experience you know art like yours but a lot of times they're so removed from process and from idea they're just seeing yeah outcome how do you get your ideas or how do you kind of like workshop things do you have a backlog of ideas like how how does that kind of process work so that people when they go and they physically you know experience the medium they can get a little bit of insight into like the process and the and the flow",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 985.90766675,
+      "endSec": 986.10766675,
+      "text": "Yeah.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 986.10766675,
+      "endSec": 987.25766675,
+      "text": "of how it even came to be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 988.26766675,
+      "endSec": 993.11766675,
+      "text": "yeah no it's a great question i guess i'm often inspired by just how something might sound so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 993.11766675,
+      "endSec": 993.21766675,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 993.21766675,
+      "endSec": 1004.21766675,
+      "text": "it's kind of an inquiry into what's a sound's potential that i might encounter in the real world i think a lot of my work uses just natural sounds that we don't usually associate with being like musical but",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1004.21766675,
+      "endSec": 1004.71766675,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1004.71766675,
+      "endSec": 1009.76766675,
+      "text": "then so like i'll just be outside walking around and like i'll see like i don't know like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1010.50766675,
+      "endSec": 1023.35766675,
+      "text": "a branch swing and hit the surface in a certain way or I don't know what it is or just like an object that makes a sound and then I'm like oh like I wonder what that would sound like if they were in this rhythm and we made like a bunch of them and then and then I think it kind of marinates for a little while",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1023.35766675,
+      "endSec": 1023.45766675,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1023.45766675,
+      "endSec": 1038.14366675,
+      "text": "and then there's a period where I'm not sure if it's actually a good idea or if it's feasible and but i i think i've always like there are things where i'm like oh that's a great idea and i want to try it and then there is a backlog and i'm like okay well to carry out this idea i need like this funding",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1038.14366675,
+      "endSec": 1038.24366675,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1038.24366675,
+      "endSec": 1050.89366675,
+      "text": "or like i need i need to have this lined up in a way and other things i can kind of just prototype and figure out much earlier but i do kind of find there to be like a year long period where from like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1051.94766675,
+      "endSec": 1065.7911133519417,
+      "text": "an immediate just like first notion of what something might be to actually like starting to even carry it out and I think it has to do with a lot of things a lot of the time it's just purely like logistic but having access to a studio and I mean a lot of my work requires a lot of building facilities Yes.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1065.7911133519417,
+      "endSec": 1082.6890203304051,
+      "text": "and stuff that's not easily accommodated by just like going to a residency and whatnot so like having my own studio and developing that has been really important I really have been trying to work on the idea of like oh well I get this idea and then like the time it takes shouldn't be a year I like I really wish It was like formulated and carry it out.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1082.6890203304051,
+      "endSec": 1092.55166675,
+      "text": "Like even this piece I'm working on now, it's like I remember thinking about it like a year and a half ago knowing I wanted to do it But it's just taking this long to like start realizing it and whatnot. So it's a long process usually for me",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1092.85166675,
+      "endSec": 1111.75766675,
+      "text": "Yeah, that makes sense. And I also like the value of rumination and kind of like sitting on the idea because those ideas they tend to shift and they tend to change and evolve just even if you haven't, you know, maybe it's sketching it out on a page or it's just in your head over time, you sleep on it a few times and that idea starts. just to take on a life of its own yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1111.75766675,
+      "endSec": 1124.90766675,
+      "text": "absolutely i i also think a lot of the stuff that i want to do when i test it out or i the initial idea doesn't always just physically logistically work like when you're because i deal with a lot of stuff that's kinetic and moving it's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1124.90766675,
+      "endSec": 1125.15766675,
+      "text": "okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1125.15766675,
+      "endSec": 1132.65766675,
+      "text": "not all going to just work in the way that i think like i've always wanted to do a piece with like a bunch of the sounds of scissors when you when",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1132.65766675,
+      "endSec": 1133.20766675,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1133.20766675,
+      "endSec": 1138.20766675,
+      "text": "you and um just like creating that sort of motion is actually really hard and like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1138.66766675,
+      "endSec": 1157.56766675,
+      "text": "you controlled manner so you know that's something where I'm like oh well you know I would probably need all these resources to do and like it's maybe not worth it in the end or just like I have to think a little bit differently but then like going through that process of figuring out how to make this motion with the resources that I have sometimes I'll change the work changes and it's kind of like the work adapts to what I have available and access to",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1157.56766675,
+      "endSec": 1157.66766675,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1157.66766675,
+      "endSec": 1182.35566675,
+      "text": "and that's kind of a nice constraint in some ways so i don't know i think people could apply that in in more like traditional music production settings too is just not feeling like oh you have to create the perfect thing and that i based off of what i i would have available if everything were ideal but just kind of allowing the constraints to shape something in a way that still allows it to you know allows it to change but in a way that's actually maybe sometimes cooler yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1182.35566675,
+      "endSec": 1188.53566675,
+      "text": "Great advice. yeah and i think ideas can splinter as well right like you can some",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1188.53566675,
+      "endSec": 1188.83566675,
+      "text": "Absolutely.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1188.83566675,
+      "endSec": 1197.53566675,
+      "text": "of my favorite songs end up like birthing two songs and i really like that because it's like they're like sisters you know they kind of came from the same family tree but uh split off somewhere yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1198.31566675,
+      "endSec": 1199.56566675,
+      "text": "Usually due to constraints, yeah.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1201.31566675,
+      "endSec": 1224.86566675,
+      "text": "I've got some big news everybody my vinyl record is out we didn't make a ton of these these guys are gonna sell out and I'd love for you to get your hands on one of them because they're so dope they're so dope and it comes with a whole bunch of like liner notes and pictures and you know special stuff the things that really went into making this record and I want you to get your hands on it so go to scoobertdoobert.pizza you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1224.71566675,
+      "endSec": 1246.4156667500001,
+      "text": "Or check out my Instagram for a link or click the link in the show notes or the bio or wherever you're watching this to pick up your copy. You know, they're going to sell out. We really did not make very many of these and I want you to have it. It's like a collector's item. So thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1246.4156667500001,
+      "endSec": 1263.61166675,
+      "text": "Yeah, I totally, I totally hear it. I would love to talk about, yeah, your flow from there in Stanford, right? Following Computer Music Center in Columbia, then you make the move over to Stanford. Can you talk a little bit about kind of that transition and the goal set and what you were looking to achieve there?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1264.26766675,
+      "endSec": 1269.41766675,
+      "text": "At that point, I was living in New York, and I actually really loved New York and living there. And I was,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1269.41766675,
+      "endSec": 1269.61766675,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1269.61766675,
+      "endSec": 1290.91766675,
+      "text": "you know, I wanted to keep making work, but I also at some point thought that being in academia would be a good position to be in. I question whether or not that's true now, but at the time, it seemed like the right thing. And, you know, you pretty much need a PhD. And I mean, it wasn't just solely based off of the fact if you want a tenure track position, you have to have the PhD, but it was.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1290.91766675,
+      "endSec": 1302.7616667500001,
+      "text": "Also that I started doing a bit more with kind of programming and signal processing to a certain extent and Stanford there's a department there called the Center for Computer Research and Music and Acoustics but everyone calls it CCRMA so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1302.7616667500001,
+      "endSec": 1303.2616667500001,
+      "text": "CCRMA.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1303.2616667500001,
+      "endSec": 1319.91166675,
+      "text": "I did my PhD there and it's just like a you know really interesting interdisciplinary department where people are doing yeah everything from DSP to music cognition you know software engineering human computer interface like physical computing so just like it's really interesting mix.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1319.91166675,
+      "endSec": 1331.9336667500002,
+      "text": "really anyone from Stanford can kind of go there and use it and you know just has this amazing history as well so I mean it's a really really like amazing place for computer music in particular yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1331.9336667500002,
+      "endSec": 1348.4144580272587,
+      "text": "Very cool. And for the listeners, we could give kind of like a brief overview of DSP, but like the idea of you have a sound wave, you can transform that sound wave. There are a bunch of different ways to transform that sound wave, like Fourier transformation.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1348.4144580272587,
+      "endSec": 1367.80966675,
+      "text": "But like the manipulation of that is so fluid and incredible, especially with, you know, the digital realm where basically like you can add in mathematically different shapes onto other shapes. I don't know. I'm trying my best to try and like help people visualize like what we do, I guess. But, you know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1369.16366675,
+      "endSec": 1372.26366675,
+      "text": "I mean, it forms the basis of any type of plug-in or",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1372.26366675,
+      "endSec": 1372.46366675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1372.46366675,
+      "endSec": 1381.16366675,
+      "text": "any type of effect that you work with in the studio. So at some point, someone figured out how to make a filter with just moving around ones and zeros",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1381.16366675,
+      "endSec": 1381.26366675,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1381.26366675,
+      "endSec": 1392.66366675,
+      "text": "and, you know, from that, from code. Yeah, it's like a whole big branch of signals and systems. And, you know, I think it's interesting to you because it's kind of a creative division of what's broader, like just a purely engineering sort",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1392.66366675,
+      "endSec": 1392.96366675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1392.96366675,
+      "endSec": 1393.36366675,
+      "text": "of field.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1393.56366675,
+      "endSec": 1407.14366675,
+      "text": "Yeah. And I also I think there's a there's like an interesting quasi metaphor. The metaphysical kind of aspect of this of like manipulating waves, it's like every, you know, some people think everything's waves or you got like gravitational waves, you've got light waves, you got sound",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1407.14366675,
+      "endSec": 1407.59366675,
+      "text": "True.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1407.59366675,
+      "endSec": 1425.36766675,
+      "text": "waves, and the sound ones are the ones that we can most easily manipulate and have fun with. The interdisciplinary thing is really cool because it provides access to music to some that might never really interact with music in a way that they would understand or a way that they could manipulate and have fun with it yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1425.36766675,
+      "endSec": 1427.31766675,
+      "text": "Absolutely. Yeah, I totally agree.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1427.76766675,
+      "endSec": 1441.31766675,
+      "text": "um what do you what do you think in terms of uh you know how they've got these things where it's like hear the black hole or hear the earthquake or hear the seizure where they like pitch up like these super low frequencies what do you think about that kind of stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1442.09166675,
+      "endSec": 1443.89166675,
+      "text": "Yeah, like the whole sonification field.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1443.89166675,
+      "endSec": 1445.29166675,
+      "text": "Yes. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1445.29166675,
+      "endSec": 1449.14166675,
+      "text": "I think it can be really cool. I've done some stuff related to that.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1449.14166675,
+      "endSec": 1449.19166675,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1449.19166675,
+      "endSec": 1455.19166675,
+      "text": "Like I worked at a sonification lab where we did, when I was at Columbia, we sonified seismic data.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1455.19166675,
+      "endSec": 1455.64166675,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1456.26766675,
+      "endSec": 1459.71766675,
+      "text": "uh and it was part of the seismology department so yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1459.71766675,
+      "endSec": 1466.21766675,
+      "text": "Is it pitch shifting? Is it frequency shifting? How are you actually converting that in a way that feels satisfying?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.21766675,
+      "endSec": 1481.91766675,
+      "text": "i can explain well yeah it's it's i mean it's i mean the basic idea is that you're taking some sort of data set that has some frequency content into it and then shifting it into a range that's perceivable to humans so seismic data is all like super low frequency you never really hear it if you just put that signal straight through speakers but then",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1482.47566675,
+      "endSec": 1510.17566675,
+      "text": "you like upsample it and then you do a bunch of effects then you can really make it ideally representative of maybe how earthquakes feel and so i think the art just kind of lies in filtering that data which is sometimes not very perceptually interesting into a way that makes it more engaging to humans i mean i think some people have this intention but the i think the idea is to make some phenomenon audible and audible specifically to humans so some people take like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1510.18766675,
+      "endSec": 1511.78766675,
+      "text": "like bat uh uh",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1511.78766675,
+      "endSec": 1512.33766675,
+      "text": "Oh, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1512.33766675,
+      "endSec": 1513.6376667499999,
+      "text": "bat like a really weird",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1513.6376667499999,
+      "endSec": 1513.83766675,
+      "text": "Like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1513.83766675,
+      "endSec": 1514.1376667499999,
+      "text": "high frequency",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1514.1376667499999,
+      "endSec": 1514.43766675,
+      "text": "supersonic.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1514.43766675,
+      "endSec": 1514.93766675,
+      "text": "supersonic",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1514.93766675,
+      "endSec": 1515.9876667499998,
+      "text": "Yeah, sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1515.9876667499998,
+      "endSec": 1536.2356667499998,
+      "text": "to like like echolocate where their position and then so they take that and then they shift it down so i think it'd be really cool i mean i find it to be more interesting stuff when it also pairs other kind of perceptual modalities with it so like if you have this kind of experiential thing where you're like we used to do these um shows in the planetarium cool",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1536.2356667499998,
+      "endSec": 1537.38566675,
+      "text": "Cool. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1537.38566675,
+      "endSec": 1548.7356667499998,
+      "text": "like you know all these visualizations on the dome and then like crazy spatial audio so that was really cool but it was people understand how earthquakes kind of spread and i yeah i i like that i like that sort",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1548.7356667499998,
+      "endSec": 1548.78566675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1548.78566675,
+      "endSec": 1549.03566675,
+      "text": "of stuff",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1549.03566675,
+      "endSec": 1569.60166675,
+      "text": "I find it really fascinating. And I like the way you're putting it too, because it almost feels like translating between two very distinct languages where, you know, the translator has to end up doing a lot of work to get from one to the next. It's not a direct thing. And it seems like Things like that. There's like a lot of trust and a lot of art to the sonification.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1570.60166675,
+      "endSec": 1581.35166675,
+      "text": "right right yeah i mean i think it really yeah especially for producers and whatnot there it's it is a yeah and i like the idea of being like a like a literary translation from one language to another yeah that's a cool idea",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1582.47566675,
+      "endSec": 1588.82566675,
+      "text": "Yeah, that resonates, pun intended. So how'd you end up in Copenhagen?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1589.22566675,
+      "endSec": 1604.95166675,
+      "text": "interesting question because I well it's not really a question but yeah I ended up here just I mean it's not somewhere where I ever was like oh yeah like I knew for sure I was going to be here 10 years ago I was finishing my PhD and I was done teaching and whatnot and I was pretty much just had to write my dissertation and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1604.95166675,
+      "endSec": 1605.40166675,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1605.40166675,
+      "endSec": 1610.40166675,
+      "text": "I was going to France a lot because I kept having opportunities to do research residencies in France",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1610.40166675,
+      "endSec": 1610.55166675,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1610.55166675,
+      "endSec": 1630.53966675,
+      "text": "so eventually I had kind of moved over there I was going to Paris I kind of lived in Paris half time for a year and then I got like kind of a permanent research position in Lyon and I was in Lyon for two years but all pretty much all during COVID as well and then during that time my PhD kind of got extended because of the pandemic like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1630.53966675,
+      "endSec": 1630.53966675,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.53966675,
+      "endSec": 1630.7396667500002,
+      "text": "and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1630.7396667500002,
+      "endSec": 1630.93966675,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.93966675,
+      "endSec": 1645.58966675,
+      "text": "I did like an arts kind of research residency in Copenhagen one summer and I met some of the folks at the one of the universities here and I did a show at a museum here as part of that and then it's a department called sound and music computing at Old Bell University Copenhagen for anyone that wants",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1645.58966675,
+      "endSec": 1645.78966675,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1645.78966675,
+      "endSec": 1645.88966675,
+      "text": "to",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1645.88966675,
+      "endSec": 1646.03966675,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.03966675,
+      "endSec": 1646.2396667500002,
+      "text": "check it",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1646.2396667500002,
+      "endSec": 1646.28966675,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.28966675,
+      "endSec": 1646.58966675,
+      "text": "out because",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1646.58966675,
+      "endSec": 1646.88966675,
+      "text": "for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.88966675,
+      "endSec": 1647.03966675,
+      "text": "they're",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1647.03966675,
+      "endSec": 1647.13966675,
+      "text": "Sure,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1647.13966675,
+      "endSec": 1647.38966675,
+      "text": "really people great",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1647.38966675,
+      "endSec": 1647.4896667500002,
+      "text": "will.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1647.4896667500002,
+      "endSec": 1657.18966675,
+      "text": "really great people they have a lab called the multi-sensory perception lab and they do all kinds of audio and AR VR stuff but one of the the director department was like hey why don't you apply for a Fulbright",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1657.41966675,
+      "endSec": 1673.0696667500001,
+      "text": "um grant Fulbright's kind of this uh grant the U.S. has with almost every a lot of countries in the world where they'll grant you a year per um of research funding so I I applied for a Danish Fulbright grant and I got that for a year so I got to like got an extra year and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1673.0696667500001,
+      "endSec": 1673.61966675,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1673.61966675,
+      "endSec": 1679.76966675,
+      "text": "then I yeah and then I generally liked it here and I had finished my PhD and then I got a postdoc so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1679.76966675,
+      "endSec": 1680.26966675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1680.26966675,
+      "endSec": 1689.88366675,
+      "text": "now I'm postdoc actually in Sweden um in in Gothenburg so but I've been here three years years now of actually three and a half so yeah quite a bit of quite a long time",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1690.08366675,
+      "endSec": 1710.1836667500002,
+      "text": "So how does that work with Postdoc? I actually am really unfamiliar with that world. What are you like contributing? Like how does your professor that you're working with, are you able to do a lot of this remote? Is it kind of like you're focusing on your work and contributing to their research or contributing to exhibits in Sweden? Like what are the mechanics of your Postdoc?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1711.27566675,
+      "endSec": 1715.92566675,
+      "text": "Yeah, so my postdoc's not technically like an arts related postdoc.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1715.92566675,
+      "endSec": 1716.17566675,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1716.17566675,
+      "endSec": 1718.77566675,
+      "text": "So it's at the division of acoustics.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1718.77566675,
+      "endSec": 1719.27566675,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1719.3756667500002,
+      "endSec": 1719.72566675,
+      "text": "So",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1719.72566675,
+      "endSec": 1719.77566675,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1719.77566675,
+      "endSec": 1731.17566675,
+      "text": "it was actually a postdoc set up to do, I didn't really talk about this, but half of my PhD research was about conducting kind of behavioral studies and the music perception specifically rhythmic production.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1731.17566675,
+      "endSec": 1731.47566675,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1731.47566675,
+      "endSec": 1741.87966675,
+      "text": "So I kind of got into doing this human perception research and sound and kind of related to music cognition. And so, yeah, this was a postdoc looking at how we perceive sound in space.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1742.1796667499998,
+      "endSec": 1742.4296667499998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1742.4296667499998,
+      "endSec": 1750.72966675,
+      "text": "So in immersive spaces, so they do a lot of stuff with spatial audio. And so this was set up. So we're looking at different aspects of how we synchronize to sound in space,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1750.72966675,
+      "endSec": 1750.9296667499998,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1750.9296667499998,
+      "endSec": 1762.72966675,
+      "text": "how Being in a spatial environment affects our perception of rhythm, how we form different auditory textures or like different kind of immersive soundscapes from combining lots of different elements. So these",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1762.72966675,
+      "endSec": 1762.87966675,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1762.87966675,
+      "endSec": 1765.97966675,
+      "text": "sorts of things, but, you know, that kind of overlaps with a lot of my artistic work",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1765.97966675,
+      "endSec": 1766.17966675,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1766.17966675,
+      "endSec": 1768.52966675,
+      "text": "because I think that like trade is very soundscape oriented.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1768.52966675,
+      "endSec": 1768.67966675,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1768.67966675,
+      "endSec": 1776.12966675,
+      "text": "So I think it's a nice way to do more technical research that allows me to talk about my work and contextualize it on that front.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1776.37966675,
+      "endSec": 1780.2036667500001,
+      "text": "That's really fascinating. And I'd love to dig in a little deeper into that if you're down. on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1780.2036667500001,
+      "endSec": 1780.2036667500001,
+      "text": "Yep.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1790.9713335,
+      "endSec": 1815.2713335,
+      "text": "um yes your rhythmic perception very much changes and there's there's a thing in david burn's book on music that i really love and it talks about venue informing genre and how like the concerto is the concerto in part because of the place early renaissance or early church music sounds the way it does because early churches sound the way they do and go all the way to cbgb and like the music out of cbgb sounds like that because cbgb sounds like that you know um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1816.4113335,
+      "endSec": 1820.9613335,
+      "text": "Curious, does that latch on in any way to do some of that work that you're doing?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1821.6613335,
+      "endSec": 1830.9613335,
+      "text": "yeah yeah absolutely yeah the kind of one of the headers for this postdoc research wise when they applied for funding was under the domain of what's called audible architecture and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1830.9613335,
+      "endSec": 1831.4113335,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1831.4113335,
+      "endSec": 1844.4613335,
+      "text": "acoustics in general you know one concern when you design a space is the acoustics and like what materials you use and that's not my research but a lot of people study that sort of thing so yeah of course like the design of a space and you know it's like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1845.1153335,
+      "endSec": 1871.6653335,
+      "text": "it doesn't have a reverb it has Yeah. the materials they use is going to affect your perception and so yeah so absolutely and i think like with in more of an arts context or probably the way that david burn was thinking about it it's kind of like or i don't want to speak for him of course but like yeah just just the idea that like the space in general is going to inform kind of the aesthetics of how you hear it so even probably just like the smell of cbgb being like kind of like dirty and gross will probably like also play a role in your perceiving of that",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1871.9953335,
+      "endSec": 1879.0953335,
+      "text": "experience. So it's kind of maybe a more holistic way to understand how we perceive sound outside of just listening to.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1879.8673335,
+      "endSec": 1889.2673335,
+      "text": "but yeah this the stuff the stuff i've been doing has been related to trading swarms so a lot of my work is about you know like i take one sound object and then i multiply it a bunch of times",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1889.2673335,
+      "endSec": 1889.4173335,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1889.4173335,
+      "endSec": 1889.6673335,
+      "text": "and then",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1889.6673335,
+      "endSec": 1889.7673335,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1889.7673335,
+      "endSec": 1899.5173335,
+      "text": "apply different types of control or interaction and then they create sound or they interact they synchronize they desynchronize so we've been looking at how that kind of operates in physical space um",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1899.5173335,
+      "endSec": 1899.7673335,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1899.7673335,
+      "endSec": 1915.3853335,
+      "text": "even if you just took like a bunch of snare drums and that you put them right in front of you and then you started playing a rhythm or something you got a ton of them playing a rhythm and we were trying to synchronize to that it would change based on like the distance you are from them the way it's spatialized around you so we're kind of looking at those sorts of things um",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1915.3853335,
+      "endSec": 1915.8853335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1915.8853335,
+      "endSec": 1929.3353335,
+      "text": "and then also just at what point we form auditory textures so if you take a single sound like a raindrop how many raindrops do you have to have in a space before it sounds like what we consider rainfall so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1929.3353335,
+      "endSec": 1930.5353335,
+      "text": "Yeah, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1930.5353335,
+      "endSec": 1947.0253335,
+      "text": "you can lose that perception of discrete elements and then it kind of have is subsumed into this larger thing that we call an auditory texture so like hail rain winds like running water these sorts of atmospheric sounds all kind of fall under this notion of the auditory texture so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1947.0253335,
+      "endSec": 1960.0253335,
+      "text": "That's really cool. And then also, I understand the practical implications of that because everything is resource constrained. And if you're making a video game or something, I watched a really great glitch video of Super Mario 64.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1960.0253335,
+      "endSec": 1975.2993335,
+      "text": "and um how like if you did something this little uh ghost would get bigger and bigger and bigger um until it finally reversed and then it went outside of the map and the game crashed because it hit the you know integer float value and just blew up the game um just awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1975.2993335,
+      "endSec": 1975.6993335,
+      "text": "Okay.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 1975.6993335,
+      "endSec": 1993.2753335,
+      "text": "like little things like that but like the the same idea of how many raindrops do i need to put in if i'm you know doing ghost of tsushima or something like like an immersive game with a lot of rain um You don't want to do infinite because your game will explode you got to find the ideal value and yeah spatial audio makes sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1994.0753335,
+      "endSec": 2001.1753335,
+      "text": "absolutely yeah and we and we have a mode of hearing like we start to hear sounds differently when there is a certain number of complexity so we",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2001.1753335,
+      "endSec": 2001.3253335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2001.3253335,
+      "endSec": 2006.8253335,
+      "text": "actually like a lot of people that look into this from a more neurophysiological level have found like our brain switches modes it's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2006.8253335,
+      "endSec": 2007.3253335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.3253335,
+      "endSec": 2011.2253335,
+      "text": "too complex for us to actually have to listen into every single raindrop",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2011.2253335,
+      "endSec": 2011.3753335000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2011.3753335000001,
+      "endSec": 2019.5753335,
+      "text": "it makes more computationally efficient from like neurological level just to think of that signal as a kind of like a stationary signal so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2019.5753335,
+      "endSec": 2020.1253335000001,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2020.1253335000001,
+      "endSec": 2024.2813335,
+      "text": "we're I've extracted certain features that just give it this quality of sounding like a",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2024.2813335,
+      "endSec": 2024.7313335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2024.7313335,
+      "endSec": 2029.2313335,
+      "text": "soundscape as opposed to sounding like a million different raindrops falling in front of you.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2029.2313335,
+      "endSec": 2034.7813335,
+      "text": "Yes. So the like taking it from like a series to like a cloud, like it turns",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2034.7813335,
+      "endSec": 2034.9813335,
+      "text": "Yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2034.9813335,
+      "endSec": 2035.2313335,
+      "text": "into this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2035.2313335,
+      "endSec": 2035.4813335,
+      "text": "yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2035.4813335,
+      "endSec": 2035.5813335,
+      "text": "object.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2035.5813335,
+      "endSec": 2035.9813335,
+      "text": "exactly.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2035.9813335,
+      "endSec": 2049.3313335000003,
+      "text": "Yeah. Very interesting. I think that sound is so fascinating and there's so much that goes into it, especially like if you think of like a live festival where in your snare drum example made me think of this, where sound is not that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2049.3313335000003,
+      "endSec": 2071.3353335,
+      "text": "that fast and so if you're too far away from the other musician there will be latency and so if the stage is too big you guys like people might not be playing the same song anymore if the crowd is too big people might not be listening at the same rate anymore the latency effect i think is so fascinating and interesting to to think about that in the case of the snare drum example you were giving",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2071.5853335,
+      "endSec": 2078.2313335,
+      "text": "yeah absolutely yeah and there's i remember reading a paper and it was like looking at synchronization in some of the berlin in clubs and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2078.2313335,
+      "endSec": 2079.0813335000003,
+      "text": "Cool. Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2079.0813335000003,
+      "endSec": 2087.8813335,
+      "text": "like how they handled that aspect because yeah we have multiple rooms multiple speakers and i mean it's it's kind of like an acoustics nightmare in some ways but there",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2087.8813335,
+      "endSec": 2088.0813335000003,
+      "text": "was Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2088.0813335000003,
+      "endSec": 2094.6813335,
+      "text": "kind of like a decreased amount of like synchronization performance when speakers were further apart and more spatially arranged there",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2094.6813335,
+      "endSec": 2094.9313335,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2094.9313335,
+      "endSec": 2100.2813335,
+      "text": "are some yeah some noticeable effects when when you have uh you know spatial audio at play",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2100.8313335000003,
+      "endSec": 2103.0993335,
+      "text": "That's really, that's fascinating. I didn't know that. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2103.0993335,
+      "endSec": 2103.5993335,
+      "text": "Yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2103.5993335,
+      "endSec": 2119.1493335,
+      "text": "I could actually. I mean, even some of my friends that have set up, you know, at most studios and stuff like that. Yeah, the synchronization has always been an interesting, you know, puzzle and place like the placement of the listener in the room, all of these things. It compounds when you have more speakers pointed at you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.1493335,
+      "endSec": 2120.8993335,
+      "text": "absolutely, yeah.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2120.9993335,
+      "endSec": 2141.9873335,
+      "text": "Some of your work, especially on kind of the acoustic side, are you looking into like binaural like headphone effects as well? Because I'm sure that the implications for. Instruments for personal entertainment gaming are really high. I've liked some of the stuff that I've done with spatial audio. Just curious on kind of like where science and acoustics are advancing in the binaural aspect, the headphone aspect.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2141.9873335,
+      "endSec": 2151.2753335,
+      "text": "Yeah, so some of the experiments that we're working with now, actually almost all of them have used this. Like binaural render that my advisor actually created where",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2151.2753335,
+      "endSec": 2151.5253335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2151.5253335,
+      "endSec": 2165.4753335,
+      "text": "you can just virtually position any number of sources in this program and then assign different sounds to them and then you can move them in real time and blah, blah, blah and use different like HRIRs to create reverbs and whatever, it's...",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2166.1713335,
+      "endSec": 2172.3713335,
+      "text": "a really good way to test yeah because we're trading perceptual studies so we're often having people listen to stimuli and then respond to them and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2172.3713335,
+      "endSec": 2172.8213335,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2172.8213335,
+      "endSec": 2175.5713335,
+      "text": "then we actually do have an anechoic chamber at the department but yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2175.5713335,
+      "endSec": 2175.9713335,
+      "text": "Cool. Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2175.9713335,
+      "endSec": 2176.3213335,
+      "text": "it's just too",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2176.3213335,
+      "endSec": 2177.2713335,
+      "text": "I've never gone bad in out of of this.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2177.2713335,
+      "endSec": 2179.6213335,
+      "text": "the way yeah it's oh you've never gone in there No, oh",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2179.6213335,
+      "endSec": 2181.4713335,
+      "text": "never gone in an echo chamber. It's for the listeners.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2181.4713335,
+      "endSec": 2181.8713335,
+      "text": "gotta go in",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2181.8713335,
+      "endSec": 2181.9713335,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2181.9713335,
+      "endSec": 2182.3213335,
+      "text": "well",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2182.3213335,
+      "endSec": 2190.0213335,
+      "text": "it's like the craziest faces in the universe. Can you talk about what that is? You probably actually even know how the math works. I don't know how the math works. It's just a bunch of little.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2190.5713335,
+      "endSec": 2204.2433335,
+      "text": "i don't know if the i think designing them is probably like yeah it's really complex but i mean the general idea is that you just it's a room where there's no acoustic reflections ideally i mean so they have all these really weird kind of long triangular like foam absorbent",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2204.6353335,
+      "endSec": 2213.2853335,
+      "text": "cone things that are supposed to just take away any reflection but then also ideally it's on a wire mesh so then you're actually about two meters up from the",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2213.2853335,
+      "endSec": 2213.3353335,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2213.3353335,
+      "endSec": 2213.6353335,
+      "text": "ground so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2213.6353335,
+      "endSec": 2217.8353335,
+      "text": "I didn't know that. So it's like a room within a room, but with a wire mesh. I didn't know that. That's cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2217.8353335,
+      "endSec": 2221.0353335,
+      "text": "and then on below because you normally you'd get reflections from the ground too so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2221.0353335,
+      "endSec": 2221.2353335,
+      "text": "Naturally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2221.2353335,
+      "endSec": 2240.9493335,
+      "text": "that so you look down and you're kind of like in the middle and it's it's kind of creepy and um and then if you're really serious they mechanically isolate the room so they the entire room is itself on springs this so you don't even get any like external noise being a factor into the room but anyways yeah the reasoning for this is it's the best way to test any sort of acoustic device because",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2240.9493335,
+      "endSec": 2241.0993335,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2241.0993335,
+      "endSec": 2252.4993335,
+      "text": "when you don't have reflections and you get more kind of it's a better way to analyze a lot of signals so yeah if we wanted to do a lot of our studies in that sort of room would be easier but it's such a hard thing to to set up and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2252.4993335,
+      "endSec": 2252.6493335,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2252.6493335,
+      "endSec": 2258.1653335,
+      "text": "and run so we kind of use this like binaural renderer to to do more or less the same but and but it's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2258.1653335,
+      "endSec": 2258.7653335,
+      "text": "yeah that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2258.7653335,
+      "endSec": 2259.9653335000003,
+      "text": "not in a physical space yeah exactly",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2259.9653335000003,
+      "endSec": 2275.7153335000003,
+      "text": "really cool yeah and i guess another analogy is it's kind of like you know people talk about we tested this in a vacuum or like the vacuum of space like the anechoic chamber is like our audio vacuum you know it's so cool it's so cool i want to go in there for sure i feel like i'll freak out panic attack",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2275.7153335000003,
+      "endSec": 2276.0153335,
+      "text": "yeah it",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2276.0153335,
+      "endSec": 2276.1653335,
+      "text": "mode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2276.1653335,
+      "endSec": 2295.3373335,
+      "text": "is it's it's it's scary yeah you know it's like the yeah but you actually hear you know like john yeah the the whole john cage thing where he went in and he's like oh it's not actually silent because i still feel the high pitch of my nervous system and then like the low rumbling of like my blood circulation and it's true you really sense like how internal sound is to just your being when",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2295.3373335,
+      "endSec": 2295.4873335,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2295.4873335,
+      "endSec": 2296.2373335,
+      "text": "you go into one absolutely",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2296.2373335,
+      "endSec": 2302.5873335,
+      "text": "Yes. I even feel that going into just a well-treated recording studio. I can only imagine the, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2302.9873335,
+      "endSec": 2312.8753335,
+      "text": "it's very crisp there's like this weird or i don't it's crisp and dry so i don't know i don't really like I, uh, it's fun to yell into the anechoic chamber.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2312.8753335,
+      "endSec": 2313.1253335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2313.1253335,
+      "endSec": 2314.6753335000003,
+      "text": "It's a good way to take out your anger,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2314.6753335000003,
+      "endSec": 2314.8753335,
+      "text": "The",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2314.8753335,
+      "endSec": 2315.1753335000003,
+      "text": "I think.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2315.1753335000003,
+      "endSec": 2316.9253335000003,
+      "text": "true void. The true void.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2316.9253335000003,
+      "endSec": 2317.2253335,
+      "text": "Yeah, exactly.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2317.2253335,
+      "endSec": 2321.3753335,
+      "text": "I like that. The primal scream into the anechoic chamber. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2321.3753335,
+      "endSec": 2321.4753335,
+      "text": "Yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2321.4753335,
+      "endSec": 2322.0253335,
+      "text": "that sounds like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2322.0253335,
+      "endSec": 2322.4753335,
+      "text": "that's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2322.4753335,
+      "endSec": 2322.5753335,
+      "text": "the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2322.5753335,
+      "endSec": 2323.0753335,
+      "text": "kind of required.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2323.0753335,
+      "endSec": 2325.3753335,
+      "text": "name of my next album.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2325.6753335000003,
+      "endSec": 2327.5753335,
+      "text": "Oh, okay. Yeah, good.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2329.1753335000003,
+      "endSec": 2348.2293335,
+      "text": "Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars. five stars to share with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot dot dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2348.2293335,
+      "endSec": 2366.6873335,
+      "text": "Under there it says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms and all this stuff to share it out with the world. I know that it's a lot to ask, but if you could please, please, please, just please just hit those three dots and a five star. It'd really help us out and helps us, you know, get the Get the word out and spread the love of music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2366.6873335,
+      "endSec": 2380.5873335,
+      "text": "So thank you. If you're listening on YouTube, you know what to do. Like, subscribe, all that good stuff. Thank you so much. And here's the rest of the episode. I love that we live in a time that we can create things that no one has ever heard before. Like that just...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2380.5873335,
+      "endSec": 2392.8873335,
+      "text": "entirely artificial new modalities of sound like how cool is that just as a fundamental artistic thing is like first that's the first time anybody's ever experienced that that's crazy it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2392.8873335,
+      "endSec": 2393.1373335,
+      "text": "that's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2393.1373335,
+      "endSec": 2393.4873335,
+      "text": "amazing yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2393.4873335,
+      "endSec": 2406.8713335,
+      "text": "my favorite yeah I think that you know to be honest that's really what drives like a lot of my work is like you know I want to know what like this sound sounds like because I think maybe it's it's never you never hear like this many gun triggers in a room",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2406.8713335,
+      "endSec": 2407.0213335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2407.0213335,
+      "endSec": 2412.5213335,
+      "text": "you know or an author you know or something just like just curious to create something that might never have been experienced before",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2412.5213335,
+      "endSec": 2434.5053335000002,
+      "text": "Yeah. And I love the emotional audience perspective of those kind of things too, because like every sound has an emotional memory or something attached to it, and then you amplify that through scale or change it through the conversation of these different things. And I just, it's so fascinating to see how, what. kind of a motion at a distance from your no your audience yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2434.5053335000002,
+      "endSec": 2439.7553335000002,
+      "text": "Yeah, absolutely. Anything that makes sound has some cultural connection",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2439.7553335000002,
+      "endSec": 2440.6553335,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.6553335,
+      "endSec": 2454.6053335,
+      "text": "to it, especially if it's just a daily object that we use or not. So I think just kind of subverting those expectations or reconfiguring them in some way allows us just to look at the world differently through that object and through sound specifically.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2455.9553335,
+      "endSec": 2466.1393335000002,
+      "text": "very cool how do you you know how do you feel kind of unveiling a new project or kind of like watching the audience experience it for the first time like what what does that feel like as the creator yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2466.1393335000002,
+      "endSec": 2476.3393335,
+      "text": "yeah what no it's it's honestly the most rewarding thing it's my favorite thing when someone's looking at one of my pieces and you know they don't know that I made it and they're like talking about it and then",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2476.3393335,
+      "endSec": 2476.4393335,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2476.4393335,
+      "endSec": 2486.3493335000003,
+      "text": "you get to it's like a really I guess it's harder to experience that when you're performing music because you're always like on side you know but I guess if you could hear a song on the radio and you hear people like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2486.3493335000003,
+      "endSec": 2486.4993335,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2486.4993335,
+      "endSec": 2486.9993335,
+      "text": "listening and like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2486.9993335,
+      "endSec": 2487.1493335,
+      "text": "okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2487.1493335,
+      "endSec": 2488.7493335,
+      "text": "talking about that would be like similar.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2488.7493335,
+      "endSec": 2489.1493335,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2490.4913335,
+      "endSec": 2513.9413335,
+      "text": "but no it's great i mean like it's you never know what people are going to think and the associations they have and i'm always so nervous because all my stuff moves so like things could break and then it's like game over i can't be like fixing a set screw on the floor like the opening day so i'm always so nervous but if nothing breaks i'm always feel like it's kind of a success because i have a good track record so far of i just had this insulation come down in stockholm and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2514.4273335,
+      "endSec": 2516.7273335,
+      "text": "it was all these like window blinds you can see it on my instagram um",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2516.7273335,
+      "endSec": 2517.3273335,
+      "text": "Yeah, let's see that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2517.3273335,
+      "endSec": 2533.4273335,
+      "text": "that are moving and and i was so scared that they were gonna fall and there was nobody like they were gone for a month in the gallery and it was just in the window in the front and i was like oh no it's gonna fall and create a fire and i'm like it's just gonna be like i'm gonna burn down like stockholm center and it's gonna be terrible",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2534.6193335,
+      "endSec": 2534.7693335,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2534.7693335,
+      "endSec": 2545.2693335,
+      "text": "um but it's it's it's stood the test of time so i was really happy about that and yeah i just have to be really kind of ocd about i need it in a way so that there's lots of fail safes and whatnot yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2545.2693335,
+      "endSec": 2553.6693335,
+      "text": "that's a good point that's a good point i mean you almost have to be like an aerospace engineer or something to be like this needs to survive the entire run",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2555.9313335,
+      "endSec": 2559.4313335,
+      "text": "I don't know, you know, everything that moves eventually will wear down and break. It's just part",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2559.4313335,
+      "endSec": 2559.7813335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2559.7813335,
+      "endSec": 2561.0813335000003,
+      "text": "of part of life.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2561.1813335,
+      "endSec": 2562.6313335,
+      "text": "So yeah, entropy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2562.6313335,
+      "endSec": 2564.2813335,
+      "text": "entropy. Yeah, for sure.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2564.5813335000003,
+      "endSec": 2579.2813335,
+      "text": "So what are some of the things that you're kind of excited in this space? How about some other artists that you're really into or things that you might want to share so people could kind of dig deeper into the world as you see it, art as you see it, kind of your influences, your friends?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2579.4813335,
+      "endSec": 2584.7353335,
+      "text": "Yeah, that's a good, that's a good question. I mean, you know, to be honest, like the music I actually listened to. listen to",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2584.7353335,
+      "endSec": 2584.8853335,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2584.8853335,
+      "endSec": 2585.2353335,
+      "text": "now is",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2585.2353335,
+      "endSec": 2585.3353335,
+      "text": "please.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2585.3353335,
+      "endSec": 2594.8353335,
+      "text": "like i i feel like i i am not the best at like discovering tons of really cool new music stuff i mean i listen to a lot of like bach and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2594.8353335,
+      "endSec": 2595.1353335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2595.1353335,
+      "endSec": 2595.3853335,
+      "text": "jazz",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2595.3853335,
+      "endSec": 2595.7353335,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2595.7353335,
+      "endSec": 2602.7853335,
+      "text": "that i like have since for like 25 years Yeah. you know and Yeah. kind of like an old man in that respect",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2602.7853335,
+      "endSec": 2603.0353335,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2603.0353335,
+      "endSec": 2603.3353335,
+      "text": "and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2603.3353335,
+      "endSec": 2605.3853335,
+      "text": "that's perfectly valid",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2605.3853335,
+      "endSec": 2605.4353335,
+      "text": "sorry",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2605.4353335,
+      "endSec": 2610.2353335,
+      "text": "and worth worth shouting out, too, because I think there are plenty of people that have not kept their point with Bach.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2612.2513335,
+      "endSec": 2620.1013335,
+      "text": "I feel bad. I feel a little bad because I should be a lot more like up to date with that sort of thing. But I see a lot of interesting stuff, you know, and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2620.1013335,
+      "endSec": 2620.2513335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2620.2513335,
+      "endSec": 2626.0513335,
+      "text": "like, I think when I see concerts, I always see interesting things, but I just don't necessarily like dedicated listening to a lot of more contemporary stuff,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2626.0513335,
+      "endSec": 2626.1513335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2626.1513335,
+      "endSec": 2636.5013335,
+      "text": "but I want to, I want to get better at that because I'm just at a period of my life where that's not happening. And I've been working on this show for, it's supposed to open in Gothenburg in about a month.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2636.5013335,
+      "endSec": 2636.9013335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2637.0513335,
+      "endSec": 2646.7473335,
+      "text": "So. just listen a lot to it sounds really trite and and like cliche but I really do just like listen to the world when I'm walking around like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2646.7473335,
+      "endSec": 2646.8473335,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2646.8473335,
+      "endSec": 2656.8473335,
+      "text": "I think just reminding yourself that there's inspiration and interesting things to be heard or just even to put yourself in that frame of listening and remind yourself to put yourself in that frame is",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2656.8473335,
+      "endSec": 2657.4473335000002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2657.4473335000002,
+      "endSec": 2671.2613335,
+      "text": "really important and I find myself getting really bogged down in the way I think I can recenter or kind of refocus on the present is just by listening to what's around me and even now there's like I'm in my studio and there's someone drilling I mean the other room",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2671.2613335,
+      "endSec": 2671.9613335,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2672.5073334999997,
+      "endSec": 2675.3073335,
+      "text": "Yeah, I guess I would say that's kind of what was on my mind",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2677.00500025,
+      "endSec": 2700.10500025,
+      "text": "and i like i like that advice too and i've been trying to take that of just i got a little um little like zoom recorder and then a binaural microphone that i stick in like basically into my ears so it's it's really only truly binaural for me but i'm making it for me anyway it's been fun because it opens me up i always carry it around in my backpack i've got it right here um and then these this little and so like every time i go to the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2700.10700025,
+      "endSec": 2704.80700025,
+      "text": "the nature backpacking or whatever they're really funny you know it's like it's like 150",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2704.80700025,
+      "endSec": 2705.50700025,
+      "text": "Oh yeah.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2705.50700025,
+      "endSec": 2707.20700025,
+      "text": "bucks or something like that you know so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2707.20700025,
+      "endSec": 2707.75700025,
+      "text": "Very cool.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2707.75700025,
+      "endSec": 2711.9070002500002,
+      "text": "i don't feel bad about it taking it into the middle of nowhere and it's some dusty wilderness uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2711.9070002500002,
+      "endSec": 2712.25700025,
+      "text": "Right,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2712.25700025,
+      "endSec": 2712.50700025,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2712.50700025,
+      "endSec": 2712.6570002500002,
+      "text": "right.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2712.6570002500002,
+      "endSec": 2726.4070002500002,
+      "text": "even just the mentality shift when i bought it i don't even need to use it as much it's just that that like opening up putting the antenna up you hear the birds more you hear verticality of trees that was something that i'd never perceived before you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2726.4070002500002,
+      "endSec": 2727.20700025,
+      "text": "Oh my gosh.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2727.20700025,
+      "endSec": 2728.55700025,
+      "text": "know yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2729.29100025,
+      "endSec": 2729.89100025,
+      "text": "I love that.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2729.94100025,
+      "endSec": 2740.24100025,
+      "text": "Like, I don't know. I know that you know this super well, but for the listeners, the spatial audio thing has been really interesting because it made me kind of more aware of.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2740.24100025,
+      "endSec": 2765.74300025,
+      "text": "what the power spots are in hearing like the things that are easiest to perceive and verticality above your head is not super easy to spoof or super easy to so but when you do experience it when you're like underneath a 60 foot tree with the bird that's really loud way up above you it's that feeling of like okay that's what the goal is that's if i wanted to you know do that thing that's the mark that i need to hit of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2765.74300025,
+      "endSec": 2765.79300025,
+      "text": "Absolutely.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2765.79300025,
+      "endSec": 2767.34300025,
+      "text": "verticality yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2767.94700025,
+      "endSec": 2770.69700025,
+      "text": "yeah i like the idea of like augmented listening you know",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2770.69700025,
+      "endSec": 2770.79700025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2770.79700025,
+      "endSec": 2783.69700025,
+      "text": "it's like kind of think of ourselves as our auditory system as just being like oh it's like so perfect the way it is or like we're always trying to like recreate an experience but i think the people or maybe people and like designers that are trying to",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2784.20300025,
+      "endSec": 2796.25300025,
+      "text": "like enhanced modes of listening that aren't just like oh let's recreate the concert hall in this way but let's create an experience that's like not necessarily how you'd experience it in the concert hall but it's like a weirder more dynamic experience than that",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2796.25300025,
+      "endSec": 2796.40300025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2796.40300025,
+      "endSec": 2810.40300025,
+      "text": "yeah there's this yeah i was just at this conference in this and uh they were kind of talking about this this style of designing sounds that's not just about reproduction of you know an acoustic signal as we would experience in real life but it kind of augmented reality version of that",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2810.41100025,
+      "endSec": 2810.76100025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2810.76100025,
+      "endSec": 2815.86100025,
+      "text": "And I do think that is a cool idea and probably there's a lot of interesting stuff that will happen in the future because of it.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2815.86100025,
+      "endSec": 2834.44700025,
+      "text": "I'm excited. I'm excited as a creator to use those tools wherever they go because it's super fun. I think a big thing that I've been noticing too is, and it goes back to your point of like swarms and like clouds of objects rather than individual objects, it's harder to localize things when there's too much going on. Like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2834.44700025,
+      "endSec": 2834.64700025,
+      "text": "Right.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2834.64700025,
+      "endSec": 2841.44700025,
+      "text": "if there's a full mix and I'm like I'm gonna throw this behind your head I don't know if the listener will ever notice that there's something behind their head",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2842.09100025,
+      "endSec": 2842.99100025,
+      "text": "Absolutely, 100%.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2842.99100025,
+      "endSec": 2866.34100025,
+      "text": "yeah it's like the we only have we only have so much processing power and you can but like if you put the spotlight and i think that's what the the moment was for me with that super tall tree and the bird there was very little going on there was like a stream to my left a little bit of wind through the trees and then a bird really really high that was it that was the only sound and that's why i was able to be like there's a bird really high above me right now it's i don't know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2867.14700025,
+      "endSec": 2870.44700025,
+      "text": "yeah no it is it's all about i think like little just differences and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2870.44700025,
+      "endSec": 2870.84700025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2870.84700025,
+      "endSec": 2876.54700025,
+      "text": "so if you have too many differences you nothing is like that different because everything is like so different i don't know if that makes sense",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2876.54700025,
+      "endSec": 2876.69700025,
+      "text": "That",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2876.69700025,
+      "endSec": 2876.89700025,
+      "text": "but like",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2876.89700025,
+      "endSec": 2877.09700025,
+      "text": "makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2877.09700025,
+      "endSec": 2877.24700025,
+      "text": "yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2877.24700025,
+      "endSec": 2878.24700025,
+      "text": "No, I get it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2878.24700025,
+      "endSec": 2890.09700025,
+      "text": "even with spatial audio like with these types of sounds i was talking about these auditory textures you literally only need like four channels just like kind of a quadraphonic setup and that's more or less indistinguishable from having like 40 around you",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2890.09700025,
+      "endSec": 2890.24700025,
+      "text": "Really?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2890.24700025,
+      "endSec": 2897.80700025,
+      "text": "so talking about these really dense large swarm like sounds that just immediately give us the presence of it being immersive or enveloping",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2897.80700025,
+      "endSec": 2898.25700025,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2898.25700025,
+      "endSec": 2910.20700025,
+      "text": "and so yeah I mean it's something to keep in mind I guess when you're when you are having like a lot of things in a mix because it our spatial acuity is going to be compromised when there's a lot more stuff going on so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2910.20700025,
+      "endSec": 2922.25700025,
+      "text": "That makes a lot of sense. And I think that's also part of my, it's not really disappointment, but at least like the limitations of Dolby Atmos for music where it's cool. There's like good stuff. I like using it. I like mixing with it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2922.25700025,
+      "endSec": 2948.18700025,
+      "text": "that but um game audio or like yeah the textural audio hits harder because it's just like it's sparser or it's more i don't know like the music music thing of it you you're in the center of the stage and there's stuff all around you it still kind of sounds like a mix though you know like like it still is kind of stereo really like i don't know there's stuff flying over my head and that's neat um it feels like a pink floyd concert that's cool but like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2948.2350002499998,
+      "endSec": 2948.63500025,
+      "text": "there's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2948.63500025,
+      "endSec": 2958.38500025,
+      "text": "still like a lot of bass and guitar and low mids that are all pretty much being beamed in the top of my head it's center so i don't know you know what i mean like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2958.38500025,
+      "endSec": 2973.99100025,
+      "text": "yeah i do yeah there's something like disorient yeah i don't know just like something very psychologically uh interesting i think about sounds that aren't um yeah when there isn't that that pressure to make things in that specific format too so",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2973.99100025,
+      "endSec": 2974.49100025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2974.49100025,
+      "endSec": 2982.24100025,
+      "text": "like i think you're like all the like weird procedural audio stuff they do or like you know generative audio gaming that stuff's really cool because it's also just not always super physical",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2982.24100025,
+      "endSec": 2982.49100025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2982.49100025,
+      "endSec": 2989.64100025,
+      "text": "i mean it's like the engine is it's supposed to be physical but like it's kind of not how it would sound like but that actually makes it more interesting because it's more of like a psychological effect",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 2989.64100025,
+      "endSec": 2989.7910002500003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2989.7910002500003,
+      "endSec": 3000.43500025,
+      "text": "kind of how i think of it at least like it's something we're not used to hearing so then it changes our we're kind of like not used to that and It allows us to maybe, I don't know, hear it in a different way.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3000.63500025,
+      "endSec": 3010.78500025,
+      "text": "That's cool. That's cool. And I like the way you're thinking of it too, where it's almost like deltas, right? Like you got a zero value and then you got everything around you and then like how are these things changing from that zero value?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3010.78500025,
+      "endSec": 3027.91500025,
+      "text": "And it's the same way that we were talking about transforming audio and changing one thing to another or sonification changing something imperceivable to something perceivable. That type of mentality in creation I think is kind of rare and that is a... very fundamental and freeing kind of way, I think, of looking at just audio generation.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3028.41500025,
+      "endSec": 3034.01500025,
+      "text": "Yeah, I totally agree. And like, I don't come from a strong audio engineer doing mastering and recording,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3034.01500025,
+      "endSec": 3034.41500025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3034.41500025,
+      "endSec": 3052.3690002499998,
+      "text": "you know, so much so I can't really comment too much on that sort of thing. But I do think there are there are really interesting things to come from. I mean, there's so many tools available to people and, you know, just more and more. And yeah, with AI and Yeah. with like everything happening, it's just a pretty exciting time, I think, for. For production.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3052.56900025,
+      "endSec": 3072.41900025,
+      "text": "I agree. And I mean, and that's, that's like, that's my world. And so my, the stuff that I'm using are the aha moment for me really was during the pandemic, stopping thinking about notes and thinking about frequencies. And that opened everything up where now, you know, you have a, you have a bass guitar.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3073.0990002500002,
+      "endSec": 3091.99900025,
+      "text": "There are harmonics extending above that root note and there are sub harmonics extending below. You can manipulate those things in a million different ways in the digital space where you can add in a whole bunch of sub harmonics and you can change the fundamental nature of what a bass is. Or like on one of my songs, I, you know, Melodyne, which is usually used for pitch correction.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3091.99900025,
+      "endSec": 3113.48900025,
+      "text": "It also has a crazy powerful harmonic manipulator within it. And so I can change the formant as in the mouth shape of. like my background vocals but i can also change the harmonic structure of my vocals which is crazy to be like oh my second order harmonic is just gone now it doesn't sound like me anymore it sounds like an alien but it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3113.48900025,
+      "endSec": 3113.68900025,
+      "text": "yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3113.68900025,
+      "endSec": 3113.78900025,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3113.78900025,
+      "endSec": 3126.77300025,
+      "text": "and that's all it takes is just taking off taking out like a single a component of that spectrum and it will change our perception of that as sounding human yeah and that's a really powerful thing to be able to do and and in the past that was so out So, um,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3126.77300025,
+      "endSec": 3133.52300025,
+      "text": "so hard to pull off like how do you i don't know how you do it maybe there's a way with analog filters i don't know maybe yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3133.52300025,
+      "endSec": 3144.62300025,
+      "text": "yeah, there probably was they did have a lot of weird stuff that would just happen and I think even still just like by accident So I a lot of it is just some of the coolest outcomes are just from the happy accidents sort of thing",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3144.62300025,
+      "endSec": 3152.12300025,
+      "text": "right totally and i mean and that's that's how a lot of synthesis uh it's like using the same tools that a lot of synthesis is built on of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3152.04300025,
+      "endSec": 3170.34300025,
+      "text": "like you have a sine wave you change the harmonics and now it sounds a little bit more like a flute because it's like mimicking the harmonic structure and series of a flute it's like taking that same principle and then putting it to the human voice just feels so foreign and bizarre and cool and it's just like there's a sound that not a sound that people have heard before",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3170.89100025,
+      "endSec": 3176.89100025,
+      "text": "Yeah, absolutely. I mean, the founder of CCRMA, John Chowning, who like developed FM synthesis, he's",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3176.89100025,
+      "endSec": 3177.64100025,
+      "text": "yeah cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3177.64100025,
+      "endSec": 3179.19100025,
+      "text": "actually still around and like amazing",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3179.19100025,
+      "endSec": 3179.79100025,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3179.79100025,
+      "endSec": 3180.24100025,
+      "text": "person.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3180.24100025,
+      "endSec": 3182.49100025,
+      "text": "think i recently just watched a video of him talking",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3182.49100025,
+      "endSec": 3182.74100025,
+      "text": "Oh,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3182.74100025,
+      "endSec": 3183.09100025,
+      "text": "about did fm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3183.09100025,
+      "endSec": 3183.1410002499997,
+      "text": "you?",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3183.1410002499997,
+      "endSec": 3183.99100025,
+      "text": "synthesis i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3183.99100025,
+      "endSec": 3184.19100025,
+      "text": "Yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3184.19100025,
+      "endSec": 3184.44100025,
+      "text": "would make",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.44100025,
+      "endSec": 3184.59100025,
+      "text": "did you",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3184.59100025,
+      "endSec": 3184.69100025,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.69100025,
+      "endSec": 3187.3910002499997,
+      "text": "around see the one he was saying how it was like an ear discovery?",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3187.3910002499997,
+      "endSec": 3188.7910002500003,
+      "text": "yes yeah yeah i watched that video",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3188.7910002500003,
+      "endSec": 3188.8910002499997,
+      "text": "Yeah,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3188.8910002499997,
+      "endSec": 3190.1410002499997,
+      "text": "yep exactly. i was right yep cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3190.1410002499997,
+      "endSec": 3195.24100025,
+      "text": "I mean, I've seen him, I just saw him in Copenhagen actually a few months ago. He did like a retrospective concert here,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3195.24100025,
+      "endSec": 3195.34100025,
+      "text": "awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3195.34100025,
+      "endSec": 3195.44100025,
+      "text": "but",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3195.44100025,
+      "endSec": 3196.24100025,
+      "text": "small world",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3196.74700025,
+      "endSec": 3206.49700025,
+      "text": "he's like a yeah really great mentor and person at who's just made that program at Stanford amazing but uh he gives his talk all the time and he presents the way he came across this stuff and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3206.49700025,
+      "endSec": 3206.64700025,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3206.64700025,
+      "endSec": 3223.84700025,
+      "text": "you know FM existed before it was applied in the audio realm of course but then like hearing the way in which you know you've seen the like the vibrato effect like the where you you have the right um kind of harmonic structure and then you apply the the vibrato and then it starts immediately just sounds like a human voice",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3223.84700025,
+      "endSec": 3224.33500025,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3224.38500025,
+      "endSec": 3235.78500025,
+      "text": "uh so yeah all those things that was like just done from kind of like somewhat heuristically and just trying it and then hearing it and then trying and trying out and of course there's a math to it but yeah i know i like that approach of just",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3235.78500025,
+      "endSec": 3235.93500025,
+      "text": "Me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3235.93500025,
+      "endSec": 3235.9850002499998,
+      "text": "trying",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3235.9850002499998,
+      "endSec": 3236.18500025,
+      "text": "too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3236.18500025,
+      "endSec": 3243.18500025,
+      "text": "things just accidentally stumbling on something and it ends up being a very very significant development in the future",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3243.18500025,
+      "endSec": 3243.38500025,
+      "text": "Human",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3243.38500025,
+      "endSec": 3243.63500025,
+      "text": "oddly",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3243.63500025,
+      "endSec": 3244.33500025,
+      "text": "history. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3244.33500025,
+      "endSec": 3245.7350002499998,
+      "text": "yeah human history yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3245.7350002499998,
+      "endSec": 3261.82900025,
+      "text": "Yeah. And I like that too, because I think it makes a little more approachable where, you know. If you have to approach everything like we were talking serialism or, you know, from a very theoretical mathematical way rather than just being like, what sounds cool? And then you can backfill, you know, both are good. Both are certainly good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3261.82900025,
+      "endSec": 3274.57900025,
+      "text": "But I think the one hand of it being an ear discovery allows for more people to enter into that frame of thinking, enter into discovery synthesis and, you know, just sound creation.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3275.49900025,
+      "endSec": 3279.94900025,
+      "text": "definitely definitely and it's really rewarding i think too because you're like do this thing and it takes a long time and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3279.94900025,
+      "endSec": 3279.99900025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3279.99900025,
+      "endSec": 3288.79900025,
+      "text": "then or you're like working and then it's like not working out and then you just like do one little thing and it's like oh wow like how did i get there it's like yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3288.79900025,
+      "endSec": 3288.8490002500002,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3288.8490002500002,
+      "endSec": 3298.74300025,
+      "text": "so it's uh it feels like it's it feels like it's worth it but then you don't always figure out something that's cool sometimes you mess around for hours and hours and weeks or whatever and then like nothing comes out and you're like well All right,",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3298.74300025,
+      "endSec": 3298.9430002500003,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3298.9430002500003,
+      "endSec": 3299.9430002500003,
+      "text": "I guess I'll keep going or",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3299.9430002500003,
+      "endSec": 3300.84300025,
+      "text": "yep exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3300.84300025,
+      "endSec": 3300.99300025,
+      "text": "not",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3300.99300025,
+      "endSec": 3324.29300025,
+      "text": "exactly i mean that that's how i feel with most of my music creation and mixing as well of just you know where you're trying to get to you're gonna apply a bunch of things along the way you will make some wrong turns um and then sometimes it will be like mixing also kind of became an aha thing of it's not just the one track it's not just the bus track it's the combination of everything down the chain",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3324.36300025,
+      "endSec": 3329.51300025,
+      "text": "all working a little bit together that creates something that sounds good and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3329.51300025,
+      "endSec": 3330.41300025,
+      "text": "100% yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3330.41300025,
+      "endSec": 3350.47300025,
+      "text": "it's like before i was thinking like liberal application of cool vibe onto kick drum it's like no the way that the kick drum hits everybody else and interacts with everybody else is really where the magic sauce is and so it's in that that requires a more flexible way of thinking and more like inductive learning rather than",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3350.47300025,
+      "endSec": 3350.62300025,
+      "text": "yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3350.62300025,
+      "endSec": 3350.92300025,
+      "text": "deductive",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3350.92300025,
+      "endSec": 3351.22300025,
+      "text": "right",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3351.22300025,
+      "endSec": 3352.17300025,
+      "text": "you know it's it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3352.17300025,
+      "endSec": 3352.42300025,
+      "text": "right absolutely",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3352.42300025,
+      "endSec": 3356.22300025,
+      "text": "less procedural it is more holistic yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3356.22300025,
+      "endSec": 3363.72300025,
+      "text": "yeah i love that idea it's really interesting to hear people that like do what you do talk about this stuff because i feel like it really does apply to anyone in",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3363.72300025,
+      "endSec": 3364.02300025,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3364.02300025,
+      "endSec": 3378.12300025,
+      "text": "the creative process with sound you know it's like similar ways in which you instantiate chains you know i guess in your sense like a you know like literal signal chain but you know just like an idea and then you add another idea and then it has to flow in some direction and",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3377.96300025,
+      "endSec": 3387.06300025,
+      "text": "and the the earlier idea you have is going to affect the ones down the line or vice versa and so it yeah i think it's just interesting way to to talk about it so yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3387.06300025,
+      "endSec": 3391.06300025,
+      "text": "Cool. I'm glad. And that's part of the reason why I like doing the show is that it's.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3391.78700025,
+      "endSec": 3403.53700025,
+      "text": "It's fun pointing at because you can never like exactly say what it is. Music is so nebulous. Audio is so nebulous. You can kind of like draw a circle around the bullseye sort of. And I think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3403.53700025,
+      "endSec": 3403.78700025,
+      "text": "Yeah.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3403.78700025,
+      "endSec": 3417.58700025,
+      "text": "in all of these different conversations, we kind of all are indicating towards a thing that we cannot really speak about. It's like looking at the sun. But it's fun because it's cross-functional and cross-medium.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3417.83500025,
+      "endSec": 3418.53500025,
+      "text": "yeah definitely definitely",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3418.53500025,
+      "endSec": 3418.9850002499998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3418.9850002499998,
+      "endSec": 3419.58500025,
+      "text": "wow",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3419.58500025,
+      "endSec": 3426.18500025,
+      "text": "So on that note, I have one last question for you, Nolan. This is what I ask all my guests. Why do you love music? What is it about it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3426.7350002499998,
+      "endSec": 3436.63500025,
+      "text": "yeah oh my gosh why do i love music i think i would say that maybe like to distill it into which is really hard but to distill into like one",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3437.51500025,
+      "endSec": 3447.4650002500002,
+      "text": "maybe like core idea just up just what i i don't know off the top of my head but i think it goes back to this idea of remaining present so there is something about music that",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3448.49100025,
+      "endSec": 3468.74100025,
+      "text": "immediately puts you into the present moment you know makes you kind of mindful and you know i again that sounds pretty trite and whatnot but i i do think it allows us access to a kind of like bodily or kind of just like a um a way of engaging with the world that's just focused in the present and whether that be like sound or just like a random sound or bach or whatever it is i i",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3468.74100025,
+      "endSec": 3468.99100025,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3468.99100025,
+      "endSec": 3478.79700025,
+      "text": "do find myself listening to both of those things in a similar way this kind of really focused in the moment focused on the body focus on listening and maybe that's that's the core thing for me",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3479.24700025,
+      "endSec": 3499.49700025,
+      "text": "That's a great answer. It's a great answer. I really like that. And I agree. I agree. And I also like that too, because that's a surprising one. A lot of people have focused on opportunities that it's given them or emotions that it gives them. But I feel like that even cuts a little bit deeper of just, it makes you feel more alive and human and connected to the universe. And I think that's always a good thing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3500.33100025,
+      "endSec": 3506.03100025,
+      "text": "it's a good especially in today's today's world and you know with uh everyone being on the phones",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3506.03100025,
+      "endSec": 3506.18100025,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3506.18100025,
+      "endSec": 3510.08100025,
+      "text": "and everything like that so and i'm in no way like not doing that myself",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3510.08100025,
+      "endSec": 3524.93100025,
+      "text": "same same no i mean like i was talking about going to the wilderness like the first day of backpacking was like phone withdrawal syndrome you know it's like i'm so like i need to be more stimulated if you walk far enough",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3525.38100025,
+      "endSec": 3532.57500025,
+      "text": "you walk far enough yeah yeah we need yeah it's probably good to do that um i've been wanting to do that more to be honest to",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3532.57500025,
+      "endSec": 3533.12500025,
+      "text": "did it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3533.12500025,
+      "endSec": 3533.57500025,
+      "text": "yeah",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3533.57500025,
+      "endSec": 3539.32500025,
+      "text": "really good it's really good and i mean you've got you got great forests and stuff you could go check out or you could go to germany and just have a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3539.42500025,
+      "endSec": 3541.2750002499997,
+      "text": "not great weather all the time but",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3541.2750002499997,
+      "endSec": 3544.7750002499997,
+      "text": "yeah sir sir i got california yeah fair so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3544.7750002499997,
+      "endSec": 3545.72500025,
+      "text": "yeah that's true go",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3545.72500025,
+      "endSec": 3549.17500025,
+      "text": "where where can people uh learn more about you reach out to you see your work",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3549.67500025,
+      "endSec": 3558.28500025,
+      "text": "on my website it's just nolanlem.com or my instagram i post a lot of stuff there too that's probably the two best two best ways Perfect.",
+      "speaker": "Nolan Lem"
+    },
+    {
+      "startSec": 3558.28500025,
+      "endSec": 3563.08500025,
+      "text": "Well, be sure to do that everybody and thank you Nolan really appreciated this super fun conversation",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3563.4850002499998,
+      "endSec": 3566.33500025,
+      "text": "Yeah, thank you as well. Yeah. And take care.",
+      "speaker": "Nolan Lem"
+    }
+  ],
+  "correctionsApplied": []
+}

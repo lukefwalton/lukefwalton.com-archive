@@ -1,0 +1,3396 @@
+{
+  "schemaVersion": "v1",
+  "slug": "noam-wallenberg",
+  "title": "Keeping It Tight with Noam Wallenberg (Vulfpeck, Anderson .Paak, Mac Miller)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Keeping-It-Tight-with-Noam-Wallenberg-Vulfpeck--Anderson--Paak--Mac-Miller-e32mmja",
+  "contentStartSec": 141.524,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T01:23:49.891Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 141.524,
+      "endSec": 146.924,
+      "text": "What's good everybody? Scoobert Doobert here. Welcome back to Love Music More and I am joined with Noam Wallenberg.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 147.508,
+      "endSec": 148.15800000000002,
+      "text": "Welcome to the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 148.55800000000002,
+      "endSec": 149.758,
+      "text": "Thanks for having me, man.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 149.80800000000002,
+      "endSec": 167.508,
+      "text": "So I'm so excited to talk to you about all things music production, your career arc, your journey. Before I do, I'd love to talk a little bit about Vulfpeck because that's one of my favorite artists, definitely an inspiration of mine, and some of the unconventional ways that you went about mixing and mastering that record.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 167.508,
+      "endSec": 175.55800000000002,
+      "text": "Not the traditional just like check the box, do the thing. It's like really thinking like a musician at every step of the process. Can you just tell me a little bit about that?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 175.38,
+      "endSec": 202.82999999999998,
+      "text": "What about that approach? Yeah, the Vulfpeck record that I did was a unique one in that it was a live record, meaning it was recorded live, but the intention to not bill it as a live record kind of at all, you know, typical live records are music that was recorded as studio recordings that then this is like another version of those songs. And this was very decidedly.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 202.82999999999998,
+      "endSec": 231.84,
+      "text": "not that these are original songs this is the only recordings that are ever going to exist of them they're not there isn't going to be studio versions these are the recordings um and the the sound was we were trying to make it so that you would kind of forget whether it was a studio record or whether it was a live live recording it was like meant to be ambiguous uh meant to kind of get lost in those records and also kind of feel like you know some of the reference points that we were using was like a bunch of these old",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 231.7,
+      "endSec": 245.6,
+      "text": "old 70s funk records that were like highly highly polished that is kind of the antithesis of live recordings like it's like super controlled clean style of recording and mixing you know the usual",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 246.356,
+      "endSec": 255.706,
+      "text": "game plan when you're recording you know when you're mixing a live record kind of went out the window and also the the usual thing of mixing a studio record kind of went out the window because",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 255.706,
+      "endSec": 261.506,
+      "text": "Cool. all the you know a lot of the tools that i use when i'm mixing a studio record kind of couldn't be used in this scenario sure",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 261.506,
+      "endSec": 281.122,
+      "text": "Could you explain to a listener that maybe doesn't, like they think like a live record like Frampton Comes Alive or something like that, you know, like a crowd with an audience. What are some of the limitations? Are you talking things like... bleed for listeners where a microphone is picking up the wrong audio source. What were some of the challenges? What held you back from doing that?",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 281.122,
+      "endSec": 301.874,
+      "text": "yeah so it uh bleed bleed is a big part of it there's a lot of issues with bleed um just because you have a big blaring bass amp on stage and so every acoustic instrument is going to have a ton of bass every vocal mic is going to have a ton of drums every You know, everyone is going to bleed together between the instruments.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 301.874,
+      "endSec": 319.474,
+      "text": "There is also massive speaker arrays that are playing this music out to the room and there is an enormous kind of hall that they're recording in that has all sorts of reverberance and like a huge amount of length that it adds, particularly if you're making funk music is",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 319.474,
+      "endSec": 331.258,
+      "text": "Yeah. like pretty outside of the world of like what that music usually sounds. Sounds like all these extra sounds that you're kind of fighting with and then you're also dealing with all of the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 332.372,
+      "endSec": 346.422,
+      "text": "imperfections that come with a you know this concert was very very well recorded but you know the the drum tuning is not going to be quite as meticulous and precise as if you're the tuning is going to kind of go out throughout the throughout",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 346.422,
+      "endSec": 360.282,
+      "text": "Okay, the yes. show a Right, bit like it's right, you're not right. tuning in between songs of course like the placement on piano mics for instance i believe that i wasn't there i wasn't there for the recording of this but i think they stuck the mics inside of the upright and closed it",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 360.282,
+      "endSec": 383.582,
+      "text": "Cool. uh is is and i think they had some extra mics on it but like largely it's these ways of recording that is like not typical of of what you would do with a studio record the other thing is like the way that people are performing is tailored to the it's not tailored to the record it's tailored to the live audience even if they intend for it to be tailored to the record which which they did",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 384.084,
+      "endSec": 388.934,
+      "text": "it's just like they're putting on a show they're trying to get the energy right in the room and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 388.934,
+      "endSec": 389.484,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 389.484,
+      "endSec": 409.284,
+      "text": "so you know things like vocalists are running around and they're on handheld mics so it's like the distance is constantly changing dramatically as far as where the where the vocal mics are the overall volume of like the way that they play is really really different that that band records really really quiet usually",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 409.284,
+      "endSec": 409.834,
+      "text": "Yeah, right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 409.834,
+      "endSec": 410.134,
+      "text": "and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 410.134,
+      "endSec": 410.384,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 410.484,
+      "endSec": 414.834,
+      "text": "And it just doesn't like playing stuff that quiet doesn't really work in No, totally",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 414.834,
+      "endSec": 430.034,
+      "text": "a live setting. So it's it's just a whole it's a very different beast. A lot of things like compression were kind of out the window in some ways for me. Like when I was I'm trying to get rid of drum bleed and vocal mics if I'm trying to get rid of that.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 430.38399999999996,
+      "endSec": 457.49399999999997,
+      "text": "How are you doing that with like gating or just careful EQ? The trouble the trouble is that gating doesn't really work. work with that stuff because it's the bleed is so dramatic that it the idea of like getting rid of it completely is not a possibility because you'll notice you'll feel the mic disappear right there's certain things that i was able to do that with like sometimes i could do that with the not really gating but like i could chop out sections",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 457.49399999999997,
+      "endSec": 460.394,
+      "text": "Sure. of like if the piano is not playing i could chop Like out that Tom mic sometimes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 460.394,
+      "endSec": 470.738,
+      "text": "Rumble or like that kind of tom stuff. rumble stuff like that i could kind of deal with with but like by and large i had to kind of leave all the mics live because like it just would have felt very very different you would",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 470.738,
+      "endSec": 490.938,
+      "text": "Yeah. feel all of a sudden the atmosphere change uh if one of these mics was going in and out all the time i had to leave it in but like really all you can do is the vocalist is moving the mic around i can't compress that mic really because if i compress it not only does it it levels out the vocals but it means every time the vocalist",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 490.772,
+      "endSec": 500.072,
+      "text": "vocalist isn't singing all of a sudden if however much compression i do that is how much louder the drums are in every vocal mic you know um",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 500.072,
+      "endSec": 522.296,
+      "text": "Makes so sense. Yes. uh so the answer was just like tons and tons of this like really meticulous volume writing it's mostly there's very little compression on the record it's mostly just volume writing and things that nature there's a lot of like musical like choices that were technical choices that that i had to make that i then justify musically in some ways so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 522.296,
+      "endSec": 532.596,
+      "text": "Okay, okay, yeah, like you I get it, know I like get it. the the there's a shitload of bass bleed in the piano mics there was nothing i could do about that um and so the only thing that i could do was like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 533.236,
+      "endSec": 558.886,
+      "text": "filter the piano mics pretty dramatically and like make it kind of a thinner piano sound which you know like that's a that's a choice that I made that I'm like okay the piano is going to take up these frequencies piano is going to take up this sonic space and I have to make all the other instruments make that choice make sense music from a musical perspective you know like it's I didn't have a choice of whether or not that's going to happen that has to happen because otherwise the bass is going to sound insane on this record",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 558.964,
+      "endSec": 565.1640000000001,
+      "text": "card but but if i swear the piano is that going to be thin yeah that's where a lot of the coolest musical decisions of like history come from is either like limited",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 565.1640000000001,
+      "endSec": 576.5640000000001,
+      "text": "100 yes resources or like crap we deleted that microphone we didn't record that thing on that take we gotta roll with it like i think i saw a video uh of you doing mismatched overheads on a drum kit like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 576.5640000000001,
+      "endSec": 585.2579999999999,
+      "text": "yeah yeah yeah just recently that's really cool i haven't seen that before but i was like that feels like one of those little light bulb moments is like oh yeah you can color outside of that box A box.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 585.2579999999999,
+      "endSec": 595.558,
+      "text": "that's that shit that i particularly with drums like when i'm producing records in particular like i i really love just like making choices that are for the sake of being different",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 596.18,
+      "endSec": 607.8299999999999,
+      "text": "hmm yeah painting myself into a corner and then trusting that I'm gonna figure out a way to fight my way out of it and like what comes from that is a more interesting thing than if I made my life easier yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 607.8299999999999,
+      "endSec": 619.2299999999999,
+      "text": "i like that i like that yeah and it forces it forces character and like you're saying just like that idea with the scooped out piano it's like okay now i need to not make that sound like uh",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 620.5,
+      "endSec": 622.1,
+      "text": "oh i have to do this or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.1,
+      "endSec": 622.4,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 622.4,
+      "endSec": 647.15,
+      "text": "this is the way it is i guess you have to make it sound like it's a bold interesting choice in the same way that you're making that bold interesting choice as a producer you're applying some of that producer mentality to the mix side which i think is kind of part of the secret sauce of my favorite mix engineers is they're willing to go there they're not just oh i just polish things they're like and some of my favorite mastering engineers have this kind of mentality too of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 647.796,
+      "endSec": 652.096,
+      "text": "I see the end product. I see what you're going for. Let's take it there with whatever tools I have.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 652.4960000000001,
+      "endSec": 674.94,
+      "text": "You know what's so funny is I relate to that so much mixing wise there's records that I I'm just a mastering engineer. There's records that I'm just a mixing engineer. There's records that I'm producing and playing all the instruments and writing the songs with the artists. I do a lot of different kind of roles in the records that I work on, and I don't look at them differently most of the time.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 674.94,
+      "endSec": 682.6460000000001,
+      "text": "If I'm producing a record and I'm mixing the record... generally by the time i start mixing the record it's almost mixed like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 682.6460000000001,
+      "endSec": 692.696,
+      "text": "yeah as i'm yeah producing it it mostly gets mixed as it goes and i'm just never happening where i'm just like completely taking in a different direction when i like it's like it's all kind of an extension of",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 692.696,
+      "endSec": 707.526,
+      "text": "a the same question thing a yep question for me though uh gain staging how's gain staging like like i that's something i always struggle with is like how much do i deal with that during the production side or do like i go like you know i get all my call my palate or whatever and then get to the mix and then start gain staging more",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 707.526,
+      "endSec": 711.476,
+      "text": "So, like production yeah, I guess it yeah depends how technical you want okay yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 711.476,
+      "endSec": 715.6759999999999,
+      "text": "to get. yeah I don't know how technical you like to get on this podcast, we can get i think i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 715.6759999999999,
+      "endSec": 724.6759999999999,
+      "text": "but yeah, think that part of what's missing in the music conversation is that middle space of technical but not so technical that now we're talking electrical engineering wouldn't fan",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 724.6759999999999,
+      "endSec": 732.574,
+      "text": "be able audio to anyway, yeah so. exactly neither like i just feel like i'm the i'll be the advocate of the uh unknowing masses because you know i don't know that much",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 733.074,
+      "endSec": 758.324,
+      "text": "awesome so so uh i i'll tell you this when i'm recording my gain staging is all based on what the gear that i'm working with is doing right because it's you know the gain staging in that colors the sound and sometimes i want to hit preamps quieter and sometimes i want to hit them really hard and that it's all just about the stuff that gets recorded once i'm either in the box or to tape or whatever i get into my final gain staging like pretty pretty",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 758.26,
+      "endSec": 785.41,
+      "text": "quickly i have a like a mixing template that i work in that is kind of over time has become my production template and it's it's a constantly changing thing like it's every couple weeks i it's changing in some capacity just as i'm getting you know i'm constantly trying stuff and getting inspired and also getting like in love with certain plugins or processes and also getting like simultaneously disgusted by other things that i've been doing for you you know just like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 785.396,
+      "endSec": 789.5459999999999,
+      "text": "like i'm Yep. very manic with what i get inspired I by understand. Yep.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 789.50700125,
+      "endSec": 789.70700125,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 789.70700125,
+      "endSec": 803.30700125,
+      "text": "my mix bus is for that project or either either just whatever it happens to be that week or whatever i'm kind of deciding it's going to be for that record i have it in pretty much at the beginning and as soon as we start",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 803.28100125,
+      "endSec": 822.28100125,
+      "text": "start recording stuff i start funneling everything through that mix bus and bringing things into my template and my mix bus is something that i'm like super intimately familiar with how the gain staging works in it so like i you know the first thing on my mix bus is is often a compressor of some sort and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 822.28100125,
+      "endSec": 822.78100125,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 822.78100125,
+      "endSec": 828.58100125,
+      "text": "you know i cycle through probably four or five different compressors that i like in that in that spot and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 828.58100125,
+      "endSec": 828.83100125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 829.96900125,
+      "endSec": 837.3190012499999,
+      "text": "I have settings on all of them that I'm like when I get my drums and bass cooking they should be barely touching this and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 837.3190012499999,
+      "endSec": 838.66900125,
+      "text": "Mmm, yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 838.66900125,
+      "endSec": 838.8190012499999,
+      "text": "that's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 838.8190012499999,
+      "endSec": 839.3190012499999,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 839.3190012499999,
+      "endSec": 857.86900125,
+      "text": "they should be they should just start the needle moving right and generally if I kind of get that working all of my other gain staging just to make sense musically like it's like you know obviously the balance is going to be different on every record and on every thing but it's like generally it's not that different so it's like usually",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 858.51300125,
+      "endSec": 880.16300125,
+      "text": "if i do that my vocals are gonna you know if my vocals in relation to my drums are gonna be within five decibels of each other right so through all of that all of my gain staging of everything just makes sense and i like my choice is a technical one right at the beginning of just like where is my structure i don't know enough about structures whatever the first thing you put up in a structure right",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 880.16300125,
+      "endSec": 882.41300125,
+      "text": "like the steel beam right in the middle yeah the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 882.41300125,
+      "endSec": 883.81300125,
+      "text": "or whatever the fuck uh",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 883.81300125,
+      "endSec": 883.91300125,
+      "text": "backbone",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 883.91300125,
+      "endSec": 887.3670012499999,
+      "text": "one one beam and then everything else i'm building around around that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 887.3670012499999,
+      "endSec": 887.56700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 887.56700125,
+      "endSec": 891.76700125,
+      "text": "beam and and and whatever the height of that beam that's the height of the building and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 891.76700125,
+      "endSec": 892.1170012499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 892.1170012499999,
+      "endSec": 901.76700125,
+      "text": "everything else is going to kind of make sense around it i'm never really getting to the place where i'm like shit my whole thing is getting way too loud and i need to turn the whole thing down or you know like it's like the the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 901.76700125,
+      "endSec": 902.06700125,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 902.06700125,
+      "endSec": 911.21700125,
+      "text": "troubles that people get into with gain staging where like stuff just gets out of hand and then they don't know how to how to fix it without upending the whole way that they're",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 911.21700125,
+      "endSec": 911.56700125,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 912.14500125,
+      "endSec": 913.94500125,
+      "text": "thing works you know everyone",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 913.94500125,
+      "endSec": 915.14500125,
+      "text": "I learned that the hard way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 915.14500125,
+      "endSec": 918.49500125,
+      "text": "learns that everyone learns that the hard way",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 922.64500125,
+      "endSec": 933.19500125,
+      "text": "I've got some big news, everybody. My vinyl record is out. We didn't make a ton of these, so these guys are going to sell out. And I'd love for you to get your hands on one of them because they're so dope.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 933.19500125,
+      "endSec": 960.89100125,
+      "text": "they're so dope and it comes with a whole bunch of like liner notes and pictures and you know special stuff the things that really went into making this record and I want you to get your hands on it so go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the show notes or the bio or wherever you're watching this to pick up your copy you know they're gonna sell out we really did not make very many of these and I want you to have it it's like a collector's item so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 961.39300125,
+      "endSec": 967.74300125,
+      "text": "Thank you. Thank you for supporting my music, and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 968.40100125,
+      "endSec": 970.65100125,
+      "text": "there's very successful people who never learn learn",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 970.65100125,
+      "endSec": 970.95100125,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 970.95100125,
+      "endSec": 971.35100125,
+      "text": "it yeah, just",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 971.35100125,
+      "endSec": 971.40100125,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 971.40100125,
+      "endSec": 971.65100125,
+      "text": "let",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 971.65100125,
+      "endSec": 972.15100125,
+      "text": "true. That's true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 972.15100125,
+      "endSec": 973.50100125,
+      "text": "let me deal with it what",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 973.50100125,
+      "endSec": 973.60100125,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 973.60100125,
+      "endSec": 973.85100125,
+      "text": "you know",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 973.85100125,
+      "endSec": 974.25100125,
+      "text": "right. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 974.25100125,
+      "endSec": 974.45100125,
+      "text": "when i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 974.45100125,
+      "endSec": 974.60100125,
+      "text": "I've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 974.60100125,
+      "endSec": 974.70100125,
+      "text": "get it",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 974.70100125,
+      "endSec": 974.95100125,
+      "text": "been on which the other,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 974.95100125,
+      "endSec": 975.10100125,
+      "text": "is which",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 975.10100125,
+      "endSec": 975.25100125,
+      "text": "I've been",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 975.25100125,
+      "endSec": 975.30100125,
+      "text": "is",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 975.30100125,
+      "endSec": 975.40100125,
+      "text": "on the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 975.40100125,
+      "endSec": 975.50100125,
+      "text": "perfectly",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 975.50100125,
+      "endSec": 975.75100125,
+      "text": "receiving end.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 975.75100125,
+      "endSec": 999.35500125,
+      "text": "fine as well like my mixing and my producing is like very much one process um when i when i'm doing both it's like it's a and i kind of think of it in terms of like it's all music making obviously you know like music making in in many ways can be problem solving a lot of the time like there's a lot of periods of of the process of making music which is like like this moment doesn't feel right to me",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 999.35500125,
+      "endSec": 999.4050012499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 999.4050012499999,
+      "endSec": 1022.45500125,
+      "text": "and trying to figure out what you know this emotional response that i'm having to the things that i'm hearing and and how to make myself feel this other you know i want to feel this and it make it feels so bad when that chorus hits because it doesn't feel this thing and like there are issues lots of issues that you can have within within a song that can be solved through either mixing or production",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1022.67300125,
+      "endSec": 1024.42300125,
+      "text": "and or both right like it's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1024.42300125,
+      "endSec": 1024.62300125,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1024.62300125,
+      "endSec": 1038.92300125,
+      "text": "like you know you have a chorus that doesn't hit it's like you could oftentimes you can mix that the elements that you have in a way that are going to make it feel as full as you want it to feel you could also add an instrument to add intensity",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1038.92300125,
+      "endSec": 1039.37300125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1039.37300125,
+      "endSec": 1039.62300125,
+      "text": "to that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1039.62300125,
+      "endSec": 1039.82300125,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1039.82300125,
+      "endSec": 1040.07300125,
+      "text": "it's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1040.07300125,
+      "endSec": 1040.27300125,
+      "text": "agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1040.27300125,
+      "endSec": 1052.01300125,
+      "text": "different tools but it's like the same kind of it's from the same tool chest like it's all it's all kind of meant to do the same things and so and the only thing that i don't i don't get into in that process is mastering which",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1052.01300125,
+      "endSec": 1052.61300125,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1052.61300125,
+      "endSec": 1066.75900125,
+      "text": "the process of mastering is something that like when i when i'm mixing a record i fully incorporate it into the mixing i i want my mastering to be as uncreative as",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1066.75900125,
+      "endSec": 1067.00900125,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1067.00900125,
+      "endSec": 1067.35900125,
+      "text": "it possibly",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1067.35900125,
+      "endSec": 1067.60900125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1067.60900125,
+      "endSec": 1068.05900125,
+      "text": "can generally",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1068.05900125,
+      "endSec": 1068.65900125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1068.65900125,
+      "endSec": 1094.80900125,
+      "text": "and that's like just the like there's again tons of people have completely different philosophies and there's so many i forget who's someone was just telling me about a record that they did where they they were like kind of they weren't totally convinced on the mixing and then like it went to mastering and it was like holy it came back and it was like incredible it was perfect and i genuinely like it doesn't make any sense to me how someone could do that because i'm like you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1095.47300125,
+      "endSec": 1097.02300125,
+      "text": "how do you make how",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1097.02300125,
+      "endSec": 1097.32300125,
+      "text": "oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1097.32300125,
+      "endSec": 1100.82300125,
+      "text": "do you make it perfect once you have all of the control",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1100.82300125,
+      "endSec": 1102.22300125,
+      "text": "yeah right i'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1102.22300125,
+      "endSec": 1103.77300125,
+      "text": "taken away from you you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1103.77300125,
+      "endSec": 1104.17300125,
+      "text": "i'll know give",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1104.17300125,
+      "endSec": 1104.22300125,
+      "text": "like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1104.22300125,
+      "endSec": 1122.92300125,
+      "text": "you i'll give you at least my my examples i please know i work with the same mastering engineer like 99 of the time i know what he's going to do and i can do it but i know he's going to do it and he has a different listening a better listening environment than i do i leave a little bit more room in all respects like master butt two buss uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1123.50500125,
+      "endSec": 1129.45500125,
+      "text": "eq i pretty much steer clear like a lot of these little things i just basically just leave that naked even",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1129.45500125,
+      "endSec": 1129.80500125,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1129.80500125,
+      "endSec": 1132.30500125,
+      "text": "my bus compression is like pretty light like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.30500125,
+      "endSec": 1132.80500125,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1132.80500125,
+      "endSec": 1140.70500125,
+      "text": "you're saying um and so i give him headroom i give him mixing room and he he knows what i like i know what he does i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1140.70500125,
+      "endSec": 1141.10500125,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1141.10500125,
+      "endSec": 1150.20100125,
+      "text": "know what his room sounds like i know what my room sounds like and so it's almost like i could i could back the lights and if when i work with people i don't trust or i don't know i'll go way further i'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1150.20100125,
+      "endSec": 1150.30100125,
+      "text": "yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1150.30100125,
+      "endSec": 1168.30100125,
+      "text": "box them into the little corner that i want them in you know but with my guy sometimes he surprises me and it's like since i produce since i you know i play all the stuff you know notice like you do like 100 of the things it's like i want to leave at least two percent for somebody else to collaborate on it a little bit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.30100125,
+      "endSec": 1173.90100125,
+      "text": "do you like ever put mastering stuff on your stuff just like wow just to get a sense of what it's going to do then",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1173.90100125,
+      "endSec": 1175.35100125,
+      "text": "totally totally they",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1175.35100125,
+      "endSec": 1192.10500125,
+      "text": "you're pretty much doing it like i i think that the truth is that like mastering is is um i don't know man i it it i go i oscillate between feeling like mastering is like i'm trying to figure out a not inflammatory way to say",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1192.10500125,
+      "endSec": 1192.30500125,
+      "text": "this do it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1192.30500125,
+      "endSec": 1192.35500125,
+      "text": "like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1192.35500125,
+      "endSec": 1194.25500125,
+      "text": "this is a podcast you want to be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1194.25500125,
+      "endSec": 1194.30500125,
+      "text": "i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1194.30500125,
+      "endSec": 1194.55500125,
+      "text": "inflammatory",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1194.55500125,
+      "endSec": 1194.65500125,
+      "text": "like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1194.65500125,
+      "endSec": 1195.20500125,
+      "text": "in a podcast",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1195.20500125,
+      "endSec": 1205.35500125,
+      "text": "a bunch of a bunch of the like wizard stuff about mastering is bullshit like is is bullshit it's meant to make",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1205.9370012499999,
+      "endSec": 1232.73700125,
+      "text": "people feel like they can't do things themselves and like it's like these special pieces of equipment or these special i think the only thing that's truly special about mastering is the room and the the person's ears it's just it's just their experience and and the room that they're working in you know they're special pieces of gear but like i would i would pretty much bet money that like any mastering engineer that you love",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1232.72100125,
+      "endSec": 1234.52100125,
+      "text": "of if you give them like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1234.52100125,
+      "endSec": 1235.0710012499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1235.0710012499999,
+      "endSec": 1239.8210012499999,
+      "text": "a fucking stock Pro Tools plugins they could probably make something happen that you're gonna love",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1239.8210012499999,
+      "endSec": 1240.0710012499999,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1240.0710012499999,
+      "endSec": 1260.17100125,
+      "text": "it's like you know like it's it's mostly about how people are using that stuff and I feel like the best thing that people can do is stick a limiter on their shit and just you know they don't have to do it the whole time but like listen to something with a limiter slammed to like to the volume that they want it to ultimately be at",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1260.27300125,
+      "endSec": 1287.42300125,
+      "text": "because the truth is like if you just if you stick whatever an l2 you know the basic l2 on your master bus and you crank it it's like it's 90 of the way to whatever your mastering engineer is going to do that that's the truth i'm not from an eq standpoint of course but like from a dynamic control standpoint like it's most of what mastering is in a dynamic control sense is very refined ways of limiting things essentially like you know and that could be through",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1287.69700125,
+      "endSec": 1291.79700125,
+      "text": "multiple stages of limiters or compressors or clipping",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1291.79700125,
+      "endSec": 1295.04700125,
+      "text": "or all these different things you're gonna make the whole thing louder like let's be realistic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1295.04700125,
+      "endSec": 1299.39700125,
+      "text": "make the whole thing louder but it's like it's not that fucking different than just checking it out to it",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1299.39700125,
+      "endSec": 1299.44700125,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1299.44700125,
+      "endSec": 1299.89700125,
+      "text": "on it it is",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1299.89700125,
+      "endSec": 1301.89700125,
+      "text": "i like i understand what you're saying though but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1301.89700125,
+      "endSec": 1303.29700125,
+      "text": "you know what i'm saying it's so it's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1303.29700125,
+      "endSec": 1317.8090012500002,
+      "text": "you're paying for the person and like and really what i'm doing is i'm paying for that gut check of like that final person that's heard my entire career arc for him to be like yo this mix is fire it's like okay great and like somebody that will tell me this sucks or like what happened to your bass and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1317.8090012500002,
+      "endSec": 1317.85900125,
+      "text": "Yes,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1317.85900125,
+      "endSec": 1320.40900125,
+      "text": "that that's a big chunk of what i'm paying for with my guitar",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1320.40900125,
+      "endSec": 1330.7090012499998,
+      "text": "that is the best. The way that I started mastering was like I would get our artists to... get budgets to pay like my heroes to master like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1330.7090012499998,
+      "endSec": 1331.2090012499998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1331.2090012499998,
+      "endSec": 1331.4590012499998,
+      "text": "mastering",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1331.4590012499998,
+      "endSec": 1331.75900125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1331.75900125,
+      "endSec": 1345.65900125,
+      "text": "heroes to master stuff and then i would just like take so deep advantage of the fact that i that i had paid them whatever three grand four grand to master this record that it felt like that entitled me to a conversation with them and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1345.65900125,
+      "endSec": 1346.15900125,
+      "text": "Exactly. We got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1346.15900125,
+      "endSec": 1346.25900125,
+      "text": "that's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1346.25900125,
+      "endSec": 1346.80900125,
+      "text": "to talk about and the mixes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1346.80900125,
+      "endSec": 1346.9590012499998,
+      "text": "i it",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1346.9590012499998,
+      "endSec": 1347.2090012499998,
+      "text": "a little bit.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1347.2090012499998,
+      "endSec": 1349.4590012499998,
+      "text": "was on the expense of the artist or the label that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1349.4590012499998,
+      "endSec": 1349.85900125,
+      "text": "Smart,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1349.85900125,
+      "endSec": 1350.15900125,
+      "text": "i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1350.15900125,
+      "endSec": 1350.35900125,
+      "text": "smart.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1350.35900125,
+      "endSec": 1356.0150012499998,
+      "text": "got to like you know just ask beg greg calbee to like tear me apart basically",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1356.0150012499998,
+      "endSec": 1356.41500125,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1356.41500125,
+      "endSec": 1356.81500125,
+      "text": "which",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1356.81500125,
+      "endSec": 1356.9650012500001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1356.9650012500001,
+      "endSec": 1369.56500125,
+      "text": "is like just tell me every little thing that you felt like wasn't right with this and the way that i really learned to master was i would hire greg either like greg calbee or ted jensen or howie weinberg just all these",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1369.56500125,
+      "endSec": 1369.61500125,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1369.61500125,
+      "endSec": 1370.16500125,
+      "text": "like super top",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1370.16500125,
+      "endSec": 1370.31500125,
+      "text": "heavy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1370.31500125,
+      "endSec": 1370.41500125,
+      "text": "tier",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1370.41500125,
+      "endSec": 1370.61500125,
+      "text": "hitter.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1370.61500125,
+      "endSec": 1370.7150012500001,
+      "text": "heavy",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1370.7150012500001,
+      "endSec": 1370.9650012500001,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1370.9650012500001,
+      "endSec": 1379.36500125,
+      "text": "hitter mastering engineers i would hire them to master these records for me and then but they're you know they're obviously well learned super expensive",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1379.88900125,
+      "endSec": 1394.33900125,
+      "text": "and at the time they were charging i think you know probably like an extra hundred bucks a track to do any alternative versions so the the mastering might be a certain amount of money and then it'd be like an extra 1500 bucks sometimes just to get instrumentals done and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1394.33900125,
+      "endSec": 1394.9390012499998,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1394.9390012499998,
+      "endSec": 1407.33900125,
+      "text": "so i would tell the artist i would say like let's spend the money on on the mastering and then don't spend the money on the instrumentals give me half of that and i'll do instrumentals i'll do i'll master the instrumentals for you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1407.34500125,
+      "endSec": 1407.59500125,
+      "text": "Totally, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1407.59500125,
+      "endSec": 1410.64500125,
+      "text": "and then I would reverse engineer their mastering to",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1410.64500125,
+      "endSec": 1411.09500125,
+      "text": "Beautiful.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1411.09500125,
+      "endSec": 1411.4950012499999,
+      "text": "do the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1411.4950012499999,
+      "endSec": 1411.54500125,
+      "text": "Such",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1411.54500125,
+      "endSec": 1411.89500125,
+      "text": "instrumentals",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1411.89500125,
+      "endSec": 1412.1950012500001,
+      "text": "a good idea.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1412.1950012500001,
+      "endSec": 1412.64500125,
+      "text": "and have",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1412.64500125,
+      "endSec": 1413.04500125,
+      "text": "Such",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1413.04500125,
+      "endSec": 1413.1950012500001,
+      "text": "to and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1413.1950012500001,
+      "endSec": 1413.59500125,
+      "text": "a good idea.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1413.59500125,
+      "endSec": 1420.31100125,
+      "text": "just force myself to like figure out what the you know it's instrumentals it's like it's got to be pretty close it doesn't have to be perfect",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1420.31100125,
+      "endSec": 1420.71100125,
+      "text": "doesn't have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1420.71100125,
+      "endSec": 1420.81100125,
+      "text": "perfect",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1420.81100125,
+      "endSec": 1421.01100125,
+      "text": "to be perfect",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1421.01100125,
+      "endSec": 1421.31100125,
+      "text": "but it's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1421.31100125,
+      "endSec": 1421.41100125,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1421.41100125,
+      "endSec": 1421.71100125,
+      "text": "like the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1421.71100125,
+      "endSec": 1423.3610012499998,
+      "text": "the stakes are not there but you you're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1423.3610012499998,
+      "endSec": 1424.1110012499998,
+      "text": "stakes are not there",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1424.1110012499998,
+      "endSec": 1429.71100125,
+      "text": "ab testing basically in between your your chain their chain the best in the world it's brilliant right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1429.71100125,
+      "endSec": 1451.64700125,
+      "text": "yes it's and just you know i would do what i think i'm supposed to do which is like stick a compressor on the master right and then and the compressor would be doing like you know whatever a decibel and a half of of reduction throughout or whatever And then I would get to the verse and all of a sudden my master was a decibel and a half louder than Greg Calbee's. And I'd be like.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1451.64700125,
+      "endSec": 1456.64700125,
+      "text": "okay so it gets to the verse and it's loud you know so that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1456.64700125,
+      "endSec": 1456.79700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1456.79700125,
+      "endSec": 1462.94700125,
+      "text": "must mean that i'm doing nothing no compression in the verse i'm doing a decibel and a half of compression in the chorus so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1462.94700125,
+      "endSec": 1463.29700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1463.29700125,
+      "endSec": 1467.89700125,
+      "text": "what it means is whatever i'm doing in the chorus he's not doing any compression on this record",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1467.89700125,
+      "endSec": 1468.19700125,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1468.19700125,
+      "endSec": 1470.39700125,
+      "text": "like just limiters or just you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1470.39700125,
+      "endSec": 1470.44700125,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1470.44700125,
+      "endSec": 1480.44700125,
+      "text": "know like he's all these things that i think he's doing i have evidence right here that he's not doing that stuff and that he's and also like i get a tom fill and and i hear his and i'm just like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1480.30500125,
+      "endSec": 1496.4050012500002,
+      "text": "it's like oh fuck like his feels so much cleaner and i'm like oh he took all the low end out of the sides so when my toms go there it kind of centers the low and like all these things you can kind of reverse engineered just by hearing this stuff so yeah that was kind of my like unofficial educate like i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1496.4050012500002,
+      "endSec": 1496.80500125,
+      "text": "That's great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1496.80500125,
+      "endSec": 1500.9050012500002,
+      "text": "never interned under a mastering engineer or anything like that i just kind of figured it out",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1500.9050012500002,
+      "endSec": 1509.8630012499998,
+      "text": "Well, that goes back to the game staging conversation of, you know. Like, okay, I have this much room and I've overfilled it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1510.38500125,
+      "endSec": 1510.38500125,
+      "text": "Yes.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1510.38500125,
+      "endSec": 1522.58500125,
+      "text": "Yeah, and now everything's all screwed up and I basically have to start over because it's all messed up versus now I have a process. Now I build it around this thing. And guess what? Now it's easier to produce because you understand where things can be placed. You understand how much room you have.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1522.58500125,
+      "endSec": 1522.63500125,
+      "text": "Sure.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1522.63500125,
+      "endSec": 1536.7850012499998,
+      "text": "You're like, I can fill this whole room with cement now. But before I had the scaffolding, I had no idea that this space even existed or but then it also applies to unique creative challenges like the live situation is.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1536.7850012499998,
+      "endSec": 1550.3870012500001,
+      "text": "you're honing that way of thinking and now you're applying it in not just mastering but you're applying it across all of these unpredictable challenges just like you're saying that that musical problem problem solving is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1550.3870012500001,
+      "endSec": 1550.6370012500001,
+      "text": "Hmm.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1550.6370012500001,
+      "endSec": 1557.23700125,
+      "text": "like you're developing your taste you're developing your ability to apply yourself to whatever problem arises and that's really cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1557.23700125,
+      "endSec": 1557.33700125,
+      "text": "Sure.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1557.33700125,
+      "endSec": 1557.58700125,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1557.58700125,
+      "endSec": 1559.4370012499999,
+      "text": "Yeah, that makes total sense.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1559.4370012499999,
+      "endSec": 1563.84300125,
+      "text": "wanted to ask about fearless flyers which did you work on with With Fearless I Flyers.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1563.84300125,
+      "endSec": 1566.09300125,
+      "text": "did Fearless Flyers 4.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1566.29300125,
+      "endSec": 1566.74300125,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1566.9430012500002,
+      "endSec": 1569.99300125,
+      "text": "Going to be working on the new one a bit as well.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1569.99300125,
+      "endSec": 1570.09300125,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1570.09300125,
+      "endSec": 1571.4430012500002,
+      "text": "I don't know if anything is announced.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1571.4430012500002,
+      "endSec": 1571.99300125,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1572.09300125,
+      "endSec": 1575.49300125,
+      "text": "But whenever something comes out, I'll be working on that too.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1575.49300125,
+      "endSec": 1579.04300125,
+      "text": "Very, very cool. Very, very cool. Recording, mixing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1579.1640025,
+      "endSec": 1582.2640025,
+      "text": "I'm not recording. I'm going to be mastering the new one.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1582.3140025,
+      "endSec": 1583.0640025,
+      "text": "Mastering it awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1583.0640025,
+      "endSec": 1583.5640025,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1584.1340025,
+      "endSec": 1588.6340025,
+      "text": "It's really exciting. Really love Nate Smith's drumming in particular.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1589.3340025,
+      "endSec": 1590.2340024999999,
+      "text": "monster yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1590.2340024999999,
+      "endSec": 1601.3840025,
+      "text": "Absolutely magical. I wanted to ask you about that many transients for the listeners transient attack, whatever. There's so much going on in that music and everything's important.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1602.2840025,
+      "endSec": 1602.4840024999999,
+      "text": "yes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1602.4840024999999,
+      "endSec": 1607.3840025,
+      "text": "Yeah, I just would love for you to opine on that just a little bit like, what's that like?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1607.3840025,
+      "endSec": 1612.0000025,
+      "text": "yeah yeah it's how all of the instruments are like But like kind of transient,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1612.0000025,
+      "endSec": 1612.1000025,
+      "text": "everything",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1612.1000025,
+      "endSec": 1614.8000025,
+      "text": "right? Because Nate is hyper transient in himself.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1614.8000025,
+      "endSec": 1636.9500025,
+      "text": "exactly and then you've got like cory doing like intense funk everybody's playing a bunch of notes and they're all important and they're all pretty dry and i just feel like that creates such an interesting modern pop problem because like i i could picture how you would do that in like the 70s or something but then applying it to digital audio where everything is is pristine or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1636.9660025,
+      "endSec": 1644.9660025,
+      "text": "Or I'm just curious how that works. Are things being bounced down to tape? What is the blend of analog digital? How are you dealing with like instrumental music that's just seems",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1644.9660025,
+      "endSec": 1645.3160025,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1645.3160025,
+      "endSec": 1646.2160025,
+      "text": "like a challenge.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.2160025,
+      "endSec": 1662.7260025,
+      "text": "So the Fearless Flyers record, that record came from me working on that record came from two records that I did a record called Anyways by May Earlywine. She's like an incredible singer songwriter, just just amazing. And it was a it was a record with her and Woody Goss who when Woody plays. like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1662.7260025,
+      "endSec": 1662.7260025,
+      "text": "Awesome. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1662.7260025,
+      "endSec": 1663.0760025,
+      "text": "she is",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1663.0760025,
+      "endSec": 1663.2260025,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1663.2260025,
+      "endSec": 1663.4760025,
+      "text": "um a",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1663.4760025,
+      "endSec": 1663.9260024999999,
+      "text": "I'll go listen",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1663.9260024999999,
+      "endSec": 1664.0760025,
+      "text": "total throwback",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1664.0760025,
+      "endSec": 1664.2760025,
+      "text": "to it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1664.2760025,
+      "endSec": 1668.4760025,
+      "text": "fantastic actually she just dropped a record that's that's produced by Theo uh",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1668.4760025,
+      "endSec": 1668.5760025,
+      "text": "Hey,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1668.5760025,
+      "endSec": 1668.7760025,
+      "text": "that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1668.7760025,
+      "endSec": 1668.8760025,
+      "text": "sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1668.8760025,
+      "endSec": 1669.1260025,
+      "text": "time um",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1669.1260025,
+      "endSec": 1669.7760025,
+      "text": "Awesome. Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1669.7760025,
+      "endSec": 1677.1260025,
+      "text": "so she's she's killing but but I did a record with her and I did a record with Woody that was like called a Wolfie Christmas that was kind",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1677.1260025,
+      "endSec": 1677.1760024999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1677.1760024999999,
+      "endSec": 1677.6260025,
+      "text": "of like Okay. a",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1677.6260025,
+      "endSec": 1678.6760024999999,
+      "text": "I heard this. Yeah. I heard this.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1678.6760024999999,
+      "endSec": 1686.7260025,
+      "text": "yeah it was like our our version of like Vince Giraldi Peanuts Christmas music both records we did live to uh a track tape",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1686.7260025,
+      "endSec": 1686.9260024999999,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1686.9260024999999,
+      "endSec": 1687.7260025,
+      "text": "and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1687.7260025,
+      "endSec": 1688.1260025,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1688.1260025,
+      "endSec": 1696.3300024999999,
+      "text": "we both of them we did it in hyper for restrictive actually i say a track but my a track one of the tracks is busted on so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1696.3300024999999,
+      "endSec": 1696.3800025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1696.3800025,
+      "endSec": 1718.4300025,
+      "text": "it's that really seven track seven track tape and we were kind of purposefully making that process restrictive and like you know the drums were of two drum mics that would get bus down to one channel and i'd have one channel that was all the drums and and mono piano because we didn't have enough channels to do stereo piano and it was just like stuff like that to just just make",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1718.8220025,
+      "endSec": 1726.7220025,
+      "text": "make things interesting and and also like make our process simplified the result was like everything came together so easily for",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1726.7220025,
+      "endSec": 1727.4220025,
+      "text": "Cool. us",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1727.4220025,
+      "endSec": 1727.6220025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1727.6220025,
+      "endSec": 1744.7220025,
+      "text": "right there's something about uh simplifying all this stuff and also of the commonality of everything going to the same tape machine and being able to hit tape hard and all this stuff that like just really made that experience so good for us and so jack heard those two records and was like okay i want to have something",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1744.8380025,
+      "endSec": 1759.3380025,
+      "text": "like this involved in our in our world so based off of that he's like whatever you did to those records can i send you a fearless flyers record and can you do what you did to those records to the flyers right Yeah and so that's exactly what i did he recorded that at the blue note",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1759.7820025,
+      "endSec": 1759.7820025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1759.7820025,
+      "endSec": 1760.4320025,
+      "text": "in new york",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1760.4320025,
+      "endSec": 1760.5320025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1760.5320025,
+      "endSec": 1770.9820025,
+      "text": "and live guy recorded and then i took those tracks it was more than seven tracks obviously but i took them and ran them seven tracks at a time through that through",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1770.9820025,
+      "endSec": 1771.4320025,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1771.4320025,
+      "endSec": 1773.5820025,
+      "text": "that a track machine essentially",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1773.5820025,
+      "endSec": 1773.8820025,
+      "text": "That's so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1773.8820025,
+      "endSec": 1774.1320025,
+      "text": "gave",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1774.1320025,
+      "endSec": 1774.3820025,
+      "text": "good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1774.3820025,
+      "endSec": 1775.6320025,
+      "text": "it exactly that thing",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1775.6320025,
+      "endSec": 1775.8820025,
+      "text": "How'd",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1775.8820025,
+      "endSec": 1776.2320025,
+      "text": "there's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1776.2320025,
+      "endSec": 1777.8320025,
+      "text": "you pick which like seven? How'd you pick which seven?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1777.8320025,
+      "endSec": 1783.0200025,
+      "text": "admittedly i was on more than seven i think i probably They ended up on 14 tracks",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1783.0200025,
+      "endSec": 1783.0700025,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1783.0700025,
+      "endSec": 1783.5700025,
+      "text": "on that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1783.5700025,
+      "endSec": 1783.7200025,
+      "text": "okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1783.7200025,
+      "endSec": 1783.7700025,
+      "text": "record",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1783.7700025,
+      "endSec": 1784.0200025,
+      "text": "okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1784.0200025,
+      "endSec": 1784.3200025,
+      "text": "Yes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1784.3200025,
+      "endSec": 1784.6700025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1784.6700025,
+      "endSec": 1784.7200025,
+      "text": "I",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1784.7200025,
+      "endSec": 1784.9200025,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1784.9200025,
+      "endSec": 1794.1700025,
+      "text": "think the drums were seven the thing that I can't do is like the tape machine's not perfect So anything that's a direct phase issue. I can't really",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1794.1700025,
+      "endSec": 1795.6200025,
+      "text": "Could you explain to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1795.6200025,
+      "endSec": 1795.8700025,
+      "text": "Yes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1795.8700025,
+      "endSec": 1804.5200025,
+      "text": "listeners about just the craziness that is drum microphones and what phase is and like how all of that has to go into your",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1804.5200025,
+      "endSec": 1804.5700025,
+      "text": "Oh,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1804.5700025,
+      "endSec": 1804.8200025,
+      "text": "mind for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1804.8200025,
+      "endSec": 1804.9700025,
+      "text": "I could",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1804.9700025,
+      "endSec": 1805.0700025,
+      "text": "mixing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1805.0700025,
+      "endSec": 1807.7500025,
+      "text": "I could talk forever about it. It's so So",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1807.7500025,
+      "endSec": 1809.0500025,
+      "text": "You got maximum five minutes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1809.0500025,
+      "endSec": 1809.2000025,
+      "text": "please,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1809.2000025,
+      "endSec": 1810.5000025,
+      "text": "Let's keep this tight.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1810.9000025,
+      "endSec": 1834.3000025,
+      "text": "please stop me. The basic concept of phase is just how multiple microphones work together, right? The simplest is like two microphones on the same source. You have two microphones on a kick drum, for instance, and the microphones are going to be slightly different, the waveforms that come from them based on the place that the mics are and based on the polarity, like when the kick drum hits whether the...",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1834.3000025,
+      "endSec": 1856.0320025,
+      "text": "The first arc of voltage is either positive or negative. Based on a few of those factors, when a kick drum hits and you have two microphones on it, they are either working together to move air in the same direction at the same time, or they're in opposite directions to move air and they are effectively fighting with each other.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1856.0320025,
+      "endSec": 1856.4820025,
+      "text": "Like noise",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1856.4820025,
+      "endSec": 1856.6820025,
+      "text": "Either",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1856.6820025,
+      "endSec": 1856.8820025,
+      "text": "-cancelling",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1856.8820025,
+      "endSec": 1857.1320025,
+      "text": "like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1857.1320025,
+      "endSec": 1857.3320024999998,
+      "text": "headphones.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1857.3320024999998,
+      "endSec": 1887.6500025,
+      "text": "noise, exactly like noise canceling headphones. It's they're either doing that. that within two speakers like they're either doing that within the air and messing with your it kind of has a sound that is like a off-putting or they are doing it within voltages either like in analog settings or in digital settings where they fight with each other and whatever the outcome of the fight is comes out of the speakers and usually sounds substantially shittier or thinner or less present because of the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1888.0700025,
+      "endSec": 1911.0200025,
+      "text": "fact that these microphones are not moving air in the same direction at the same time that's the basic concept and when you're recording a drum set with you know in this case whatever seven microphones but often 10 20 microphones sometimes maximizing a huge part of getting drums to sound great is making it so that when the important elements of the drum set hit",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1911.8140025,
+      "endSec": 1930.9640024999999,
+      "text": "As many microphones as possible are trying to work together to move air in the same direction at the same time. And that can be a kind of challenging process because moving a mic a couple inches can sometimes completely change what that equation is. In the case of me dumping these drums to tape,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1930.9640024999999,
+      "endSec": 1931.2140024999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1931.2140024999999,
+      "endSec": 1937.9640024999999,
+      "text": "the phase issues are less so of like exactly, you know, the relationships between the mics.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1937.9640024999999,
+      "endSec": 1965.4680025,
+      "text": "and more so about if you take two microphones that are meant to be the same sound source and you have the time of them moving slightly which is what happens on a tape machine right a tape machine even if you have a really really great motor there is slight variances in terms of the speed the speed is basically constantly getting slightly slower and then catching up and getting slim so usually you get to the finish line at roughly the same",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1965.5100025,
+      "endSec": 1988.3600025,
+      "text": "time but it generally has these slight variances and usually those slight variances don't really matter because you have one tape machine and everything goes on that one tape machine and so even though there's a little bit of variances it all happens together so it doesn't you don't notice it doesn't really matter but if you take one overhead on one tape machine and another overhead on another tape machine",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 1989.1260025,
+      "endSec": 2017.0260025,
+      "text": "those variances are not going to happen together and what's going to happen is you're going to get what is essentially a phaser right and that's like or a flanger where the first flanging came from is people taking exactly the same recording sticking it on two tape machines trying to get it as close as possible where they play back at exactly the same time and then they just naturally slowly get a tiny bit out of phase with each other and start to do these you know combs",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2016.9020025,
+      "endSec": 2020.0520025,
+      "text": "home filtering resonance sweep sweepy stuff that's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2020.0520025,
+      "endSec": 2020.5520025,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2020.5520025,
+      "endSec": 2021.3020025,
+      "text": "the basics of of",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2021.3020025,
+      "endSec": 2021.8020025,
+      "text": "That's a great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2021.8020025,
+      "endSec": 2022.1020025,
+      "text": "what so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2022.1020025,
+      "endSec": 2022.3520025,
+      "text": "answer.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2022.3520025,
+      "endSec": 2022.5020025,
+      "text": "that's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2022.5020025,
+      "endSec": 2022.9520025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2022.9520025,
+      "endSec": 2025.2520025,
+      "text": "the drums all had to go to one tape",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2025.2520025,
+      "endSec": 2025.6020025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2025.6020025,
+      "endSec": 2026.2520025,
+      "text": "machine essentially that's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2026.2520025,
+      "endSec": 2027.1520025,
+      "text": "Yeah. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2027.1520025,
+      "endSec": 2036.3020025,
+      "text": "a super long answer for like the drums had to had to be on seven tracks and then i think the rest of the band was on another seven seven tracks i believe so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2036.3020025,
+      "endSec": 2036.8020025,
+      "text": "That's,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2036.8020025,
+      "endSec": 2037.6020025,
+      "text": "i didn't answer your",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2037.6020025,
+      "endSec": 2037.6520025,
+      "text": "no,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2037.6520025,
+      "endSec": 2038.1020025,
+      "text": "question of",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2038.1020025,
+      "endSec": 2039.2020025,
+      "text": "but you did in part.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.2020025,
+      "endSec": 2039.9520025,
+      "text": "transient stuff yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2039.9520025,
+      "endSec": 2052.3840025,
+      "text": "Tape, what tape can do to transients can be very. That's very pleasant and help wrangle some of that just through the magic of that saturation and the ways that slamming into tape seems to help",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2052.3840025,
+      "endSec": 2073.0800025,
+      "text": "it's it's it's really interesting because like it's all the previous flyers records and all the previous wolf Vulfpeck records pretty much every single one was mixed by jack stratton and he jack jack is a great mixer and has a really really unique style of you know it's part of what people love about those bands is the way that those records sound.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2073.1300025,
+      "endSec": 2073.2300025,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2073.2300025,
+      "endSec": 2073.5300025,
+      "text": "We",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2073.5300025,
+      "endSec": 2073.6800025000002,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2073.6800025000002,
+      "endSec": 2082.1420024999998,
+      "text": "went into both the Flyers record and the Vulfpeck record with the intention of not having it exactly that like there's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2082.1420024999998,
+      "endSec": 2104.9440025,
+      "text": "Yeah, a yeah. reason that he hired me to do it right and it was just trying to do something different for these records and the way that his records feel and the way that his transients feel like everything feels kind of squashed in a cool way and all the dynamics are really really intensely controlled like you know that's the wolf compressor that he that he uses a bunch it's so intense the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2104.9440025,
+      "endSec": 2105.4440025,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2105.4440025,
+      "endSec": 2128.9940025,
+      "text": "compression which is is part of what makes it really unique and cool you stick that on a snare drum every single snare drum is exactly the same volume basically you can have a 20 decibel difference in terms of how you're playing it and all those things are basically the same volume right and that's what makes it so intimate and interesting and and unique sounding is like that compression is controlling those dynamics in this intense way",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2129.2220024999997,
+      "endSec": 2133.7220024999997,
+      "text": "but the records that he was like kind of referencing for like how he wanted you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2133.7220024999997,
+      "endSec": 2133.8220025,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2133.8220025,
+      "endSec": 2148.5620025,
+      "text": "know these two new records to feel was a bunch of these records that like obviously were built before that compressor existed but also were made at a time when like compression was just less of a trend in particularly",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2148.5620025,
+      "endSec": 2148.8120025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2148.8120025,
+      "endSec": 2149.6620025,
+      "text": "in drum sounds",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2149.6620025,
+      "endSec": 2149.7620025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2149.7620025,
+      "endSec": 2155.9620025,
+      "text": "like it i think on the fearless flyers he was listening to a bunch of um george benson breathe",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2155.9620025,
+      "endSec": 2156.0620025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2156.0620025,
+      "endSec": 2157.2120025,
+      "text": "right which",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2157.2120025,
+      "endSec": 2157.4620025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2157.4620025,
+      "endSec": 2157.8120025,
+      "text": "is like such",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2157.8120025,
+      "endSec": 2158.0620025,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2158.0620025,
+      "endSec": 2158.7120025,
+      "text": "a great sounding",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2158.7120025,
+      "endSec": 2158.9120025,
+      "text": "For",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2158.9120025,
+      "endSec": 2159.0120025,
+      "text": "such",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2159.0120025,
+      "endSec": 2159.2120025,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2159.2120025,
+      "endSec": 2160.2620025,
+      "text": "a great sounding record um",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2160.2620025,
+      "endSec": 2160.6620025,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2160.6620025,
+      "endSec": 2165.6120025,
+      "text": "but it's it was i believe it was recorded by um and mixed by al schmidt who's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2165.6120025,
+      "endSec": 2166.0120025,
+      "text": "Really?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2166.0120025,
+      "endSec": 2166.2620025,
+      "text": "like yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2166.2620025,
+      "endSec": 2167.0120025,
+      "text": "Oh my God.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2167.0120025,
+      "endSec": 2172.0120025,
+      "text": "who's like you know he's like the big band guy Yeah, like yeah. he's like compression is not",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2172.1660025,
+      "endSec": 2172.1660025,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2172.1660025,
+      "endSec": 2173.9660025,
+      "text": "what he's known for at all",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2173.9660025,
+      "endSec": 2174.0160025,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2174.0160025,
+      "endSec": 2174.4160025,
+      "text": "and",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2174.4160025,
+      "endSec": 2174.6160025,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2174.6160025,
+      "endSec": 2183.5160025,
+      "text": "you listen to those records and they don't feel very compressed but i chose to like have my tape machine kind of be my compressor right",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2183.5160025,
+      "endSec": 2183.5660024999997,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2183.5660024999997,
+      "endSec": 2199.6700025,
+      "text": "and like even though tape compression is called compression it's a really different process than compression right and it and it it it does shape the transients but in a very very different way it does not change the character it can make it feel like it's like you're listening to a different song",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2199.6700025,
+      "endSec": 2199.9700025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2199.9700025,
+      "endSec": 2200.3200024999996,
+      "text": "even you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2200.3200024999996,
+      "endSec": 2200.5700024999996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2200.5700024999996,
+      "endSec": 2206.8200024999996,
+      "text": "know what i mean like it's going to add this urgency that that like it really really changes the intention of",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2206.8200024999996,
+      "endSec": 2207.2700025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2207.2700025,
+      "endSec": 2217.1700025,
+      "text": "the player in a very um sometimes incredibly compelling way um but in a way that like i don't you don't really hear on some of those older records",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2217.1700025,
+      "endSec": 2217.6200025,
+      "text": "No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2217.6200025,
+      "endSec": 2227.1580025,
+      "text": "and that you know that's part of the genius of of jack is like making the feeling of nostalgia while using almost none of the tools of",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2227.1580025,
+      "endSec": 2227.4580025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2227.4580025,
+      "endSec": 2227.7580024999997,
+      "text": "what",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2227.7580024999997,
+      "endSec": 2227.9580025,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2227.9580025,
+      "endSec": 2228.1580025,
+      "text": "made",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2228.1580025,
+      "endSec": 2228.6080025,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2228.6080025,
+      "endSec": 2229.2580024999997,
+      "text": "those records sound",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2229.2580024999997,
+      "endSec": 2229.5580025,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2229.5580025,
+      "endSec": 2252.7980024999997,
+      "text": "like it's almost like he's just willing this feeling of nostalgia just through through pure aesthetic but it's like all of the tools and choices are are totally unique to him like they're not they're not 70s choices it's just the way that he is hearing that stuff that makes it like a cartoon version of like a memory of what record sounded like in the 70s or something it's like the way that way that he mixes.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2252.8480025,
+      "endSec": 2271.9980025,
+      "text": "Yeah. Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot, dot, dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2271.9980025,
+      "endSec": 2280.8114188424124,
+      "text": "Under there, it says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms, all that stuff. stuff to share it out with the world.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2280.8114188424124,
+      "endSec": 2297.2340025,
+      "text": "I know that it's a lot to ask, but if you could please, please, please, just please just hit those three dots and then a five star. It would really help us out and helps us, you know, get the word out and spread the love of music. So thank you. If you're listening on YouTube, you know what to do. Like, subscribe, all that good stuff. Thank you so much and here's the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2297.3340024999998,
+      "endSec": 2307.2080025,
+      "text": "So regardless like he's doing this like this memory of that and like i'm kind of doing like a memory of what he does like i'm",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2307.2080025,
+      "endSec": 2307.6080025,
+      "text": "Yeah, yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2307.6080025,
+      "endSec": 2325.7700025,
+      "text": "trying to make something that like you don't notice that i'm using completely different tools than what he does but still gives the feeling of like this Vulfpeck universe this fearless flyers universe um yeah. so tape the tape saturation was like everything it was all of it basically most of what I was doing was tape saturation",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2325.9700025,
+      "endSec": 2333.5280025,
+      "text": "Yeah. And I love how you're bringing in that Al Schmidt kind of ethos all the way back to all the volume writing. yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2333.5280025,
+      "endSec": 2333.7780025,
+      "text": "a",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2333.7780025,
+      "endSec": 2334.2780025,
+      "text": "because i 100 that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2334.2780025,
+      "endSec": 2334.9780025,
+      "text": "it's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2334.9780025,
+      "endSec": 2337.1280025,
+      "text": "like the number one old school thing is just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2337.1280025,
+      "endSec": 2337.2780025,
+      "text": "the number",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2337.2780025,
+      "endSec": 2337.3780025,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2337.3780025,
+      "endSec": 2347.2280025,
+      "text": "and it's you know it's not out of i didn't want to to be clear i if i didn't have to i if i could have compressed that shit i would have it wasn't because i wanted",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2347.2280025,
+      "endSec": 2347.4280025,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2347.4280025,
+      "endSec": 2347.6780025,
+      "text": "to do",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2347.6780025,
+      "endSec": 2347.9780025,
+      "text": "a it lot",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2347.9780025,
+      "endSec": 2348.0780025,
+      "text": "it was",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2348.0780025,
+      "endSec": 2348.1780025,
+      "text": "more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2348.1780025,
+      "endSec": 2348.2780025,
+      "text": "just",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2348.2780025,
+      "endSec": 2348.5780025,
+      "text": "work",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2348.5780025,
+      "endSec": 2356.1780025,
+      "text": "it was so much more work it was i i must have went through i spent days volume like truly",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2356.1780025,
+      "endSec": 2357.5780025,
+      "text": "yeah yeah i believe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2357.5780025,
+      "endSec": 2357.6780025,
+      "text": "i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2357.6780025,
+      "endSec": 2357.8780025,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2357.8780025,
+      "endSec": 2364.1020025,
+      "text": "spent a full day the first thing i did was i booked out my studio and i spent a full day",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2367.0030037499996,
+      "endSec": 2382.45300375,
+      "text": "every bass mostly vocals but like all the other instruments a bit as well to take like i i did tape transfer i mixed the project in pro tools but i did tape transfers first thing i did was dumped everything on the tape and i did volume rides everything on the way",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2382.45300375,
+      "endSec": 2382.5030037499996,
+      "text": "On",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.5030037499996,
+      "endSec": 2382.80300375,
+      "text": "to",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2382.80300375,
+      "endSec": 2382.95300375,
+      "text": "the way",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.95300375,
+      "endSec": 2383.1030037499995,
+      "text": "tape",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2383.1030037499995,
+      "endSec": 2383.1530037499997,
+      "text": "in.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2383.1530037499997,
+      "endSec": 2395.0430037499996,
+      "text": "so i like on the way in i did all these volume rides because i wanted to because i mean that's that's like where the volume riding kind of originates from is like people having to control the way that you know That you have",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2395.0430037499996,
+      "endSec": 2395.2930037499996,
+      "text": "makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2395.2930037499996,
+      "endSec": 2412.1930037499997,
+      "text": "a if you have a singer and their verse is 15 decibels quieter than their chorus and you're using Neve pre's that are staged you know it's like it's not really possible so you sit there with a fader and if you just if you just record it as is and you",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2412.95500375,
+      "endSec": 2428.45500375,
+      "text": "compress it after you've recorded it it's like you end up with a noise floor that's 15 decibels louder in the verse than it is in the chorus and you end up with a chorus probably that is completely distorting the tape machine and a verse that's like not even touching it like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2428.45500375,
+      "endSec": 2428.5550037499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2428.5550037499997,
+      "endSec": 2439.61100375,
+      "text": "it's just like the dynamics are so you know so much more of a concern and and that's also my concern on this record was like I'm I'm I'm using a tape machine without out noise reduction so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2439.61100375,
+      "endSec": 2440.0610037499996,
+      "text": "and it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.0610037499996,
+      "endSec": 2440.6610037499995,
+      "text": "it's like i need",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2440.6610037499995,
+      "endSec": 2440.86100375,
+      "text": "live",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.86100375,
+      "endSec": 2441.7110037499997,
+      "text": "to deal with that yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2441.7110037499997,
+      "endSec": 2448.3110037499996,
+      "text": "so you have more dynamics like when i'm when i'm in the studio i lock in and my dynamics are pretty tight because i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2448.3110037499996,
+      "endSec": 2448.4610037499997,
+      "text": "that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2448.4610037499997,
+      "endSec": 2454.1610037499995,
+      "text": "know i understand like down the road i am going to create all these problems if i'm blowing my preamps or whatever",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.1610037499995,
+      "endSec": 2454.2110037499997,
+      "text": "that's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2454.2110037499997,
+      "endSec": 2454.86100375,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.86100375,
+      "endSec": 2461.9610037499997,
+      "text": "the amazing thing of you mixing mixing and playing all this stuff yourself is like you you deal with your own problems so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2461.9610037499997,
+      "endSec": 2462.5610037499996,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2462.5610037499996,
+      "endSec": 2465.58900375,
+      "text": "you have to It completely changes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2465.58900375,
+      "endSec": 2465.6390037499996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2465.6390037499996,
+      "endSec": 2468.33900375,
+      "text": "the way that you play as an instrumentalist,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2468.33900375,
+      "endSec": 2468.6390037499996,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2468.6390037499996,
+      "endSec": 2468.8890037499996,
+      "text": "100%.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2468.8890037499996,
+      "endSec": 2472.98900375,
+      "text": "totally. But then when you get live, you can't really like do all of that anymore.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2472.98900375,
+      "endSec": 2473.23900375,
+      "text": "It's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2473.23900375,
+      "endSec": 2473.5390037499997,
+      "text": "You're trying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2473.5390037499997,
+      "endSec": 2473.73900375,
+      "text": "your fight",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2473.73900375,
+      "endSec": 2473.8890037499996,
+      "text": "to...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2473.8890037499996,
+      "endSec": 2477.7530037499996,
+      "text": "for your life out there. you're absolutely man",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2477.7530037499996,
+      "endSec": 2478.1530037499997,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2478.1530037499997,
+      "endSec": 2503.30300375,
+      "text": "yeah it's the the the like particularly the vocals like it's and and also you know handheld mic like if you're um if you have a really sensitive u47 and you're a foot away from it and you move a couple inches further or closer like the change in volume is not that dramatic and the change in proximity effect like how much low end is in the voice is not that dramatic",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2503.45100375,
+      "endSec": 2508.4010037499997,
+      "text": "and but if you have these handheld mics like you're eating the mic that's a different sound",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2508.4010037499997,
+      "endSec": 2509.0010037499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2509.0010037499997,
+      "endSec": 2535.5390037499997,
+      "text": "than if you're three feet away and and like it's the the record is all every all of it all of the above you know everyone everyone's doing everything because they're putting on a performance some of the only compression that i'm doing on those vocals is multiband compression i'm doing a little bit of multiband stuff just to deal with the fact that the proximity effect is so variant in live vocals i",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2535.5390037499997,
+      "endSec": 2535.83900375,
+      "text": "Right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2535.83900375,
+      "endSec": 2551.33900375,
+      "text": "i find that that like particular if you want live vocals you're really trying to make them sound like a record it i haven't found really another way to deal with it other than multiband compression because it's like the the the amount of low end is like sometimes it's like eight decibels louder",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2551.33900375,
+      "endSec": 2551.48900375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2551.48900375,
+      "endSec": 2558.22300375,
+      "text": "in a certain section than it is in another just because of you know within a word or you know they're they're doing exactly",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2558.22300375,
+      "endSec": 2558.4230037499997,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2558.4230037499997,
+      "endSec": 2558.5730037499998,
+      "text": "the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2558.5730037499998,
+      "endSec": 2558.6730037499997,
+      "text": "sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2558.6730037499997,
+      "endSec": 2566.5730037499998,
+      "text": "right thing which is like working the mic but it's like that creates all kinds of other variances in terms of the like frequency makeup of a vocal track yes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2566.5730037499998,
+      "endSec": 2577.47300375,
+      "text": "and those are the things that can pull you out of a mix in the same way watching a movie they drop a frame or the coloring is wrong or whatever you suddenly realize oh no they're acting this isn't real uh yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2577.47300375,
+      "endSec": 2594.5190037499997,
+      "text": "yes it's yeah you get you get one thing that is like oh this is a microphone this isn't this isn't someone singing straight to me this is someone singing to a microphone and then that is being projected to me and like generally I want direct injection of most of those like I'm",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2594.5190037499997,
+      "endSec": 2594.7190037499995,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2594.7190037499995,
+      "endSec": 2601.6190037499996,
+      "text": "I'm trying to take the process out of it and just make it feel like someone's in your head uh you know",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2601.6190037499996,
+      "endSec": 2601.66900375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2601.66900375,
+      "endSec": 2602.06900375,
+      "text": "yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2602.06900375,
+      "endSec": 2618.2930037499996,
+      "text": "Love that. Love that. Great place for us to pivot to your personal music and kind of your production. like beyond obviously these Vulfpeck records fear fire records that's super exciting and really i'm sure a lot of listeners are super excited about how you kind of took that torch and what you what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2618.2930037499996,
+      "endSec": 2618.49300375,
+      "text": "uh",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2618.49300375,
+      "endSec": 2625.8930037499995,
+      "text": "you made of it how do you how do you apply and how does that contrast with what you do for for yourself for your own music and then also in your your production world",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2626.2930037499996,
+      "endSec": 2634.64500375,
+      "text": "yeah so i mean i'm not a singer so i what i consider to be my music is generally music like projects that i'm co-writing thing um",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2634.64500375,
+      "endSec": 2634.89500375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2634.89500375,
+      "endSec": 2659.39500375,
+      "text": "i i usually am taking some ownership with my partner uh is a singer jennifer hall who is like that's that's my biggest musical outlet right now that i like i consider to be my music is is that stuff right we we write all the music together i produce all of it i play most of the instruments on that stuff a few hired guns but it's mostly just like um just the two of us sitting in a room and making making",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2659.39500375,
+      "endSec": 2659.74500375,
+      "text": "Beautiful.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2659.74500375,
+      "endSec": 2674.29900375,
+      "text": "uh her records which which she's she's incredible and and and and her music is like this kind of indie pop stuff that is that is super super cool you know i have a couple other like projects that i'm potentially putting my name",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2674.29900375,
+      "endSec": 2674.3490037499996,
+      "text": "Ooh!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2674.3490037499996,
+      "endSec": 2677.89900375,
+      "text": "on possibly i've never put anything out with my name on That's on",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2677.89900375,
+      "endSec": 2678.0990037499996,
+      "text": "exciting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2678.0990037499996,
+      "endSec": 2681.19900375,
+      "text": "it uh woody goss and i are working on like a duo record",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2681.19900375,
+      "endSec": 2681.29900375,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2681.29900375,
+      "endSec": 2701.4070037499996,
+      "text": "right now that Amazing. i think might might end up being like a name name project it's it's yet to be either album or a bunch of single we we don't exactly know what we're doing but we're making like instrumental music outside of that i i produce a ton of records i would say about half of what i do is is mixing and mastering and half of what i do is is like producing producing records for artists",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2701.4070037499996,
+      "endSec": 2701.75700375,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2701.75700375,
+      "endSec": 2724.91300375,
+      "text": "and that varies pretty immensely as far as like what that means and for a bunch of artists that means the studio that i'm in right now is the studio in my house which is like a smaller production studio and then i have a studio that i work at in town called rax tracks recording which is like a chicago staple it's been here for 30 plus years um and i've been there for for more than half of that about",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2724.91300375,
+      "endSec": 2725.41300375,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2725.41300375,
+      "endSec": 2727.76300375,
+      "text": "six 16 17 years i've been at that studio",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2727.76300375,
+      "endSec": 2727.9630037499996,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2727.9630037499996,
+      "endSec": 2751.4630037499996,
+      "text": "artists come to either of those places and sometimes it is just us artists with a song you know voice memo or something like that and we just make the song whatever that means right so sometimes that's me playing all the instruments sometimes it's me and the artist playing a bunch of instruments sometimes it's us hiring a band and and vibing off of what everyone's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2751.3230037499998,
+      "endSec": 2758.9230037499997,
+      "text": "is bringing or or sometimes it is us making all the music in here and then replacing things with a live drummer you know it's like there's",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2758.9230037499997,
+      "endSec": 2759.0730037499998,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2759.0730037499998,
+      "endSec": 2759.3230037499998,
+      "text": "so",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2759.3230037499998,
+      "endSec": 2759.47300375,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2759.47300375,
+      "endSec": 2781.81700375,
+      "text": "many different processes most of the time that brand of production that i do is this kind of like free we're just here in a room making music and whatever the fuck that means is what we're what we're doing right now and and it's there's no restrictions as far as like we're trying to get this person on it's like this oftentimes it's it's so Uh, there's a ton of records that I do that for.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2781.81700375,
+      "endSec": 2782.16700375,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2782.16700375,
+      "endSec": 2801.06700375,
+      "text": "Um, and then there's also records that I do that are, are, um, a band, you know, established a band or an artist that has a band that they play with or something like that, um, or already has parts. And in that role, I'm like kind of a curator and aesthetic guide.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2801.2670037499997,
+      "endSec": 2801.7670037499997,
+      "text": "Like Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2801.7670037499997,
+      "endSec": 2806.1710037499997,
+      "text": "I'm kind of like trying to help if there is a vision for the record, trying to help shepherd it. it",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2806.1710037499997,
+      "endSec": 2812.0210037499996,
+      "text": "Yes. and and bring like the language into the choices of what we have to do to make that",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2812.0210037499996,
+      "endSec": 2823.7710037499996,
+      "text": "Okay. language happen so if we're talking about you know things that feel this way i'm the one asking the questions of like what do these instruments sound like and and also how do we get it there and how do we pick the",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2824.4110037499995,
+      "endSec": 2850.5610037499996,
+      "text": "kit to make and the drummer to make that happen and then ultimately i'm lots of times i'm the fifth band member i'm the sounding board i'm the like tiebreaker i'm the you know i'm all and i'm the like person that the singer gets locked in a room with while the rest of the band gets kicked out while we just like work through the emotions of where the song is coming from and just you know all of these things that are like the nitty-gritty of of truly what makes records happen",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2850.8430037499998,
+      "endSec": 2855.14300375,
+      "text": "And is is pretty much what I'm doing on a day-to-day basis with with production.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2855.6930037499997,
+      "endSec": 2856.99300375,
+      "text": "Beautiful answer. So",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2856.99300375,
+      "endSec": 2857.2930037499996,
+      "text": "Yeah",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2857.2930037499996,
+      "endSec": 2859.39300375,
+      "text": "that brings me to my last question.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2859.64300375,
+      "endSec": 2859.8430037499998,
+      "text": "Yes",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2859.8430037499998,
+      "endSec": 2871.24300375,
+      "text": "This is the question that we ask every guest. So the show is called Love Music More. The segment's called Love Music Why? And the question is really simple. The answer can sometimes be really difficult. Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2871.8670037499996,
+      "endSec": 2875.46700375,
+      "text": "fuck i feel like i should have been prepared",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2875.46700375,
+      "endSec": 2886.2670037499997,
+      "text": "no it's better if you're not it doesn't have to be perfect it can be the the momentary answer like why do you do this why do you keep why do you keep waking up the next morning excited to do it again why do you do those volume faders",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2886.2670037499997,
+      "endSec": 2895.96700375,
+      "text": "yeah this volume fate volume faders because i'm fighting for my life i assume to most of your listeners which is like music has such a",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2896.8270037499997,
+      "endSec": 2924.4770037499998,
+      "text": "profound effect on me when I was growing up kind of my saving grace and I don't know I was terrible at school I was terrible at sports I was terrible at at a lot of stuff and and music was kind of the one thing that like made sense to me um and also the way that I felt listening to certain records when I was young like I it truly truly shaped the way that I related to the world in such a you know I",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2924.4110037499995,
+      "endSec": 2951.36100375,
+      "text": "i had my first heartbreak and i listened to the same record on over and over the same songs over and over again for weeks and weeks and i i remember you know i can remember these moments of like hearing paul simon still crazy after all these years for the first time on on the cta and like ball like just ball there's one court when the drums come in there's this minor chord and i just like",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2951.3870037499996,
+      "endSec": 2974.0370037499997,
+      "text": "like start bawling on the train like figuring out what the fuck i'm crying like what am i crying about like that's questions that like i don't know if i would have asked myself if i didn't have that song in that moment so there's all these like immensely connective and profound moments that i had with music and when i transitioned from being a",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2974.77900375,
+      "endSec": 2998.6790037499995,
+      "text": "music listener to being a music maker the goal is just to be that for someone else like that's that's such a profoundly exciting thing to me is like i get that still myself when i'm making the music like i'm my metric is trying to get those feelings it's all feeling based it's all just whether you know how do you know that a",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 2999.35500375,
+      "endSec": 3017.3050037499997,
+      "text": "production is done how do you know that a song is done it's like you get these feelings in your heart that make you feel like something is happening and make you feel like something is becoming bigger than just what you put into it and every time that I",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3018.7470037499997,
+      "endSec": 3044.29700375,
+      "text": "you know make a record that someone someone i can tell that someone's having an experience that i had when i was younger and also you know still have today obviously it makes me feel connected to the world when those moments happen it's a similar feeling to like you know if you help your friend out you know your friend is in a deep tough emotional place and you talk them out of it or something like that it's like there's something that feels giving but also",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3044.47500375,
+      "endSec": 3069.1710037499997,
+      "text": "of definitely taking like without a doubt when you help a friend out of something you feel so fucking good about yourself the rest of the day because you just feel purposeful and feel connected to the world and feel like you're you're kind of bringing something good into the into the universe in that moment probably my unhealthy addiction to that feeling is like feeling connected to the world but I don't know.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3069.1710037499997,
+      "endSec": 3071.7710037499996,
+      "text": "And does any of that make any sense at all?",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3071.82100375,
+      "endSec": 3079.1210037499995,
+      "text": "Absolutely does. It absolutely does. And I love the idea of when music makes you feel that deeply, you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3079.1210037499995,
+      "endSec": 3079.3710037499995,
+      "text": "Yeah.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3079.3710037499995,
+      "endSec": 3081.82100375,
+      "text": "almost feel that obligation to pay it back.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3082.8750037499995,
+      "endSec": 3109.6750037499996,
+      "text": "It's like, yeah i feel like that yeah. it i i i'm trying to not sound like it's a charitable thing in any way to it's for me making things that are i want to be clear i'm not getting my job is very fucking easy and enjoyable and it was hard to get it but it's really really fun and i and i uh like i'm mostly getting something out of it uh i don't think that i'm doing something charitable charitable or anything like that i'm",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3110.01100375,
+      "endSec": 3116.61100375,
+      "text": "i'm uh it's deeply selfish all of the music that i make because i i'm just having fun doing it but now",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3116.61100375,
+      "endSec": 3119.4110037499995,
+      "text": "there you go now now we have both sides now it's like we wrapped",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3119.4110037499995,
+      "endSec": 3123.3110037499996,
+      "text": "have both up sides i just want to want a fair and balanced take on that they",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3123.3110037499996,
+      "endSec": 3127.11100375,
+      "text": "so where can people get in touch where can they find you where can they hear your music",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3128.26100375,
+      "endSec": 3136.26100375,
+      "text": "could uh noamwallenberg.com has a bunch of bunch of music up there and then my instagram is at noamwallenberg you can find me there",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3136.76300375,
+      "endSec": 3141.5630037499996,
+      "text": "Sweet. And I really want to hear that duo record, man. Let's Oh hear it. yeah, it's gonna,",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3141.5630037499996,
+      "endSec": 3146.8630037499997,
+      "text": "Can't wait. something's gonna come out in the next year, I don't know when, I don't know what, but something's gonna come out.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3146.8630037499997,
+      "endSec": 3152.3630037499997,
+      "text": "I'll be pre-saving that and I'll be jumping on it. I love it, dude. It was a pleasure. Thank you so much for chatting.",
+      "speaker": "Noam Wallenberg"
+    },
+    {
+      "startSec": 3152.3630037499997,
+      "endSec": 3153.51300375,
+      "text": "It was really, really nice to meet you, man.",
+      "speaker": "Noam Wallenberg"
+    }
+  ],
+  "correctionsApplied": []
+}

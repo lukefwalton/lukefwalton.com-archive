@@ -1,0 +1,4841 @@
+{
+  "schemaVersion": "v1",
+  "slug": "phillip-broussard-jr",
+  "title": "Making BIG Records with Phillip Broussard Jr. (Red Hot Chili Peppers, Adele, Eminem, Muse, Slipknot, Rick Rubin, etc...)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Making-BIG-Records-with-Phillip-Broussard-Jr--Red-Hot-Chili-Peppers--Adele--Eminem--Muse--Slipknot--Rick-Rubin--etc-e244pb6",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T01:52:08.276Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0.148,
+      "endSec": 4.098,
+      "text": "Peace, music, appreciation.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 10.644,
+      "endSec": 20.244000000000003,
+      "text": "What's up, everybody? Welcome to Love Music More. I am your host, Scoobert Doobert, joined by a very, very special guest, Phillip Broussard. What's up, Phil? How are you doing, man?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 20.244000000000003,
+      "endSec": 26.744000000000007,
+      "text": "I'm doing well thank you very much good morning to you it's a pleasure to be here and yeah this looks this is cool",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 27.044000000000004,
+      "endSec": 46.510000000000005,
+      "text": "I'm super, super excited to chat. We met for the first time in person at the NAMM show. For those of you that don't know, Phillip, Phil has worked on some... Very big records with a bunch of really awesome artists like Red Hot Chili Peppers, Adele, Justin Timberlake, Eminem, Muse, and longtime...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 46.510000000000005,
+      "endSec": 72.25,
+      "text": "person that worked along with Rick Rubin and that's all really really cool stuff and so what we were thinking about today was kind of giving both music fans and up-and-comer producer engineers kind of a look at what it looks like to be in some of those big sessions to set up for them and then all the way up to the kind of the mixing process so why don't we start there so obviously you have a home studio you've also worked in a bunch of other big studios and stuff like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 73.556,
+      "endSec": 82.756,
+      "text": "what's your mindset for even before the artist shows up what do you like to do to like set up the studio set up the vibe and kind of do your pre-session work okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 82.756,
+      "endSec": 100.856,
+      "text": "Sure. It depends, actually. Depends what we're going in for. If it's a rock band, if it's a songwriter, if it's a vocalist and what have you, we will take that into consideration, not to mention personnel. Are we cutting a live band? Are we cutting?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 100.856,
+      "endSec": 119.432,
+      "text": "a singer are we doing an overdub with a guitar player so it kind of runs the gamut but once we find out what the layout's going to be that's going to if it's a live band session then we figure you know we figure out what we're going to cut live If it's typically, in a band situation, drums, bass, guitar, a",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 119.432,
+      "endSec": 119.982,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 119.982,
+      "endSec": 129.93200000000002,
+      "text": "piano or keyboard if we need to, and vocals. And then we'll, depending on where we are, we'll figure out we're going to put the vocalist in the live room with the band and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 129.93200000000002,
+      "endSec": 130.382,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 130.382,
+      "endSec": 140.082,
+      "text": "have like an SM7 mic and have them far away from the drums as possible just to get a scratch vocal. Or you've probably seen those, what are they called, the whisper rooms? You ever seen those",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 140.082,
+      "endSec": 140.282,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 140.282,
+      "endSec": 140.482,
+      "text": "booths?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 140.482,
+      "endSec": 140.882,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 141.268,
+      "endSec": 141.418,
+      "text": "we",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 141.418,
+      "endSec": 141.718,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 141.718,
+      "endSec": 168.368,
+      "text": "would get those uh use use those to have them in the live room or have somebody in like a legitimate vocal booth with a piece of you know piece of glass in the wall where they can see everything the idea is to keep everything live off the floor including the vocals there is a live element that happens you know right in in music with a live band um and so once we figure out what that will be",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 169.172,
+      "endSec": 174.472,
+      "text": "Then we'll go in, hopefully we have enough time where we can load in gear. If",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 174.472,
+      "endSec": 174.87199999999999,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 174.87199999999999,
+      "endSec": 185.62199999999999,
+      "text": "it's all rented gear, load in the gear. Typically the day before, start setting up. We'll go out with a, you know, start out with a plot on how we're going to.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 185.62199999999999,
+      "endSec": 208.36599999999999,
+      "text": "place everybody for eyesight lines of vision clear communication does baffling need to happen between live guys are we cutting acoustic guitars are we cutting electric guitars amp amps need to be isolated or it's going to be in a round setting all acoustic you know we'll take those into consideration and then we start setting up",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 209.076,
+      "endSec": 236.026,
+      "text": "typically the day before and we'll hang mics uh plug-in eq compression and start running test recordings it might be me and another guy might be me and a couple of guys but i'm definitely we're definitely going to hang mics we're going to get signal to pro tools which we use not you know anything else um or tape we'll do a test recording or several test recordings we're plugging in earphones monitoring situation",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 236.596,
+      "endSec": 241.296,
+      "text": "and plug in a plate reverb or a hall",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 241.296,
+      "endSec": 241.39600000000002,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 241.39600000000002,
+      "endSec": 260.896,
+      "text": "reverb or a delay anything that we think the song and obviously the genre of music would call for we do all of that the day or the night before so that when we walk in and the producer comes in and the band comes in",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 261.716,
+      "endSec": 266.966,
+      "text": "people can just sit down and start recording start playing they can hear one another in the headphones i",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 266.966,
+      "endSec": 267.516,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 267.516,
+      "endSec": 269.866,
+      "text": "mean we've got to make some adjustments because you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 269.866,
+      "endSec": 270.31600000000003,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 270.31600000000003,
+      "endSec": 270.466,
+      "text": "absolutely",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 270.466,
+      "endSec": 274.266,
+      "text": "Everybody plays differently. Drummer hits harder or quieter or whatever. All that good stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 274.266,
+      "endSec": 289.714,
+      "text": "absolutely and typically on a live session or a drum session we'll usually typically start with the drums and ideally not this is not always not everybody can always have the luxury of having six or eight eight different snare drums if",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 289.714,
+      "endSec": 289.914,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 289.914,
+      "endSec": 291.61400000000003,
+      "text": "not a couple of different kick drums because",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 291.61400000000003,
+      "endSec": 292.164,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 292.164,
+      "endSec": 301.61400000000003,
+      "text": "each snare will have its own different character and depending what type of song it is you might not want a big low fat snare you might want a crisp sharp",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 301.61400000000003,
+      "endSec": 301.914,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 301.914,
+      "endSec": 319.704,
+      "text": "you know snare that's got some quickness to it so we'll be able to kind of test a few of those out we mark them same with guitars you know we kind of go through some things hopefully we can get a band member Remember a couple band members there, certainly when we're choosing drums, the drummers there because we want to hear the drummer play. We",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 319.704,
+      "endSec": 320.05400000000003,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 320.05400000000003,
+      "endSec": 320.10400000000004,
+      "text": "want",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 320.10400000000004,
+      "endSec": 320.254,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 320.254,
+      "endSec": 320.654,
+      "text": "to select",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 320.654,
+      "endSec": 320.754,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 320.754,
+      "endSec": 321.80400000000003,
+      "text": "cymbals, you know,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 321.80400000000003,
+      "endSec": 322.004,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 322.004,
+      "endSec": 329.60400000000004,
+      "text": "hi-hats, kick and snare combinations. But typically that's how we kind of approach the setup for the session in",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 329.60400000000004,
+      "endSec": 330.154,
+      "text": "Like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 330.154,
+      "endSec": 331.704,
+      "text": "a band setting. And then",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 331.704,
+      "endSec": 332.004,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 332.004,
+      "endSec": 339.30400000000003,
+      "text": "so that when everybody hits the room, it's forget all the technical stuff and just start like recording.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 340.084,
+      "endSec": 340.584,
+      "text": "i like it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 340.584,
+      "endSec": 340.684,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 340.684,
+      "endSec": 341.134,
+      "text": "i like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 341.134,
+      "endSec": 341.484,
+      "text": "So there's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 341.484,
+      "endSec": 341.734,
+      "text": "laying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 341.734,
+      "endSec": 341.834,
+      "text": "nothing",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 341.834,
+      "endSec": 341.934,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 341.934,
+      "endSec": 342.534,
+      "text": "else to stage think about.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 342.534,
+      "endSec": 342.934,
+      "text": "that's nice yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 342.934,
+      "endSec": 343.534,
+      "text": "You know, it's just let the",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 343.534,
+      "endSec": 343.634,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 343.634,
+      "endSec": 345.484,
+      "text": "freedom, let the freedom flow, let",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 345.484,
+      "endSec": 345.634,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 345.634,
+      "endSec": 346.634,
+      "text": "the creativity flow.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 346.784,
+      "endSec": 369.17,
+      "text": "and you're able to uh hopefully eliminate some of that you know linear problem solving that's what one of my mentors said that the recording day that's kind of what it is it's like you you do the creative stuff on the front end and then it's like crap this cable's got hum or you know the the drummer plays his hi-hat like way too loud and it's like we gotta I got to play it mess of miking and stuff like that,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 369.22,
+      "endSec": 369.67,
+      "text": "that, Absolutely.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 369.67,
+      "endSec": 371.22,
+      "text": "that, that frees you up to do those things.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 371.22,
+      "endSec": 392.93,
+      "text": "And it never fails. I mean, like, and when that happens, when you start recording, a channel on the console will go out. You just don't know which one. And so maybe in between a take, you know, let's take two minutes. I got to move this EQ. I got to switch this channel strip out. I need to replace this mic cable. you know or what",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 392.93,
+      "endSec": 393.13,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 393.13,
+      "endSec": 412.53000000000003,
+      "text": "have you it's happened and who was it someone told me a long time ago that engineering is 90 troubleshooting than it than it is anything else you know because something's gonna go there's too many variables at play something's gonna go out and you just got to be able to",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 413.428,
+      "endSec": 417.428,
+      "text": "deal with it swiftly and efficiently so that the creative vibe doesn't really get interrupted.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 417.628,
+      "endSec": 426.828,
+      "text": "yeah i i actually um before i did recording engineering i worked in like tech support and then when i went to it was like this is the same thing it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 426.828,
+      "endSec": 428.328,
+      "text": "Totally. It really",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 428.328,
+      "endSec": 428.528,
+      "text": "like okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 428.528,
+      "endSec": 428.678,
+      "text": "is.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 428.678,
+      "endSec": 438.228,
+      "text": "where where in this chain of 50 things is it going wrong it's like um it's like christmas lights the old christmas lights where like one bulb goes out and just blows up the whole thing it's like okay we got to find it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 440.052,
+      "endSec": 443.302,
+      "text": "And they used a mark one with a little bit of a shade on",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 443.302,
+      "endSec": 443.60200000000003,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 443.60200000000003,
+      "endSec": 443.802,
+      "text": "one",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 443.802,
+      "endSec": 443.90200000000004,
+      "text": "yeah?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 443.90200000000004,
+      "endSec": 445.202,
+      "text": "of the tip of the light bulb.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 445.202,
+      "endSec": 445.502,
+      "text": "Okay, okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 445.502,
+      "endSec": 455.502,
+      "text": "But then then you change that and you can't find out which one it is after that. So you're going down the line. Yeah. So especially when it's on the tree, it's really tricky when it's on the tree.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 455.952,
+      "endSec": 486.89,
+      "text": "Yes, yes, yes, yes. I mean... I suppose that you could say that similar things could happen like with patch bays if you had a few of the connections get go bad or something like that it could just drive you crazy for those that have seen in recording studios all those million colorful cables plugged into a bunch of little tiny holes routing all the outboard gear what what um how do you like to like kind of visualize setting that up like your layout knowing okay we're going to have these channel strips be for vocals and for bass and for drums",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 486.964,
+      "endSec": 495.214,
+      "text": "um and then we're gonna you know like what what what's kind of like your checklist when you're setting that stuff up like saying okay we're gonna get that la2a over here and you know prioritization",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 495.214,
+      "endSec": 495.764,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 495.764,
+      "endSec": 497.264,
+      "text": "and stuff like that i'm curious",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 497.264,
+      "endSec": 506.564,
+      "text": "If we're working in a pro studio, you know, that's what they do for a business. It's a commercial facility. We pretty much leave everything in the racks.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 507.264,
+      "endSec": 513.628,
+      "text": "We don't pull anything out of the rack and get it close to us. We leave it all there because it's all connected. It's been there that way. We're",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 513.628,
+      "endSec": 513.878,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 513.878,
+      "endSec": 532.894,
+      "text": "not there to interrupt anything. But also that being said, certainly when I think about the Rick sessions that we did with, you know, chili peppers or System or Linkin Park or Slipknot, we typically would bring a set of. mic pres and eqs a",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 532.894,
+      "endSec": 532.9939999999999,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 532.9939999999999,
+      "endSec": 533.394,
+      "text": "bunch of neve",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 533.394,
+      "endSec": 533.544,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 533.544,
+      "endSec": 535.294,
+      "text": "preamps we had we had our own",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 535.294,
+      "endSec": 535.444,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 535.444,
+      "endSec": 559.172,
+      "text": "so uh we'd have couple racks of eight so it could be 16 or 24 different ones in addition to a console depending on how big the layout was obviously a band like slipknot there's nine guys in the band we don't need that big of a console when it's a smaller band but um we typically would bring some outboard gear with us a bunch of mic pres maybe some mic mics if we if we had them or",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 559.172,
+      "endSec": 587.406,
+      "text": "Okay. something very specific some guys you know we would bring mics and bring some fun boxes maybe a level lock or you know a pedal or something to get some coloration obviously we would Mike, our drum kits kind of normally how everybody would, right? Kick drum inside the microphone inside the kick drum or on the outside and on the outside of the kick drum, snare top and bottom, overheads, you know, each tom mic'd up.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 587.406,
+      "endSec": 592.256,
+      "text": "And that could vary from different types of microphones for whatever sound we were going for. But",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 592.256,
+      "endSec": 592.456,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 592.456,
+      "endSec": 603.86,
+      "text": "also in addition to that, we might put something on an auxiliary send from one of the drums or two of the drums or multiple of the drums and send it. and it to a crazy smash compressor in like a level",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 603.86,
+      "endSec": 628.2099999999999,
+      "text": "Yeah. lock now it's a devil lock on the software side or Right. we would use a yeah totally or we would use um sans amp pedal or something along those lines just to and we might even put something on the room mics you know we might have two or three different pairs of room mics some really far back high up maybe some low to the ground close maybe one or two near kind of the kick drum and snare drum area",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 628.2099999999999,
+      "endSec": 629.56,
+      "text": "For these, for these room mic.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 629.364,
+      "endSec": 639.164,
+      "text": "room mics and these effect mics are you are you rolling off top and bottom like or are you kind of like envision like visualizing them differently like those lower ones maybe getting more low mid and the top ones getting more air something like that where",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 639.164,
+      "endSec": 639.214,
+      "text": "Could",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 639.214,
+      "endSec": 639.614,
+      "text": "you yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 639.614,
+      "endSec": 640.764,
+      "text": "be. Yeah. Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 640.764,
+      "endSec": 641.614,
+      "text": "yeah for sure okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.614,
+      "endSec": 643.014,
+      "text": "We kind of experiment.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 643.014,
+      "endSec": 643.864,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 643.864,
+      "endSec": 656.878,
+      "text": "We don't spend a whole lot of time on them because these are more things to add coloration and character later on as we get further down. We're not monitoring them in the studio during playback. These are just things that we're kind of recording. recording we'll",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 656.878,
+      "endSec": 657.378,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 657.378,
+      "endSec": 684.628,
+      "text": "we listen to them to get the sound that we like and how it complements um the sounds but uh we just record them and kind of keep the faders down and don't really monitor them just make sure that there's no problems we'll check on them every so often but we're not when we're cutting a band and when we're playing back for the band we're hearing the raw mics and we want it to sound in a rig in a rig session we want to sound like a record as it's going down as",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 684.404,
+      "endSec": 697.254,
+      "text": "down as quickly as possible so Cool. we're listening to all of the close mics and maybe a little bit of reverb if necessary but typically things are pretty dry and in your face so we can hear how the band is really kind of reacting to each other but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 697.254,
+      "endSec": 719.67,
+      "text": "That's awesome. so but back to your uh question on setting up and those sorts of things we would bring in uh yeah mic pre's eqs and start setting setting that stuff up because though so typically The external pre's, the knees and stuff would typically go for drums. We would also put bass in there too. We would put guitars in there too, depending how many channels we had.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 719.67,
+      "endSec": 726.67,
+      "text": "Because what that does is allows the first, let's say, let's say 24 tracks on the console.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 727.796,
+      "endSec": 735.046,
+      "text": "not to be going to pro tools these can be returns it's a very luxurious way to kind of work now um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 735.046,
+      "endSec": 735.596,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 735.596,
+      "endSec": 749.296,
+      "text": "but we we could free up those faders so that we could kick drums coming back on one snare drums coming back on two and it just so on down the line so we can turn things up and down on the console not in the computer right",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 749.296,
+      "endSec": 749.4960000000001,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 749.4960000000001,
+      "endSec": 749.7460000000001,
+      "text": "because if",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 749.7460000000001,
+      "endSec": 749.8960000000001,
+      "text": "awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 749.8960000000001,
+      "endSec": 769.566,
+      "text": "there's multiple guys in the room one guy working a mouse on the computer and we have control services as well if need be you know d command or or something like that but um typically on the rig sessions and stuff we'd like to work on a console so we can really get that that analog sound coming back and we can mute",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 770.484,
+      "endSec": 790.484,
+      "text": "pan things really quickly on the desk and not do it in the computer so that we get a quicker sense of what we need to do if something's not working or how well something is working and we like it this way but also that being said since we're doing so many things on the console so many moves and eqs or panning moves and so forth",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 791.284,
+      "endSec": 818.534,
+      "text": "anytime we're we're tracking i'm pointing to the screen over here over here i'm recording in pro tools our thing uh our interview here um but we're also printing down a live mix as well so anytime we're cutting from the console absolutely because inevitably somebody a band member or even the producer is going to want to take home a rough mix and instead of spending a lot of time let's say you cut five tunes that day",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 818.484,
+      "endSec": 818.8340000000001,
+      "text": "instead of",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 818.8340000000001,
+      "endSec": 819.134,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 819.134,
+      "endSec": 832.5840000000001,
+      "text": "spending a lot of time at the end of the day making rough mixes we'll just have a board mix ready to go we can give them to them as they're leaving drop box it put it on a thumb drive cd even if we even still still can",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 832.5840000000001,
+      "endSec": 833.284,
+      "text": "Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 833.284,
+      "endSec": 846.212,
+      "text": "use the cd term now but uh that's what we do so we always we'll always have a reference of how the tracking day went and we can kind of hear the development over time so anytime we're recording A live band were always burning a two mix.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 846.462,
+      "endSec": 854.712,
+      "text": "i like that i Yeah, like that and then that's that's cool too because then you're able to kind of ideate and play with some panic things and maybe make some decisions down the pipeline for when you're in the mixing",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 854.712,
+      "endSec": 859.912,
+      "text": "absolutely. yeah that makes total sense yeah uh i'd love to talk a little bit more on drums just",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 859.912,
+      "endSec": 875.74,
+      "text": "OK, because i yeah. feel like every recording engineer that drums are so difficult because they're full frequency spectrum you know you get the lowest of the lows the highest of the highs and it drives the entire tune and everything else has to like tuck within them like you still have to have room for vocals you still have to have room for guitars um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 875.74,
+      "endSec": 894.14,
+      "text": "Absolutely. would love to just like think about just philosophically when you're looking at okay i'm gonna do like slipknot or red hot chili peppers and we're gonna get that live band feel um when you're close miking these drums are you are you trying to like",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 894.9,
+      "endSec": 911.6999999999999,
+      "text": "Are you trying to just get the most amount of putty that you can play with later in the mix? Or are you trying to like say, okay, this is where I want the snare drum to kind of live in comparison to the vocal and to the guitar? Like, are you making those decisions in real time? Are you solving those problems later down the pipe in the mix?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 911.6999999999999,
+      "endSec": 915.85,
+      "text": "We're making those decisions in real time. Awesome. That's very thought out. Yep.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 916,
+      "endSec": 919.4,
+      "text": "Kind of goes back to when we were talking about the setups on drums Yeah, and exactly.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 919.4,
+      "endSec": 924.09,
+      "text": "so forth. We'll audition Slipknot. not a metal a metal drum sound right Uh um -huh.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 924.09,
+      "endSec": 949.026,
+      "text": "very Right. tacky kick drums pretty Yep. Ton of attack and yeah. tight snare drums pretty tight toms cymbals you know a metal a metal drum sound um we'll audition you know the drummer obviously with anyone that we're working with we want the drummer to bring in their drums we want the guitar player to bring in their guitars etc that's their sound that's their thing that's their comfortability Two very different drum sounds, Chad,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 949.026,
+      "endSec": 958.376,
+      "text": "Yeah, totally. you know, Slipknot, Joey and Jay Oh, yeah, Jay Weinberg. Weinberg. Thank you so much. Amazing drummer, by the way.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 959.626,
+      "endSec": 967.976,
+      "text": "So yeah, two very different drum sounds and we'll audition different kick drums. We'll audition different snare drums,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 965.82795925,
+      "endSec": 977.19795925,
+      "text": "we'll audition different snare drums, hi-hats, cymbals, toms, everything. We'll know, I mean, we'll obviously know what songs we're going to cut or a",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 977.19795925,
+      "endSec": 977.2979592500001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 977.2979592500001,
+      "endSec": 987.6679592500001,
+      "text": "pretty good idea of the batch of songs that we want to cut. And then we'll change snare drums. and or kick drums based on those songs do",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 987.6679592500001,
+      "endSec": 987.9179592500001,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 987.9179592500001,
+      "endSec": 1012.0679592500001,
+      "text": "they need a big open sounding snare no probably need something tighter more quicker uh etc does it have the body does it have uh does it have enough chain or snare on the bottom to have that cut through or do you want it kind of boxy kind of woody big sounding drum obviously the bigger sounding drum more space it takes up in the in the in the stereo field you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1012.0679592500001,
+      "endSec": 1012.11795925,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1012.11795925,
+      "endSec": 1039.84995925,
+      "text": "know same thing with a kick drum drum you Yep. know still got to Yep. fit bass guitars but we know the songs and you know there's been times where we're working on a song as a band and it's like yeah the snare drum's not working you know we'll hear one or two takes and it's like i think we should let's play with the snare drum let's you know or maybe i'm not saying these rick saying this or greg fiddleman or somebody's making these decisions uh if not if not the drummer in question you know um i don't think the snare drum's working i don't like it",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1039.70995925,
+      "endSec": 1040.00995925,
+      "text": "it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1040.00995925,
+      "endSec": 1040.20995925,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1040.20995925,
+      "endSec": 1062.00995925,
+      "text": "too tinny it's too tight it's too big it's too soft you know what have you and we'll address it right then and there just so because as we're cutting as a live band you know we want to we want to hear it sound like i said we want to have it sound like a record as quickly as possible we don't really want to leave anything left to deal with later on because that's just more work and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1062.00995925,
+      "endSec": 1062.55995925,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1062.55995925,
+      "endSec": 1067.84195925,
+      "text": "we need it we need to make decisions stat based on what we're",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1067.84195925,
+      "endSec": 1067.94195925,
+      "text": "And",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1067.94195925,
+      "endSec": 1068.19195925,
+      "text": "hearing right",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1068.19195925,
+      "endSec": 1069.54195925,
+      "text": "it's a good. Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1069.54195925,
+      "endSec": 1069.79195925,
+      "text": "we're",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1069.79195925,
+      "endSec": 1073.04195925,
+      "text": "I like the way that you're putting it to like make the decision, like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1073.04195925,
+      "endSec": 1073.29195925,
+      "text": "yeah we're",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1073.29195925,
+      "endSec": 1073.49195925,
+      "text": "make",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1073.49195925,
+      "endSec": 1073.69195925,
+      "text": "committing",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1073.69195925,
+      "endSec": 1074.49195925,
+      "text": "the call. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1074.49195925,
+      "endSec": 1074.54195925,
+      "text": "we're",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1074.54195925,
+      "endSec": 1074.94195925,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1074.94195925,
+      "endSec": 1083.54195925,
+      "text": "committing because we're all here we're all there uh from from from songwriter to performer to producer to engineer",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1084.60595925,
+      "endSec": 1106.10595925,
+      "text": "And maybe those people are mixing. Maybe they're not the people that are recording the record and you never know, but that's not the job. We're not thinking about mixing. We're thinking about recording and performing. So we're going to, you know, focus all of our attention to detail as if we're mixing it right now, right here, right now. We want this to sound as finished as possible.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1106.10595925,
+      "endSec": 1127.54395925,
+      "text": "So if the kick drum's not working, let's change it out. Snare drum's not working. Let's change out the cymbals are too splashy. Let's get something. something darker or crisper you know um and then that then helps us get a better idea of what's starting to work and then maybe we realize we change the drums and we realize maybe the bass is the wrong bass too it's the wrong amp it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1127.54395925,
+      "endSec": 1127.8439592500001,
+      "text": "you change",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1127.8439592500001,
+      "endSec": 1128.29395925,
+      "text": "the wrong totally",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1128.29395925,
+      "endSec": 1132.5939592500001,
+      "text": "one puzzle piece and then the other one has to be tweaked as well yeah exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.5939592500001,
+      "endSec": 1132.69395925,
+      "text": "totally",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1132.69395925,
+      "endSec": 1133.49395925,
+      "text": "exactly yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1133.49395925,
+      "endSec": 1148.76995925,
+      "text": "for sure and certainly when you get into writing then when you're writing then that can that can change too and maybe somebody likes the drum sounds it's like no i think this is right maybe it's the wrong bass maybe it's the wrong key let's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1148.76995925,
+      "endSec": 1149.06995925,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1149.06995925,
+      "endSec": 1149.26995925,
+      "text": "you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1149.26995925,
+      "endSec": 1149.36995925,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1149.36995925,
+      "endSec": 1149.51995925,
+      "text": "know",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1149.51995925,
+      "endSec": 1149.61995925,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1149.61995925,
+      "endSec": 1161.31995925,
+      "text": "what you know what's the wrong key maybe it's not an electric song maybe it's all acoustic song maybe it's the right drums and not sticks maybe we do blastics Totally. you know the little uh hot rods exactly",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1161.31995925,
+      "endSec": 1161.61995925,
+      "text": "I just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1161.61995925,
+      "endSec": 1161.81995925,
+      "text": "or",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1161.81995925,
+      "endSec": 1161.86995925,
+      "text": "picked",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1161.86995925,
+      "endSec": 1162.01995925,
+      "text": "yeah",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1162.01995925,
+      "endSec": 1162.36995925,
+      "text": "these up.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1162.36995925,
+      "endSec": 1162.61995925,
+      "text": "a",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1162.61995925,
+      "endSec": 1162.96995925,
+      "text": "These",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1162.96995925,
+      "endSec": 1163.06995925,
+      "text": "brush",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1163.06995925,
+      "endSec": 1163.31995925,
+      "text": "are so weird.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1163.31995925,
+      "endSec": 1163.81995925,
+      "text": "hold",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1163.81995925,
+      "endSec": 1167.01995925,
+      "text": "These remix. It's a, it's like a wooden brush.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.01995925,
+      "endSec": 1169.96995925,
+      "text": "can i see that again who makes those vic",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1169.96995925,
+      "endSec": 1170.6199592500002,
+      "text": "Yeah. Vic Fir.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1170.6199592500002,
+      "endSec": 1172.1199592500002,
+      "text": "firth i've not seen those yeah",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1172.1199592500002,
+      "endSec": 1176.9199592500001,
+      "text": "They're rad. They're rad. They're a bunch of alternative materials. I don't know if you can.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1176.82995925,
+      "endSec": 1177.27995925,
+      "text": "Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1179.1799592500001,
+      "endSec": 1179.4299592500001,
+      "text": "yeah it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1179.4299592500001,
+      "endSec": 1179.57995925,
+      "text": "for",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1179.57995925,
+      "endSec": 1179.77995925,
+      "text": "like it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1179.77995925,
+      "endSec": 1179.97995925,
+      "text": "sure.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1179.97995925,
+      "endSec": 1188.32995925,
+      "text": "just really weird it's like it's like a brush but it has a little bit more of the um the wooden attack it doesn't have that that brightness of the standard metal",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1188.32995925,
+      "endSec": 1188.37995925,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1188.37995925,
+      "endSec": 1201.9299592500001,
+      "text": "brush wood but i i'm with you changing all those different inputs is going to get a different output um and i also really like that what you keep coming back to is change the instrument itself change the way that you're interacting with it like obviously mics and all these things",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1202.87795925,
+      "endSec": 1209.87795925,
+      "text": "definitely play a factor but when you have the choice just change the snare drum maybe it's not the mic maybe it's the the source for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1209.87795925,
+      "endSec": 1217.87795925,
+      "text": "More, and again, you know, not everybody has the luxury of to have the budgets and the big studios at",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1217.87795925,
+      "endSec": 1217.9279592500002,
+      "text": "sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1217.9279592500002,
+      "endSec": 1237.80195925,
+      "text": "their beckoning call on a caliber of project like that. But more often than not, we always go to the source first because you've got to have confidence in your signal chain. to know what you're doing and it's one thing if you're really carving in on the eq or you don't have the mic that you want you've got to dig hard into compression or or",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1237.80195925,
+      "endSec": 1238.1519592500001,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1238.1519592500001,
+      "endSec": 1238.20195925,
+      "text": "a",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1238.20195925,
+      "endSec": 1238.25195925,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1238.25195925,
+      "endSec": 1255.29195925,
+      "text": "mic pre or whatever to get a specific sound that's one thing but um typically i would always recommend to go to the source first um we can be aggressive in recording no doubt about it certainly if we're trying to put a fingerprint or some sort of stamp on the recording but more",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1255.29195925,
+      "endSec": 1255.84195925,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1255.84195925,
+      "endSec": 1266.69195925,
+      "text": "often than not it's easy it's easy as a subjective term it's not easy to pull out two kick drums on a big metal drum set of like five toms and array of cymbals you know that",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1266.69195925,
+      "endSec": 1266.79195925,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1266.79195925,
+      "endSec": 1267.19195925,
+      "text": "takes takes",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1267.19195925,
+      "endSec": 1267.59195925,
+      "text": "Oh, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1267.59195925,
+      "endSec": 1281.24195925,
+      "text": "a few minutes because you don't want to move anything after you got everything mic'd up and all your phase correlation It can be tricky but typically go to the source first because that might be the quickest thing that's going to make a change than your signal chain",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1282.10995925,
+      "endSec": 1282.55995925,
+      "text": "Um, Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1282.55995925,
+      "endSec": 1293.80995925,
+      "text": "so we have confidence in our signal, our signal chain. So yeah, we go to the source pretty quick and you're going to know that snare drum and we might go through six snare drums and really only two of them work, you know?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1294.3339592500001,
+      "endSec": 1300.3339592500001,
+      "text": "yep and i mean something that i had recently in a session the drummer brought different kick beaters i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1300.3339592500001,
+      "endSec": 1300.63395925,
+      "text": "Of",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1300.63395925,
+      "endSec": 1300.78395925,
+      "text": "was like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1300.78395925,
+      "endSec": 1300.8339592500001,
+      "text": "course.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1300.8339592500001,
+      "endSec": 1304.18395925,
+      "text": "huh that's a great idea haven't been in many sessions like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1304.18395925,
+      "endSec": 1304.23395925,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1304.23395925,
+      "endSec": 1305.53395925,
+      "text": "should do that every time",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1305.53395925,
+      "endSec": 1305.63395925,
+      "text": "Totally,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1305.63395925,
+      "endSec": 1306.3339592500001,
+      "text": "you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1306.3339592500001,
+      "endSec": 1306.88395925,
+      "text": "totally. Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1306.88395925,
+      "endSec": 1307.13395925,
+      "text": "the actual",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1307.13395925,
+      "endSec": 1310.78395925,
+      "text": "you've got the hard on one side, the hard plastic, you got the soft felt on the other.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1310.78395925,
+      "endSec": 1320.65795925,
+      "text": "especially when we're you know we're talking about two uh very contrasting bands between you know slipknot and chili peppers where it's like couldn't be more different kick",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1320.65795925,
+      "endSec": 1321.05795925,
+      "text": "Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1321.05795925,
+      "endSec": 1324.10795925,
+      "text": "drum like modalities or focuses you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1324.10795925,
+      "endSec": 1324.35795925,
+      "text": "sure.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1324.35795925,
+      "endSec": 1329.60795925,
+      "text": "know and so you'd probably be like hey maybe maybe we use different beaters on those two different sessions Yeah. cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1329.60795925,
+      "endSec": 1335.25795925,
+      "text": "And I remember, I think we had Chris Dave play on, on the Adele stuff when we",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1335.25795925,
+      "endSec": 1335.40795925,
+      "text": "awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1335.40795925,
+      "endSec": 1337.90795925,
+      "text": "did 21 and he had like the old school soft.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1337.90795925,
+      "endSec": 1339.80795925,
+      "text": "yeah the felt kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1340.44595925,
+      "endSec": 1340.74595925,
+      "text": "Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1340.74595925,
+      "endSec": 1340.84595925,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1340.84595925,
+      "endSec": 1341.34595925,
+      "text": "the soft belt",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1341.34595925,
+      "endSec": 1341.49595925,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1341.49595925,
+      "endSec": 1342.59595925,
+      "text": "beater, you know, great sound,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1342.59595925,
+      "endSec": 1343.14595925,
+      "text": "super",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1343.14595925,
+      "endSec": 1343.74595925,
+      "text": "great sound.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1343.74595925,
+      "endSec": 1344.84595925,
+      "text": "good sound yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1344.84595925,
+      "endSec": 1349.2959592500001,
+      "text": "Yeah. And then also then like to kind of talk about his drum set for just a quick second.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1349.2959592500001,
+      "endSec": 1351.5459592500001,
+      "text": "that sounds fun i'm a big fan of chris dave yeah sick",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1351.5459592500001,
+      "endSec": 1355.84595925,
+      "text": "Big fat marching snare drum off to his left hand side,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1355.84595925,
+      "endSec": 1355.94595925,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1355.94595925,
+      "endSec": 1369.3619592500002,
+      "text": "you know, and then had rattles and little percussion things sitting on his drums and a very unique identifiable drum set that. was you know amazing completely",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1369.3619592500002,
+      "endSec": 1369.46195925,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1369.46195925,
+      "endSec": 1375.66195925,
+      "text": "different from from jay or from chad you know obviously fitting the material fitting the genre but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1375.66195925,
+      "endSec": 1375.96195925,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1375.96195925,
+      "endSec": 1394.7559592500002,
+      "text": "different sizes of cymbals we would have tape on certain cymbals just different sounds because it's really an ensemble kit in metal it's it's an ensemble kit but it's got it's serving a purpose as well but when you have more open laid-back music um that's got more space you can have more characters so to speak speak maybe",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1394.7559592500002,
+      "endSec": 1394.90595925,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1394.90595925,
+      "endSec": 1404.0559592500001,
+      "text": "lack of a better term uh to have more character and more unique voices in the drum set that give something different than than just a standard drum set",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1404.0559592500001,
+      "endSec": 1408.73995925,
+      "text": "totally, totally. Yeah, so my favorite drummers are Nate Smith and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1408.73995925,
+      "endSec": 1408.98995925,
+      "text": "Oh,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1408.98995925,
+      "endSec": 1409.1899592500001,
+      "text": "Louis",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1409.1899592500001,
+      "endSec": 1409.33995925,
+      "text": "yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1409.33995925,
+      "endSec": 1414.4399592500001,
+      "text": "Cole. They'll do like, you know, stacking splash cymbals on snare drums and super",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.4399592500001,
+      "endSec": 1414.6899592500001,
+      "text": "Exactly,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1414.6899592500001,
+      "endSec": 1415.03995925,
+      "text": "cool stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1415.53995925,
+      "endSec": 1420.48995925,
+      "text": "Yep. exactly. I was going to say drum heads also play a big factor on that too.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1420.48995925,
+      "endSec": 1420.8899592500002,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1420.98995925,
+      "endSec": 1421.3899592500002,
+      "text": "We",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1421.3899592500002,
+      "endSec": 1421.6399592500002,
+      "text": "Definitely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1421.6399592500002,
+      "endSec": 1425.8899592500002,
+      "text": "were talking about the metal beater kick. You can also get the flam pads or",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1425.8899592500002,
+      "endSec": 1426.3899592500002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1426.3899592500002,
+      "endSec": 1433.6399592500002,
+      "text": "without them, you know, but Evans heads to me sound very different than Remo heads.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1434.17395925,
+      "endSec": 1434.62395925,
+      "text": "Definitely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1434.62395925,
+      "endSec": 1434.87395925,
+      "text": "You",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1434.87395925,
+      "endSec": 1435.0239592500002,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1435.0239592500002,
+      "endSec": 1435.2739592500002,
+      "text": "know, so",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1435.2739592500002,
+      "endSec": 1435.5239592500002,
+      "text": "totally agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1435.5239592500002,
+      "endSec": 1440.35795925,
+      "text": "those are, I mean, again. those aren't cheap and you start running",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1440.35795925,
+      "endSec": 1440.95795925,
+      "text": "Yes, I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1440.95795925,
+      "endSec": 1441.85795925,
+      "text": "through heads it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1441.85795925,
+      "endSec": 1442.75795925,
+      "text": "know. I know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1442.75795925,
+      "endSec": 1464.45795925,
+      "text": "gonna it's your your cost is gonna add up but um and there's some really great drum heads out there certainly for the sound that you're going for so those are conversations obviously we all kind of have to have with the drummer going in knowing okay this is going to be more of a ballad we want more of those uh you know fiber skin kind of heads with brushes and dark warm symbols with mallets than say",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1464.60595925,
+      "endSec": 1467.10595925,
+      "text": "a, you know, something very bright, pointy kind",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1467.10595925,
+      "endSec": 1467.60595925,
+      "text": "Yeah, like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1467.60595925,
+      "endSec": 1467.95595925,
+      "text": "of thing.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1467.95595925,
+      "endSec": 1470.85595925,
+      "text": "a gospel record or something where you get a, yeah, really",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1470.85595925,
+      "endSec": 1471.2559592500002,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1471.2559592500002,
+      "endSec": 1481.7559592500002,
+      "text": "bright cymbals and yeah, yeah, love all that. I'm really curious, two of my favorite things to talk about, overheads. We were just talking face.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1481.7559592500002,
+      "endSec": 1499.84195925,
+      "text": "uh getting phase right and and measuring stuff could you explain to listeners some of the listeners like you know probably have never and never will go into a recording studio can you talk about kind of how you're measuring out the distance from the microphones why that matters and kind of how that plays into end result yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1499.84195925,
+      "endSec": 1504.59195925,
+      "text": "Yeah. Oh, we're getting so technical. I love it.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1504.59195925,
+      "endSec": 1504.94195925,
+      "text": "man",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1505.24195925,
+      "endSec": 1509.59595925,
+      "text": "It's fun. Yeah. I mean, yeah, we measure microphones. from the",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1509.59595925,
+      "endSec": 1509.84595925,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1509.84595925,
+      "endSec": 1510.0459592500001,
+      "text": "top",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1510.0459592500001,
+      "endSec": 1510.14595925,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1510.14595925,
+      "endSec": 1521.55995925,
+      "text": "from the top of the snare head to the microphones up top we want them to be equal and we want them to you know we want the drum set to sound What did I say earlier? Like an ensemble kit and how",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1521.55995925,
+      "endSec": 1521.85995925,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1521.85995925,
+      "endSec": 1529.7099592499999,
+      "text": "that snare reacts to those mics. Sometimes we're miking cymbals. Sometimes we're miking the drum set. It really sort of depends on what we're doing.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1529.7099592499999,
+      "endSec": 1529.80995925,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1529.80995925,
+      "endSec": 1541.05995925,
+      "text": "But phase correlation is huge so that the microphones are getting the source at the same time as everything else essentially is what we're trying to achieve. And we do the same thing with room mics. Well,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1541.05995925,
+      "endSec": 1541.50995925,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1541.50995925,
+      "endSec": 1547.43795925,
+      "text": "we measure room mics. We want them to be equidistant as well. Well, that number is arbitrary, whatever you decide to do.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1547.63795925,
+      "endSec": 1547.83795925,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1547.83795925,
+      "endSec": 1548.08795925,
+      "text": "And",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1548.08795925,
+      "endSec": 1548.2879592499999,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1548.2879592499999,
+      "endSec": 1562.06995925,
+      "text": "again, sometimes depending on the room, depending on the genre and the sound, we could have close mics, medium mics, and then far back mics. And we can play with those. wideness and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1562.06995925,
+      "endSec": 1562.1199592500002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1562.1199592500002,
+      "endSec": 1587.06995925,
+      "text": "how far back and that's going to create several different sounds of whatever we're going for but and i must say for any drummer or engineer people out there when you have a day off and you have your own place or you have downtime at the studio that you may work at if you're an intern or employee see if your manager person will let you bring in a buddy with a drum set and just forget the close mics on the drum set",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1587.26195925,
+      "endSec": 1604.31195925,
+      "text": "Do the tests on the Rune sounds. That's super fun as well. And you can get some super cool drum sounds that way. In fact, one of my favorite records of all time is by a band called Talk Talk, an English band from the 80s.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1604.36195925,
+      "endSec": 1604.41195925,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1604.41195925,
+      "endSec": 1610.16195925,
+      "text": "And they made a record in the late 80s, 88, 89.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1610.71195925,
+      "endSec": 1611.36195925,
+      "text": "Cool, I'm pulling them up.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1611.51195925,
+      "endSec": 1613.06195925,
+      "text": "It's called Laughingstock.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1613.66195925,
+      "endSec": 1614.41195925,
+      "text": "Laughingstock.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1614.76195925,
+      "endSec": 1624.66195925,
+      "text": "Yeah, there's a whole story behind that about they Polly Dore put it out, but their engineer, Phil Brown was the guy who made this record and he worked with he made a few of them and.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1624.66195925,
+      "endSec": 1639.88995925,
+      "text": "phil wrote a book a couple years ago several years ago now called are we still rolling and he he was a old olympic studio guy made a bunch of island records with chris blackwell a bunch of bob marley stuff traffic whole bunch of records he's an older guy but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1639.88995925,
+      "endSec": 1640.33995925,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1640.33995925,
+      "endSec": 1654.1899592500001,
+      "text": "he made this this laughing stock record with talk talk and the drum sound on majority of this record as he says in his book is one single u47 microphone like i don't know how many",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1654.1899592500001,
+      "endSec": 1654.33995925,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1654.33995925,
+      "endSec": 1656.58995925,
+      "text": "meters down the hall but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1656.58995925,
+      "endSec": 1656.98995925,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1656.98995925,
+      "endSec": 1667.48995925,
+      "text": "that's what he says he said they recorded the whole drum set but then in the end when they got down to like final mix they ended up using just the room sound and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1667.48995925,
+      "endSec": 1668.1399592500002,
+      "text": "very cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1668.1399592500002,
+      "endSec": 1673.53995925,
+      "text": "i thought wow and they had to offset it uh i think for when they were doing overdubs because there was such a delay",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1673.53995925,
+      "endSec": 1674.3899592500002,
+      "text": "there's such a delay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1674.3899592500002,
+      "endSec": 1674.48995925,
+      "text": "yeah",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1674.48995925,
+      "endSec": 1674.8899592500002,
+      "text": "from the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1674.8899592500002,
+      "endSec": 1675.08995925,
+      "text": "and they",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1675.08995925,
+      "endSec": 1675.1399592500002,
+      "text": "sound",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1675.1399592500002,
+      "endSec": 1675.4399592500001,
+      "text": "were on",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1675.4399592500001,
+      "endSec": 1675.48995925,
+      "text": "having",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1675.48995925,
+      "endSec": 1675.6899592500001,
+      "text": "like an",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1675.6899592500001,
+      "endSec": 1675.9399592500001,
+      "text": "to old go all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1675.9399592500001,
+      "endSec": 1676.03995925,
+      "text": "33",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1676.03995925,
+      "endSec": 1676.58995925,
+      "text": "that distance",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1676.58995925,
+      "endSec": 1689.0219592500002,
+      "text": "48 digital tape machine or something or maybe the mitsubishi Um, but I thought, wow, that is quite a statement to say that, yeah, the drum sound is just a single U47 microphone 12,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1689.0219592500002,
+      "endSec": 1689.47195925,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1689.47195925,
+      "endSec": 1690.8719592500001,
+      "text": "15 feet away,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1690.92195925,
+      "endSec": 1691.0219592500002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1691.0219592500002,
+      "endSec": 1698.1599592500002,
+      "text": "but that was, that's the part that. phil harris i think was the drummer i think that's the part he played it",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1698.1599592500002,
+      "endSec": 1698.30995925,
+      "text": "wow",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1698.30995925,
+      "endSec": 1704.50995925,
+      "text": "was the it fit the vibe of the tune and that was the sound that they were able to like use right but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1704.50995925,
+      "endSec": 1705.10995925,
+      "text": "yeah well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1705.10995925,
+      "endSec": 1707.7099592499999,
+      "text": "how many people have you said oh yeah look we're just going to do a u-voice and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1707.7099592499999,
+      "endSec": 1708.4599592499999,
+      "text": "yeah exactly we'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1708.4599592499999,
+      "endSec": 1708.7099592499999,
+      "text": "that's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1708.7099592499999,
+      "endSec": 1709.05995925,
+      "text": "just throw it what down",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1709.05995925,
+      "endSec": 1709.2099592499999,
+      "text": "we're gonna",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1709.2099592499999,
+      "endSec": 1709.60995925,
+      "text": "the go hall for yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1709.60995925,
+      "endSec": 1716.25995925,
+      "text": "i mean that's cool that you're going to start off like that like okay that's that's that's a goal cool i love it but yeah",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1716.25995925,
+      "endSec": 1728.16395925,
+      "text": "i mean that and that it's funny because that like you're saying sometimes the you that's a choice sometimes it's the necessity of reading that innovation where it's like we've got a u47 guys like a very nice microphone and that's it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1728.16395925,
+      "endSec": 1731.1139592499999,
+      "text": "yeah that's right that's right that's make right",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1731.1139592499999,
+      "endSec": 1738.6139592499999,
+      "text": "it work um you know just like bedroom producers like how many how many vocals on this microphone are there yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1738.6139592499999,
+      "endSec": 1742.66395925,
+      "text": "yeah but also i would like to say this that i do think is important about microphones",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1742.66395925,
+      "endSec": 1743.0639592500002,
+      "text": "please yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1743.0639592500002,
+      "endSec": 1755.15595925,
+      "text": "and a u47 you know whatever a neumann telefunken 251 any of these uber brand textbook examples of like classic german",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1755.15595925,
+      "endSec": 1755.7559592500002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1755.7559592500002,
+      "endSec": 1771.0559592500001,
+      "text": "engineering microphones they're amazing they're gorgeous they have all these sonic qualities that we all love however what i think is something that's a bit overlooked a lot of people think that if you record on those microphones your vocals are going to be great and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1771.0559592500001,
+      "endSec": 1772.0059592500002,
+      "text": "Ah, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1772.0059592500002,
+      "endSec": 1786.3539592500001,
+      "text": "that and they're they're not wrong but there are better microphones Scratch that. There are other microphones that suit better other people's voices.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1786.70395925,
+      "endSec": 1787.30395925,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1787.45395925,
+      "endSec": 1796.05395925,
+      "text": "So some people think, okay, yeah, we're using a U47. It's a $40,000 microphone. It was made in the 40s and the 50s. It's all tubes. Great.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1797.21395925,
+      "endSec": 1802.1139592499999,
+      "text": "And then there's a $400 microphone right here that you and I both are talking into, which",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1802.1139592499999,
+      "endSec": 1802.5639592500002,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1802.5639592500002,
+      "endSec": 1808.91395925,
+      "text": "is equally as good based on that person's voice and performance.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1809.3639592499999,
+      "endSec": 1809.41395925,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1809.41395925,
+      "endSec": 1819.71395925,
+      "text": "And some voices, those large diaphragm microphones, they're not for everybody's voice. And so there became a stigma for a while there. Well, you got to sing on a U47.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1820.57395925,
+      "endSec": 1834.67395925,
+      "text": "Yeah, I mean, you could try it, but then you should listen to, you should record and we did this on tons of Rick projects for years and still do for the most part where we'll have five or six different microphones and have a singer.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1835.35795925,
+      "endSec": 1835.35795925,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1835.35795925,
+      "endSec": 1835.60795925,
+      "text": "seeing",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1835.60795925,
+      "endSec": 1835.70795925,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1835.70795925,
+      "endSec": 1844.10795925,
+      "text": "on we keep the same mic pre we don't change that but we'll change each microphone we don't change we'll change the level if it's necessary but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1844.10795925,
+      "endSec": 1844.50795925,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1844.50795925,
+      "endSec": 1844.60795925,
+      "text": "we'll",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1844.60795925,
+      "endSec": 1844.75795925,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1844.75795925,
+      "endSec": 1855.30795925,
+      "text": "go from an sm7 to a u67 to a c12 maybe a c12a maybe a 251 and maybe a u47 and then maybe a rib uh a",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1855.30795925,
+      "endSec": 1855.55795925,
+      "text": "Ribbon",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1855.55795925,
+      "endSec": 1855.90795925,
+      "text": "royer",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1855.90795925,
+      "endSec": 1856.20795925,
+      "text": "microphone.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1856.20795925,
+      "endSec": 1857.15795925,
+      "text": "121 or",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1857.15795925,
+      "endSec": 1857.40795925,
+      "text": "Right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1857.40795925,
+      "endSec": 1857.60795925,
+      "text": "an rca",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1857.60795925,
+      "endSec": 1858.15795925,
+      "text": "on. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1858.15795925,
+      "endSec": 1859.20795925,
+      "text": "44 and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1859.20795925,
+      "endSec": 1859.70795925,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1859.70795925,
+      "endSec": 1862.3679592500002,
+      "text": "then and those are pretty drastic sonic qualities",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1862.3679592500002,
+      "endSec": 1862.9679592500001,
+      "text": "Huge, huge,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1862.9679592500001,
+      "endSec": 1863.91795925,
+      "text": "but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1863.91795925,
+      "endSec": 1864.06795925,
+      "text": "especially",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1864.06795925,
+      "endSec": 1864.31795925,
+      "text": "then come",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1864.31795925,
+      "endSec": 1864.66795925,
+      "text": "with those.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1864.66795925,
+      "endSec": 1880.31795925,
+      "text": "in with the vocalist and listen to them and not tell them which one's which and just you sing it in the song like just the first verse and like which one do you like because you at that point you're deciding with your ears not with your eyes it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1880.31795925,
+      "endSec": 1887.2179592500001,
+      "text": "I like that. I like that. That's something I think a lot about with plugins because they have those fancy graphic user interfaces.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1887.93395925,
+      "endSec": 1895.68395925,
+      "text": "but sometimes they sound like crap and sometimes the ones that look terrible sound amazing it's like just got to turn off my eyes a little bit so i can actually assess what's going on here",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1895.68395925,
+      "endSec": 1910.0039592500002,
+      "text": "And there's also something to be said for just putting a plug-in on a track and not doing anything to it, right? Because like on an API, because you do the same thing, you could plug in an API 550. equalizer on a snare drum and you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1910.0039592500002,
+      "endSec": 1910.55395925,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1910.55395925,
+      "endSec": 1918.5039592500002,
+      "text": "will hear on the insert of a channel and you'll hear the difference without actually engaging if you just engage the eq but don't cut or boost any signals you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1918.5039592500002,
+      "endSec": 1918.90395925,
+      "text": "Right, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1918.90395925,
+      "endSec": 1937.0039592500002,
+      "text": "can hear the difference plugins are emulated to do the same thing and i have been in situations where i'm mixing and i just needed i don't just a little something to add a little bit more character and i can put a plug-in on like oh there it is but i'm not doing really i'm not doing anything it's just sitting there",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1920.5059185,
+      "endSec": 1945.0299185000001,
+      "text": "are emulated to do the same thing and i have been in situations where i'm mixing and i just needed i don't just a little something to add a little bit more character and i can put a plug-in on like oh there it is but i'm not doing really i'm not doing anything it's just sitting there there's a sound there but uh you have to be open you have to be open to listen to listen to it and make sure we",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1945.0299185000001,
+      "endSec": 1945.4799185000002,
+      "text": "Of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1945.4799185000002,
+      "endSec": 1947.9799185000002,
+      "text": "get distracted by the visual aspect of things.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1948.4299185,
+      "endSec": 1981.9779185000002,
+      "text": "course, of course. And I think that there's a benefit to mixing on a console. can make it more tactile and also maybe like limit your options and also have everything running through those transformers so it there that's something that i've yet to do but i someday i really want to because i've watched people do it i've gone in the studio and i've assisted and stuff but it just seems like there's another layer of mojo and tactile feedback and that that why don't we skip to mixing a little bit let's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1981.9779185000002,
+      "endSec": 1982.0779185000001,
+      "text": "Okay,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1982.0779185000001,
+      "endSec": 1982.4279185,
+      "text": "let's talk",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1982.4279185,
+      "endSec": 1982.4779185000002,
+      "text": "sure.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1982.4779185000002,
+      "endSec": 1995.3179185000001,
+      "text": "a little bit about processing this audio audio um what's your preferred preferred way of of like you know budget be damned what what and and i want you to mix let's say a rock band that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1995.3179185000001,
+      "endSec": 1995.7679185000002,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 1995.7679185000002,
+      "endSec": 2003.7679185000002,
+      "text": "you recorded um what would you where would you start what would you want to um do it where would you want to do it and how would you approach it yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2003.7679185000002,
+      "endSec": 2005.5179185000002,
+      "text": "The dream, the ultimate",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2005.5179185000002,
+      "endSec": 2005.7679185000002,
+      "text": "the dream",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2005.7679185000002,
+      "endSec": 2005.9679185,
+      "text": "dream.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2005.9679185,
+      "endSec": 2006.8179185000001,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.7759185,
+      "endSec": 2020.9759185,
+      "text": "I mean, obviously, I think, I mean, I have my own ideas and I know that's what we're asking here. But also, I think it's important about the artist and what they want to,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2020.9759185,
+      "endSec": 2021.0759185000002,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2021.0759185000002,
+      "endSec": 2021.2759185,
+      "text": "right?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2021.2759185,
+      "endSec": 2021.3759185000001,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2021.3759185000001,
+      "endSec": 2021.5759185000002,
+      "text": "It's comfortability",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2021.5759185000002,
+      "endSec": 2022.0759185000002,
+      "text": "Yeah. Good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2022.0759185000002,
+      "endSec": 2022.5759185000002,
+      "text": "and also",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2022.5759185000002,
+      "endSec": 2022.8759185000001,
+      "text": "Very good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2022.8759185000001,
+      "endSec": 2024.8759185000001,
+      "text": "something that inspires performances.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2025.4759185,
+      "endSec": 2025.8759185000001,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2026.3759185000001,
+      "endSec": 2032.2759185,
+      "text": "I might like to work in a studio that maybe somebody else doesn't like working in because they may have a bad memory. So I got to take that into consideration,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2032.2759185,
+      "endSec": 2032.4259185,
+      "text": "And",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2032.4259185,
+      "endSec": 2032.6759185,
+      "text": "right?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2032.6759185,
+      "endSec": 2032.7259185,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2032.7259185,
+      "endSec": 2033.3759185000001,
+      "text": "But all those",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2033.3759185000001,
+      "endSec": 2033.4259185,
+      "text": "parking.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2033.4259185,
+      "endSec": 2034.5879185000001,
+      "text": "be damned. and right um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2034.5879185000001,
+      "endSec": 2035.0879185000001,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2035.0879185000001,
+      "endSec": 2039.0879185000001,
+      "text": "we want because ultimately we're capturing magic right or lightning",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2039.0879185000001,
+      "endSec": 2039.2879185000002,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.2879185000002,
+      "endSec": 2044.2879185000002,
+      "text": "in a bottle however you want to phrase it um we want our artists to be inspired we want them to",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2045.1519185000002,
+      "endSec": 2051.4519185,
+      "text": "pull out great performances we want we want it to sound finished and inspired with intention um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2051.4519185,
+      "endSec": 2052.0019185,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2052.0019185,
+      "endSec": 2070.4519185,
+      "text": "and emotion right i mean because there's one thing if you play a song way too many times you just you can tell people don't care anymore right they're just they got to get they got they're ready to be done they want to go home whatever it is they want to they don't want to play the song anymore it's time to knock it on the head and go home you know and come back tomorrow and attack it again but that being said um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2071.1679185000003,
+      "endSec": 2100.0179185,
+      "text": "I mean, yeah, ideally, I love working on consoles. Mm-hmm. Neve 8068 is my favorite or an 8028, something class A with obviously, you know, great microphones too. But, and I love all of that stuff and I've been fortunate, very lucky and fortunate to have done that for a large portion of my career. And not everybody gets those, but I like both actually. I like working.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2100.0179185,
+      "endSec": 2108.0719185000003,
+      "text": "working i love working on a console so i can process things i love combining and busing microphones together to create a sound if",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2108.0719185000003,
+      "endSec": 2108.3719185,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2108.3719185,
+      "endSec": 2108.6219185,
+      "text": "it's drums",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2108.6219185,
+      "endSec": 2108.9219185,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2108.9219185,
+      "endSec": 2125.9219185,
+      "text": "if it's guitars if it's vocals or bass or anything i love doing that because you you it allows you to have flexibility and allows you to really do things um that you can't do in the computer because like you said transformers op amp",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2125.9839185,
+      "endSec": 2153.5339185000003,
+      "text": "amps you can really carve on an eq you can just get super aggressive with pre's and you can insert stuff on you could drive outboard gear and just really get a lot of harmonic distort distortion if that's something you want to do but i love combining microphones together to committing to a sound right on a kick drum i definitely want to combine inside outside mic snares i want to combine snares as well to make",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2153.4079185,
+      "endSec": 2153.9579185000002,
+      "text": "make it so",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2153.9579185000002,
+      "endSec": 2154.1079185,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2154.1079185,
+      "endSec": 2157.1079185,
+      "text": "when i pull up the fader on a kick drum it sounds like the kick drum i",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2157.1079185,
+      "endSec": 2157.4079185,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2157.4079185,
+      "endSec": 2158.7079185000002,
+      "text": "don't want to fiddle with the",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2158.7079185000002,
+      "endSec": 2158.7579185,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2158.7579185,
+      "endSec": 2185.7419185,
+      "text": "balance of the two mics etc i want to commit that as quickly as possible um and then i love doing those things um so i can kind of shape and craft the sounds um but i also like I like doing it in, I love mixing in the box. I have a console at home I use as processing, printing things through. I can stick a distortion pedal or got",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2185.7419185,
+      "endSec": 2186.1419185,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2186.1419185,
+      "endSec": 2189.2419185,
+      "text": "an array of guitar pedals that I'll use as outboard gear too, you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2189.2419185,
+      "endSec": 2189.7919185,
+      "text": "Love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2189.7919185,
+      "endSec": 2193.3919185,
+      "text": "know, inserts and on auxins and do all sorts Super of fun stuff as",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2193.3919185,
+      "endSec": 2193.4919185,
+      "text": "underrated",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2193.4919185,
+      "endSec": 2193.7419185,
+      "text": "well.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2193.7419185,
+      "endSec": 2196.8919185,
+      "text": "super underrated trick. That outboard guitar pedal.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2196.8919185,
+      "endSec": 2211.5459185,
+      "text": "And the pedal market these days is off the chain. I mean, there are some incredible... incredible incredible sounding guitar pedals now um that are really really pushing pushing boundaries i mean uh there",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2211.5459185,
+      "endSec": 2211.8959185000003,
+      "text": "I agree with you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2211.8959185000003,
+      "endSec": 2212.1959185,
+      "text": "are",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2212.1959185,
+      "endSec": 2212.2459185000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2212.2459185000002,
+      "endSec": 2221.6459185000003,
+      "text": "some fantastic manufacturers and i love that and i think actually it's kind of challenging some of the outboard 19 inch rack gear makers you know like",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2221.6459185000003,
+      "endSec": 2222.0459185,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2222.0459185,
+      "endSec": 2234.4459185,
+      "text": "um it's a different price point too you can get a lot more out of a guitar pedal uh for a lot less cheaper than what you can on some of the 19 inch rack track and not and that's not to slide against the",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2234.4459185,
+      "endSec": 2234.7959185,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2234.7959185,
+      "endSec": 2234.9459185,
+      "text": "19",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2234.9459185,
+      "endSec": 2234.9959185000002,
+      "text": "no,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2234.9959185000002,
+      "endSec": 2250.0459185,
+      "text": "age folks because there's some really fantastic gear being made on the microphone level on the compression level uh on the equalizer level as well on pro gear uh it seems like the options now today are not anything what they were 25 years ago and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2250.0459185,
+      "endSec": 2250.6959185,
+      "text": "Oh, I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2250.6959185,
+      "endSec": 2255.1959185,
+      "text": "i also think the quality of that stuff is amazing you know",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2255.1959185,
+      "endSec": 2267.1239185,
+      "text": "And the controls. I mean, now you can have all this. analog gear that can be digitally controlled and that was just i saw that at aes in like 2019 or something 2018 seeing a lot of that that change it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2267.1239185,
+      "endSec": 2267.5739185,
+      "text": "Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2267.5739185,
+      "endSec": 2271.6239185,
+      "text": "like okay that's that's a nice future because you're getting the best of both worlds now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2271.6239185,
+      "endSec": 2271.6739185,
+      "text": "absolutely.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2271.6739185,
+      "endSec": 2272.5239185,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2272.5239185,
+      "endSec": 2280.7239185,
+      "text": "Absolutely. You are. But anyhow, back to your question. I love doing that on the console and working that way.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2280.7239185,
+      "endSec": 2280.8739185,
+      "text": "okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2280.8739185,
+      "endSec": 2286.4839185,
+      "text": "But I also I also. mixing on the console i still love but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2286.4839185,
+      "endSec": 2286.9839185,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2286.9839185,
+      "endSec": 2290.1339185,
+      "text": "sometimes budget and time constraints doesn't",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2290.1339185,
+      "endSec": 2290.5839185,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2290.5839185,
+      "endSec": 2315.5679185,
+      "text": "allow for it depending on what you're doing how you're doing it in in the budget and time that you have to do it so sometime in and you know dolls have gotten so so much better sounding as well as converters and and everything in between so i love working in the box as well and i i mix mix I do a lot in the box. Like I said, I'll use the console for I can bring things up and stem things out and use",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2315.5679185,
+      "endSec": 2315.7679185,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2315.7679185,
+      "endSec": 2316.8179185,
+      "text": "it as a summing mixer.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2317.1179185,
+      "endSec": 2317.3679185,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2317.3679185,
+      "endSec": 2323.1679185000003,
+      "text": "I do that. I can use it as a guitar pedal where I'm just combining a bunch of stuff and printing it back in.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2323.1679185000003,
+      "endSec": 2323.8179185,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2324.6679185000003,
+      "endSec": 2328.2679185,
+      "text": "And then, but I kind of have a hybrid setup on the mix side of things.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2328.2679185,
+      "endSec": 2328.3179185,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2328.3179185,
+      "endSec": 2339.9439185,
+      "text": "I'm doing a lot of mixing in the box and then I'm coming out of my DAW and going into a rack of outboard gear that's usually a compressor or an EQ. or an EQ, I have a tube stage that I could",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2339.9439185,
+      "endSec": 2340.0439185,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2340.0439185,
+      "endSec": 2340.2939185,
+      "text": "use.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2340.2939185,
+      "endSec": 2340.4439185,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2340.4439185,
+      "endSec": 2346.3939185,
+      "text": "I have a pair of transformers I can run through as well, like some old Western electric transformers as well, if I wanted to do that.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2346.5439185,
+      "endSec": 2347.1439185,
+      "text": "that's awesome okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2347.1439185,
+      "endSec": 2349.1939185,
+      "text": "And then I just print that back in.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2349.7939185,
+      "endSec": 2358.5439185,
+      "text": "that was my next question so are you are you doing that for like individual tracks uh stems or are you doing that as like your your two mix your master bus or all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2358.5439185,
+      "endSec": 2358.6939185,
+      "text": "Two",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2358.6939185,
+      "endSec": 2358.8439185,
+      "text": "of them",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2358.8439185,
+      "endSec": 2358.9939185000003,
+      "text": "mix,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2358.9939185000003,
+      "endSec": 2359.0939185,
+      "text": "two",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2359.0939185,
+      "endSec": 2359.6439185,
+      "text": "two mix. Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2359.6439185,
+      "endSec": 2359.7939185,
+      "text": "mix",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2359.7939185,
+      "endSec": 2360.0939185,
+      "text": "my master",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2360.0939185,
+      "endSec": 2360.1939185,
+      "text": "mix",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2360.1939185,
+      "endSec": 2365.8619185000002,
+      "text": "bus is all out of the box and then I'm printing back in. And for, uh, for the two mix, I'm printing",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2365.8619185000002,
+      "endSec": 2366.0119185000003,
+      "text": "great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2366.0119185000003,
+      "endSec": 2368.4119185,
+      "text": "back in okay so I can compare. So if I have a revision,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2368.4119185,
+      "endSec": 2368.8119185,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2368.8119185,
+      "endSec": 2369.0119185000003,
+      "text": "I",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2369.0119185000003,
+      "endSec": 2369.3619185000002,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2369.3619185000002,
+      "endSec": 2369.6119185000002,
+      "text": "can listen",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2369.6119185000002,
+      "endSec": 2369.7619185000003,
+      "text": "-huh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2369.7619185000003,
+      "endSec": 2375.5119185000003,
+      "text": "to the mix, you know, and then make changes. Uh, but I'm always printing back into the session,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2375.5119185000003,
+      "endSec": 2375.6119185000002,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2375.6119185000002,
+      "endSec": 2376.6119185000002,
+      "text": "uh,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2376.6119185000002,
+      "endSec": 2376.7619185000003,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2376.7619185000003,
+      "endSec": 2378.9119185,
+      "text": "always done. I've always done that. So, uh,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2378.9119185,
+      "endSec": 2379.0619185,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2379.0619185,
+      "endSec": 2382.1119185000002,
+      "text": "I find it's easier, uh, more flexible to sort of get",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2382.1119185000002,
+      "endSec": 2382.2119185,
+      "text": "awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.2119185,
+      "endSec": 2382.3619185000002,
+      "text": "it that",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2382.3619185000002,
+      "endSec": 2382.4619185,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2382.4619185,
+      "endSec": 2382.6619185,
+      "text": "way.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2382.6619185,
+      "endSec": 2397.8459185,
+      "text": "mean that that's that's something when i you know if i get another sync check or whatever you know that's that's my next like level up up is having some stuff that i can print my two mix out too so i'm not just having to throw my you know waves ssl compressor and all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2397.8459185,
+      "endSec": 2398.1459185,
+      "text": "Which",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2398.1459185,
+      "endSec": 2398.3459185,
+      "text": "the other",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2398.3459185,
+      "endSec": 2398.3959185,
+      "text": "is",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2398.3959185,
+      "endSec": 2398.4959185000002,
+      "text": "stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2398.4959185000002,
+      "endSec": 2398.5959185,
+      "text": "great.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2398.5959185,
+      "endSec": 2398.8959185,
+      "text": "which",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2398.8959185,
+      "endSec": 2399.1459185,
+      "text": "I use",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2399.1459185,
+      "endSec": 2399.2959185,
+      "text": "is good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2399.2959185,
+      "endSec": 2399.5459185,
+      "text": "that too.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2399.5459185,
+      "endSec": 2401.7959185,
+      "text": "it's good it's fun it's a great compressor yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2401.7959185,
+      "endSec": 2405.1459185,
+      "text": "Phenomenal sounding. I mean, it's my favorite bus compressor. Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2405.1459185,
+      "endSec": 2405.6959185,
+      "text": "yeah i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2405.6959185,
+      "endSec": 2405.9959185000002,
+      "text": "the SSL.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2405.9959185000002,
+      "endSec": 2409.1959185,
+      "text": "agree i use that thing put that shit on everything",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2410.6459185,
+      "endSec": 2415.3459185,
+      "text": "Another big fan, I'm a big fan of, do you know the Massey 2007?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2416.8639185,
+      "endSec": 2418.1639185000004,
+      "text": "I don't think so. No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2418.3639185,
+      "endSec": 2420.9639185,
+      "text": "Amazing limiter, amazing limiter. Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2420.9639185,
+      "endSec": 2421.0639185,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2421.0639185,
+      "endSec": 2427.5639185,
+      "text": "yeah. Massey, M-A-S-S-E-Y. He makes fantastic stuff. That limiter is it's like a mastering limiter.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2428.4639185,
+      "endSec": 2434.4639185,
+      "text": "And even if you're not doing a whole lot to it, just very little makes a big difference. It's fantastic.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2435.0639185,
+      "endSec": 2435.5639185,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2435.7139185,
+      "endSec": 2435.9639185,
+      "text": "I",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2435.9639185,
+      "endSec": 2436.1639185000004,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2436.1639185000004,
+      "endSec": 2436.6639185000004,
+      "text": "use that as well.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2436.6639185000004,
+      "endSec": 2444.1139185,
+      "text": "this is a good question. What's your take on how quiet of a mix to deliver to a mastering engineer?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2444.2879185,
+      "endSec": 2450.8379185,
+      "text": "oh well quiet i do two things uh",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2450.8379185,
+      "endSec": 2451.0879185,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2451.0879185,
+      "endSec": 2468.8399185,
+      "text": "well i always so when i'm mixing and i'm doing like just straight up two mix stuff i always print a loud bus a separate track that's got like an l2 on it for loudness and those are things that i typically kind of you know give to band members because",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2468.8399185,
+      "endSec": 2469.3899185,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2469.3899185,
+      "endSec": 2470.6899185,
+      "text": "it's loud and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2470.6899185,
+      "endSec": 2471.0899185,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2471.0899185,
+      "endSec": 2492.4399185,
+      "text": "i people don't like the mystery of mastering they want it they want it to be loud they want it to be competitive and i get it i understand not everyone is a record maker just because you're a musician doesn't mean that you know you don't get to hear things loud and that you should hear it you know not mastered so i try to and i don't spend a lot of time on i just make sure that's loud so that",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2493.8559185000004,
+      "endSec": 2497.5559185,
+      "text": "If they're going to listen in between a bunch of other songs, the levels are pretty similar.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2497.5559185,
+      "endSec": 2511.8559185000004,
+      "text": "totally totally But the mastering engine, I don't like a loud, super crushed mixes unless the band wants it, unless somebody likes it. I myself like to have some headroom,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2511.8559185000004,
+      "endSec": 2516.6059185000004,
+      "text": "me too exactly like to have some headroom for the mastering engineer to do his thing.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2517.2559185,
+      "endSec": 2523.9559185,
+      "text": "yeah because when you take away we take away that headroom and now they don't have a ton of stuff to work with",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2523.9559185,
+      "endSec": 2549.8479185,
+      "text": "they because it's all kind don't they don't their job is done for and them unless you unless that like i said unless that is a specific desire and you tell the mastering engineer look we square waved everything this is intentional but i still need you to do x y and z on this right um but typically i try to i try to keep it within a normal realm um And I don't mind getting it loud.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2549.8479185,
+      "endSec": 2561.0479185000004,
+      "text": "I definitely want my mixes to be competitive as well because I don't want, again, I don't want anyone to have questions about mystery of is it too quiet or is it too loud or what have you.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2561.0479185000004,
+      "endSec": 2587.1279185000003,
+      "text": "So I feel good about having a competitive level, but I always like to have a conversation with the mastering engineer too ahead of time because I definitely need to know his scheduling and what or she could be he or she what their scheduling is and what their time frame is. and then what uh and i also like to kind of send them something just before we finish the wrap up the final just to give them an idea of",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2587.1279185000003,
+      "endSec": 2596.1479185,
+      "text": "Oh, okay. what we're working on so Yeah, that yeah, they're not blindsided also like and i and i'm talking about professional mastering engineers",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2596.1479185,
+      "endSec": 2623.3979185,
+      "text": "yeah um yeah for sure yeah guys and typically guys that i have relationships with so we're already we're already familiar with one another's work and it's like hey can we have a listen to this and just you know it also depends what what the project is you know um maybe somebody doesn't want me to send any a pre-mastering out you know or anything like that but i kind of like to get them involved a little bit like okay yeah i want to do this i got this new thing i want to try this here's what i'm hearing and we definitely have conversations about it",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2623.3919185,
+      "endSec": 2630.8359185,
+      "text": "If their input is allowed to get. Uh, Yeah. creative with it. Sometimes, no, Sure.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2630.8359185,
+      "endSec": 2652.6859185000003,
+      "text": "just do, just do very your, your minimum, you know, light EQ, light compression, you know, those kinds of things. Everything has a variable, but, um, yeah, that's kind of the way I like to approach it. I like to definitely use guys that I know and have the relationships and have conversations with them and go have a back and forth, but typically there aren't a lot of revisions, you know, it's pretty quick.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2653.0359185,
+      "endSec": 2654.7739185,
+      "text": "Right. I agree. I agree. Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2654.8239185,
+      "endSec": 2660.2739185,
+      "text": "Once it gets to that stage, just before that stage, I want to, I want to ask you a question. This is for me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2660.7239185,
+      "endSec": 2662.1739185,
+      "text": "So in terms of.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2662.8159185,
+      "endSec": 2668.4659185,
+      "text": "taking a collection of instruments and turning it into a mix gluing everything together um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2668.4659185,
+      "endSec": 2668.9659185,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2668.9659185,
+      "endSec": 2688.4159185,
+      "text": "how much like parallel processing do you do is it mostly like that two mix are you like sending you know drums and and bass together and gluing them together are you gluing all the guitars together how how do you typically obviously every mix is a little bit different but how do you typically envision kind of the aspect of glue parallel compression parallel saturation parallel eq all that good stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2688.4159185,
+      "endSec": 2703.5279185,
+      "text": "Yeah, I do all of that. uh uh it Cool. all it all depends on the genre of music and the style uh on what how you're doing it but yeah i i definitely do parallels on not the entire drum set i like to uh",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2704.7679185,
+      "endSec": 2728.8679185,
+      "text": "I don't, you know, and there's a whole several different schools of thought on how everybody does their stuff. Totally. But for me, I typically like everything coming live. I say live coming out of the same. I have a mix bus and I have everything coming out of the mix bus and then I spin off and do parallels. And I typically treat my kick and snare drums. I do punches. I do a thing called punch.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2728.8679185,
+      "endSec": 2740.3099185,
+      "text": "I do a thing called length. I do a thing called Smash. and any number of any number of items in the drum set may or may not get those typically",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2740.3099185,
+      "endSec": 2765.7379185,
+      "text": "Okay. i'm trying to get a little you know and and those fader levels those fader levels kind of they're never the same i might drive a compressor or distortion really hard but bring the level way down so that it's just i'm maybe getting a db out of the whole thing on the final mix or or whatever uh but i definitely i definitely process kick and snares Sometimes Tom's definitely rooms if needed.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2765.7379185,
+      "endSec": 2774.0879185000003,
+      "text": "Yeah, yeah. Sometimes cymbals to make excitement. Okay. Maybe I'll use them in the chorus. Maybe I don't. Maybe I only use them in the bridge.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2774.5379185,
+      "endSec": 2790.3599185000003,
+      "text": "Cool. Yep. And those kinds of things. St. Bass obviously is Mm-hmm. dependent on how that part's being played. I definitely do a processing thing. I'm usually trying to warm it up. But if it's an aggressive thing, then I'm using some distortion.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2791.0599185,
+      "endSec": 2806.5239185,
+      "text": "I don't really like to carve out heavy EQ unless it needs it, if it's something that's very specific. And sometimes even a lot of compression. then on a parallel just tucked in is just",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2806.5239185,
+      "endSec": 2826.9359185000003,
+      "text": "Mm all it needs -hmm. to Yes. just very tucked in at the very bottom and Yes. then vocals or guitars i definitely do processing on guitars a lot of parallels but again it depends but i'm doing a side not a side chain but i'm doing some parallel compression sometimes aggressive sometimes soft just to kind of lift it in spots um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2826.9359185000003,
+      "endSec": 2835.5859185,
+      "text": "Keep that body side in, yeah. eq as well um if Okay. not distortion or even reverb and delay throws um i",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2835.5859185,
+      "endSec": 2855.9819185,
+      "text": "Yep. try not to get really aggressive with the tracks Because then you start getting phase issues on just things pokey or too dark and so forth. So I typically throw on the parallel stuff after I've kind of got a pretty solid balance going on. I kind of want to hear it.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2856.8319185,
+      "endSec": 2863.5819185,
+      "text": "i want to i obviously i've gone i've heard rough mixes i've got the refs but i kind of want to get a balance and panning as",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2863.5819185,
+      "endSec": 2872.6819185000004,
+      "text": "Mm hmm. quickly as possible to get the track really kind of flying and then figure out okay this changes are happening here we need to jump here we need to duck down here then",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2872.6819185000004,
+      "endSec": 2887.5279185,
+      "text": "Yeah. i'll start adding my processing to kind of i don't really have like a factory where everything kind of gets the same thing um i'll start doing that after i kind of get everything bounced then i'll maybe mute some things and focus on the drums a little bit and feel",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2887.5279185,
+      "endSec": 2917.05987775,
+      "text": "Sure. guitars and vocals and then start kind of applying and messing with things yeah and I don't really do a whole lot to the stereo bus I mean I have my normal I do have a cookie cutter lack of a better term but I have kind of a standard that I use because I want all the songs to sound the same coming on the mix chain so I don't really change that I calibrate it every every time I print you know kind of have to to make sure that's all good",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2917.60187775,
+      "endSec": 2927.75187775,
+      "text": "Um, but yeah, yeah, I don't really, yeah, I don't really dig in really hard on the individual tracks, but on the processing, it's kind of anything goes and that's really",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2927.75187775,
+      "endSec": 2927.85187775,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2927.85187775,
+      "endSec": 2930.90187775,
+      "text": "where the fun can kind of happen, you know,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2930.90187775,
+      "endSec": 2931.05187775,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2931.05187775,
+      "endSec": 2941.60187775,
+      "text": "because you might be using it on the verses or just in sections of songs to create, to create excitement or to create just something you don't know, but it really feels good. You",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2941.60187775,
+      "endSec": 2941.9518777499998,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2941.9518777499998,
+      "endSec": 2942.10187775,
+      "text": "know if",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2942.10187775,
+      "endSec": 2942.25187775,
+      "text": "and I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2942.25187775,
+      "endSec": 2943.50187775,
+      "text": "it's a rhythmical thing sure",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2943.50187775,
+      "endSec": 2952.008291744169,
+      "text": "like that that perspective, and I also think that that's one of the benefits of in the box is you have a lot more control of let's let the song evolve in this way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2952.008291744169,
+      "endSec": 2973.89787775,
+      "text": "Let's get really specific with automation and saying like you're saying like second verse, let's let's bring in this this delay and this reverb and stuff and then into the bridge, let's have it build in there with some parallel saturation or compression or whatever, lifting you through so I that's kind of what I What I see is the alternative benefit of in the boxes of specificity, the automation,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2974.14787775,
+      "endSec": 2978.64787775,
+      "text": "being able to do all the things that your hands couldn't possibly do all in real time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2978.64787775,
+      "endSec": 2988.19787775,
+      "text": "Absolutely. And sometimes, you know, you work on things, maybe you're, you know, maybe you spend all day on it, maybe you're at the end of the day.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 2989.05787775,
+      "endSec": 3001.15787775,
+      "text": "maybe you finished a mix earlier in the day and you're starting up a new track and it's coming together really quickly and you had some leftover ideas on the other one and so but and you brought you imported those settings in as well",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3001.15787775,
+      "endSec": 3004.15787775,
+      "text": "Mm like this -hmm. really worked well for this vocal on this last thing or the guitar",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3004.15787775,
+      "endSec": 3013.45787775,
+      "text": "Yes. i'm going to do the same thing here similar song but you're kind of tired and you're kind of like i don't even i can't tell the force from the trees anymore",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3013.45787775,
+      "endSec": 3025.01587775,
+      "text": "Yes. Yes. and you can put it away and you can go have dinner or do something else and not work for the rest of the night and then come back in the morning and listen with fresh ears and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3025.01587775,
+      "endSec": 3025.61587775,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3025.61587775,
+      "endSec": 3027.86587775,
+      "text": "you can tell if it worked or not or",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3027.86587775,
+      "endSec": 3028.26587775,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3028.26587775,
+      "endSec": 3030.81587775,
+      "text": "you're like oh this was much better than I thought it was",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3031.06587775,
+      "endSec": 3031.61587775,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3032.09787775,
+      "endSec": 3034.34787775,
+      "text": "So let's, and it's all there. You",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3034.34787775,
+      "endSec": 3034.69787775,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3034.69787775,
+      "endSec": 3053.34787775,
+      "text": "can adjust the automation, you can redo it, you can take it a bit further if you want, or maybe pull it back, whatever. But I love having that flexibility. Obviously, you can do that on a big console as well with automation. My console doesn't have automation. So I'm doing all the automation in the box if I'm stimming it all out on the desk.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3053.7978777499998,
+      "endSec": 3066.3198777499997,
+      "text": "Just, oh, sorry, for listeners, automation is where you're automating the way that these levels are changing. So things... things get louder or quieter depends left to right ear these little things that's all just catch all this automation just in case anyone's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3066.3198777499997,
+      "endSec": 3066.41987775,
+      "text": "Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3066.41987775,
+      "endSec": 3066.71987775,
+      "text": "curious",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3066.71987775,
+      "endSec": 3088.73387775,
+      "text": "that's right. You're moving the, yeah, well, in Pro Tools, you can automate the panning and equalizers go popping in and out. Yeah, anything. Yeah, absolutely. So it's literally automated for you once you make and write those moves. And I love that in the box. It's so easy. It's so quick. It's instantaneous. and it's always going to be there i don't",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3088.73387775,
+      "endSec": 3088.78387775,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3088.78387775,
+      "endSec": 3090.88387775,
+      "text": "have to worry about synchronization issues or the",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3090.88387775,
+      "endSec": 3090.9338777499997,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3090.9338777499997,
+      "endSec": 3098.03387775,
+      "text": "computer failed we got to reboot the computer uh or anything like that that you had on the on the old consoles you know it",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3098.03387775,
+      "endSec": 3100.88387775,
+      "text": "Yes. And that's a beautiful thing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3101.03387775,
+      "endSec": 3101.83387775,
+      "text": "really is okay",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3101.83387775,
+      "endSec": 3112.78387775,
+      "text": "One bonus question because we're talking to this. I've never worked with tape. I've worked with, you know, plugins that emulate what tape does.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3112.78387775,
+      "endSec": 3132.7798777499997,
+      "text": "How much do you think those plug-ins are getting it versus not getting it, like the mojo of tape, like throwing like a UAD Studer onto a track or whatever versus actually going in there and doing it yourself as somebody that has experience? Like I'm just curious your perspective there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3132.7798777499997,
+      "endSec": 3137.64187775,
+      "text": "That's a good question. I've never really. I've never really A-B'd them back",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3137.64187775,
+      "endSec": 3137.84187775,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3137.84187775,
+      "endSec": 3138.04187775,
+      "text": "to back,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3138.04187775,
+      "endSec": 3138.34187775,
+      "text": "yeah totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3138.34187775,
+      "endSec": 3138.9918777499997,
+      "text": "honestly, you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3138.9918777499997,
+      "endSec": 3139.14187775,
+      "text": "even",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3139.14187775,
+      "endSec": 3140.09187775,
+      "text": "know, and that's a I",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3140.09187775,
+      "endSec": 3140.4918777499997,
+      "text": "with that just like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3140.4918777499997,
+      "endSec": 3140.64187775,
+      "text": "should.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3140.64187775,
+      "endSec": 3147.9918777499997,
+      "text": "the feeling that would be a curious test but i'm just curious like your your experience your feeling of like ah this doesn't quite have the mojo or this this is capturing it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3147.9918777499997,
+      "endSec": 3148.04187775,
+      "text": "I",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3148.04187775,
+      "endSec": 3148.14187775,
+      "text": "or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3148.14187775,
+      "endSec": 3158.0138777499997,
+      "text": "should I should do that. And the thing with me on tape. certainly is more about the the transient aspect on",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3158.0138777499997,
+      "endSec": 3158.56387775,
+      "text": "Okay. Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3158.56387775,
+      "endSec": 3159.1638777499998,
+      "text": "actually",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3159.1638777499998,
+      "endSec": 3159.5138777499997,
+      "text": "So",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3159.5138777499997,
+      "endSec": 3159.61387775,
+      "text": "working",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3159.61387775,
+      "endSec": 3159.86387775,
+      "text": "the way",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3159.86387775,
+      "endSec": 3160.46387775,
+      "text": "with tape the yeah",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3160.46387775,
+      "endSec": 3164.2638777499997,
+      "text": "way that it hits the those attacks and those releases the pop.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3164.2638777499997,
+      "endSec": 3170.37987775,
+      "text": "yeah because you're getting the tape compression there you know you're getting",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3170.37987775,
+      "endSec": 3170.5298777499997,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3170.5298777499997,
+      "endSec": 3193.210885501938,
+      "text": "second third you know with the analog stuff you get the second third harmonic distortion and going through all of that stuff as well so it's it's a little different i think those plugins are great and there's a couple of there's i use a mc dsp um who makes the other one there's one there's a silver one um I can't think of who makes the other tape emulation.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3193.210885501938,
+      "endSec": 3202.92987775,
+      "text": "I don't have the UAD stuff, so I'm not familiar with the UAD. But somebody makes another one that I've used from time to time. And I don't often reach for those.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3203.72987775,
+      "endSec": 3204.07987775,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3204.07987775,
+      "endSec": 3205.5298777499997,
+      "text": "They're cool for character things,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3205.5298777499997,
+      "endSec": 3205.67987775,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3205.67987775,
+      "endSec": 3219.78987775,
+      "text": "but I don't often reach for them unless it's something that calls for it. But what I often or what I love about tape. is what it does for transient stuff so things like cymbals really",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3219.78987775,
+      "endSec": 3220.3398777499997,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3220.3398777499997,
+      "endSec": 3227.33587775,
+      "text": "smooth them out make them warm And still retaining the clarity, you know, still retaining",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3227.33587775,
+      "endSec": 3227.63587775,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3227.63587775,
+      "endSec": 3234.68587775,
+      "text": "that crisp top end. It rounds and soothes them out. And I know everyone has said that.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3234.93587775,
+      "endSec": 3235.38587775,
+      "text": "That's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3235.38587775,
+      "endSec": 3235.83587775,
+      "text": "So you've",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3235.83587775,
+      "endSec": 3235.98587775,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3235.98587775,
+      "endSec": 3236.13587775,
+      "text": "not heard",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3236.13587775,
+      "endSec": 3236.28587775,
+      "text": "good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3236.28587775,
+      "endSec": 3261.09587775,
+      "text": "that, but you definitely have heard that before. But it also does something to, you know, a snare drum. A crack of a snare drum is, you know, it'll do something. And also that depends on the tape you're using and it depends the calibration or the alignment in which you're using. So how hard is your tape deck calibrated to hit it and then how hard are you digging, how hard are you pushing those levels on",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3261.09587775,
+      "endSec": 3261.6458777499997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3261.6458777499997,
+      "endSec": 3267.24587775,
+      "text": "the tape? Are you burying the meters, you know, or are you just barely hitting them? Because that's going to make a big difference too.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3267.54587775,
+      "endSec": 3268.09587775,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3268.74587775,
+      "endSec": 3271.34587775,
+      "text": "I don't subscribe to either.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3272.19387775,
+      "endSec": 3272.49387775,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3272.49387775,
+      "endSec": 3278.64387775,
+      "text": "For a specific reason. Again, there's that age old question, does tape sound is analog versus",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3278.64387775,
+      "endSec": 3278.74387775,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3278.74387775,
+      "endSec": 3281.44387775,
+      "text": "digital like we're not going to have that discussion today.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3281.44387775,
+      "endSec": 3282.94387775,
+      "text": "We don't have enough time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3283.99387775,
+      "endSec": 3310.23587775,
+      "text": "But because I think at the end of the day, it doesn't really matter as long as an emotional performance gets captured. That's what it is all about. It's about the music, you know. But when I was on Chili Peppers over lockdown, we did everything on tape. You know, the whole both of those double records were made on tape, everything. And it was fun to do that.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3310.43587775,
+      "endSec": 3310.93587775,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3312.44987775,
+      "endSec": 3331.09987775,
+      "text": "But it also reminded me of kind of the time it takes. You got to rewind back. You got to fast forward. You got to put a reel up. If a band's hot and you've just done two or three takes in a row and you need to switch reels, that's a five to ten minute.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3331.96987775,
+      "endSec": 3331.96987775,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3331.96987775,
+      "endSec": 3332.21987775,
+      "text": "pause",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3332.21987775,
+      "endSec": 3332.41987775,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3332.41987775,
+      "endSec": 3353.96987775,
+      "text": "you got to spin it off put the other one up get it back on you know and hopefully you've maybe you've prepped the reels to have leader tape on the front you're storing it you know heads out so you can just thread it on and get going and i mean it takes a couple of minutes and the band may not or any band not just them but any band may not want to wait and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3353.96987775,
+      "endSec": 3354.26987775,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3354.26987775,
+      "endSec": 3354.61987775,
+      "text": "pro tools",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3354.61987775,
+      "endSec": 3358.63787775,
+      "text": "Because you're in the you're in the groove. You're like, I've found my flow state. I want to. want to yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3358.63787775,
+      "endSec": 3358.73787775,
+      "text": "We're",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3358.73787775,
+      "endSec": 3359.0878777499997,
+      "text": "keep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3359.0878777499997,
+      "endSec": 3359.3378777499997,
+      "text": "rolling.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3359.3378777499997,
+      "endSec": 3359.5878777499997,
+      "text": "it going we're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3359.5878777499997,
+      "endSec": 3360.03787775,
+      "text": "We're rolling.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3360.03787775,
+      "endSec": 3363.53787775,
+      "text": "just loop loop record that it's just yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3363.53787775,
+      "endSec": 3364.73787775,
+      "text": "Well, and in those,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3364.73787775,
+      "endSec": 3365.13787775,
+      "text": "that was coming",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3365.13787775,
+      "endSec": 3365.18787775,
+      "text": "when",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3365.18787775,
+      "endSec": 3365.68787775,
+      "text": "right back yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3365.68787775,
+      "endSec": 3372.78787775,
+      "text": "I'm recording or when we are recording, not just me, but when we're recording live bands, we like to record on the whole timeline.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3373.53787775,
+      "endSec": 3373.53787775,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3373.53787775,
+      "endSec": 3374.88787775,
+      "text": "we don't we don't do",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3374.88787775,
+      "endSec": 3374.9378777499996,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3374.9378777499996,
+      "endSec": 3375.38787775,
+      "text": "loop record",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3375.38787775,
+      "endSec": 3376.63787775,
+      "text": "No playlisting, not playlisting,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3376.63787775,
+      "endSec": 3377.03787775,
+      "text": "no because",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3377.03787775,
+      "endSec": 3377.53787775,
+      "text": "just going cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3377.53787775,
+      "endSec": 3378.78787775,
+      "text": "yeah because i",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3378.78787775,
+      "endSec": 3379.0878777499997,
+      "text": "Love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3379.0878777499997,
+      "endSec": 3381.0878777499997,
+      "text": "don't have to worry about flipping things it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3381.0878777499997,
+      "endSec": 3381.48787775,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3381.48787775,
+      "endSec": 3393.0898777499997,
+      "text": "less things to do we're recording on the timeline to get a master take so we can hear them all in a row because that timeline the timeline doesn't really become an issue or become standard until we get the master take then",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3393.0898777499997,
+      "endSec": 3393.53987775,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3393.53987775,
+      "endSec": 3405.73987775,
+      "text": "we got the master we don't do anything then we'll start recording overdubs in that same then we'll start playlisting but as we're recording a live band i don't want to we don't want to flip through anything we it's less to do right we just hit",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3405.73987775,
+      "endSec": 3405.8398777499997,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3405.8398777499997,
+      "endSec": 3406.0898777499997,
+      "text": "record",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3406.0898777499997,
+      "endSec": 3406.13987775,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3406.13987775,
+      "endSec": 3406.48987775,
+      "text": "and let",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3406.48987775,
+      "endSec": 3406.5898777499997,
+      "text": "a good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3406.5898777499997,
+      "endSec": 3421.86787775,
+      "text": "point. it run so there's no accidental pilot error somebody hit something or did something wrong or this track didn't go into record everything's in record and we i don't even i forget how many hours you have now on pro tools to record on the top the top play list it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3421.86787775,
+      "endSec": 3424.16787775,
+      "text": "oh it's yeah it's very long",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3424.16787775,
+      "endSec": 3434.61787775,
+      "text": "a yeah it's super long so we're never going to run out of that and in also that being said that's we try to do that by song so each song gets its own pro tool session but",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3434.61787775,
+      "endSec": 3435.26787775,
+      "text": "yeah totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3435.26787775,
+      "endSec": 3447.75587775,
+      "text": "but if they're like hey we just finished up a song we did like three takes like i don't do this anymore let's do another one okay ready two three four you just let it roll you know they're just we're gonna run right into it we can put You can put that into its",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3447.75587775,
+      "endSec": 3447.8558777499998,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3447.8558777499998,
+      "endSec": 3448.15587775,
+      "text": "own song",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3448.15587775,
+      "endSec": 3448.80587775,
+      "text": "you can import",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3448.80587775,
+      "endSec": 3448.8558777499998,
+      "text": "pencil",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3448.8558777499998,
+      "endSec": 3449.2058777499997,
+      "text": "that to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3449.2058777499997,
+      "endSec": 3449.55587775,
+      "text": "session later",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3449.55587775,
+      "endSec": 3449.9558777499997,
+      "text": "a pro yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3449.9558777499997,
+      "endSec": 3450.2058777499997,
+      "text": "if",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3450.2058777499997,
+      "endSec": 3450.6058777499998,
+      "text": "import",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3450.6058777499998,
+      "endSec": 3450.7058777499997,
+      "text": "we",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3450.7058777499997,
+      "endSec": 3450.80587775,
+      "text": "session",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3450.80587775,
+      "endSec": 3451.05587775,
+      "text": "need to.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3451.05587775,
+      "endSec": 3451.6058777499998,
+      "text": "data boom",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3451.6058777499998,
+      "endSec": 3452.00587775,
+      "text": "Yeah,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3452.00587775,
+      "endSec": 3452.15587775,
+      "text": "good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3452.15587775,
+      "endSec": 3452.80587775,
+      "text": "exactly.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3452.80587775,
+      "endSec": 3455.00587775,
+      "text": "yeah i like that i like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3455.00587775,
+      "endSec": 3455.05587775,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3455.05587775,
+      "endSec": 3475.6658777499997,
+      "text": "that i feel like that's a that's actually a really good place for us to kind of kind of wrap it up here because i love what you said about it's all in service of getting that emotional performance everything we talked about the what snare drum what kick drum what tape analog board in the box box it's all about that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3475.6658777499997,
+      "endSec": 3480.4158777499997,
+      "text": "Absolutely. And I love having those discussions and I love having those tools available.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3481.1658777499997,
+      "endSec": 3482.51587775,
+      "text": "of course not to diminish them",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3482.51587775,
+      "endSec": 3488.21587775,
+      "text": "And also I was talking with someone the other day, you don't have to have, you know, a major five star.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3489.21787775,
+      "endSec": 3501.0678777499998,
+      "text": "sunset boulevard recording studio to make a great recording now and i don't want to in i don't want to take away from those studios because we need we do need them for orchestras and big rock bands um",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3501.0678777499998,
+      "endSec": 3501.5678777499998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3501.5678777499998,
+      "endSec": 3514.91787775,
+      "text": "but you don't need them um but i love that they're still here and they're my favorite places to work um but if you don't have a budget if you're an up-and-coming artist you're an up-and-coming producer you're an up-and-coming songwriter you don't need to spend",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3515.23387775,
+      "endSec": 3538.23387775,
+      "text": "you know that kind of money to go in and demo out your song you can do it we all have software comes on your phone now you know garage bands on your phone we have laptops we have everything so even if you have a four track tasking cassette recorder like you can still do it you know but at the end of the day it's always about the music it's always about the performance it's always about the songs and that's what people are going to relate to and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3539.23387775,
+      "endSec": 3566.53787775,
+      "text": "People who don't work in music or creative arts and they do something else for a living and they love music, that listen to and purchase music, they don't know if the vocal was recorded on a 47, U47, or if it was recorded at Sunset Sound or East-West. And most likely... That doesn't matter to them either. It's the music. And does it transport them the way the music was written to transport them?",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3566.53787775,
+      "endSec": 3586.53787775,
+      "text": "And do they benefit by being a listener and getting what they need out of it? That's the most important thing at the end of the day. And I love talking about all the tools and the ways that we make records and the craft that goes behind it. Obviously, I chose that as a career or more importantly, it chose me. But at the end of the day, I think it always is about the service of the music.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3586.53787775,
+      "endSec": 3603.1698777499996,
+      "text": "music in service of the song and what the creators of that music are doing to make sure that that emotional content comes through the way that it needs to and that's all we're really trying to do is keep that intact and keep moving forward and keep creating music.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3603.96987775,
+      "endSec": 3611.76987775,
+      "text": "And part of that is having professionals like yourself that get it and then have the courage to say.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3612.44987775,
+      "endSec": 3617.69987775,
+      "text": "let's keep the scratch vocal you know those those decisions it's like that's where the song is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3617.69987775,
+      "endSec": 3622.59987775,
+      "text": "I watched a documentary a while back, Fleetwood Mac, Rumors.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3622.59987775,
+      "endSec": 3622.84987775,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3622.84987775,
+      "endSec": 3645.30387775,
+      "text": "I don't remember which is the making of the record behind the music or something, one of those. And I didn't know this. And I think Ken Calliet, who was the engineer on the record, said that on, what song, is it Rihanna? And that may be on the record before Rumors, but it it was one of those songs.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3645.30387775,
+      "endSec": 3651.00387775,
+      "text": "It was on the Rumors documentary. So it's one of the songs on there that Stevie Nicks on",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3651.00387775,
+      "endSec": 3651.55387775,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3651.55387775,
+      "endSec": 3660.25387775,
+      "text": "one of her songs, they kept her original scratch vocal in a couple of the verses because she couldn't beat it.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3660.83387775,
+      "endSec": 3660.83387775,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3660.83387775,
+      "endSec": 3666.63387775,
+      "text": "she she they beat it by sounds but they couldn't beat the emotional performance and",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3666.63387775,
+      "endSec": 3667.03387775,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3667.03387775,
+      "endSec": 3688.09987775,
+      "text": "she was in the room i think there's you know all kinds of bleed in the mic and stuff and they just they couldn't they she couldn't beat the performance and they kept it and it's like that is that is crucial that's most important and if there's bleed in the microphone well then you know that it was That's fine because you actually performed it that way. And that's not",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3688.09987775,
+      "endSec": 3688.19987775,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3688.19987775,
+      "endSec": 3712.07187775,
+      "text": "a bad thing. You know, sometimes if you listen to old records, you can hear guys in the live room counting the band off at a breakdown or at a bridge or at a stop. And as a younger listener before I got into making records, I never really knew. I mean, I always thought it was the guys in the band, but like you never really you didn't hear that until you started paying attention a little bit better.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3712.07187775,
+      "endSec": 3728.253290793478,
+      "text": "Then you would hear guys count off and do things. It's like, oh, wow. Yeah. So he was in the live room, but the guitars don't the guitars sound different. The vocals sound different than the drums, you know, as they start overdubbing and piecemealing their records together, you start figuring those out once you become a record maker. But.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3728.253290793478,
+      "endSec": 3739.33587775,
+      "text": "I love those little things, but but yeah, if you can't beat an emotional performance, someone had said the other day about the difference in the demo, what the demo is now compared to like the final record. And it's",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3739.33587775,
+      "endSec": 3739.43587775,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3739.43587775,
+      "endSec": 3744.08587775,
+      "text": "like, we don't really have to there are no rules about that anymore.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3744.58587775,
+      "endSec": 3744.63587775,
+      "text": "No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3744.63587775,
+      "endSec": 3747.78587775,
+      "text": "The demo can become the song that's out on the radio.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3748.48187775,
+      "endSec": 3748.48187775,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3748.48187775,
+      "endSec": 3770.36187775,
+      "text": "literally you know um so there is no real distinction anymore because if that emotional content is there and the performance is there what you can try and beat it all day long but do you actually beat it just because it sounds good doesn't mean that you've beat it So, yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3770.36187775,
+      "endSec": 3787.01187775,
+      "text": "that's it man that's it that's the statement that's the mic drop right there phil thank you for joining joining us and sharing all this wisdom that was really great where where could they uh find some of your work uh maybe instagram or website or anything like that where we could great place",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3787.06187775,
+      "endSec": 3811.62387775,
+      "text": "Yeah, websites, you know, I have a website, you can reach me there, phillipbroussardjr.com. There's just a couple of silly photos and then an email address. Best if anybody has, yeah, if wants to reach out. I'm on Instagram as well. All the socials, Facebook, Phillip Broussard Jr. Um, yeah, I'm, uh, I'm out and about. I'm just like everybody else making records, man.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3811.82387775,
+      "endSec": 3812.4738777499997,
+      "text": "making music,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3812.4738777499997,
+      "endSec": 3812.77387775,
+      "text": "I",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3812.77387775,
+      "endSec": 3812.9738777499997,
+      "text": "doing what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3812.9738777499997,
+      "endSec": 3813.17387775,
+      "text": "love it.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3813.17387775,
+      "endSec": 3813.4738777499997,
+      "text": "you love.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3813.4738777499997,
+      "endSec": 3813.67387775,
+      "text": "Yeah.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3813.67387775,
+      "endSec": 3818.2238777499997,
+      "text": "And hopefully, hopefully this podcast for the listeners made you love music more. That is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3818.2238777499997,
+      "endSec": 3818.42387775,
+      "text": "Thank",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3818.42387775,
+      "endSec": 3818.57387775,
+      "text": "the name",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3818.57387775,
+      "endSec": 3818.67387775,
+      "text": "you",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3818.67387775,
+      "endSec": 3818.92387775,
+      "text": "of for the podcast",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3818.92387775,
+      "endSec": 3819.17387775,
+      "text": "having me.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3819.17387775,
+      "endSec": 3820.27387775,
+      "text": "now after. It's my pleasure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3820.27387775,
+      "endSec": 3820.67387775,
+      "text": "This",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3820.67387775,
+      "endSec": 3820.7238777499997,
+      "text": "But",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3820.7238777499997,
+      "endSec": 3820.92387775,
+      "text": "is great,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3820.92387775,
+      "endSec": 3821.17387775,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3821.17387775,
+      "endSec": 3821.2238777499997,
+      "text": "dude.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3821.2238777499997,
+      "endSec": 3821.32387775,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3821.32387775,
+      "endSec": 3821.67387775,
+      "text": "I had",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3821.67387775,
+      "endSec": 3821.77387775,
+      "text": "hope",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3821.77387775,
+      "endSec": 3822.12387775,
+      "text": "a great time.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3822.12387775,
+      "endSec": 3822.27387775,
+      "text": "we can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3822.27387775,
+      "endSec": 3822.32387775,
+      "text": "Really,",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3822.32387775,
+      "endSec": 3822.57387775,
+      "text": "do this again.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3822.57387775,
+      "endSec": 3822.92387775,
+      "text": "very fun.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3822.92387775,
+      "endSec": 3827.4738777499997,
+      "text": "I feel like we've got a million more things to talk about. So I would love to do this again sometime.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3827.77387775,
+      "endSec": 3829.17387775,
+      "text": "Please let's love",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3829.17387775,
+      "endSec": 3833.77387775,
+      "text": "So let's let's definitely keep in contact and, you know, make some music together and all that good stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3834.62387775,
+      "endSec": 3834.7238777499997,
+      "text": "to.",
+      "speaker": "Phillip Broussard Jr."
+    },
+    {
+      "startSec": 3834.97787775,
+      "endSec": 3851.67787775,
+      "text": "Um, once again, my name is Scoobert Doobert. You can check out my music at scoobertdoobert.pizza, www.scoobertdoobert.pizza. And be sure to subscribe and rate the pod five stars so that people can find this, these awesome conversations and we can keep doing them. So thank you everybody and we'll see you next time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3852.32787775,
+      "endSec": 3853.27787775,
+      "text": "Bye now. Thank you.",
+      "speaker": "Phillip Broussard Jr."
+    }
+  ],
+  "correctionsApplied": []
+}

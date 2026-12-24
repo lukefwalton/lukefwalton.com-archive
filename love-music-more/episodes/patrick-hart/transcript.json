@@ -1,0 +1,3035 @@
+{
+  "schemaVersion": "v1",
+  "slug": "patrick-hart",
+  "title": "The Modern Composer (Video Games and Immersive Art with Patrick Hart)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/The-Modern-Composer-Video-Games-and-Immersive-Art-with-Patrick-Hart-e26ganl",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T01:46:25.234Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0.212,
+      "endSec": 7.361999999999999,
+      "text": "Praise the music, appreciation, 101.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 11.462,
+      "endSec": 24.962000000000007,
+      "text": "What's up, everybody? I'm Scoobert Doobert. Welcome back to Love Music More. I am joined with Patrick, who is going to take us on a musical journey today to love music even more. What's up, Patrick? How are you doing, man?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 26.74,
+      "endSec": 32.64,
+      "text": "Doing great. Thanks for having me. I appreciate it. I'll do my best. Take us on that journey.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 33.04,
+      "endSec": 51.69664893617021,
+      "text": "Yes. Oh, believe me, believe me, we always end up going on a journey on these conversations, but just because, you know, you get two people that love music in the same, at least virtual room, you never know what's going to happen. So I just wanted to start by just talking about kind of your background a little bit about what you're working on now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 51.69664893617021,
+      "endSec": 61.885999999999996,
+      "text": "And then after that, we'll dig into how you kind of ended up getting there so so what are you working on now what are the some of the things that define your career you know at this moment cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 62.586,
+      "endSec": 79.386,
+      "text": "Sure. It's a little all over the place. I'll do my best to, you know, start the journey. So I've worked for a long time as a composer, done a lot of scoring for TV, film, commercials, stuff like that.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 80.116,
+      "endSec": 86.666,
+      "text": "i've been in bands and stuff like that too um getting more into the video game world but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 86.666,
+      "endSec": 87.266,
+      "text": "Oh, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 87.266,
+      "endSec": 102.38,
+      "text": "um also kind of like parallel to that um i could do a lot of like commission composition work for ensembles for whatever else and so i'm kind of also trying to use the like game engines and stuff for that",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 102.38,
+      "endSec": 102.43,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 102.43,
+      "endSec": 102.83,
+      "text": "I think",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 102.83,
+      "endSec": 103.03,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 103.03,
+      "endSec": 125.93,
+      "text": "it's a real flexible way to do a lot of neat stuff in the music world so exploring like algorithmic and procedural music you know both for for game purposes and for and for for art so yeah that's like a lot of it and then a lot of other tangential stuff too I'm trying to just just make stuff all the time for you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 125.93,
+      "endSec": 126.23,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 126.23,
+      "endSec": 128.03,
+      "text": "know for money and for fun so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 128.18,
+      "endSec": 133.57,
+      "text": "Yes. That resonated so deeply. The number one goal, just make stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 133.57,
+      "endSec": 134.32,
+      "text": "But also",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 134.32,
+      "endSec": 135.07,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 135.07,
+      "endSec": 136.82,
+      "text": "make money.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 136.82,
+      "endSec": 139.97,
+      "text": "But also make money. Yeah. I'm still struggling a little bit with that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 139.97,
+      "endSec": 140.02,
+      "text": "It's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 140.02,
+      "endSec": 140.37,
+      "text": "second part.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 140.37,
+      "endSec": 141.37,
+      "text": "possible. It's possible.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 143.02,
+      "endSec": 143.47,
+      "text": "So yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 143.47,
+      "endSec": 143.77,
+      "text": "That's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 143.77,
+      "endSec": 157.446,
+      "text": "I'm super excited to dig into technology and into all of that because I kind of, you know, I've done a couple pods on 20th century music. and talking about you know like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 157.446,
+      "endSec": 158.096,
+      "text": "Oh, cool.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 158.346,
+      "endSec": 183.49599999999998,
+      "text": "just a little taste because i think that a lot of especially people that are hadn't studied music or whatever they look at 20th century music and go okay i don't get it or like that's noisy or wow how high art or whatever but i think that there's there's so much that ends up influencing what we're making today out of that kind of world and i'm so curious what your take on like 21st century music is and how like we're kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 183.668,
+      "endSec": 190.118,
+      "text": "evolving as a composer i feel like you're gonna have a really interesting take on that but let's bury the lead a little bit because i'm super excited to dig into that if i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 190.118,
+      "endSec": 190.168,
+      "text": "Sure.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 190.168,
+      "endSec": 192.768,
+      "text": "first want to hear your story how did you kind of you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 192.768,
+      "endSec": 193.268,
+      "text": "Okay.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 193.268,
+      "endSec": 204.518,
+      "text": "know grow into this you're saying you play in different bands what was the first instrument that you picked up what was your first like okay i love music moment like how did you how'd you get in what was your gateway drug",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 206.484,
+      "endSec": 209.734,
+      "text": "Sure. I mean, yeah, I don't know. My parents were musicians.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 209.734,
+      "endSec": 209.934,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 209.934,
+      "endSec": 210.184,
+      "text": "So",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 210.184,
+      "endSec": 210.334,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 210.334,
+      "endSec": 224.584,
+      "text": "it was kind of just, I never really got, yeah, just kind of just around. I started taking piano lessons when I was a kid and kept doing that. And yeah, that was the beginning.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 224.584,
+      "endSec": 224.834,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 224.834,
+      "endSec": 253.88941320293398,
+      "text": "I've been taking piano lessons for a super long time. And yeah, I don't know. I mean, then You know, getting more into, you know, I had computers and stuff when I was a kid and trying to figure out how to make music on computers and, you know, I was like in, you know, crappy high school band and like writing songs for that and stuff and went to school for music and then went to more school for music.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 253.88941320293398,
+      "endSec": 255.02200000000002,
+      "text": "Yeah, I don't know if you want to",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 255.02200000000002,
+      "endSec": 255.672,
+      "text": "No, that's perfect.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 255.672,
+      "endSec": 255.922,
+      "text": "That's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 255.922,
+      "endSec": 256.122,
+      "text": "That's great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 256.122,
+      "endSec": 256.772,
+      "text": "a broad answer,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 256.772,
+      "endSec": 256.822,
+      "text": "When",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 256.822,
+      "endSec": 257.072,
+      "text": "but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 257.072,
+      "endSec": 271.22200000000004,
+      "text": "you like, from the jump, when you were doing those piano lessons, did you feel like a connection and love for music like this is what I want to do? Or was there a certain kind of light bulb moment that was like, no, I got to go to school, I got to go to school for this, I got to really, really pursue this deeply?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 272.922,
+      "endSec": 285.262,
+      "text": "that's a tough question. I mean, it was always something that I really white to do and I think it was super just like a regular thing for me since my parents were doing",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 285.262,
+      "endSec": 285.412,
+      "text": "it Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 285.412,
+      "endSec": 285.81199999999995,
+      "text": "for a career.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 285.81199999999995,
+      "endSec": 286.262,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 288.98,
+      "endSec": 294.48,
+      "text": "And I don't know, I think it was it's a weird thing. I think I did a lot of it without thinking about it like that much.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 294.48,
+      "endSec": 294.83000000000004,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 294.83000000000004,
+      "endSec": 300.43,
+      "text": "I mean, when I went to college, like I had to think about if I was going to go to music school or not. So that was the first like,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 300.43,
+      "endSec": 300.48,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 300.48,
+      "endSec": 307.83000000000004,
+      "text": "you know, it's like, oh, you know, I got to give this a little bit of thought and figure out what I'm going to do. And then I went to music school. So",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 309.684,
+      "endSec": 322.084,
+      "text": "but yeah i don't know there's something i mean i i did a lot of different stuff as a kid but piano was definitely and like writing songs and and writing music was something that i always i always really clicked with",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 322.804,
+      "endSec": 323.054,
+      "text": "That's awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 323.054,
+      "endSec": 326.654,
+      "text": "So just kind of internalizes a part of me from the beginning,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 326.654,
+      "endSec": 326.854,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 326.854,
+      "endSec": 327.20399999999995,
+      "text": "I",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 327.20399999999995,
+      "endSec": 327.354,
+      "text": "great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 327.354,
+      "endSec": 327.50399999999996,
+      "text": "guess.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 327.50399999999996,
+      "endSec": 346.20399999999995,
+      "text": "Yeah, I know. Native to composition and to piano and that, I mean, that's such an awesome path. And part of me is quite jealous that I had to come to music later in life when, you know, you had an earlier starting gate from me, so I'm still trying to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 346.20399999999995,
+      "endSec": 346.354,
+      "text": "No,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 346.354,
+      "endSec": 346.404,
+      "text": "catch",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 346.404,
+      "endSec": 346.604,
+      "text": "but it's nice",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 346.604,
+      "endSec": 346.804,
+      "text": "up.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 346.804,
+      "endSec": 349.50399999999996,
+      "text": "though. It's nice to have a click moment, which I...",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 349.50399999999996,
+      "endSec": 350.25399999999996,
+      "text": "Yeah, yeah, but it's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 350.484,
+      "endSec": 364.734,
+      "text": "I don't know it's it's a tough question I'm not sure that I could think of one maybe there was one when I was like five but I just don't remember because it was a long friggin time ago but yeah I don't know you have like a moment that's like that jumps out for you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 364.734,
+      "endSec": 376.484,
+      "text": "yeah kind of i actually got that like there they took a while i think it was i don't know just my brain developing or whatever the music that i was exposed to as a kid for me to like really like get music you know it took until i was like probably 11 or 12 to be like yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 377.152,
+      "endSec": 394.00199999999995,
+      "text": "this is music like i understand why people like this thing and before it was just something that was kind of like on in the background which is weird but i had a i had a light switch that um maybe some people would argue would have been better if that light was never switched but uh it was and so here i am",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 396.50199999999995,
+      "endSec": 412.37800000000004,
+      "text": "Yeah, I think about that sometimes. yeah yeah totally I have to remember. Now I have to remember sometimes, you know. Oh, yeah. People like music. Music is great. But, you know, it's like a forced thing. Maybe you can help me to, you know, to learn to love music more because,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 412.37800000000004,
+      "endSec": 417.528,
+      "text": "there you we go for know, it's been a long time for me. And so sometimes I forget and I have to like remember it. I feel like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 417.528,
+      "endSec": 433.62,
+      "text": "sure for that's like sure that's and i think that yeah an ongoing concern. it is it is i i agree with you like it but i think that that's something that um people that might you know not not create might not um completely get that And where when you take music and you turn it into your profession,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 433.77,
+      "endSec": 458.824,
+      "text": "there are natural up and downs just in your profession. You apply that to that thing that you love. And now there's this fragility and emotional weight that it's hard to have some professional distance because it is part of you and it is something that you create and something that you've spent so long cultivating that it's a unique career choice to say the least. To say the least.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 461.074,
+      "endSec": 461.624,
+      "text": "Yeah.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 461.624,
+      "endSec": 472.42400000000004,
+      "text": "So I want to talk to you a little bit about kind of music school and what you drill down on. Did you study composition, performance? What was kind of your focus there?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 473.624,
+      "endSec": 492.162,
+      "text": "In recent memory, I studied composition. And I also there's like a studio writing program that I did as well, which kind of had like I don't know. We have recording studio access and we're learning a little bit about production and that kind of thing. That's where I really kind of learned how to produce in like a reasonable",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 492.162,
+      "endSec": 503.06199999999995,
+      "text": "Mm-hmm. way. And then I was working and a few years later, after school finished, I went back to grad school at McGill in Montreal",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 503.06199999999995,
+      "endSec": 512.26,
+      "text": "Cool. and studied composition there. Cool. And that was more of like a straight ahead conservatory composition program. Yeah, that's the background.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 512.26,
+      "endSec": 524.11,
+      "text": "Did you learn any of the technical kind of like the stuff that ended up paying dividends with video game music or did you have to kind of learn that as you were as you were going down that new path?",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 524.11,
+      "endSec": 542.042,
+      "text": "Yeah, that is interesting. I would say that, I mean, I learned a lot in school and it was totally worthwhile. I would say that it was not like like I was learning skills that I needed for my profession really",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 542.042,
+      "endSec": 550.692,
+      "text": "Mm hmm. that much maybe undergrad I'm undergrad a lot of the like basic recording stuff you know I learned but I learned a lot of stuff just kind of on the job",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 551.444,
+      "endSec": 577.394,
+      "text": "um and then like on my own later on going back to grad school was not like like I think the only thing you can do with a composition degree is teach composition and I don't want to do that so it was kind of just like I want to go back and learn some more things and um I mean I learned a ton and I met a lot of people who I still work with today and I'm still friends with today and it's hard to like extrapolate those things but it's not like a it's not like a trade you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 577.332,
+      "endSec": 583.482,
+      "text": "bass i don't know it's it's kind of weird it's hard to it's hard to think back like i must have learned things that i use there but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 583.482,
+      "endSec": 599.832,
+      "text": "Right. um but i'm also just a real like like learn stuff on my own person and especially now because you can just learn like literally anything um on the internet without too much trouble um so all sorts of like learning game engine stuff um has been like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 600.596,
+      "endSec": 605.396,
+      "text": "go online and figure stuff out i mean i've also done a lot of work as like a graphic designer and motion designer",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 605.396,
+      "endSec": 629.096,
+      "text": "Yeah. and that's all like self-taught stuff and you know just check out some books from the library and read some books and go on there and like figure out how to use the how to what the key commands for all the programs are and stuff and like it's kind of um that's i don't know it's interesting how yeah i so it's weird i'm i'm pro",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 630.292,
+      "endSec": 636.592,
+      "text": "you know the democratization of knowledge is fantastic but i also had a great time in school i think schools are really useful so so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 636.592,
+      "endSec": 657.642,
+      "text": "yeah no i i i feel so both things i feel both things especially like when i don't know i i'm kind of the proponent one of the proponents of like if you learn something so deeply that you start to forget it that's when you like really know it um you know like like you can tell when somebody just learned counterpoint or something and they're like like really doing it and you're like wow that's uh",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 657.876,
+      "endSec": 679.326,
+      "text": "that's something like you are you are applying these things to modern music and i hear it um but like there are there are lessons that you can like learn from studying those things or like jazz harmony or whatever that when you're making pop music you can you pull from the bag and it's best when you're not even knowing that you're pulling from the bag um and i feel like school can kind of like sneak that stuff yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 679.326,
+      "endSec": 696.292,
+      "text": "Yeah, exactly. yeah go for it right And you get the foundation and then from there, like. like like i'm not you know trying to write in the style of you know some 20th century composer or or mozart or beethoven or something when i'm writing but i have i kind of you can kind of build off of things",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 696.292,
+      "endSec": 702.442,
+      "text": "yeah you yeah already know and right in school is good for yeah you have to just forcing me to learn a bunch of stuff they probably",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 702.442,
+      "endSec": 706.1419999999999,
+      "text": "without warning wouldn't you like i don't want to do bother to learn on my own so exactly yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 706.1419999999999,
+      "endSec": 721.192,
+      "text": "i remember uh ap music theory and having to uh go through those four-part uh vocal writing exercises and be like why can't this go up you're like it's not allowed to go up it has to go down because the other thing went up you know",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 721.428,
+      "endSec": 723.128,
+      "text": "parallel fifths and eighths and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 723.128,
+      "endSec": 723.278,
+      "text": "yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 723.278,
+      "endSec": 724.928,
+      "text": "the joys",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 724.928,
+      "endSec": 739.428,
+      "text": "yeah yeah but now you can just do it now you can just do it and there's no teachers and it's like chill and it's like you have it's just for my own artistic purposes because my aesthetic is parallel fifth it's like you know",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 740.308,
+      "endSec": 745.658,
+      "text": "take that miss madison So yeah, it's like it's not yeah, but you understand so it's like yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 745.658,
+      "endSec": 769.804,
+      "text": "exactly exactly no it ends up it ends up being valuable because then you can like be like okay why is this boring it's like i know what i'm doing you know like like i i get i'm i'm breaking this rule intentionally or unintentionally and it's having certain consequences um so yeah that's super fun let's let's dive into how did you how'd you end up with with working on uh And I guess composition just in general,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 769.8539999999999,
+      "endSec": 783.904,
+      "text": "like how did you, before we get to games too deeply, how did you go from like studying it to working in it, composing for stuff? What were some of your first gigs? What were some kind of like the paths into the real world?",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 785.504,
+      "endSec": 800.6139999999999,
+      "text": "I mean, at the end of. college I did a score with somebody else and one or two other people for like a one of the film students was doing like a feature film as",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 800.6139999999999,
+      "endSec": 815.38,
+      "text": "Cool. their senior project or something and so we did the score for that and that was kind of you know it was like a real jank like student kind of thing but it was you know but it was also like a lot of music and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 815.38,
+      "endSec": 831.78,
+      "text": "Yep. it was a good practice and those those people moved to LA and like started doing some production work for some TV company or something and and we did all this and we did some music for them which was kind of a first like professional job I think that ended like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 832.82,
+      "endSec": 846.07,
+      "text": "kind of badly i think there was like a low down in this like a low level in this company that was kind of like shady like i don't think we i don't even know if we um we ended up like finishing the jobs like we did like all this music for these people",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 851.795306,
+      "endSec": 851.945306,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 851.945306,
+      "endSec": 859.157306,
+      "text": "to some music house that was doing some music for commercials and end up getting like a visa commercial during the olympics",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 859.157306,
+      "endSec": 859.407306,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 859.407306,
+      "endSec": 859.657306,
+      "text": "and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 859.657306,
+      "endSec": 860.157306,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 860.637306,
+      "endSec": 863.437306,
+      "text": "something like that and so um so some other people so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 863.437306,
+      "endSec": 864.137306,
+      "text": "What kind of,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 864.137306,
+      "endSec": 864.237306,
+      "text": "some",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 864.237306,
+      "endSec": 864.387306,
+      "text": "if I could,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 864.387306,
+      "endSec": 866.087306,
+      "text": "of the people i was working with in school and we finished those",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 866.087306,
+      "endSec": 866.187306,
+      "text": "if",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 866.187306,
+      "endSec": 866.737306,
+      "text": "like a yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 866.737306,
+      "endSec": 877.887306,
+      "text": "I could, what kind of orchestration were you doing for the film and then for the Visa commercial? Was this like, was it all MIDI based or were you bringing in people? Was it more classical vibe, rock vibe?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 878.137306,
+      "endSec": 892.491306,
+      "text": "no we recorded some stuff i think the film was kind of like like a little bit of like a caper movie sort of and so it had like some some jazz games kids come in and do kind of like a like a jazzy caper movie score i have",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 892.491306,
+      "endSec": 892.591306,
+      "text": "It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 892.591306,
+      "endSec": 892.9413059999999,
+      "text": "um no",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 892.9413059999999,
+      "endSec": 893.291306,
+      "text": "crime jazz.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 893.291306,
+      "endSec": 912.641306,
+      "text": "recollection of whether that was yeah crime jazz um i have no recollection of whether that um would have been any good or not i suspect it would have been maybe not um the visa stuff was like was all over the place i i can't remember i think it was like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 913.437306,
+      "endSec": 919.937306,
+      "text": "i think it would have been mostly sample based with like some real guitars and stuff like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 919.937306,
+      "endSec": 920.087306,
+      "text": "that Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 920.087306,
+      "endSec": 920.287306,
+      "text": "um",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 920.287306,
+      "endSec": 920.587306,
+      "text": "for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 920.587306,
+      "endSec": 943.907306,
+      "text": "but uh yeah forget about that but then yeah so so i mean we started to do some so with some other guys like we started to do some more commercials mostly commercials and things like that um after so i stayed in miami and we're working doing a bunch of different stuff mostly commercials at the beginning but then also some of the like um film jobs Mm and tv",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 943.907306,
+      "endSec": 944.0573059999999,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 944.0573059999999,
+      "endSec": 963.707306,
+      "text": "things and stuff like that um so it was kind of just like yeah at the end of school it's like well we got like a couple of things i didn't really have any idea what i wanted to do after school um so it was like well we could just stay in miami and kind of give it a shot so which uh yeah that was the jumping off point it was just like a",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 964.805306,
+      "endSec": 965.805306,
+      "text": "that's great no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 965.805306,
+      "endSec": 967.3553059999999,
+      "text": "hope and a dream but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 967.3553059999999,
+      "endSec": 987.6053059999999,
+      "text": "i mean and sometimes sometimes what frustrates me is when you like some of these conversations with people that are established they kind of gloss over the whole like yada yada yada and then i was successful you know it's like yeah but like what happened between there like how'd you get that first rung of the ladder so you could even start climbing you know it seems insurmountable you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 987.6053059999999,
+      "endSec": 988.805306,
+      "text": "Oh yeah no",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 988.805306,
+      "endSec": 988.955306,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 988.955306,
+      "endSec": 998.199306,
+      "text": "I feel like um I feel also like I've gone through so many different um types of work that it's been a lot of like a lot of the like first like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 998.199306,
+      "endSec": 998.849306,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 998.849306,
+      "endSec": 1020.561306,
+      "text": "i don't know i professionally i'm kind of like a like i say yes to everything um even if it's not something that like even if it's like a i'm starting to work on design and something offered me like a design gig or something i'll just like take it um and give it a shot like that first run on the ladder like i feel like i've had a lot of first runs on the ladder i guess so but you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1020.561306,
+      "endSec": 1021.111306,
+      "text": "But it's,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1021.111306,
+      "endSec": 1021.411306,
+      "text": "know for",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1021.411306,
+      "endSec": 1021.561306,
+      "text": "to that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1021.561306,
+      "endSec": 1021.761306,
+      "text": "that",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1021.761306,
+      "endSec": 1021.811306,
+      "text": "point,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1021.811306,
+      "endSec": 1022.111306,
+      "text": "too i",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1022.111306,
+      "endSec": 1022.311306,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1022.311306,
+      "endSec": 1048.061306,
+      "text": "mean there's been a lot of us it's been like i don't know uh yeah i don't know it's been the early days of miami were like crazy but i was like a kid and you know playing in a punk band and like all these other like stupid ridiculous bands like at the time and like making you know like ridiculous music for for best buy or something but it was like sometimes it was real foreign you know between stuff that we're all like we're all pretty young so it's like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1049.533306,
+      "endSec": 1052.433306,
+      "text": "i don't know looking back i mean it was not a very professional operation and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1052.433306,
+      "endSec": 1052.983306,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1052.983306,
+      "endSec": 1078.183306,
+      "text": "it was kind of i don't know it was like it was a lot of a lot of those early years you know i was like living in a closet for a little while and like like it was like a big closet but it was like a closet in somebody's house for a little while and a little desk in there and bed above it um and i just i'm just going like be working on stuff for like like commercial jobs and um i don't know you know it was",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1079.1653059999999,
+      "endSec": 1085.9153059999999,
+      "text": "That stuff adds stuff like pays well, but sometimes it's been a long time before you want a job because you demo all these jobs and you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1085.9153059999999,
+      "endSec": 1086.6653059999999,
+      "text": "exactly yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1086.6653059999999,
+      "endSec": 1087.465306,
+      "text": "lose most of them.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1087.465306,
+      "endSec": 1091.965306,
+      "text": "yeah no i mean it's i swear like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1091.965306,
+      "endSec": 1093.015306,
+      "text": "It's a little bit of a struggle at first.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1093.015306,
+      "endSec": 1107.797306,
+      "text": "it is a struggle i i've done that i've done that too i i lived in a i lived in a back house that kind of looked like a storage area um in venice beach it was it was great because i could walk to the beach but um um i was yeah my ceiling above",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1107.797306,
+      "endSec": 1108.047306,
+      "text": "Yeah.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1108.047306,
+      "endSec": 1126.9353059999999,
+      "text": "my bed was like about that much and the bed was on the floor um and whenever the host the actual person that owned the house would like have a party people would be trying to break into my place because they thought it was like a little pool room or whatever i'm like no i live here don't don't come in it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1126.9353059999999,
+      "endSec": 1127.285306,
+      "text": "yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1127.285306,
+      "endSec": 1127.6853059999999,
+      "text": "the life",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1127.6853059999999,
+      "endSec": 1131.385306,
+      "text": "yeah it was in a nice neighborhood the closet the closet space i could walk to like the bay in",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1131.385306,
+      "endSec": 1132.135306,
+      "text": "there you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.135306,
+      "endSec": 1132.235306,
+      "text": "miami",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1132.235306,
+      "endSec": 1132.485306,
+      "text": "go yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.485306,
+      "endSec": 1132.785306,
+      "text": "and it was like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1132.785306,
+      "endSec": 1132.985306,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.985306,
+      "endSec": 1134.385306,
+      "text": "there's like a little canal nearby it",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1134.385306,
+      "endSec": 1135.335306,
+      "text": "yeah i mean i i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1135.335306,
+      "endSec": 1135.385306,
+      "text": "was",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1135.385306,
+      "endSec": 1135.485306,
+      "text": "have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1135.485306,
+      "endSec": 1138.9353059999999,
+      "text": "cool it was a good time it was like you know when you're 20 or whatever it's like who cares like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1138.9353059999999,
+      "endSec": 1140.335306,
+      "text": "who cares i live in a closet",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1140.335306,
+      "endSec": 1141.9353059999999,
+      "text": "yeah i'm not gonna do that now but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1141.9353059999999,
+      "endSec": 1170.619306,
+      "text": "i don't want to be there especially being locked to cool to that um that's classic that's super classic i i would love to um so i would love to kind of okay so now that next jump let's let's go into kind of composing for for games because that's such an interesting challenge and i would love to hear kind of your your mindset into like maybe how you started and kind of where you're at like that that evolution of participation in the medium",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1170.845306,
+      "endSec": 1171.145306,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1171.495306,
+      "endSec": 1180.095306,
+      "text": "yeah sure and to be clear like this is like a new thing for me i'm not like working on games really right now i'm like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1180.637306,
+      "endSec": 1207.487306,
+      "text": "like i i've worked on a on an indie game that kind of like fizzled out a little bit and like the publisher stuff never really went through um but that's really like the game thing i've done and kind of most of what i'm doing i'm building some i'm working on some like procedural music tools for unreal engine right now and i want to kind of use that as a jumping off point and then make my own game which would be like like kind of like a interactive music",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1208.797306,
+      "endSec": 1211.197306,
+      "text": "procedural music playground sort of thing audio",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1211.197306,
+      "endSec": 1211.397306,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1211.397306,
+      "endSec": 1212.447306,
+      "text": "visual thing",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1212.447306,
+      "endSec": 1212.997306,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1213.725306,
+      "endSec": 1218.025306,
+      "text": "and uh yeah i don't know like i've been making a lot of little like prototypes",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1218.025306,
+      "endSec": 1218.275306,
+      "text": "and Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1218.275306,
+      "endSec": 1239.125306,
+      "text": "stuff but then i'm also using it for a couple of like art commissions so that's kind of like where i'm at with it but what i'm coming at it from is it's kind of like i just think the game engines are all of a sudden kind of become like like one of the best tools for making interactive art and music and that's that's i think that's a new thing that's like like the new",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1240.157306,
+      "endSec": 1255.687306,
+      "text": "version of the newest version of unreal engine has basically like like a max msp or reactor type like node-based thing built in i don't know if you're familiar with like max or something but um where you have like you can just drop in like an oscillator and you can connect it to an envelope",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1255.687306,
+      "endSec": 1255.737306,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1255.737306,
+      "endSec": 1256.087306,
+      "text": "and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1256.087306,
+      "endSec": 1256.237306,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1256.237306,
+      "endSec": 1273.087306,
+      "text": "then you can just draw the little wires and you connect that to a filter and then you you know hit the trigger and it plays the note and you hear it and like you can build an entire kind of like a modular synth or something like in there and then you can tell it to you know play this little melody and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1273.087306,
+      "endSec": 1273.587306,
+      "text": "Uh huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1273.587306,
+      "endSec": 1295.537306,
+      "text": "the cool thing is that then like you can do it you have to be like play this little melody like when the player like presses the a button or something or if you're in an installation or something like you got a big button somebody presses it and a bunch of stuff happens and it's connected to this render engine that's in real time too so you have all the visual stuff and it's just all of a sudden it's like they've kind of put all these things together and it's just a lot",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1296.061306,
+      "endSec": 1297.711306,
+      "text": "more robust of a tool than",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1297.711306,
+      "endSec": 1297.7613059999999,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1297.7613059999999,
+      "endSec": 1301.711306,
+      "text": "a lot of a lot of other like purpose-built tools",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1301.711306,
+      "endSec": 1302.161306,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1302.161306,
+      "endSec": 1323.961306,
+      "text": "that people have been using before plus i like games a lot so i play a lot of video games so it's like so that's like okay so this is like the art side of it and then the other thing for me personally is that just uh like as kind of i mean i don't know i'm a little bit jaded about like music as a commodity and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1325.213306,
+      "endSec": 1340.045306,
+      "text": "I think that there's some interesting artistic potentials, but then also like just viability as a commodity potential and like releasing. some artwork or some music work as a as like a game and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1340.045306,
+      "endSec": 1340.595306,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1340.595306,
+      "endSec": 1357.5953060000002,
+      "text": "you know what i want to do kind of is like make these compositions that are like interactive compositions that the player is like a performer and they're performing it with an xbox controller but they don't know because there's like a score and like a narrative and there's like game elements right so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1357.5953060000002,
+      "endSec": 1357.995306,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1357.995306,
+      "endSec": 1358.395306,
+      "text": "that's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1358.395306,
+      "endSec": 1360.045306,
+      "text": "It's genius. I really like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1360.045306,
+      "endSec": 1369.1493059999998,
+      "text": "like yeah so i'm coming out from that way and it's interesting because i've been meeting a lot of getting a lot of people in the industry and most people are coming at it from like the the game side of",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1369.1493059999998,
+      "endSec": 1369.299306,
+      "text": "things Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1369.299306,
+      "endSec": 1380.049306,
+      "text": "you know they've been working in games for a long time or you know they're a game composer trying to do some of this stuff but there's fewer people coming at it from the art world and I feel like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1380.049306,
+      "endSec": 1380.099306,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1380.099306,
+      "endSec": 1388.499306,
+      "text": "I feel like that's I feel like it's going to change because it's you know it's it's super interesting and super cool and super easy to get into so yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1388.499306,
+      "endSec": 1392.817306,
+      "text": "Yeah, with Unreal, it's so much more accessible now. um i we do i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1392.817306,
+      "endSec": 1393.017306,
+      "text": "Yeah,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1393.017306,
+      "endSec": 1393.367306,
+      "text": "have some",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1393.367306,
+      "endSec": 1393.567306,
+      "text": "totally.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1393.567306,
+      "endSec": 1417.767306,
+      "text": "stuff i'd love to connect you i don't i don't know if you know max horwich but um he he did okay you're gonna like him i'll connect you with him just because he's he's right he's super simpatico with all this stuff um he's building a game as well and i feel like you guys would get on um but he he worked on some music video stuff with me um and we did you know a bunch of green screen stuff and used the game uh game engine to drop me in a 360 environment",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.2053059999998,
+      "endSec": 1443.855306,
+      "text": "um so you can like put on a headset and just use your phone and look around and it's basically i'm in a video game level that we downloaded and modded out and then dropped a bunch of me performing different things in that environment that's kind of like our you know our first foray into the whole world but the the goal would be to take that and make it interactive but it's it's incredible how much more accessible it is where it's like we're you know we're also going for like low poly like n64 kind of style stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1444.797306,
+      "endSec": 1445.297306,
+      "text": "And so you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1445.297306,
+      "endSec": 1445.347306,
+      "text": "So,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1445.347306,
+      "endSec": 1458.997306,
+      "text": "can just wrap these little objects around and all of the you can put lighting in and all the shadows like interact in, you know, by the renderer and we're not spending more than like 20 bucks. You know, it's it's incredibly accessible.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1458.997306,
+      "endSec": 1459.8973059999998,
+      "text": "yeah, yeah.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1459.8973059999998,
+      "endSec": 1474.1853059999999,
+      "text": "And so I'd love to hear that you're coming at it from the actual like immersive like interactive sense and making the music the main thing. That's that's super, super exciting. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1474.1853059999999,
+      "endSec": 1496.485306,
+      "text": "It's cool. It's cool because it's because that part of it, it's always been yeah, you can like build sort of, you know, these environments and stuff. But to be able to have like an immersive and responsive musical component to it is kind of like a newly very easy, like there's stuff that's done it, but there's not a lot of games that have really like exploited that potential.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1496.485306,
+      "endSec": 1504.323306,
+      "text": "very well i was trying to find a lot of games and there's not a whole lot of stuff that's really doing it stuff that where you can kind of you know you have different stems that",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1504.323306,
+      "endSec": 1504.7233059999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1504.7233059999999,
+      "endSec": 1505.2233059999999,
+      "text": "are playing along",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1505.2233059999999,
+      "endSec": 1505.273306,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1505.273306,
+      "endSec": 1505.923306,
+      "text": "and you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1505.923306,
+      "endSec": 1506.573306,
+      "text": "You can interact",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1506.573306,
+      "endSec": 1506.673306,
+      "text": "know",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1506.673306,
+      "endSec": 1506.7233059999999,
+      "text": "with",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1506.7233059999999,
+      "endSec": 1519.5973060000001,
+      "text": "you jump you jump down into this place and one of them there's a bunch of drums come up you know or whatever but it's not like it's not like you're the melodies are being generated in real time or things like that that's like There's a lot of potential with that.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1519.5973060000001,
+      "endSec": 1543.497306,
+      "text": "totally and i love the idea too with using oscillators and filters and stuff because you know i've talked about this a little bit on the podcast but maybe just to like help with listeners synthesizers have got you know a bunch of different things going on but fundamentally it's very simple stuff that gets stacked up to become more complex and so something like the attack the how how quickly that thing is happening or if it's swelling and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1544.477306,
+      "endSec": 1573.227306,
+      "text": "you could you could say like map that onto a user action in a video game so like say they turn a knob and that's changing the attack like in a door or something like that they're turning a doorknob that's changing the attack on the synthesizer that's playing the oscillator kind of like like a arpeggiated thing in the background and so like those little things that you could change the timbre of the music while keeping the music static where you can you know bring something in like you're talking with the stems or even generating your own melody",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1573.181306,
+      "endSec": 1578.231306,
+      "text": "melodies which is that's like the next next level thing that i'm really excited that you're discussing yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1578.231306,
+      "endSec": 1592.275306,
+      "text": "Yeah. Yeah, it's cool. It's... yeah so you have yeah exactly that's a good good summary of it and you have access to all these different components where you can synthesize like like that's a that's a big thing too",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1592.275306,
+      "endSec": 1592.325306,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1592.325306,
+      "endSec": 1611.025306,
+      "text": "where you can actually synthesize music in the game engine right like that's that wasn't really something that you could do very practically before but now you have like a sine oscillator that's just going like you know whatever and you can you can say you can say like all right i want to like play these or i want to start playing these arpeggios on a c major",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1611.901306,
+      "endSec": 1629.101306,
+      "text": "you know just like chord tones and just up and keep repeating on the sign oscillator and and then yeah and then map it to whatever controls you want you know have it so the fact that it's synthesizing in the engine too and you're not like like i'm not like making audio files in logic",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1629.101306,
+      "endSec": 1629.451306,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1629.451306,
+      "endSec": 1641.009306,
+      "text": "or ableton or something and dropping it in i'm just like actually kind of saying like these are the notes and so then from there you can you can have it be like all right like you know i i want to create this emotion and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1641.009306,
+      "endSec": 1641.459306,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1641.459306,
+      "endSec": 1645.709306,
+      "text": "so i'm going to choose like this set of notes that's going to kind of like sound spooky",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1645.709306,
+      "endSec": 1646.309306,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.309306,
+      "endSec": 1665.603306,
+      "text": "you know and we're going to play those notes now but then when you walk into the space i'm going to pick these other notes that are like magical you know and and that'll make some particle effects come up and it'll be like magical in the space and stuff and all this stuff kind of works in tandem it's all generated in real time and it's It's cool.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1665.603306,
+      "endSec": 1670.1533060000002,
+      "text": "I think it's really cool for games, but I think there's also a lot of like interactive potential with",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1670.1533060000002,
+      "endSec": 1670.553306,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1670.553306,
+      "endSec": 1670.803306,
+      "text": "it which",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1670.803306,
+      "endSec": 1671.2033059999999,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1672.893306,
+      "endSec": 1676.843306,
+      "text": "Yeah, so one way or another I'm trying to do try to do both but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1676.843306,
+      "endSec": 1678.193306,
+      "text": "yeah both is good uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1678.193306,
+      "endSec": 1685.7433059999998,
+      "text": "But I feel like if I also like if I just do a video of this then it's like it goes on YouTube and I make like $20 But if I put on Steam store,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1685.7433059999998,
+      "endSec": 1685.893306,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1685.893306,
+      "endSec": 1686.4933059999998,
+      "text": "then we're",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1686.4933059999998,
+      "endSec": 1687.343306,
+      "text": "right now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1687.343306,
+      "endSec": 1687.4933059999998,
+      "text": "talking",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1687.4933059999998,
+      "endSec": 1690.043306,
+      "text": "we're talking or or if you have an installation",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1689.990612,
+      "endSec": 1690.390612,
+      "text": "oh",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1690.390612,
+      "endSec": 1690.4406119999999,
+      "text": "people",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1690.4406119999999,
+      "endSec": 1690.540612,
+      "text": "it's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1690.540612,
+      "endSec": 1690.640612,
+      "text": "can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1690.640612,
+      "endSec": 1691.6906119999999,
+      "text": "like more interesting too yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1691.6906119999999,
+      "endSec": 1702.310612,
+      "text": "yeah well like like um you know the team labs um they do all the visual slash audio installation stuff they're i think they're japan based i don't really know you know um but uh yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1702.310612,
+      "endSec": 1702.810612,
+      "text": "Japan, yeah.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1702.810612,
+      "endSec": 1717.410612,
+      "text": "they're they're you know it's really cool stuff and people pay good money you know 30 bucks a ticket or whatever to go experience it because it's something they can't experience anywhere else and i think that you know they take the instagram videos and the you know all that kind of cool stuff too but um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.1426119999999,
+      "endSec": 1736.6426119999999,
+      "text": "the installation idea is really compelling to me um i saw something it was at uh the broad in la i think i think it was there and it was like basically they they had an old antique house and they had a different performer in each of the rooms in like weird ways and you walk around and you could experience",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1736.6426119999999,
+      "endSec": 1736.8926119999999,
+      "text": "it's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1736.8926119999999,
+      "endSec": 1737.092612,
+      "text": "it what's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1737.092612,
+      "endSec": 1738.242612,
+      "text": "that guy's name he's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1738.242612,
+      "endSec": 1739.8926119999999,
+      "text": "that guy's name i know it was super cool yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1739.8926119999999,
+      "endSec": 1741.792612,
+      "text": "uh he's like from Scandinavia somewhere",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1741.792612,
+      "endSec": 1745.128612,
+      "text": "yeah yeah yeah yeah it was well think of it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1745.128612,
+      "endSec": 1745.2286119999999,
+      "text": "I",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1745.2286119999999,
+      "endSec": 1745.4786119999999,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1745.4786119999999,
+      "endSec": 1746.128612,
+      "text": "forget but yeah,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1746.128612,
+      "endSec": 1746.428612,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1746.428612,
+      "endSec": 1748.878612,
+      "text": "but it was but fantastic installation. Yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1748.878612,
+      "endSec": 1768.628612,
+      "text": "a really good example of like i felt i felt like it also helped people see what music was because sometimes people just hear music as this like big wall of sound um going to a concert can help because you can like be like oh the guitarist is soloing now that's what a guitar sounds like the organist is doing this and that's what an organ sounds like and so you can kind of break it down visually um but when you have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1769.374612,
+      "endSec": 1786.174612,
+      "text": "um like different components that you can interact with the different um kind of views that you can zoom in or zoom out on i think that helps people understand music more like they can get it it's more digestible so then when they see the whole thing in tandem they can like maybe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1786.942612,
+      "endSec": 1795.792612,
+      "text": "isolate the little bits of music that you know trained musicians can totally do but not everybody has the ability to be like that's the cello or whatever you know it opens up",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1795.792612,
+      "endSec": 1796.042612,
+      "text": "Yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1796.042612,
+      "endSec": 1801.502612,
+      "text": "new new avenues for discovery and play within music Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1801.502612,
+      "endSec": 1829.602612,
+      "text": "yeah so that kind of thing is super accessible where you know you can have the different instruments different the cello you know 3d space you have a piano in a 3d space and you can go you can just walk virtually to these places and have them exchange all the spatialization stuff is really good you know so you can do that kind of thing yeah i mean it's um and then there's also something about just being able to interact with something like even if it's just with a controller to you know",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1830.750612,
+      "endSec": 1838.150612,
+      "text": "like i don't know you know you produce music and you kind of understand like you just you set up like a cool effect and you got like two little sliders and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1838.150612,
+      "endSec": 1838.600612,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1838.600612,
+      "endSec": 1844.000612,
+      "text": "you can just get into the situation where you just like you're just jamming out with like some sliders Oh, right and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1844.000612,
+      "endSec": 1844.2006119999999,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1844.2006119999999,
+      "endSec": 1844.9506119999999,
+      "text": "it's like fun and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1844.9506119999999,
+      "endSec": 1845.300612,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1845.300612,
+      "endSec": 1859.100612,
+      "text": "that's not like that's not you don't have to be like a you don't have to like take guitar lessons to be able to just like have some fun with effects but then if you just take a you set that up for somebody on a controller and you're just moving the little sticks and that's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1860.254612,
+      "endSec": 1864.504612,
+      "text": "making crazy noises and stuff like this it's actually like pretty fun and you know i think there's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1866.0466119999999,
+      "endSec": 1873.5466119999999,
+      "text": "I don't know, it's just like an engaging thing for people who aren't like working at DAW all the time or whatever. So hopefully.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1873.5466119999999,
+      "endSec": 1895.150612,
+      "text": "probably more engaging than working hopefully does it feel like pro tools wants to kill me um the there's there's a fun there's a fun thing to i think like the spirit that you're bringing to it is really good because i like i think some people think put music so much on a pedestal especially those that have like gone to conservatory or whatever and think like you have to have to put in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1895.150612,
+      "endSec": 1895.250612,
+      "text": "Yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1895.250612,
+      "endSec": 1917.300612,
+      "text": "all the blood and sweat and tears you have to play piano or you have to play violin or whatever some like instrument that punishes you for years before you even sound tolerable but then there's the other thing of like you're just two knobs like play with the knobs you're making music still you really are and it's like that i like that approach because it welcomes people in and then if later they want to learn violin that's cool but it's like you don't have to just engage with music",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1918.110612,
+      "endSec": 1941.7106119999999,
+      "text": "and and play it because it's meant to be played and it's meant to be experienced by every human i really don't think that it's not that it's supposed to be like there's a cast of music makers and then there's everybody else i actually think that everybody's supposed to be a music maker even if you don't have rhythm i don't care it's like it's not about that if you could express if you could express emotion i think you should be making music ensemble and what you're doing can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1941.7106119999999,
+      "endSec": 1941.810612,
+      "text": "yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1941.810612,
+      "endSec": 1942.010612,
+      "text": "help",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1942.010612,
+      "endSec": 1947.924612,
+      "text": "someone i'll give you i'll give you two um i'll give you two like responses to that",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1947.924612,
+      "endSec": 1948.124612,
+      "text": "Please",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1948.124612,
+      "endSec": 1972.574612,
+      "text": "with like a positive and negative one which um so the first one my my mom yeah my mom was a music teacher for a long time she also played clarinet and was a copyist but um but then then she like went and taught music at elementary school and uh she had this this quote up on her wall which i always really liked just like real cheesy but it was uh the woods would be silent if no bird sang except the best",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1972.874612,
+      "endSec": 1974.040612,
+      "text": "Nice that's good that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1974.040612,
+      "endSec": 1974.1906119999999,
+      "text": "this",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1974.1906119999999,
+      "endSec": 1974.340612,
+      "text": "a good one",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1974.340612,
+      "endSec": 1974.4406119999999,
+      "text": "is",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1974.4406119999999,
+      "endSec": 1974.490612,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1974.490612,
+      "endSec": 1975.9406119999999,
+      "text": "like to your point right it's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1975.9406119999999,
+      "endSec": 1976.1906119999999,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1976.1906119999999,
+      "endSec": 1976.240612,
+      "text": "like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1976.240612,
+      "endSec": 1976.340612,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1976.340612,
+      "endSec": 1984.240612,
+      "text": "everybody you know you're not like you don't want to hear the one soloist bird um and then so the flip side of that is um is my hot take for the day i'll give you my hot",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1984.240612,
+      "endSec": 1984.290612,
+      "text": "please",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1984.290612,
+      "endSec": 1984.6906119999999,
+      "text": "take for the day",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1984.6906119999999,
+      "endSec": 1984.890612,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1984.890612,
+      "endSec": 1985.090612,
+      "text": "is",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1985.090612,
+      "endSec": 1985.540612,
+      "text": "was ready for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1985.540612,
+      "endSec": 1985.6906119999999,
+      "text": "that",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1985.6906119999999,
+      "endSec": 1985.790612,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1985.790612,
+      "endSec": 1991.4406119999999,
+      "text": "uh which is uh is that music is worthless um this is my this is my uh this",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 1991.4406119999999,
+      "endSec": 1993.1906119999999,
+      "text": "nice i like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1993.1906119999999,
+      "endSec": 2005.380612,
+      "text": "is my thing so so then you know if you take that then it's like yeah anybody can make music because it's like why should there be a special cast of music that goes when it's worthless I don't know I'll I can expand on",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2005.380612,
+      "endSec": 2005.4306119999999,
+      "text": "I,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2005.4306119999999,
+      "endSec": 2005.9306119999999,
+      "text": "that but maybe",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2005.9306119999999,
+      "endSec": 2005.9806119999998,
+      "text": "no,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2005.9806119999998,
+      "endSec": 2006.530612,
+      "text": "I'll bounce",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2006.530612,
+      "endSec": 2007.630612,
+      "text": "I'd like to, I feel like,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.630612,
+      "endSec": 2007.6806119999999,
+      "text": "that",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2007.6806119999999,
+      "endSec": 2007.780612,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.780612,
+      "endSec": 2009.330612,
+      "text": "off you first and see what yeah, you see how you feel about",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2009.330612,
+      "endSec": 2013.4806119999998,
+      "text": "see my, see my response as we both have a pregnant pause as we sip our drink.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2015.330612,
+      "endSec": 2016.530612,
+      "text": "bring the coffee back over",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2016.530612,
+      "endSec": 2027.880612,
+      "text": "Yeah, exactly. Nice. Okay, music being worthless. Okay, so what I, what I, what I think is, what I think is interesting about that is the idea of it not being.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2028.894612,
+      "endSec": 2035.194612,
+      "text": "precious so i could i could see i could resonate more with music is unprecious yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2035.194612,
+      "endSec": 2036.144612,
+      "text": "That's positive, Stan.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2036.144612,
+      "endSec": 2059.360612,
+      "text": "but it's a little bit harder for me to say music is worthless because i do think that the the like cliches of like music being universal language and music being like a different way to communicate with each other reflect something fundamental and true about the universe itself i'm not sure if string theory or any of that is actually real But I at least resonate",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.360612,
+      "endSec": 2059.560612,
+      "text": "I",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2059.560612,
+      "endSec": 2059.760612,
+      "text": "with",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.760612,
+      "endSec": 2059.860612,
+      "text": "can't",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2059.860612,
+      "endSec": 2059.960612,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.960612,
+      "endSec": 2061.710612,
+      "text": "I'm a musician I can't challenge you on that so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2061.710612,
+      "endSec": 2086.110612,
+      "text": "Yeah, I don't know. But like I at least I like the idea of there are so many waves in the universe itself and music itself is a wave that we're able to perceive, whereas light is a wave that we're not really able to perceive in the same way. We can perceive color, but that's only a very limited set of the spectrum and we can't see it actually, you know, it's.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2086.110612,
+      "endSec": 2092.578612,
+      "text": "like we can't interact with it in the same way that we can audio because we're these small little",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2094.028612,
+      "endSec": 2099.828612,
+      "text": "beings that aren't like multi-dimensional speed of light kind of beings but we can reach the speed of sound you know with the airplane",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2100.958612,
+      "endSec": 2119.458612,
+      "text": "So I like to think of that as like sound is our little version of the big thing, which is like the universe or gravitational waves or light waves, you know, these things that all kind of like ripple out and then sound is our little baby version of what we can actually perceive, manipulate and communicate through.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.458612,
+      "endSec": 2133.278612,
+      "text": "And so that's why I don't think it's worthless unless you're saying that the universe itself is worthless, which case maybe I'll grant you that because I don't have any way to prove that it's worth. It's worth anything, but yeah, that's, that's my,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2133.278612,
+      "endSec": 2133.378612,
+      "text": "Okay.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2133.378612,
+      "endSec": 2133.478612,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2133.478612,
+      "endSec": 2133.6786119999997,
+      "text": "That",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2133.6786119999997,
+      "endSec": 2133.778612,
+      "text": "my musical",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2133.778612,
+      "endSec": 2134.078612,
+      "text": "was beautiful.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2134.078612,
+      "endSec": 2134.278612,
+      "text": "experience.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2134.278612,
+      "endSec": 2149.228612,
+      "text": "I like Thanks. that. No, that was terrific. I can tell that you care deeply about this. That wasn't just like fired off from the hip. That was like a, you know, you're like amongst or something for that, which I appreciate.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2149.228612,
+      "endSec": 2152.892612,
+      "text": "Yeah, you got to find my voice. Good work.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2152.892612,
+      "endSec": 2165.992612,
+      "text": "My boy, I will concede that that that music as an art form is clearly not worthless and that's like, you know, so people kind of go there and it's like, okay, yeah, but and but music is a commodity.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2165.992612,
+      "endSec": 2166.092612,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2166.092612,
+      "endSec": 2177.892612,
+      "text": "I think this is this is like my little hobby horse and this is where I think I think years of of just getting screwed over by music industry people and and and,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2177.892612,
+      "endSec": 2178.392612,
+      "text": "All",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2178.392612,
+      "endSec": 2178.492612,
+      "text": "you",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2178.492612,
+      "endSec": 2178.692612,
+      "text": "those commercials",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2178.692612,
+      "endSec": 2178.992612,
+      "text": "know, just",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2178.992612,
+      "endSec": 2179.142612,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2179.142612,
+      "endSec": 2179.542612,
+      "text": "and seeing.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2179.542612,
+      "endSec": 2180.192612,
+      "text": "stuff. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2180.350612,
+      "endSec": 2196.100612,
+      "text": "seeing music achieve and and but then on the flip side on the positive side also seeing music be more like democratic than it's ever been is so much easier and less expensive to make professional music if you just need like at this point like with almost anything it's like you just need ideas to",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2196.100612,
+      "endSec": 2196.300612,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2196.300612,
+      "endSec": 2205.050612,
+      "text": "make stuff like the technical facility to make something is easier and easier but you know that also makes it like cheaper like it's harder to like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2206.526612,
+      "endSec": 2230.626612,
+      "text": "you know if you don't have to spend you know a thousand dollars a day to get to rent out a studio to record music then it's like it's you know it's worth worth less than when it was worth nothing so but so i don't know it's it's i i hate to like keep you know i feel crass like bringing money back into things at different parts of the time but it's just something i think about a lot because",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2231.742612,
+      "endSec": 2244.492612,
+      "text": "it is yeah it is um and also i i don't know i try to like when i'm making i'm composing and stuff now and doing art things and stuff i kind of like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2245.150612,
+      "endSec": 2257.750612,
+      "text": "my my little thing that i've realized that i have something to say about is a totally directly derived from all the commercial work which is critique of capitalism and corporate language and and advertising and stuff which is um a",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2257.750612,
+      "endSec": 2258.100612,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2258.100612,
+      "endSec": 2272.850612,
+      "text": "scourge and the most i can do to to to stamp it down is i think the better but um but it's the commoditization of things it's you know it's like I don't know. It's hard to grapple with.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2272.850612,
+      "endSec": 2286.100612,
+      "text": "And that's, I think, why I've also tried to explore doing other things that incorporate music but are not exclusively just like, I don't know, I'm not like making a lot of just stuff that goes on to SoundCloud or something,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2286.100612,
+      "endSec": 2286.250612,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2286.250612,
+      "endSec": 2286.550612,
+      "text": "you know.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2286.550612,
+      "endSec": 2287.200612,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2287.900612,
+      "endSec": 2294.800612,
+      "text": "And I'm trying to like bring other elements in because I think it's, you know, there's still a lot of value.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2295.934612,
+      "endSec": 2307.434612,
+      "text": "commodity value in music as like a part of something else i think there's a lot of power there too so artistic value as well so i'm trying to like take all the boxes but anyways",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2307.434612,
+      "endSec": 2308.234612,
+      "text": "No, I get it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2308.234612,
+      "endSec": 2309.034612,
+      "text": "maybe",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2309.034612,
+      "endSec": 2309.734612,
+      "text": "It's a...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2309.734612,
+      "endSec": 2320.814612,
+      "text": "that's some i don't know i'm just going to say um so that was uh that was my that was my context for my my hot take but the hot take by itself is is I feel",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2320.814612,
+      "endSec": 2322.064612,
+      "text": "yeah exactly that's classic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2322.064612,
+      "endSec": 2324.314612,
+      "text": "like I've hit on a good, it's a good hot",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2324.314612,
+      "endSec": 2329.414612,
+      "text": "take. exactly that'll be the instagram caption it'll be like music is worthless",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2329.414612,
+      "endSec": 2330.114612,
+      "text": "Music is worthless.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2331.564612,
+      "endSec": 2335.948612,
+      "text": "click on to learn more it's like a little context yeah i like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2335.948612,
+      "endSec": 2336.148612,
+      "text": "That's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2336.148612,
+      "endSec": 2336.448612,
+      "text": "it i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2336.448612,
+      "endSec": 2336.798612,
+      "text": "right, anyways.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2336.798612,
+      "endSec": 2361.548612,
+      "text": "like it um no it's good it's and it's fun it's fun too because you're talking to somebody that um i'm you know i'm releasing a ton of music that's what i do so i am very much on the um commodity side in a lot of ways um because i am i'm doing a lot of that which is that's and i feel like that's a fun conversation for the two of us to have because i am um i'm pretty far on the other end but however i do resonate with a lot of that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2361.438612,
+      "endSec": 2362.938612,
+      "text": "that and um i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2362.938612,
+      "endSec": 2363.238612,
+      "text": "yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2363.238612,
+      "endSec": 2363.588612,
+      "text": "trying but yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2363.588612,
+      "endSec": 2365.838612,
+      "text": "you're not far on the other end to be clear like like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2365.838612,
+      "endSec": 2365.988612,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2365.988612,
+      "endSec": 2381.038612,
+      "text": "you're we're both you know we're both making music and finding a home for it you know making stuff we care about you know it's not like it's not like you know maybe the maybe the mediums are a little different but it's like you know",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2382.334612,
+      "endSec": 2401.384612,
+      "text": "But I'm just saying, I think it's good. It's just I feel like we're fun, even though we're maybe not on the far ends, we're fun foils because of the two ways that we're manifesting those, the same kind of goal. But I'm doing it through that way because I want.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2401.384612,
+      "endSec": 2418.348612,
+      "text": "freedom from my corporate job that is actually you know i'm actually doing good in the world i think somewhat with my corporate job um but yeah i am i am uh i'm putting out a lot of music in order to free myself from that so i can make more music um but yeah it's it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2418.348612,
+      "endSec": 2418.498612,
+      "text": "Sweet.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2418.498612,
+      "endSec": 2441.1606119999997,
+      "text": "it's but it's an interesting i have that internal struggle too of like am i cheapening my own work or am i um you know not being honest to the kind of music that i want to make make in pursuit of more or in pursuit of pop success or money or whatever and i you know i i think i actually keep those demons at bay by making more like the pace ends up making",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2441.1606119999997,
+      "endSec": 2441.4106119999997,
+      "text": "more",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2441.4106119999997,
+      "endSec": 2460.188612,
+      "text": "me yeah making me drown out the the the voices of self-doubt it's like as long as i'm as like i'm still going like you know i i i'm a i'm a runner and i feel like it's really hard to to have an internal voice if you can like barely breathe because you're running so fast and i've kind of applied that same thing to music",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2461.8866120000002,
+      "endSec": 2468.486612,
+      "text": "oh that's the good that's a good tip i've never been i'm trying to get into running i've never been able to do it um i hate running",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2468.486612,
+      "endSec": 2468.686612,
+      "text": "well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2468.686612,
+      "endSec": 2468.836612,
+      "text": "but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2468.836612,
+      "endSec": 2487.3866120000002,
+      "text": "the funny thing is i hate running too for the first for the first month for the first month it sucks it's the worst thing ever and it always happens it like i always think like oh i'll never have that month again something comes up you like get in a funk you get sick whatever and then you have to do that month again",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2488.2546119999997,
+      "endSec": 2505.854612,
+      "text": "I'm just finishing that month like now and oh my god it's getting fun again but it's like that that ramp up doesn't matter you know how many marathons I've run the first one was the hardest but that ramp up still sucks and the whole time I'm like why do I like this why did I sign up for this one",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2507.454612,
+      "endSec": 2508.7546119999997,
+      "text": "How many marathon time have you run?",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2508.7546119999997,
+      "endSec": 2510.6546120000003,
+      "text": "i've done three i'm going on four yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2510.6546120000003,
+      "endSec": 2511.354612,
+      "text": "Oh, same.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2511.354612,
+      "endSec": 2511.9046120000003,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2511.9046120000003,
+      "endSec": 2511.954612,
+      "text": "Congrats.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2511.954612,
+      "endSec": 2533.954612,
+      "text": "pretty thank you it's fun i'm and it's it's it's it's like a very good mental challenge for me because every single time i doubt myself i think that it's a stupid hobby that i never should have done this and then i get past that first leg and i go oh no i'm pretty like i feel good now like it it flips a switch where even though even though it's painful it's like oh i know why i'm doing this again",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2539.679918,
+      "endSec": 2554.129918,
+      "text": "it punishes you until you conquer it and then you're good at it again even though i'm not a very good runner i'm pretty slow but like there's there's like that that that first uphill it's just brutal but then you get past it and then it's fun again and you feel proud",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2556.319918,
+      "endSec": 2576.069918,
+      "text": "then there's something to it with i think with like guitar it felt the same way like i sucked sucked at guitar for a long time and then i was okay at it and all then from there it was pretty smooth sailing but it's like once i got over that first hump where you have the bloody fingers or the no calluses and no finger strength and hurt wrist or whatever then you're fine yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2576.869918,
+      "endSec": 2582.483918,
+      "text": "Yeah. and so yeah i mean it's just it's a similar feeling with if you away from music for a little while",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2582.483918,
+      "endSec": 2582.583918,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2582.583918,
+      "endSec": 2601.1839179999997,
+      "text": "and you sit down and try to write something it can be like a grind for you know some period of time Yep. and then you know then you then you just you go grind through it and then it's like oh actually this is like all of a sudden it's like oh i just i've just been working for like the past two hours and it's been fun because this thing is cool and it's whatever so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2601.1839179999997,
+      "endSec": 2602.083918,
+      "text": "And it's still hard,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2602.083918,
+      "endSec": 2602.733918,
+      "text": "so so",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2602.733918,
+      "endSec": 2604.533918,
+      "text": "but it's different. It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2604.533918,
+      "endSec": 2604.633918,
+      "text": "yeah",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2604.633918,
+      "endSec": 2604.883918,
+      "text": "changes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2604.883918,
+      "endSec": 2613.161918,
+      "text": "exactly exactly but it's uh but it's like yeah it's just the switch flips like you said kind",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2613.161918,
+      "endSec": 2613.311918,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2613.311918,
+      "endSec": 2613.511918,
+      "text": "of it's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2613.511918,
+      "endSec": 2613.761918,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2613.761918,
+      "endSec": 2614.361918,
+      "text": "like a mysterious thing",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2614.361918,
+      "endSec": 2614.511918,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2614.511918,
+      "endSec": 2629.211918,
+      "text": "so so what like so are you back to your commodity thing are you making like i mean are you making stuff just for like this is artistically like the art that i want to create",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2629.983918,
+      "endSec": 2648.1839179999997,
+      "text": "that's like the purpose sort of like the primary purpose like what's the what's the primary motivation what's the like get you up out of the day like you know wake you up in the day to or this is why get up to like do this um to make this particular thing that yeah is maybe you're going to release it on spotify or whatever but like what's the what's the like the driving",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2649.087918,
+      "endSec": 2650.037918,
+      "text": "it's it's usually the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2650.037918,
+      "endSec": 2650.087918,
+      "text": "Dang.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2650.087918,
+      "endSec": 2671.887918,
+      "text": "idea itself like the idea and that changes every single time but that's like that's what wakes me up early and i i work in my bedroom because we have a one bedroom and my wife works in the other bedroom so she'll still be asleep over here and i'll be working on music over here and um she'll be like why'd you wake up and i'm like i'm just inspired by this this idea that i gotta like progress and i gotta get that done um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2672.575918,
+      "endSec": 2699.725918,
+      "text": "but it's usually the idea ends up picking up its own inertia and then it carries me and that idea can be super multivariate it can be the the sound of an instrument like i got this one slap bass tone and i need to build the whole thing around it because i like that tone so much it might not be my most favorite song but it's like i really like that tone so i need like a vessel for that and or there's the flip side like um one that i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2699.775918,
+      "endSec": 2726.525918,
+      "text": "I'm gonna release a couple weeks called Getting Easier where it's like I have this emotion and this feeling of like where I'm at just you know I got married somewhat recently and now I'm thinking like okay like people are asking about kids and whatever so I had I had to write a song about the things that I'm feeling right now about the pressure and the anxiety about like bringing another human into the world and it was the song idea that carried me through and the arrangement was almost secondary because it just needed to support this song.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2726.4319179999998,
+      "endSec": 2747.013918,
+      "text": "song but it flips like where it's I'm I care so much as a mixing engineer so the mix needs to sound really good and the rest of the song is secondary or the song is so important so everything else is secondary but it's usually like at a certain point that same light switches where it's like I can't stop I have to keep working on that idea I have a fun one right now that I'm working on.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2747.013918,
+      "endSec": 2753.563918,
+      "text": "I don't know if I'll release it or not, but it's with the Grimes AI voice and it is",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2753.563918,
+      "endSec": 2770.463918,
+      "text": "Oh creeping me out, man. It sounds so good and it is so scary. And I, that was something I was literally working on like at 1158 and I was like, oh crap, the podcast, I gotta log on. And I was like, I should probably talk to Patrick about the bizarreness.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2770.463918,
+      "endSec": 2796.959918,
+      "text": "of ai and being able to port my voice onto grimes's voice and actually have it sound like she's saying it it's weird man but i just wanted i wanted to throw that out at you too it's like what do you think about this like this change the growth in technology not just on a game engine but also like ai and changes in composition generative like what how are you feeling right now as a composer",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2798.751918,
+      "endSec": 2832.199918,
+      "text": "it's interesting i mean um it's yeah it's it's real interesting it's Yeah. real interesting i i go back and forth on is it just going to be like we all have like pretty sweet like calculators that are like you know they're just it's just like a tool that like helps us do stuff or is it going to be like is it going to take another jump i mean who i don't know um but it's uh i mean You know, I wouldn't do any of the like, I mean, a lot of the like low.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2832.649918,
+      "endSec": 2862.629918,
+      "text": "Mm-hmm. stuff you know it's like a like i don't know i'm a vegetarian and i feel like um but i ate meat for a long time and i feel like so i'm kind of like familiar with with meat but i feel like cheap meat now is like i'm like so i'm super into like the like fancy the like lab fake meat but like you know all the like all the new uh anytime there's something like new some new brand in whole foods or whatever i'm just like yes i'll buy i'll buy your weird like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2862.655918,
+      "endSec": 2889.955918,
+      "text": "like like scallops or some shit you know it's like um fake scallops cool cool it's like great i'm into it i want to eat all of it but i feel like it's gotten to this point where there's no reason to eat like you know you don't have to eat like cheap meat anymore they're kind of like done it you know you can get a good you can get a totally good like in and out burger you can get a you know they get those chicken patties are fucking bomb um oh i say sorry sorry um all right okay cool sick",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2891.391918,
+      "endSec": 2919.691918,
+      "text": "and uh you get a chicken sandwich you Yeah. get the they get those like beyond steak like carne asada things anyways the point being is like they've kind of done that and like if you you can't get like a good like ribeye or something now but like you can kind of get all this other stuff and i think that that is like where we're going to get to with ai and like music if any anything that's like playing in an elevator is like is like you'll just be able to do that you'll just be able to like you know type in type in like um",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2920.447918,
+      "endSec": 2925.297918,
+      "text": "you know elevator trap music and it'll just like spit it out for you and you'll be you'll be good",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2925.297918,
+      "endSec": 2931.397918,
+      "text": "Mm hmm. but which i don't know i mean that's like that's like an interesting creative tool also",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2931.397918,
+      "endSec": 2938.897918,
+      "text": "Yeah. um Yeah. i mean it kind of like is a shame for people who are professionally making like elevator trap music or",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2938.897918,
+      "endSec": 2963.7979179999998,
+      "text": "Yeah. whatever but um but i don't know it's like the Mm-hmm. this there's is it the thing that's like killing the most musicians like probably not there's like all sorts of you know terrible industry things that are happening to musicians and stuff from a professional standpoint but um i don't know i mean it's like i've i've been doing stuff with um with the text base",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2964.7999179999997,
+      "endSec": 2979.7999179999997,
+      "text": "AI generation for a while I mean we did a I did a interactive piece with with some friends in like at the beginning of the pandemic like in early 2020 that we had like the GPT stuff Cool. going back it was like a phone tree that you called in and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2979.7999179999997,
+      "endSec": 2983.999918,
+      "text": "Yeah, so you're going there's like a corporate phone tree so you call in and you get to like the",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2985.7599179999997,
+      "endSec": 2997.659918,
+      "text": "like you know the home menu or whatever but then you go through and all the all the branches are super weird and you know we had to like sing a song and to beam into space and then it like texts you back with like a mangled version of it",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 2997.659918,
+      "endSec": 3002.709918,
+      "text": "Cool. and there's like a there's some like AI response stuff with it with like one of the earlier GPT things",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3002.709918,
+      "endSec": 3010.709918,
+      "text": "Yeah, yeah. and it's like it's a fun tool to use for that kind of thing Yes. but",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3012.511918,
+      "endSec": 3015.311918,
+      "text": "no it but i i actually think that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3015.311918,
+      "endSec": 3018.211918,
+      "text": "I read how the Grimes AI voice is good.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3018.211918,
+      "endSec": 3018.361918,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3018.361918,
+      "endSec": 3018.761918,
+      "text": "It actually sounds",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3018.761918,
+      "endSec": 3018.911918,
+      "text": "actually good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3018.911918,
+      "endSec": 3019.061918,
+      "text": "fun.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3019.061918,
+      "endSec": 3020.561918,
+      "text": "it's actually good it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.561918,
+      "endSec": 3020.611918,
+      "text": "I",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3020.611918,
+      "endSec": 3021.061918,
+      "text": "gave me haven't it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3021.061918,
+      "endSec": 3021.361918,
+      "text": "tried it yet.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3021.361918,
+      "endSec": 3036.611918,
+      "text": "gave me very weird goosebumps i'm gonna try and like i'm just gonna try and knock out a track really fast and throw it on spotify so it can be one of the earlier ones um we'll see we'll see if it if it's good if it's goodish then i'll you know it doesn't even have to hit the bar of good but like nearby good adjacent um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3037.535918,
+      "endSec": 3059.1960406993867,
+      "text": "Yeah, I'm thinking kind of like a surf pop. It's going to be weird. Anyway, but going back to kind of what you were talking about on like DAWs and the ease of like creating music and how that makes the idea more important, I feel like that's the same thing with even generative.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3059.1960406993867,
+      "endSec": 3086.219918,
+      "text": "It's like, it's the juxtaposition of ideas that maybe the ai can execute some of those ideas but i like the general concept of i'm going to have you you know be on a corporate phone tree send a message to space and then i'm going to have the ai mess with it that's the that's the interesting part now is like now you don't have to write the algorithm to mangle it you're able to like export that um time",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3087.199918,
+      "endSec": 3116.149918,
+      "text": "focus more of your time on a new concept or collection in the same way like J Dilla Donuts is one of my favorite LPs because it is it's just such a bizarre filter that he ran all these samples and all these ideas in addition to some of the stuff that he added into and it looks like a snapshot of his brain but he's using a lot of music that other people created and I feel like generative can allow us to do something very similar to like what hip-hop",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3116.575918,
+      "endSec": 3129.425918,
+      "text": "in sampling is kind of doing you can apply that same concept and say like oh i want to make like like a ween style album that jumps from genre to genre it's like i don't want to write the elevator music i'll have the robot do that and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3129.425918,
+      "endSec": 3145.2759180000003,
+      "text": "Yeah. then i'll focus on my prog song after you know Yeah. It's, it's like, it's, I don't know. People are going to use it for people are going to use it for annoying stuff and people are going to use it for interesting stuff and it'll get more useful for.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3145.2759180000003,
+      "endSec": 3165.697918,
+      "text": "more people and you know music is worthless so it's like you know it's whatever it's just it's just already it's just another way that like you know and and but as an art form it's not and so it's just another way that you can like maybe make better art which it's tight um and maybe make less money with it which is just the vibe these days",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3165.697918,
+      "endSec": 3185.695918,
+      "text": "right and exactly so you that's the whole goal know one of those things it's um I got like a somebody sent me this like it's like drum plug-in that's like an AI thing where I guess they just like train some like you know some GAN on like their library of like drum samples or whatever so you just like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3186.3359179999998,
+      "endSec": 3213.685918,
+      "text": "it's like you know it's like a audio you know or vst or whatever you just drop in your thing and it looks like a drum pads but then you just click like generate and it actually is just like sending it to the cloud and they're doing like cloud processing on it and then it just sends you back like an ai generated kick um and just like and they said you know they just hit up a bunch of people to like i don't know i guess trying to get people to like post about it when they first released it i didn't because it sounded like garbage but um but it was interesting and it's kind of like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3214.271918,
+      "endSec": 3217.921918,
+      "text": "that kind of thing where you can just have like maybe like one little part or something",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3217.921918,
+      "endSec": 3222.471918,
+      "text": "Yeah. I mean what I really want to do I really wanted to do like the annoying work not like make",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3222.471918,
+      "endSec": 3231.5719179999996,
+      "text": "Yes, exactly. a whole track like Right. why don't you just like jump in my session and like line up all the transients so it sounds clean and like cut out all the noise and like I don't know why that's like",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3231.5719179999996,
+      "endSec": 3234.771918,
+      "text": "I know. I don't know, only to like make the image and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3234.771918,
+      "endSec": 3234.921918,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3234.921918,
+      "endSec": 3236.121918,
+      "text": "write the song and",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3236.121918,
+      "endSec": 3236.271918,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3236.271918,
+      "endSec": 3236.771918,
+      "text": "stuff. It's like,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3236.771918,
+      "endSec": 3236.9719179999997,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3236.9719179999997,
+      "endSec": 3240.771918,
+      "text": "you know, then do the annoying, there's so much like annoying groundwork and like,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3240.771918,
+      "endSec": 3242.5719179999996,
+      "text": "I mean it's the same like I want",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3242.5719179999996,
+      "endSec": 3242.8219179999996,
+      "text": "it could",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3242.8219179999996,
+      "endSec": 3242.9719179999997,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3242.9719179999997,
+      "endSec": 3243.671918,
+      "text": "be doing that instead.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3243.671918,
+      "endSec": 3250.8219179999996,
+      "text": "want the robots to be able to like sort my laundry like is that that hard like I don't need you to write a novel",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3253.319918,
+      "endSec": 3263.719918,
+      "text": "Yeah, yeah, exactly exactly, yeah and with that i think i so. think that's i think that's a good place for us to to leave off is is uh as we look to the future maybe maybe we revisit this uh",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3263.719918,
+      "endSec": 3276.419918,
+      "text": "Robot yeah laundry. robot laundry we we revisit this um when the robots have taken over government and um we could could reassess i feel like we didn't say anything to piss off the robot overlords too much though",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3276.959918,
+      "endSec": 3278.0099179999997,
+      "text": "I think we're generally,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3278.0099179999997,
+      "endSec": 3278.209918,
+      "text": "Oh,",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3278.209918,
+      "endSec": 3278.5099179999997,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3278.5099179999997,
+      "endSec": 3278.7599179999997,
+      "text": "why not?",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3279.159918,
+      "endSec": 3280.159918,
+      "text": "I think we've generally,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3280.159918,
+      "endSec": 3282.409918,
+      "text": "They will ingest this podcast and analyze",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3282.409918,
+      "endSec": 3283.659918,
+      "text": "oh, everything.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3283.659918,
+      "endSec": 3286.959918,
+      "text": "it for offensive statements.",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3286.959918,
+      "endSec": 3302.909918,
+      "text": "Our only hope is that the AI translation, like when they pull the subtitles that anything bad we said, they just like accidentally think it was a different word based on our accents or audio fidelity. So, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3303.551918,
+      "endSec": 3318.4519179999998,
+      "text": "that that's that's our best hope uh thank you so much patrick for for jumping on the pod i would love to invite you to um to you know like promo anything do you want people to follow you on instagram or website or anything that you would like recommend people check out your work great",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3319.051918,
+      "endSec": 3325.551918,
+      "text": "Sure. I mean, I've been posting on like more game related stuff on Twitter, which is",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3326.3359179999998,
+      "endSec": 3345.0859179999998,
+      "text": "than like a just gone to it like just the right time um just died uh but i'm at tapes club there and uh on instagram i'm underscore underscore underscore h um so just real convenient but it's like i don't know i'm doing more professional stuff elsewhere so uh yeah appreciate",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3345.0859179999998,
+      "endSec": 3348.635918,
+      "text": "sounds great link it so that yeah thanks for having me on a it's my pleasure it's",
+      "speaker": "Patrick Hart"
+    },
+    {
+      "startSec": 3348.635918,
+      "endSec": 3370.157918,
+      "text": "lot of fun my pleasure thank you for coming um and if anybody wants to check out my stuff uh you can find me at scoobertdoobert.pizza www.scoobertdoobert.pizza be sure to subscribe to the pod rate of five stars all that good stuff so people can find it and hopefully this episode made you love music a little bit more thanks again patrick and until next time we will have our apology video for the robots",
+      "speaker": "Luke F. Walton"
+    }
+  ],
+  "correctionsApplied": [
+    {
+      "id": "host-domain-spoken-garbled",
+      "count": 1,
+      "note": "Catch-all garbled spoken outro URL"
+    }
+  ]
+}

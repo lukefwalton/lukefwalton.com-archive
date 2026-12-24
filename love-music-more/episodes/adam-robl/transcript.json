@@ -1,0 +1,3100 @@
+{
+  "schemaVersion": "v1",
+  "slug": "adam-robl",
+  "title": "Making Music for Movies with Shawn Sutta and Adam Robl",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Making-Music-for-Movies-with-Shawn-Sutta-and-Adam-Robl-e29pge5",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T17:35:48.740Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 19.38,
+      "endSec": 37.01011204481793,
+      "text": "Good everybody, this is Love Music More and I am joined with Adam and Sean. We are going to be talking about music composition, arranging, all sorts of things as well as their musical backgrounds and how they ended up composing for indie films and all sorts of awesome stuff. So welcome to the show.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 37.01011204481793,
+      "endSec": 46.129999999999995,
+      "text": "If you guys could just introduce yourselves just briefly, kind of what maybe your primary instrument and some of the stuff that you're most excited about that you're working on.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 46.932,
+      "endSec": 54.932,
+      "text": "Yeah. Yeah. Hey, thanks for having us on the show. My name is Sean Seta. My primary instrument is the piano keyboards.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 54.932,
+      "endSec": 75.37,
+      "text": "and uh yeah i just love making music in all capacities but film in particular uh lets me kind of step outside of my own story and uh work on something that and make music that i might not have made if not for this story that's being imposed into the mix of things so that's what gets me excited about it and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 75.37,
+      "endSec": 76.97,
+      "text": "I really like that. That's really cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 77.82000000000001,
+      "endSec": 92.492,
+      "text": "uh i'm adam roble uh my i guess my main instrument is guitar it's what i went to school to study jazz guitar But since then, I mean, I've taught myself how to play I don't know how well, but good enough",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 92.492,
+      "endSec": 92.592,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 92.592,
+      "endSec": 92.792,
+      "text": "to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 92.792,
+      "endSec": 92.992,
+      "text": "feel you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 92.992,
+      "endSec": 115.744,
+      "text": "play a bunch of other, you know, string instruments, piano, whatever is needed, because, I mean, we do we do indie film scoring, like so far, it's mostly indie film, so the budgets are kind of on the lower side, and we have to, you know, make do with what we got. And we absolutely hate, you know, virtual instruments, so we",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 115.744,
+      "endSec": 116.194,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 116.194,
+      "endSec": 120.144,
+      "text": "try to keep it as analog as possible.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 120.244,
+      "endSec": 121.04400000000001,
+      "text": "I love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 121.04400000000001,
+      "endSec": 136.6,
+      "text": "Obviously a huge, you know, huge fan of music because I'm a musician, but also just as much a fan of film. So like it works really well to be kind of melding those two loves together. you know having a good time doing it yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 136.6,
+      "endSec": 159.05,
+      "text": "I really get that. That's really cool. And I love the idea of it bringing like the story bringing something new out of you. Like I really like that that kind of concept. Could you talk a little bit more about that about like, hey, like I am now scoring this thing about X and I never thought I'd be making music with a toy piano and a glockenspiel but like here I am, you know, that kind of that kind of vibe.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 159.05,
+      "endSec": 189.732,
+      "text": "one of the things about it is that I find it really hard to to write when it's like open to just like write anything on any instrument for any purpose of any length with no deadline um and when you're on a film you have okay there's a very particular subject and we need exactly this many seconds of music on exactly this subject and so it creates a little bit of a frame of like okay i'm doing something within this structure which is just helpful for me And then,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 189.78199999999998,
+      "endSec": 215.41836363636364,
+      "text": "like I said before, it just helps me to step into another story, into a feeling that I might not have been able to tap into if not for this movie bringing me into a place and allowing me to create something that's not necessarily part of my own biography, but part of somebody else's story and something that somebody else came up with that puts me into a different space and allows stuff to come out that wouldn't have otherwise.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 215.41836363636364,
+      "endSec": 234.04,
+      "text": "Yeah, each movie has its own. world and like it's interesting to see you know how it affects us and the aesthetics too even just the aesthetics of the cinematography I mean visual yeah visual visuals inspire sound you know like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 234.04,
+      "endSec": 234.34,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 234.34,
+      "endSec": 245.24,
+      "text": "so it's it's interesting just to kind of like you have to kind of like almost like reset your mind and keep it open to whatever might might whatever might come out you know instead of",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 246.58,
+      "endSec": 254.03,
+      "text": "attaching yourself to like more stereotypical i guess uh intuition i don't know like yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 254.03,
+      "endSec": 255.13000000000002,
+      "text": "Yeah, I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 255.13000000000002,
+      "endSec": 256.13,
+      "text": "you know you know what i'm saying yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 256.13,
+      "endSec": 264.08000000000004,
+      "text": "know what you're saying. Yeah, like allowing that to lead you rather than you leading it sometimes. Having that conversation with the medium, I totally get that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 264.08000000000004,
+      "endSec": 286.158,
+      "text": "yeah that makes sense um in terms of like in that production process when do you get uh when do you get picture and like when do you start scoring like what what kind of version of a film are you typically working with are there are there like scenes that are like for placement only or like has it been colored like usually where are you at or is it a mix kind of throughout the process",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 286.408,
+      "endSec": 292.37399999999997,
+      "text": "Most of it has been. we've been getting like almost a finished pretty",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 292.37399999999997,
+      "endSec": 292.824,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 292.824,
+      "endSec": 293.574,
+      "text": "close",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 293.574,
+      "endSec": 293.924,
+      "text": "To be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 293.924,
+      "endSec": 294.024,
+      "text": "to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 294.024,
+      "endSec": 294.174,
+      "text": "edited.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 294.174,
+      "endSec": 294.62399999999997,
+      "text": "pretty close",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 294.62399999999997,
+      "endSec": 295.724,
+      "text": "Pretty much locked.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 295.924,
+      "endSec": 313.224,
+      "text": "typically when we're working most of the time a lot of time it has temp score already which makes it kind of like cool but also like you know we we're we're in the middle of working well not even it hasn't even been shot or anything but we're you know starting to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 314.132,
+      "endSec": 317.282,
+      "text": "come up with ideas for a project that is still on script stage right now which is a whole",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 317.282,
+      "endSec": 317.332,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 317.332,
+      "endSec": 321.832,
+      "text": "different uh different thing for us which is kind of awesome because it's like we're",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 321.832,
+      "endSec": 322.182,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 322.182,
+      "endSec": 327.632,
+      "text": "like we're like part of the foundation almost you know in a sense to like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 327.832,
+      "endSec": 341.23199999999997,
+      "text": "That's really cool. I want to talk more about that. But first, can we talk about temp scoring? Because I bet a lot of listeners don't even know what that is and kind of like how that works. And I would love to just let them in on that little secret part of the process.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 342.004,
+      "endSec": 353.30400000000003,
+      "text": "Yeah, a lot of the time we'll get a film that's been edited and when the editor is working, they don't have our score yet. So they'll get some temporary music they can draw from anything that's ever been created.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 353.454,
+      "endSec": 353.904,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 353.904,
+      "endSec": 370.30400000000003,
+      "text": "Just something that kind of fits the vibe of what they're looking for and that helps them kind of pace out their edits so that there's already some music or a tempo or something that they can go off of. And then we'll either use that to inform what we're going to make or sometimes we'll just.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 370.30400000000003,
+      "endSec": 395.426,
+      "text": "ignore it and make something else that that feels more right to us but it's a starting point for the conversation like okay this kind of works from their perspective and then we take it from there sometimes it makes it it makes watching the entire cut the first time like a little easier but you know it just depends like it depends if a movie is already cut in a great way and there's no music it's still it can still just be a you know",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 396.084,
+      "endSec": 401.234,
+      "text": "entertain you know the the watch but yeah it's all sorts of ways of doing it",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 401.534,
+      "endSec": 426.304,
+      "text": "Do you think... between the two you would put more music versus less music like say say for example you're getting a really well edited movie and it doesn't have tap music it's just you know just Foley and and dialogue do you think you would like work you would put less input into that versus something that's just full of tap score and and you'd be like oh I gotta I gotta throw underscore for like every scene or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 426.304,
+      "endSec": 426.50399999999996,
+      "text": "Probably",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 426.50399999999996,
+      "endSec": 426.804,
+      "text": "do you think that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 426.804,
+      "endSec": 426.904,
+      "text": "not.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 426.904,
+      "endSec": 428.254,
+      "text": "no cool that's cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 428.724,
+      "endSec": 436.37399999999997,
+      "text": "I mean, we do like spotting sessions with the directors when there is no temp score and I feel like a lot of the times we're all on the same page like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 436.37399999999997,
+      "endSec": 436.62399999999997,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 436.62399999999997,
+      "endSec": 457.588,
+      "text": "the score needs to be right yeah I mean if the thing works really well without music then I think leaving more space is the answer there if you don't need music and it's already working then you're just overdoing it there's a bunch of temp in there and that's keeping it working then you have to kind of make sure you also provide that same amount of music.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 458.238,
+      "endSec": 479.888,
+      "text": "Yeah, that's that's a good point. Yeah, maybe you guys could talk a little bit about like music as pace You know, like I know that people can picture like action drums like a chase scene or whatever but like, you know on the other side like a simple drone or like an atmospheric kind of pad or something like that that builds into a score can you talk about like some of the you know, knobs and parameters kind of things that you would you would",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 480.82,
+      "endSec": 485.67,
+      "text": "use to create that feeling of momentum or pace or kind of your take on that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 486.71999999999997,
+      "endSec": 502.82,
+      "text": "Yeah, there's all kinds of different ways to go about it. It's so infinite, which is kind of what's so exciting about it. But like you mentioned, there's adding a little tension and something that's not moving. It's just kind of a pad underneath that's kind of bubbling some sort of emotion.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 502.82,
+      "endSec": 516.004,
+      "text": "And then there's the choice to actually set a tempo of some sort of like something that's driving at a certain pace and sometimes you want the cuts to kind of land on the beat and sometimes you really don't want that at all.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 516.004,
+      "endSec": 516.454,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 516.954,
+      "endSec": 530.504,
+      "text": "But it's definitely a tool that can take something that might just seem like it's not moving forward and you can accelerate it by like an action drums or even just simple plucking or whatever it is that's.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 530.504,
+      "endSec": 549.462,
+      "text": "moving it forward and a lot of times the edit will dictate that just like tell you that already like okay this this scene is being cut in certain way where it's like there's obviously a rhythm obviously we need to have some ostinato or something happening some movement happening throughout this uh no",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 549.462,
+      "endSec": 549.762,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 549.762,
+      "endSec": 551.462,
+      "text": "dialogue is another you",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 551.462,
+      "endSec": 551.9119999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 551.9119999999999,
+      "endSec": 556.9119999999999,
+      "text": "don't want to have going on during dialogue but i mean we're not really action composers",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 556.9119999999999,
+      "endSec": 557.012,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 557.012,
+      "endSec": 557.612,
+      "text": "you know",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 557.612,
+      "endSec": 557.712,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 557.712,
+      "endSec": 558.462,
+      "text": "in that sense but",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 558.462,
+      "endSec": 562.262,
+      "text": "Just give it an example of like the furthest end of that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 562.6619999999999,
+      "endSec": 575.9119999999999,
+      "text": "we're we've we've done some we've done some thrillers before but we've had some like scenes that kind of like enter into that realm but like it's a lot of um and say even recently like it's a lot more or like a little more classical based",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 576.884,
+      "endSec": 589.634,
+      "text": "uh drama drama a lot of ambient uh kind of mix between classical and ambient and we have like a euro rack set up with some like modular synths and stuff like that it's pretty cool",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 590.0840000000001,
+      "endSec": 602.884,
+      "text": "that's awesome yeah let's uh let's let's zero in on the two of those terms that you threw out because i know like musicians the ostinato like you know awesome musical device i would love to tell people kind of what that is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 602.9,
+      "endSec": 618.6999999999999,
+      "text": "is and then also how you know your accents can can play really well with ostinatos and and you know let's let's let people in on that uh that vocab word and broaden their minds the next time they're they're watching a film and they listen and they can be like ah ostinato yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 618.6999999999999,
+      "endSec": 619.85,
+      "text": "You have the dictionary.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 619.85,
+      "endSec": 620,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 620,
+      "endSec": 621.05,
+      "text": "I mean, I think an ostinato",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 621.05,
+      "endSec": 621.35,
+      "text": "mean",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 621.35,
+      "endSec": 626.9,
+      "text": "is just a repeating pattern, you know, sure a Google search will get something more eloquent than that. But yeah,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 626.9,
+      "endSec": 628.1,
+      "text": "no no it's perfect yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 628.1,
+      "endSec": 629.94,
+      "text": "the musical pattern that repeats. it's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 629.94,
+      "endSec": 630.2900000000001,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 630.2900000000001,
+      "endSec": 637.34,
+      "text": "a it's a good starting point for building around too because it keeps you in keeps you in the uh on the road you",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 637.34,
+      "endSec": 637.5400000000001,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 637.5400000000001,
+      "endSec": 637.8900000000001,
+      "text": "know and you kind",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 637.8900000000001,
+      "endSec": 638.09,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 638.09,
+      "endSec": 638.24,
+      "text": "of like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 638.24,
+      "endSec": 638.94,
+      "text": "that. I like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 638.94,
+      "endSec": 661.62,
+      "text": "you know playing around little things on the way uh yeah but it but yeah EuroRack obviously like I mean you know a sequencer is just basically that it accomplishes the same thing as a starting point you know I mean on the modular stuff does so much more but like kind of cool just to Just a pop-up, pop-up violos sequence and see what happens sometimes, no.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 661.62,
+      "endSec": 681.77,
+      "text": "Yes, totally. Yeah, I love those kind of concepts of musical nuclei, those little things that other stuff can orbit around or can provide, like you're saying, that rhythmic pulse, that do-ka-do-ka-do-ka-do-ka-do-ka-do-ka-do-ka-do-ka, and that sequencer sound. And it allows you to add more of those atmospheric",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 681.77,
+      "endSec": 682.17,
+      "text": "And we",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 682.17,
+      "endSec": 682.27,
+      "text": "elements.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 682.27,
+      "endSec": 685.224,
+      "text": "can, yeah, it's not even, yeah, it's like we use a lot of samples. sampling too",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 685.224,
+      "endSec": 685.374,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 685.374,
+      "endSec": 685.774,
+      "text": "so we",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 685.774,
+      "endSec": 685.874,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 685.874,
+      "endSec": 689.874,
+      "text": "have a lot of sampling modules that kind of mangle all these like basic",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 689.874,
+      "endSec": 690.224,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 690.224,
+      "endSec": 702.224,
+      "text": "samples into ways that don't sound like synths but they sound like you know obviously it's being processed you know but in a rhythmic way that sometimes is really fun to build over too",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 702.5740000000001,
+      "endSec": 709.8240000000001,
+      "text": "Totally. That absolutely makes sense. Could you talk a little bit about your process? Because I know that you're saying you prefer to do, you know, played rather than sample library.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 711.06,
+      "endSec": 717.01,
+      "text": "source audio and then how do you transform that like what are some of the tools you might use what are some of the techniques cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 717.01,
+      "endSec": 737.2679999999999,
+      "text": "yeah i we've i mean a lot a lot of the stuff we've done recently it's a lot of it starts from piano where like sean will sean will come up with a piece throw it to me and then i pull out my shitty cello or sometimes i'll like do a mock like a mock orchestration with with a keyboard but",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 737.2679999999999,
+      "endSec": 737.468,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 737.468,
+      "endSec": 737.718,
+      "text": "i",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 737.718,
+      "endSec": 737.818,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 737.818,
+      "endSec": 750.2679999999999,
+      "text": "don't play players that's just like or or i'll or whatever i'll play it over yeah i mean it's a it's a that's generally the process like the main goal is to like for it to sound real you",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 750.2679999999999,
+      "endSec": 750.5179999999999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 750.5179999999999,
+      "endSec": 750.818,
+      "text": "know so",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 750.818,
+      "endSec": 751.2679999999999,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 751.988,
+      "endSec": 754.738,
+      "text": "their mics have to be involved and good",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 754.738,
+      "endSec": 755.4380000000001,
+      "text": "Cool. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 755.4380000000001,
+      "endSec": 780.9380000000001,
+      "text": "luck oh yeah we do love our tone but yeah i would add to that that there's no formula for us like that it's yeah a lot of the times i'll i'll make a piece of it um and we were talking about the euro right sometimes we we start from something kind of unexpected coming out of there and build around that like each scene involves its own uh need and and there's an infinite number of ways",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 780.692,
+      "endSec": 786.792,
+      "text": "number of ways to get there so we do try to mix it up and have different kinds of starting points and different ways to get to the result",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 787.192,
+      "endSec": 792.942,
+      "text": "Oh, I like that. How do you guys record? What's your what's your preferred like DAW and logic nice?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 792.942,
+      "endSec": 808.9459999999999,
+      "text": "logic yeah it's just it's better for for video video it's really easy and uh it might not sound quite as good as pro tools sometimes but we need to We got good shit. We got good equipment to make it sound better.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 808.9459999999999,
+      "endSec": 809.246,
+      "text": "No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 809.246,
+      "endSec": 811.396,
+      "text": "We make up for it in the other equipment. Yeah.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 811.396,
+      "endSec": 816.2959999999999,
+      "text": "Absolutely. Yeah. Any, any difference between DAW out like output is this, this big.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 816.496,
+      "endSec": 819.1959999999999,
+      "text": "I mean, the PX is the most important.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 819.1959999999999,
+      "endSec": 820.4459999999999,
+      "text": "Right. Exactly. No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 820.4459999999999,
+      "endSec": 820.746,
+      "text": "Those little",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 820.746,
+      "endSec": 821.996,
+      "text": "it's the, it's the process.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 821.996,
+      "endSec": 824.996,
+      "text": "differences end up meaning a lot to us, though.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 824.996,
+      "endSec": 825.896,
+      "text": "Oh yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 825.896,
+      "endSec": 825.996,
+      "text": "But",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 825.996,
+      "endSec": 826.396,
+      "text": "That's a good point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 826.396,
+      "endSec": 828.7959999999999,
+      "text": "a great mix to make something sound 1% better,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 828.7959999999999,
+      "endSec": 828.896,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 828.896,
+      "endSec": 829.396,
+      "text": "I would say.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 829.646,
+      "endSec": 836.92,
+      "text": "That's great. That's great. I would love to, and I'd love to, do you guys do your own? own like mixes and and stuff like that awesome mastering",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 836.92,
+      "endSec": 839.47,
+      "text": "yeah mixing and mastering there's like we",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 839.47,
+      "endSec": 840.72,
+      "text": "as well cool nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 840.72,
+      "endSec": 843.72,
+      "text": "can do our own mastering and we have a tape deck for it now too um",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 843.72,
+      "endSec": 844.62,
+      "text": "red yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 844.62,
+      "endSec": 859.57,
+      "text": "and we like controlling all of those aspects and like you were saying there's a lot of indie films that we've been on there isn't uh there's not like a budget to include somebody that's amazing at it to come do it better than us so we do it the best we can",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 860.212,
+      "endSec": 873.412,
+      "text": "and also like you're saying it allows you more control in terms of like what it's actually going to sound like sometimes i feel like people look at mixing engineers as like a panacea where in reality you're giving up quite a bit of your sound design yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 873.412,
+      "endSec": 882.212,
+      "text": "yeah i mean if you do go that route i think it's important to at least give them a mix that represents what you're trying to say and if they can clean it up or",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 882.212,
+      "endSec": 883.062,
+      "text": "yeah for sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 883.062,
+      "endSec": 895.598,
+      "text": "like that that's great too you know i mean that would probably be the route we take at some point down a line but for now it's it's just like kind of fun to learn and do it ourselves and get as good as we can at it yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 895.598,
+      "endSec": 899.548,
+      "text": "for sure um let's go down the signal changes because i'm i'm a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 899.548,
+      "endSec": 900.198,
+      "text": "oh recording yeah sure",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 900.198,
+      "endSec": 908.298,
+      "text": "engineer so i'm a nerd about all this stuff uh my my yeah mic locker what do you guys what do you guys like like drawing from yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 908.298,
+      "endSec": 923.6619999999999,
+      "text": "we've got a vintage u67 that we bought uh this is chef 221 b's that are used a lot for Strings and piano, guitar sometimes, an old Neumann CMV 563,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 923.8119999999999,
+      "endSec": 923.862,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 923.862,
+      "endSec": 940.462,
+      "text": "just a great mic that RCA 77 is pretty fun for guitar amps, it's pretty great on that, and also some cello sometimes, stuff like that.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 940.462,
+      "endSec": 940.962,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 941.46,
+      "endSec": 942.8100000000001,
+      "text": "I'm really a big Guns. I",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 942.8100000000001,
+      "endSec": 943.01,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 943.01,
+      "endSec": 943.26,
+      "text": "like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 943.26,
+      "endSec": 943.36,
+      "text": "there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 943.36,
+      "endSec": 943.46,
+      "text": "a lot",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 943.46,
+      "endSec": 943.71,
+      "text": "oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 943.71,
+      "endSec": 946.46,
+      "text": "of Mike's stuff. A little other one for Mike's that are useful too.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 946.46,
+      "endSec": 951.36,
+      "text": "oh of course yeah even like a sm57 you can get a lot of mileage on something like that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 951.36,
+      "endSec": 952.51,
+      "text": "We got tons of those.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 952.51,
+      "endSec": 953.8100000000001,
+      "text": "right exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 954.21,
+      "endSec": 954.61,
+      "text": "Yeah.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 955.46,
+      "endSec": 956.36,
+      "text": "that's perfect oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 956.36,
+      "endSec": 966.36,
+      "text": "Yeah, that's the mic. The preamps are pretty sensitive too. We have a Wilson Big Telefunken V72s that we use.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 966.36,
+      "endSec": 967.26,
+      "text": "sweet that's awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 968.372,
+      "endSec": 975.822,
+      "text": "uh four channels of the gordon model five it's like a very clean beautiful sounding preamp few",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 975.822,
+      "endSec": 977.4219999999999,
+      "text": "Cool. I'm not familiar with that one.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 977.4219999999999,
+      "endSec": 979.122,
+      "text": "channel for so sct",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 979.122,
+      "endSec": 979.572,
+      "text": "Nice. Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 979.572,
+      "endSec": 989.072,
+      "text": "great clean preamp and then an old anfax like a 150 like a or 350 the anfax 350 with",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 989.072,
+      "endSec": 989.372,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 989.372,
+      "endSec": 991.6719999999999,
+      "text": "that giant six rack tube",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 991.6719999999999,
+      "endSec": 992.0219999999999,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 992.788,
+      "endSec": 992.788,
+      "text": "create",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 992.788,
+      "endSec": 993.238,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 993.238,
+      "endSec": 993.388,
+      "text": "that's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 993.388,
+      "endSec": 1002.088,
+      "text": "awesome and and in that that's fun too because now you have like the super colorful options You got the more transparent stuff depending on the character that you're looking to get out",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1002.538,
+      "endSec": 1016.188,
+      "text": "and the Telefunken is kind of like it's very full range and it's very for a tube cream it's very clean but it's just like incredible like you know just that's our that's our peak right there as far as previous picture",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1010.3333333333334,
+      "endSec": 1014.5833333333334,
+      "text": "like, you know, just that's our, that's our peak right there is our nice Telefunken",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1014.5833333333334,
+      "endSec": 1017.4333333333333,
+      "text": "sure.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1016.8173333333333,
+      "endSec": 1022.5173333333333,
+      "text": "that's awesome yeah I mean being able to get that the warmth out of those tubes but also preserve I mean like you're saying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1022.7173333333333,
+      "endSec": 1024.5673333333334,
+      "text": "for the frequency range and everything anyway",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1024.5673333333334,
+      "endSec": 1033.2173333333333,
+      "text": "especially when you're you have like a really minimal arrangement it's like all that little stuff has got to be tight you don't have a lot of places for it to hide that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1033.2173333333333,
+      "endSec": 1039.2173333333333,
+      "text": "but they all they all do their own thing and it's cool yeah it's been cool to like learn that you know learn that place",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1040.1453333333334,
+      "endSec": 1053.6953333333333,
+      "text": "do you do you like now i'm always curious with people that get really familiar with their gear do you have like a gut feeling it's like this preamp or do you like have you like have a conversation or whatever you're just like like i know my gear this is the move for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1053.6953333333333,
+      "endSec": 1053.8453333333334,
+      "text": "yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1053.8453333333334,
+      "endSec": 1054.0953333333334,
+      "text": "this take",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1054.0953333333334,
+      "endSec": 1056.0953333333334,
+      "text": "we know we know the characters of each",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1056.0953333333334,
+      "endSec": 1056.1453333333334,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1056.1453333333334,
+      "endSec": 1072.7413333333334,
+      "text": "one yeah i usually know what you're going for before you start yeah there was one session we did where we were recording bass and it was just like kind of hard cheers so we just recorded it in both and it's nice to switch back and forth between them it's so it's nice to have both because they're so different you know it's right",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1072.7413333333334,
+      "endSec": 1074.1913333333334,
+      "text": "yeah i get that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1074.1913333333334,
+      "endSec": 1082.3413333333333,
+      "text": "and then yeah a lot of other like we had like a i went crazy last black friday and i bought",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1082.3413333333333,
+      "endSec": 1082.5413333333333,
+      "text": "a nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1082.5413333333333,
+      "endSec": 1087.3913333333333,
+      "text": "vintage poltag from vintage king or some shit",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1087.3913333333333,
+      "endSec": 1088.4913333333334,
+      "text": "cool right on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1090.0013333333334,
+      "endSec": 1092.2513333333334,
+      "text": "You know, it's crazy shit when",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1092.2513333333334,
+      "endSec": 1092.8013333333333,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1092.8013333333333,
+      "endSec": 1098.3533333333332,
+      "text": "you grow up in a two-tape machine. Well, she should, but I mean, if we were in that room,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1098.3533333333332,
+      "endSec": 1098.4533333333334,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1098.4533333333334,
+      "endSec": 1100.5033333333333,
+      "text": "we could have we could have had all of that stuff in",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1100.5033333333333,
+      "endSec": 1100.6533333333334,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1100.6533333333334,
+      "endSec": 1102.7033333333334,
+      "text": "the other room we could have come in here.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1102.7033333333334,
+      "endSec": 1103.7033333333334,
+      "text": "this is like a this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1103.7033333333334,
+      "endSec": 1105.3033333333333,
+      "text": "The piano room and the meeting room.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1105.3033333333333,
+      "endSec": 1122.4033333333334,
+      "text": "most people are going to listen to this this is a video podcast but like spotify just added that where you can like turn your phone and you can watch it on video most people still listen to it so um they'll just take our word for it but yeah having all that gear that that does it gives you those different",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1122.2253333333333,
+      "endSec": 1138.9753333333333,
+      "text": "different options for for color for vibe um do you guys play with um kind of like era as well like oh we i want this to feel more like 60s or 70s or modern or a mix like do you guys use that as a as a device or is it mostly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1138.9753333333333,
+      "endSec": 1139.3253333333332,
+      "text": "not",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1139.3253333333332,
+      "endSec": 1139.3753333333334,
+      "text": "in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1139.3753333333334,
+      "endSec": 1139.4753333333333,
+      "text": "quite",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1139.4753333333333,
+      "endSec": 1139.7253333333333,
+      "text": "the notes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1139.7253333333333,
+      "endSec": 1139.7753333333333,
+      "text": "as",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1139.7753333333333,
+      "endSec": 1139.9753333333333,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1139.9753333333333,
+      "endSec": 1151.4533333333334,
+      "text": "much because i say we we tend to record like um I don't even know, like film music is like a different kind of, yeah, Yeah, we haven't done anything that we're like purposefully",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1151.4533333333334,
+      "endSec": 1151.6033333333332,
+      "text": "Like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1151.6033333333332,
+      "endSec": 1152.2033333333334,
+      "text": "trying to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1152.2033333333334,
+      "endSec": 1152.2533333333333,
+      "text": "a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1152.2533333333333,
+      "endSec": 1152.3033333333333,
+      "text": "make,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1152.3033333333333,
+      "endSec": 1153.6533333333332,
+      "text": "period piece kind of.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1153.6533333333332,
+      "endSec": 1156.3033333333333,
+      "text": "maybe like down 50s or 60s.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1156.3033333333333,
+      "endSec": 1156.6533333333332,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1156.6533333333332,
+      "endSec": 1161.5533333333333,
+      "text": "We just find that stuff from that era tends to sound better to our sensibilities.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1161.6533333333332,
+      "endSec": 1161.7533333333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1161.7533333333333,
+      "endSec": 1167.0533333333333,
+      "text": "And it's really just about getting the highest fidelity, best warmest instrument in",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1167.0533333333333,
+      "endSec": 1168.2533333333333,
+      "text": "The Smiths.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.2533333333333,
+      "endSec": 1174.4613333333334,
+      "text": "the frequencies. So it's less about time period and more just about. the best possible sound you can get",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1174.6613333333332,
+      "endSec": 1187.6255124378108,
+      "text": "Cool. That makes sense. Yeah. Cherry picking across unless you're doing like a period piece or something. I understand. Yeah, one day for sure. For sure. Yeah. Rent out capital and make it happen. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1187.6255124378108,
+      "endSec": 1210.1593333333333,
+      "text": "In terms of like, like mixing and, and checking stuff, how do you how do you like what kind of reference monitors or do you do you check it in different settings because like film you know everything from a big proper theater to your iphone it's like a huge range of experience of the medium how do you guys check your miskins",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1210.1593333333333,
+      "endSec": 1210.2593333333334,
+      "text": "I",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1210.2593333333334,
+      "endSec": 1210.5093333333334,
+      "text": "when you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1210.5093333333334,
+      "endSec": 1210.5593333333334,
+      "text": "mean,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1210.5593333333334,
+      "endSec": 1210.7093333333332,
+      "text": "make our them",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1210.7093333333332,
+      "endSec": 1211.5593333333334,
+      "text": "monitors are good.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1211.5593333333334,
+      "endSec": 1211.7093333333332,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1211.7093333333332,
+      "endSec": 1227.2833333333333,
+      "text": "They're great monitors. We use Psi 821 and Shona's 817s. and they're amazing monitors but when it comes down to like really mixing for a movie theater you really just soundstage that's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1227.2833333333333,
+      "endSec": 1227.7833333333333,
+      "text": "Mmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1227.7833333333333,
+      "endSec": 1229.0333333333333,
+      "text": "like i",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1229.0333333333333,
+      "endSec": 1229.0833333333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1229.0833333333333,
+      "endSec": 1233.2833333333333,
+      "text": "and we've done we've actually we've done a 5-1 mix like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1233.2833333333333,
+      "endSec": 1233.8833333333332,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1233.8833333333332,
+      "endSec": 1249.5453333333332,
+      "text": "tiny little 10 10 room which is hilarious because i don't really i mean it helps to have the speakers there but you know it's like It's not exactly the most accurate representation for a theater. It's amazing.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1249.5453333333332,
+      "endSec": 1249.7953333333332,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1249.7953333333332,
+      "endSec": 1260.1953333333333,
+      "text": "But I would say that like in the beginning when we were learning the process more, we did a lot more like let's bounce this and check it in the car on those speakers. Let's hear it out of your cell.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1260.1953333333333,
+      "endSec": 1260.2453333333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1260.2453333333333,
+      "endSec": 1271.0893333333333,
+      "text": "I mean, we still do some of that, but I think we've started to learn if it sounds this way on the speakers that it's going to translate as good as it can everywhere else usually translates pretty well. Yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1271.0893333333333,
+      "endSec": 1284.3393333333333,
+      "text": "yeah i agree no i mean especially like when you're learning new speakers or learning a new room that's when i'm most anxious but yeah like when you when you get it you get it you know like it doesn't sound like this here it'll sound like that there you can kind of like that you know they have those um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1285.2333333333333,
+      "endSec": 1293.8833333333332,
+      "text": "sonar works i think i think they're the ones that do it but it's like they they change the um frequency pattern of your headphones to be like i'm in a new place um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1293.8833333333332,
+      "endSec": 1294.7333333333333,
+      "text": "Yeah, you can",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1294.7333333333333,
+      "endSec": 1295.0333333333333,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1295.0333333333333,
+      "endSec": 1297.7333333333333,
+      "text": "have like little crappy speakers too. A lot of people do that.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1298.2333333333333,
+      "endSec": 1309.9833333333333,
+      "text": "sure yeah uh luke uh mullman from a great good final okay he was he loves like these like really crappy computer speaker things that he found in a dumpster he",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1309.9833333333333,
+      "endSec": 1311.7333333333333,
+      "text": "It makes great mix. I mean, it's just",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1311.7333333333333,
+      "endSec": 1311.8333333333335,
+      "text": "does",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1311.8333333333335,
+      "endSec": 1312.9333333333334,
+      "text": "like, yeah.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1313.2973333333334,
+      "endSec": 1337.7973333333334,
+      "text": "he does so it does work yeah that's awesome um in terms of your guys's musical journey i'd love to just kind of follow that a little bit and i want to mostly learn how the two of you connected and started working together and building a partnership um but i'd like to first start with what got you into music what what what lured you in what what hooked you and i'd love to ask both of you that question cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1337.9473333333333,
+      "endSec": 1346.0993333333333,
+      "text": "I guess I'll go first on that. I started playing the piano because I was too young for the basketball league.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1346.0993333333333,
+      "endSec": 1347.2993333333334,
+      "text": "Nice. No way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1347.2993333333334,
+      "endSec": 1361.4493333333332,
+      "text": "Yeah, my friend was like, oh, I'm going to do piano and it's like two students, I need a partner. It was not on my radar, but I really liked it right away. I really got into it. And right away, I started making my own songs. I was always better",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1361.4493333333332,
+      "endSec": 1361.9493333333332,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1361.9493333333332,
+      "endSec": 1383.3493333333333,
+      "text": "at like making something and playing that rather than learning stuff at an early age. And then when I was I was seven then and then at 11, I met a mentor, Richard, who asked me to join a band that he was putting together. And it was really like looking up to him and everything that he taught me that like.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1383.3493333333333,
+      "endSec": 1403.6893333333333,
+      "text": "dragged me further in it was at that point that I was like okay this is like a career this is something I want to do and I've just gone further further down the rabbit hole the more I listen the more I learn how to play the more I've experienced the more I love it so just each stage across the the journey has drawn me into it more and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1403.6893333333333,
+      "endSec": 1405.8893333333333,
+      "text": "Love that. That's really cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1405.8893333333333,
+      "endSec": 1421.0333333333333,
+      "text": "I guess I started kind of later but when I it was like when i was around 12 or something um but i was always i mean i was always i always loved music i mean especially it's like a kind of a full circle thing because like i always loved movie music like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1421.0333333333333,
+      "endSec": 1421.2333333333333,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1421.2333333333333,
+      "endSec": 1435.9453333333333,
+      "text": "it was i remember when i was like full like whenever jurassic park came out Yes. that was like my that was like my jam my soundtrack me and my brother would like put on these John Williams cues and like act out the scenes like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1435.9453333333333,
+      "endSec": 1436.1953333333333,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1436.1953333333333,
+      "endSec": 1449.5953333333332,
+      "text": "a super musical cue or like I would like mash the scene and like especially that opening like scene where the guy gets eaten by the raptor in the cage and we're like you know following the score and like getting ripped into the you know like it's just",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1449.5953333333332,
+      "endSec": 1449.6453333333334,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1449.6453333333334,
+      "endSec": 1457.4173333333333,
+      "text": "like it was a funny yeah just a funny like uh that's kind of it's always like my my story for origin story",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1457.4173333333333,
+      "endSec": 1459.1673333333333,
+      "text": "Yeah, your origin story,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1459.1673333333333,
+      "endSec": 1459.3673333333334,
+      "text": "but",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1459.3673333333334,
+      "endSec": 1459.6173333333334,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1459.6173333333334,
+      "endSec": 1473.6173333333334,
+      "text": "that was like a lot of no no nothing no music and my like my dad didn't play anything it was terrible musically but he like started buying these guitars just to like have them and it was like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1474.2253333333333,
+      "endSec": 1496.4253333333334,
+      "text": "it was cool i mean we'd go to the store and i'd go buy a guitar he'd put it up in the living room he wouldn't play it or if he did it was sounding horrible and it would just sit there and then my mom got like an electric piano just to kind of like take piano lessons which and i just kind of just started playing and a lot of like another thing like a lot of movie themes like i was like teaching myself like the theme to like i",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1496.4253333333334,
+      "endSec": 1496.8253333333332,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1496.8253333333332,
+      "endSec": 1496.9253333333334,
+      "text": "don't",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1496.9253333333334,
+      "endSec": 1497.1753333333334,
+      "text": "yeah, for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1497.1753333333334,
+      "endSec": 1497.4253333333334,
+      "text": "know it's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1497.4253333333334,
+      "endSec": 1497.7753333333333,
+      "text": "sure for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1497.7753333333333,
+      "endSec": 1497.8753333333334,
+      "text": "like hilarious",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1497.8753333333334,
+      "endSec": 1498.1253333333334,
+      "text": "sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1498.1253333333334,
+      "endSec": 1514.9433333333332,
+      "text": "but like you know just like that just like oh you should take piano lessons and I took piano lessons for like a few months and then I picked up my dad's guitar and I started like playing the guitar like with my thumb it was like this like weird thing that I was doing and then I was like oh I want to take guitar lessons so I started taking guitar lessons got into like heavy",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1514.9433333333332,
+      "endSec": 1518.7933333333333,
+      "text": "what did the teacher say when you show up and you're like rocking the thumb with your dad",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1518.7933333333333,
+      "endSec": 1527.3433333333332,
+      "text": "rocking the thumb I can't do it anymore but that was my that was my thing at first I didn't know what I was doing uh but like yeah I got into like heavy metal like Metallica",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1527.7293333333332,
+      "endSec": 1528.1793333333335,
+      "text": "yeah absolutely",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1528.1793333333335,
+      "endSec": 1532.4793333333332,
+      "text": "That's like a pretty standard guitar player to work in that story.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1532.4793333333332,
+      "endSec": 1533.5293333333334,
+      "text": "agreed how'd",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1533.5293333333334,
+      "endSec": 1541.3293333333334,
+      "text": "Then I started getting into jazz, went to UM for jazz guitar, met Sean, and yeah.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1542.1793333333335,
+      "endSec": 1542.5293333333334,
+      "text": "you guys meet",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1542.8293333333334,
+      "endSec": 1552.3853333333334,
+      "text": "Oh, yeah, just out of school. We were just the same year at UM, we're both jazz instrumental. uh majors so",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1552.3853333333334,
+      "endSec": 1552.6353333333334,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1552.6353333333334,
+      "endSec": 1562.3853333333334,
+      "text": "we became friends right away we were assigned to the same group right in the beginning which uh it was a weird weird group it was a really weird uncomfortable yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1562.3853333333334,
+      "endSec": 1564.6353333333334,
+      "text": "it's like a combo thing or like what was what was it like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1564.6353333333334,
+      "endSec": 1586.6593333333335,
+      "text": "it's like a little like rhythm section and we had like some weird assignment uh that you know it was a tough situation and we had like so much fun doing it and like the result of it uh felt really good like it came out well and we're like oh yeah we realized right away like okay there's something here to this collaboration maybe so and then the actual so",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1586.6593333333335,
+      "endSec": 1587.0593333333334,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1587.0593333333334,
+      "endSec": 1594.5093333333334,
+      "text": "then another you know we graduate whatever we're still friends and uh i'm looking to rent a house",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1594.5093333333334,
+      "endSec": 1594.5593333333334,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1594.5593333333334,
+      "endSec": 1608.3933333333334,
+      "text": "you know in south miami like which is like where around where sean lived i i've been to his i was at his house before i kind of knew where it was but i go to this house and i'm like checking it out like it's cool house i go in the backyard and i notice it's his backyard",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1608.8433333333332,
+      "endSec": 1609.3433333333332,
+      "text": "What?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1609.8433333333332,
+      "endSec": 1610.6933333333334,
+      "text": "like i'm inside",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1610.6933333333334,
+      "endSec": 1610.7933333333335,
+      "text": "For",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1610.7933333333335,
+      "endSec": 1611.1933333333334,
+      "text": "it and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1611.1933333333334,
+      "endSec": 1611.3433333333332,
+      "text": "real?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1611.3433333333332,
+      "endSec": 1615.3933333333334,
+      "text": "i'm the house is i'm like sean i'm in your fucking backyard like we're",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1615.3933333333334,
+      "endSec": 1615.5433333333335,
+      "text": "How",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1615.5433333333335,
+      "endSec": 1615.8433333333332,
+      "text": "about to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1615.8433333333332,
+      "endSec": 1615.8933333333334,
+      "text": "serendipitous.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1615.8933333333334,
+      "endSec": 1616.5933333333332,
+      "text": "yeah so",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1616.5933333333332,
+      "endSec": 1617.3433333333332,
+      "text": "That's crazy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1617.3433333333332,
+      "endSec": 1624.3493333333333,
+      "text": "i started renting with some friends and i mean i've been living i eventually bought the house",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1624.3493333333333,
+      "endSec": 1624.4493333333332,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1624.4493333333332,
+      "endSec": 1624.8993333333333,
+      "text": "you know mine",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1624.8993333333333,
+      "endSec": 1625.7493333333332,
+      "text": "I bought a couple of them.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1625.7493333333332,
+      "endSec": 1646.4333333333334,
+      "text": "it was like a couple years after that or a year after that we started working together on like some commercial music stuff and then um we got like a it was like through like an editing agency we we linked up with some directors that were doing their first feature and we just dove in you know kind of out of nowhere there and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1646.4333333333334,
+      "endSec": 1646.9333333333334,
+      "text": "that's awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1646.9333333333334,
+      "endSec": 1656.6333333333332,
+      "text": "it got into south by southwest and like it was kind of like a good starting point in the for the film scoring uh you know direction and we've just been kind of like riding that since",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1656.9333333333334,
+      "endSec": 1673.0833333333333,
+      "text": "that's awesome so how does that work like so you score your first film you guys are working together you have the serendipitous like reunion each other's backyards that's a great story and then you score this film and now you're gonna go south by",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1673.1373333333333,
+      "endSec": 1686.1873333333333,
+      "text": "I do like how do you get notified like hey you're like going to be in the festival do you guys like make plans like you're going to go out and and hang out and like network or like how what what's your next step like how do you react where do you go from there yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1686.1873333333333,
+      "endSec": 1695.3433333333332,
+      "text": "I mean our director and producer called us and told us and they were excited and they're like you know uh yeah you guys should come they got us badges to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1695.3433333333332,
+      "endSec": 1695.7433333333333,
+      "text": "nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1695.7433333333333,
+      "endSec": 1695.9433333333334,
+      "text": "like whatever",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1695.9433333333334,
+      "endSec": 1696.4933333333333,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1696.4933333333333,
+      "endSec": 1705.4933333333333,
+      "text": "we wanted because you know it didn't pay much they're like we'll just give you a list you know and uh we just had a fucking blast there i mean it's not the greatest place ever almost",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1705.4933333333333,
+      "endSec": 1707.2933333333335,
+      "text": "fun place you can go to for sure",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1707.2933333333335,
+      "endSec": 1710.6933333333334,
+      "text": "did you guys ride drive out there fly out there what'd you guys do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1711.2813333333334,
+      "endSec": 1719.8813333333333,
+      "text": "yeah we flew out there and rented a house and uh we've stayed all the way through the film thing uh and then into like the music week",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1719.8813333333333,
+      "endSec": 1720.3313333333333,
+      "text": "Nice. That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1720.3313333333333,
+      "endSec": 1720.7313333333334,
+      "text": "that's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1720.7313333333334,
+      "endSec": 1720.9313333333334,
+      "text": "awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1720.9313333333334,
+      "endSec": 1731.2313333333334,
+      "text": "our favorite festival because it has like our whole music to it uh that was a blast you know we try to go every time there's a good festival we try to make it out",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1732.4013333333332,
+      "endSec": 1748.2013333333334,
+      "text": "That's awesome. Did you guys feel like being part of that energy? Did you meet new people? Did that help lead to the next gig? How does that... I'm always curious how that momentum starts to build and you chain one gig into another gig and then you have a career. How did that next step go for you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1748.6573333333333,
+      "endSec": 1757.7073333333333,
+      "text": "yeah Yeah. we met our dads it's it's very intentional the way we've gotten gigs and like i spend a lot of time working on that side of things i think",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1757.7073333333333,
+      "endSec": 1775.5993333333333,
+      "text": "Yeah. that a lot of composer careers just die because nobody's heard of you and like if you don't take some steps at that point to like connect with people then um nothing's gonna happen so um yeah we we did meet somebody at south by that led to another their film uh",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1775.5993333333333,
+      "endSec": 1775.6993333333335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1775.6993333333335,
+      "endSec": 1780.7993333333334,
+      "text": "but one of the stars in the film that we were there for ended up making her own film uh",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1780.7993333333334,
+      "endSec": 1781.0993333333333,
+      "text": "Perfect.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1781.0993333333333,
+      "endSec": 1782.8493333333333,
+      "text": "and we got to score that too um",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1782.8493333333333,
+      "endSec": 1783.1493333333333,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1783.1493333333333,
+      "endSec": 1789.7993333333334,
+      "text": "you know i try not to network and she and that's right we're here and here's our visit",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1789.7993333333334,
+      "endSec": 1789.8493333333333,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1789.8493333333333,
+      "endSec": 1800.2993333333334,
+      "text": "yeah uh but yeah naturally at a at a film festival you're meeting cool people that have earned their way into the festival and um yeah sometimes things will come of that",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1801.5213333333334,
+      "endSec": 1806.6713333333332,
+      "text": "no i mean i agree i feel like the best way to network is just to actually make friends you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1806.6713333333332,
+      "endSec": 1807.7213333333334,
+      "text": "yeah get out of that",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1807.7213333333334,
+      "endSec": 1811.5713333333333,
+      "text": "know like instead of like looking at other people like what can i get out of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1811.5713333333333,
+      "endSec": 1813.4213333333332,
+      "text": "them you always feel that the guy that's like there just",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1813.4213333333332,
+      "endSec": 1813.5213333333334,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1813.5213333333334,
+      "endSec": 1813.8213333333333,
+      "text": "to network",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1813.8213333333333,
+      "endSec": 1816.3713333333335,
+      "text": "can't you can tell yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1816.3713333333335,
+      "endSec": 1818.8713333333335,
+      "text": "yeah it's kind of weird yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1820.5713333333333,
+      "endSec": 1844.8673333333334,
+      "text": "i agree um in terms of you know kind of what what are you guys excited about like right now like what what are what are you working on what are some of the things that you know are like challenges that either you're working on right now or you you really want to tackle uh coming up like is there any style of music is there any style of film that you're like man i really want to do that or something you're working on right now i'm so hyped to be a part of this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1845.8733333333334,
+      "endSec": 1855.0233333333333,
+      "text": "Yeah, there's a little bit of all of that going Cool. on. Hit me, hit me. Yeah, so right now we're in a weird place in film industries, there's strikes and like,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1855.0233333333333,
+      "endSec": 1863.8233333333333,
+      "text": "Sure. so there's not a lot of things happening right now. And so we're not on a bunch of films, we are working on a short coming up soon.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1863.8233333333333,
+      "endSec": 1864.2733333333333,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1864.6233333333334,
+      "endSec": 1886.1253333333334,
+      "text": "That's going to be really awesome. I've been talking to the director and she's got some great ideas. So there's some excitement for that. uh one of the projects that we're taking on in the meantime is building a standalone studio in between our adjacent houses we're going to make a building um i got a blueprint here for whoever's watching visually we're yeah yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1886.1253333333334,
+      "endSec": 1887.8253333333332,
+      "text": "oh that's so cool yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1887.8253333333332,
+      "endSec": 1902.7233333333334,
+      "text": "we're working on you know a whole control room and like rooms and the whole thing like uh elevating our game to like really be able to do things properly to be able to work around the clock to be able to keep the AC on to be able to have",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1902.7233333333334,
+      "endSec": 1903.0733333333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1903.0733333333333,
+      "endSec": 1907.3733333333334,
+      "text": "more people in the room with us like you know getting out of the home studio and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1907.3733333333334,
+      "endSec": 1913.7733333333333,
+      "text": "Yeah. getting into the backyard home studio and some building so that's been a huge project uh",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1913.7733333333333,
+      "endSec": 1913.9233333333332,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1913.9233333333332,
+      "endSec": 1937.7233333333334,
+      "text": "and I was also mentioning some a project that we were working on from the script stage and I'm super excited about that film because the script is amazing and the team that's working on that is incredible we got to write some music for it already and I think that's going to be you know one of our favorite films that we get the chance to work on when it finally comes to fruition",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1937.7233333333334,
+      "endSec": 1942.7733333333333,
+      "text": "Yeah, you there's a lot of writer's strike stuff kind of holding it back right now but sure",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1942.7733333333333,
+      "endSec": 1943.4233333333332,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1944.9453333333333,
+      "endSec": 1944.9453333333333,
+      "text": "So,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1944.9453333333333,
+      "endSec": 1945.3953333333334,
+      "text": "Sorry for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1945.3953333333334,
+      "endSec": 1945.4953333333333,
+      "text": "yeah,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1945.4953333333333,
+      "endSec": 1945.6453333333334,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1946.7453333333333,
+      "endSec": 1957.9453333333333,
+      "text": "I think stylistically, we kind of honed in on this like kind of neoclassical thing that mixes some classical music, some ambient music that's kind of our favorite these days.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1958.0453333333335,
+      "endSec": 1958.3453333333332,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1958.3453333333332,
+      "endSec": 1970.7873333333332,
+      "text": "One thing that really excites us for the future is to do some more like larger ensemble writing where we get to, you know, use a real orchestra and get to record with choirs. um",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1970.7873333333332,
+      "endSec": 1970.9373333333333,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1970.9373333333333,
+      "endSec": 1987.2873333333332,
+      "text": "kind of like collaboration with other musicians and bringing more people into the mix is something that excites me about the future like getting into some of the bigger films that allow us the opportunity to work with more people and people that we admire what they can do",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 1987.6373333333333,
+      "endSec": 2006.8333333333335,
+      "text": "Yes. uh and feel free to say no i'm just curious your take it you don't have to go down here if you don't want to um i would love to learn more about the writer's strike from the composer's perspective but at the same time i don't want to uh to you know make it so that you guys have to speak too publicly on on anything if you don't want to speak publicly on it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.1833333333334,
+      "endSec": 2010.3833333333332,
+      "text": "I mean, we don't think we're going to say anything new. yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2010.3833333333332,
+      "endSec": 2011.5333333333333,
+      "text": "yeah i know that's true yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2011.5333333333333,
+      "endSec": 2034.5166666666667,
+      "text": "Obviously, we support the actors and the writers like people are. like people are setting themselves up to make a living and to be able to do their art more fully and have all this stuff sorted out so that they're not struggling. So, I mean, that whole, I mean, it all even can. relate to music in a sense because",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2034.5166666666667,
+      "endSec": 2034.7666666666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2034.7666666666667,
+      "endSec": 2056.2666666666664,
+      "text": "a lot of the things that they're striking about you know involve AI and you know things like that which it is a is a threat to potentially to composers you know too so it's a it's something that it's a cool technology that needs to be figured out as far as how it works you know legally all that stuff",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2056.806666666667,
+      "endSec": 2062.0066666666667,
+      "text": "Right. Yeah. And like, especially when you can have an AI that's like, hey, give me art that's like this person.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2062.306666666667,
+      "endSec": 2062.4566666666665,
+      "text": "Yeah,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2062.4566666666665,
+      "endSec": 2065.4066666666668,
+      "text": "And it's like, yeah, I trained on that person. It's like, isn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2065.4066666666668,
+      "endSec": 2066.1066666666666,
+      "text": "it doesn't",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2066.1066666666666,
+      "endSec": 2066.4566666666665,
+      "text": "that cool?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2066.4566666666665,
+      "endSec": 2072.8706666666667,
+      "text": "really make its own person. No,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2072.8706666666667,
+      "endSec": 2072.9706666666666,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2072.9706666666666,
+      "endSec": 2096.020666666667,
+      "text": "there's always going to be the need for people to do things. So I don't concern myself too much with what AI is going to do, but as far as the strikes go, I think it's probably really needed right now for these things to all get figured out. And I'm just hoping they come to some sort of agreement soon that everybody's cool with so that we can go back to making great things.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2096.020666666667,
+      "endSec": 2101.674666666667,
+      "text": "And I think the circumstances need to be arranged so everybody can do. They can do their best work.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2102.0746666666664,
+      "endSec": 2116.7746666666667,
+      "text": "yeah i agree with that it's a really good point um the yeah the ai stuff is is a is it is weird it's weird i think it's a it's a strange thing for all of us to grapple with yeah it can be fun have you guys have you guys played with any of it or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2117.382666666667,
+      "endSec": 2122.8326666666667,
+      "text": "Mean, you know just the little picture make a weird shirt with some words thing",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2122.8326666666667,
+      "endSec": 2123.2826666666665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2124.1826666666666,
+      "endSec": 2145.7186666666666,
+      "text": "I've done some like music generation like in an AI tool where it's like putting some descriptors and it popped out some horrible thing and I've listened to like some examples I don't think the technology is not there yet but it's going to move so quickly and I have seen some examples of like okay well this is legitimate So I will see.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2145.7186666666666,
+      "endSec": 2156.5686666666666,
+      "text": "yeah totally yeah the best thing that i've seen so far is like sorting like it's like here's your sample library like find me something that's kind of like this and it's like hey here's a snare drum that's pretty close like oh yeah thanks that's a unique sounding snare",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2156.5686666666666,
+      "endSec": 2167.518666666667,
+      "text": "That makes it super useful. Yeah, there's all kinds of applications where these can be tools that we use to move faster and get things done better. So hopefully that's where we go instead of getting replaced by robots.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2169.1686666666665,
+      "endSec": 2187.9846666666667,
+      "text": "exactly exactly and i think that's like the mindset mindset shift of technologists versus artists is like hey like guys like focus on making the tool like not necessarily like remaking the artist but i think there's a there's a little bit of arrogance involved on behalf of some of these tech ceos yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2187.9846666666667,
+      "endSec": 2202.1786666666667,
+      "text": "Yeah, I mean you can definitely I mean and also these studios like they're you totally take advantage of people with that technology so it was really hard to hash it out you know yeah yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2202.1786666666667,
+      "endSec": 2208.8786666666665,
+      "text": "totally selling your likeness for in perpetuity for 200 bucks that's that's pretty that's pretty rough",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2209.828666666667,
+      "endSec": 2217.728666666667,
+      "text": "yeah they need to figure that out before that happens i think i was i was just it was a it was like that story about the you know power rangers like the",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2218.4386666666664,
+      "endSec": 2223.0886666666665,
+      "text": "remember the guy that was in the that big face that comes up you ever watch power rangers",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2223.0886666666665,
+      "endSec": 2224.538666666667,
+      "text": "I did. I did watch Power Rangers.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2224.538666666667,
+      "endSec": 2224.7386666666666,
+      "text": "but",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2224.7386666666666,
+      "endSec": 2225.2386666666666,
+      "text": "I'm trying to visualize",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2225.2386666666666,
+      "endSec": 2225.6386666666667,
+      "text": "i forget",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2225.6386666666667,
+      "endSec": 2225.6886666666664,
+      "text": "them.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2225.6886666666664,
+      "endSec": 2244.038666666667,
+      "text": "his name so zord or something like the thing i'm gonna come up with the name like i don't remember his name but he's like the he's just like a project his face and like they pay he's in every episode like talking to these power rangers he's like the the leader right and they pay the guy 150 dollars one time to use his face",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2244.230666666667,
+      "endSec": 2252.9306666666666,
+      "text": "and then they would just like insert dialogue into his mouth like doing different mouth and he got paid $150 total for the entire show it's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2252.9306666666666,
+      "endSec": 2256.480666666667,
+      "text": "Oh my god. it's wild it's crazy",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2256.480666666667,
+      "endSec": 2263.5306666666665,
+      "text": "wow no totally i mean like i feel like if the voice actor for siri knew what she was getting into she'd probably be retired",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2264.480666666667,
+      "endSec": 2266.2806666666665,
+      "text": "yeah yeah so",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2267.8146666666667,
+      "endSec": 2267.8146666666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2267.8146666666667,
+      "endSec": 2268.4146666666666,
+      "text": "So anyway.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2268.4146666666666,
+      "endSec": 2286.462666666667,
+      "text": "Yeah, anyway. The home recorder air conditioning thing is so real. like i don't know i don't know if listeners know but the whole like you have the air conditioning in the same room as the microphones you got to turn that thing off boil while you do your take and turn it back on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2286.462666666667,
+      "endSec": 2306.3106666666667,
+      "text": "Yeah, we're in Miami too. So it's 100 degrees outside and it turns into a sauna real quick. So one of our motivations, one of our many motivations is to have a studio where you insulate and do all the proper things that the AC can remain on and silent. and yeah keep us cool and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2306.3106666666667,
+      "endSec": 2311.8606666666665,
+      "text": "That'll be huge. And also dehumidified. That's not a bad",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2311.8606666666665,
+      "endSec": 2311.960666666667,
+      "text": "yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2311.960666666667,
+      "endSec": 2312.3606666666665,
+      "text": "thing either.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2312.3606666666665,
+      "endSec": 2314.3606666666665,
+      "text": "for all the instruments sake as well",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2314.3606666666665,
+      "endSec": 2328.2406666666666,
+      "text": "For sure. Yeah. Yeah, that's a great point. Yeah. Do you guys find that in your heat and humidity, you have to tune up more or like you got the piano without the front on or are you guys having to make make adjustments and stuff in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2328.2406666666666,
+      "endSec": 2330.7906666666668,
+      "text": "Yeah, it needs to be tuned in the seasons all",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2330.7906666666668,
+      "endSec": 2330.8406666666665,
+      "text": "season?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2330.8406666666665,
+      "endSec": 2331.690666666667,
+      "text": "the time. Yeah,",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2331.690666666667,
+      "endSec": 2331.7406666666666,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2331.7406666666666,
+      "endSec": 2332.1406666666667,
+      "text": "every time",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2332.1406666666667,
+      "endSec": 2332.3906666666667,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2332.3906666666667,
+      "endSec": 2344.1406666666667,
+      "text": "the season changes. We only have two seasons, but those two seasons, hot and cold, needs to be tuned in between that. Hot and mild every year.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2344.2946666666667,
+      "endSec": 2344.2946666666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2344.2946666666667,
+      "endSec": 2345.094666666667,
+      "text": "yeah yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2345.094666666667,
+      "endSec": 2345.8946666666666,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2345.8946666666666,
+      "endSec": 2357.9946666666665,
+      "text": "when you're gigging and you're going outside then yeah all the guitar players when you have outside gigs are constantly tuning probably more than if we were uh in california or something yeah",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2359.0466666666666,
+      "endSec": 2383.904666666667,
+      "text": "Yeah, that's interesting. Do you guys have any like takes on where the kind of music industry is at right now or kind of where creativity is at? Just curious on like how you've, you know, as you've grown your careers, has your perspective changed or kind of like the way that you look at any of these things? Has that evolved or coalesced, manifestode? Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2383.904666666667,
+      "endSec": 2395.797947299078,
+      "text": "I, you know, I'm grateful to keep learning about the music industry. It's such a big animal. There's so many sides of it and there's so many different ways that people are earning money through music now.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2395.797947299078,
+      "endSec": 2407.902666666667,
+      "text": "So I've been really grateful to meet people that can teach me about all the various things and so more than like shaping an opinion on it i'm just learning about the ins and outs and how many different things are going on um",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2407.902666666667,
+      "endSec": 2408.402666666667,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2408.402666666667,
+      "endSec": 2425.8526666666667,
+      "text": "trying to adapt yeah trying to adapt and trying to be valuable uh now you know um but i i think creativity is is more alive than ever i think um because there are more tools available to more people uh and maybe we've sorted out",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2426.5986666666668,
+      "endSec": 2433.6486666666665,
+      "text": "in society to be able to allow people to explore their creativity I think and we have more people than we've ever had before and",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2433.6486666666665,
+      "endSec": 2434.1986666666667,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2434.4986666666664,
+      "endSec": 2449.1026666666667,
+      "text": "creativity is at an all-time high in my opinion yeah yeah there's a lot of great shit out there sure people are making good stuff I mean, I don't know. I'm not speaking for the pop music or stuff like a film.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2449.1026666666667,
+      "endSec": 2449.5026666666668,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2449.5026666666668,
+      "endSec": 2452.6026666666667,
+      "text": "Like there's a lot of great scores that have been coming out. Oh, yeah.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2452.8026666666665,
+      "endSec": 2453.0526666666665,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2453.0526666666665,
+      "endSec": 2457.3026666666665,
+      "text": "A great lot of great films. It's an awesome time for, well, maybe not right now",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2457.3026666666665,
+      "endSec": 2457.5026666666668,
+      "text": "with yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2457.5026666666668,
+      "endSec": 2458.0026666666668,
+      "text": "the strikes going",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2458.0026666666668,
+      "endSec": 2458.152666666667,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2458.152666666667,
+      "endSec": 2458.5026666666668,
+      "text": "on before that.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2458.5026666666668,
+      "endSec": 2459.7526666666668,
+      "text": "yeah yeah yeah i understand right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2459.7526666666668,
+      "endSec": 2464.3526666666667,
+      "text": "There's never in history have there been so many productions and so much shows money poured",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2464.3526666666667,
+      "endSec": 2472.0026666666668,
+      "text": "that into. TV shows right now are like they're kind of like the king. Yeah, it's like a renaissance. I would like.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2472.2526666666668,
+      "endSec": 2476.152666666667,
+      "text": "big companies pouring in billions to make shows so it's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2476.152666666667,
+      "endSec": 2476.5526666666665,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2476.5526666666665,
+      "endSec": 2477.2026666666666,
+      "text": "a cool time",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2478.0026666666668,
+      "endSec": 2488.902666666667,
+      "text": "Yeah, I agree. I agree. And I appreciate the optimism because I've talked to some other people that are in your field. I'm usually older folks and, you know, they've got the whole it's not the way it used to be kind of feeling.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2489.6026666666667,
+      "endSec": 2489.7526666666668,
+      "text": "we've",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2489.7526666666668,
+      "endSec": 2491.1026666666667,
+      "text": "And I understand that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2491.1026666666667,
+      "endSec": 2491.652666666667,
+      "text": "been",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2491.652666666667,
+      "endSec": 2491.902666666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2491.902666666667,
+      "endSec": 2506.9566666666665,
+      "text": "to some gatherings and like we go to LA every once in a while it's kind of so it's up and we've gone to a few gatherings where like you get like a group of film composers together and it's just like it's kind of a weird vibe like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2506.9566666666665,
+      "endSec": 2507.306666666667,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2507.306666666667,
+      "endSec": 2513.1566666666668,
+      "text": "because you got you have some bitter bitter people there you know like that are that are just mad that they're not",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2514.2146666666667,
+      "endSec": 2520.8146666666667,
+      "text": "working or whatever and it's just like yeah sure there was i was like let's go back to miami yeah we'll just yeah it's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2520.8146666666667,
+      "endSec": 2522.2646666666665,
+      "text": "Right, yeah, exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2522.2646666666665,
+      "endSec": 2538.0146666666665,
+      "text": "easy it's easy to fall into pessimism and it's easy to compare you know uh in the 90s what you'd get paid to do something to now is totally different or the the era of being able to sell cds for some people and um it's easy to",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2538.5986666666668,
+      "endSec": 2548.8986666666665,
+      "text": "uh resist change and to be upset about it but it's not productive i think optimism is very productive it's probably easier for us to say that too because we never really we weren't making that kind of money maybe",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2548.8986666666665,
+      "endSec": 2549.5986666666668,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2549.5986666666668,
+      "endSec": 2565.8486666666668,
+      "text": "for sure on the advertising music side we we hear that all the time we're like yeah you're not like these commercials don't pay anywhere near what they used to pay for for advertising music and it's like that's not our goals we're not we're not trying to make advertising music but you gotta make money",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2566.3426666666664,
+      "endSec": 2566.3426666666664,
+      "text": "Hmm?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2566.3426666666664,
+      "endSec": 2573.192666666667,
+      "text": "and you know we're happy to to make you know i guess some thousands let's go whatever",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2573.192666666667,
+      "endSec": 2573.442666666667,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2573.442666666667,
+      "endSec": 2573.8426666666664,
+      "text": "it is you",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2573.8426666666664,
+      "endSec": 2573.942666666667,
+      "text": "let's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2573.942666666667,
+      "endSec": 2573.9926666666665,
+      "text": "know",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2573.9926666666665,
+      "endSec": 2574.0426666666667,
+      "text": "go!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2574.0426666666667,
+      "endSec": 2585.0426666666667,
+      "text": "you know and they're like i used to get 30 grand easy for that for a commercial and i was like oh happy to get that because",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2585.0426666666667,
+      "endSec": 2586.0926666666664,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.0926666666664,
+      "endSec": 2588.3926666666666,
+      "text": "we're used to you know we're used to what we're used to you know",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2589.7346666666667,
+      "endSec": 2607.0346666666665,
+      "text": "But I also think it speaks to you guys have a certain sense of like optimism and joy that you're bringing to what you're doing. Like I can tell that you genuinely love it. And I think that that's, I don't know, that's kind of like a nice little shield when you get into those environments. You're like, I'm not that. I don't want to become that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2607.884666666667,
+      "endSec": 2630.9466666666667,
+      "text": "Yeah, I've been very conscious of that. I remember coming up as a younger musician and meeting a lot of people like that. I was like, oh my gosh, like, is that an inevitable part of this journey? And I don't think it needs to be. I think that if you're in that dark of a place, then it's time to look at other options because this isn't the career for becoming a billionaire.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2631.246666666667,
+      "endSec": 2631.4466666666667,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2631.4466666666667,
+      "endSec": 2631.8966666666665,
+      "text": "It's",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2631.8966666666665,
+      "endSec": 2632.1966666666667,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2632.1966666666667,
+      "endSec": 2639.3466666666664,
+      "text": "a career that you do because you love it. And if you can sustain yourself and find a way to do it, then it's great.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2639.3466666666664,
+      "endSec": 2667.6646666666666,
+      "text": "yes. Yeah, exactly. And with that, I actually, I want to move to our last question. So this show is called Love Music More. This goes into love music why. It's kind of like why do you do what you do? Why did you sacrifice? Why did you go to school? Why do you not make the investment banker money but instead turn on and off the AC? This is like basically if there's a 12-year-old listening to this right now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2667.6646666666666,
+      "endSec": 2683.8766666666666,
+      "text": "right now somebody that's just like kind of plunking away at the keyboards what do you tell them like and they're like ah you know should i keep going is this is this a viable thing um but they love it like what would you tell your younger self like why why why do you do this like why did you choose this just curious",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2683.8766666666666,
+      "endSec": 2691.2266666666665,
+      "text": "I don't think much has changed since, you know, in my perspective, like I always see music as a as a way to transport it's like a",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2692.7426666666665,
+      "endSec": 2721.4926666666665,
+      "text": "you know takes it can take you places where you've never been before on this earth and like it's an adventure like i i see it i have a very adventurous spirit about it like i like walking into a room with all this shit everywhere not knowing what the hell is going to happen and just throwing shit around and then watching something miraculous just manifest and not asking how or why you know it's like a nice",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2722.438666666667,
+      "endSec": 2732.8386666666665,
+      "text": "It's a nice feeling to kind of just like jump off a ledge and know that you're going to get caught by something at some point, you know, and that's like the feeling that I that I get with music.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2737.2386666666666,
+      "endSec": 2743.4886666666666,
+      "text": "Yeah, I mean, I would tell a 12 year old to absolutely keep going, of course, to keep making music if you love it.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2744.3386666666665,
+      "endSec": 2772.328666666667,
+      "text": "And it's a privilege as a lifestyle to be able to to make your living by doing something that you love. And I don't meet any investment bankers who feel passionate towards investment banking. It's really just a means to get money and it's not a way to fulfill yourself. I think. Every single time I play every day, I'm getting a spiritual and emotional fulfillment from what I'm doing.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2772.328666666667,
+      "endSec": 2794.4666666666667,
+      "text": "And that's worth the sacrifice of turning the AC on and off and not making tons of money because you're living your life to what you value. And if you get to do that and you get to meet people and collaborate and make great relationships. It can be an amazing life and I wouldn't trade it for anything.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2795.7666666666664,
+      "endSec": 2796.4666666666667,
+      "text": "I love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2796.5166666666664,
+      "endSec": 2803.6666666666665,
+      "text": "collaboration is a big big wonderful thing and For sure. And that's definitely something that's led us into film, being able to collaborate",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2803.6666666666665,
+      "endSec": 2811.116666666667,
+      "text": "a with people, lot of people yeah a lot of people a and lot of people on one project and people who have expertise in things that we have no idea about is cool to me.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2811.116666666667,
+      "endSec": 2821.826666666667,
+      "text": "it's always great to like i mean a lot of these premieres we go to like first time we meet a lot of these people and it's like Just like how quickly this group of people come together and you're just like, I",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2821.826666666667,
+      "endSec": 2825.9266666666667,
+      "text": "you're bonded just, from yeah, just having you're so bonded made and yeah, this thing together so uh",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2825.9266666666667,
+      "endSec": 2830.9266666666667,
+      "text": "it's really. yeah the community aspect of it is a big appeal as well for sure",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2831.8766666666666,
+      "endSec": 2837.8766666666666,
+      "text": "That's a really interesting point. I liked all of that, the jumping off the ledge and knowing that you'll be caught.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2838.7266666666665,
+      "endSec": 2838.7266666666665,
+      "text": "Yeah.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2838.7266666666665,
+      "endSec": 2853.9766666666665,
+      "text": "the the you know finding personal fulfillment and freedom and then also the community of yeah you're right i mean a film that's so many people doing so many different things but all integral to creating that great some greater than the parts kind of thing yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2855.4766666666665,
+      "endSec": 2863.5266666666666,
+      "text": "I mean, for film scoring, that's by far the greatest joy is like the finished film, not how cool was our music, you know.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2863.5266666666666,
+      "endSec": 2884.576666666667,
+      "text": "like that's fine like if it's cool it's cool if it ends up not being that crazy out of something that's cool too if the film isn't amazing because of it you know or it helps it make them make the film better you know so it's a it's a it's a less less selfish kind of endeavor music with regards regards to music which i like",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2885.5266666666666,
+      "endSec": 2893.9086666666667,
+      "text": "does it feel does it feel similar to like when you guys play jazz together and you're like kind of bouncing off of each other or is it or is it just yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2893.9086666666667,
+      "endSec": 2898.4086666666667,
+      "text": "uh yeah we kind of uh departed from jazz after yeah school",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2898.4086666666667,
+      "endSec": 2900.1086666666665,
+      "text": "no no for sure i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2900.1086666666665,
+      "endSec": 2900.4586666666664,
+      "text": "it might",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2900.4586666666664,
+      "endSec": 2900.808666666667,
+      "text": "just be mean that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2900.808666666667,
+      "endSec": 2903.808666666667,
+      "text": "similar it might be similar to that first time we played though",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2903.808666666667,
+      "endSec": 2905.1086666666665,
+      "text": "okay cool cool yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2905.1086666666665,
+      "endSec": 2911.0086666666666,
+      "text": "in a way you know it's like it's similar to playing in a in a band with somebody which we have a lot of experience",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2911.0086666666666,
+      "endSec": 2937.2586666666666,
+      "text": "yeah with where you bring something to it but it starts getting colored by everybody else's input by what they're doing But this has like a different dimension to it where they're bringing visuals or storytelling or writing or set design or coloring, all these different things that we don't have any expertise in and they're bringing a new dimension to the art. It's the most collaborative thing I've ever seen.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2938.4086666666667,
+      "endSec": 2945.1086666666665,
+      "text": "I love it. Well, thank you both so much for taking the time to talk with me and talk about music. This has been an absolute joy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2945.6066666666666,
+      "endSec": 2947.5066666666667,
+      "text": "yeah for us too thanks for having us",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2947.5066666666667,
+      "endSec": 2958.7566666666667,
+      "text": "For sure. Is there anywhere that you guys would recommend people kind of check you guys out, like, you know, watch some of your films or is there anything that you'd prefer to point people towards?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2958.9066666666668,
+      "endSec": 2973.4346666666665,
+      "text": "oh yeah we have a film like a yeah it's a good really great film on uh showtime right now that's streaming for free and check that out called poser What is there anything else streaming? Is that the next?",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2974.0866666666666,
+      "endSec": 2985.5866666666666,
+      "text": "uh that might be the only one you could find grasshoppers at a place and then and then you could put either of our names into spotify and hear our last couple soundtracks that got published",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 2985.5866666666666,
+      "endSec": 2997.6366666666668,
+      "text": "awesome yeah well i'll link to that for sure in the in the bio too so people can just tap and listen check out the sounds yeah i love it and maybe uh pretend to kill some dinosaurs to whatever soundtrack it is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2999.8866666666668,
+      "endSec": 3002.786666666667,
+      "text": "the dinosaurs are killing the people right",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 3002.7906666666668,
+      "endSec": 3020.2406666666666,
+      "text": "Right. Okay. Yeah. Well, thank you both so much. I'm Scoobert Doobert. You can check out my stuff at scoobertdoobert.pizza. Subscribe, five stars, all the good stuff. So thank you both so much for joining and wish you both all the best in your careers and I'll be watching and listening.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.9906666666666,
+      "endSec": 3022.3906666666667,
+      "text": "Thank you very much. All right.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    },
+    {
+      "startSec": 3022.6906666666664,
+      "endSec": 3023.1406666666667,
+      "text": "Thank you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.6406666666667,
+      "endSec": 3024.2906666666668,
+      "text": "Take care.",
+      "speaker": "Adam Robl and Shawn Sutta"
+    }
+  ],
+  "correctionsApplied": [
+    {
+      "id": "host-domain-garbled",
+      "count": 1,
+      "note": "Catch-all garbled .pizza domain"
+    },
+    {
+      "id": "scoober-doober",
+      "count": 1,
+      "note": "Host intro name ASR typo"
+    }
+  ]
+}

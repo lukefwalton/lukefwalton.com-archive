@@ -1,0 +1,3011 @@
+{
+  "schemaVersion": "v1",
+  "slug": "alex-delicata",
+  "title": "Writing Great Songs with Alex Delicata (Beyoncé, Rhianna, Machine Gun Kelly, Kygo & OneRepublic)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Writing-Great-Songs-with-Alex-Delicata-Beyonc--Rhianna--Machine-Gun-Kelly--Kygo--OneRepublic-e28137u",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T17:44:06.810Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0.468,
+      "endSec": 5.768,
+      "text": "MUSIC APPRECIATION",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 12.308,
+      "endSec": 33.60799999999999,
+      "text": "Hey everybody, welcome back to Love Music More. I am Scoobert Doobert and I am joined with an awesome guest, Alex Delicata. Alex has worked on all your favorite artists, everybody from Beyonce, Rihanna, Kygo One Republic, Meek Mill, just listened to Sober by Hunter Hayes. That was dope. Super excited to talk to you. How are you doing, Alex?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 33.60799999999999,
+      "endSec": 34.85799999999999,
+      "text": "I'm doing great, man. How are you?",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 35.572,
+      "endSec": 39.472,
+      "text": "Doing awesome. Doing awesome. We're going to talk songwriting, my favorite subject,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 39.472,
+      "endSec": 39.672000000000004,
+      "text": "cool",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 39.672000000000004,
+      "endSec": 39.922000000000004,
+      "text": "Loki.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 39.922000000000004,
+      "endSec": 40.322,
+      "text": "yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 40.322,
+      "endSec": 43.322,
+      "text": "So let's get into it. Let's have some fun.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 43.772000000000006,
+      "endSec": 45.022000000000006,
+      "text": "man let's go yes",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 45.022000000000006,
+      "endSec": 46.672000000000004,
+      "text": "So you're based in LA?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 47.072,
+      "endSec": 63.699999999999996,
+      "text": "i am my uh my studio here that we're sitting in is in howland park at a place called lemon tree studios um it's sort of like just underneath the main strip of like figaro if you're la people are checking this out um i love the location love this part of the city so happy happy to be here Been here for a couple years now.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 64.15,
+      "endSec": 68.9,
+      "text": "I love that part of the city too if I ever if I ever moved back from San Diego that would that would be on the top",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 68.9,
+      "endSec": 69.55,
+      "text": "Are you are",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 69.55,
+      "endSec": 69.7,
+      "text": "five",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 69.7,
+      "endSec": 71.05,
+      "text": "you from San Diego originally?",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 71.15,
+      "endSec": 84,
+      "text": "I am man I lived in LA for a minute and then uh found my way back down here when my my then girlfriend now wife went to San Diego State and then I made it back and um kind of put down some roots down here so it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 84,
+      "endSec": 84.35,
+      "text": "Amazing.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 84.35,
+      "endSec": 84.55,
+      "text": "cool I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 84.55,
+      "endSec": 85.05,
+      "text": "It's nice down",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 85.05,
+      "endSec": 85.25,
+      "text": "love it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 85.25,
+      "endSec": 85.75,
+      "text": "there man. Great.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 85.75,
+      "endSec": 86.10000000000001,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 86.10000000000001,
+      "endSec": 86.2,
+      "text": "Yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 86.2,
+      "endSec": 97.41,
+      "text": "it's it's a good vibe it's a good vibe so how did you get into songwriting how what was like the spark what was the thing that was like okay I I want to do this or I want to I want to like start writing seriously",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 97.41,
+      "endSec": 115.06,
+      "text": "well it's a really good question actually because i think um probably until i was already sort of like doing it i didn't even realize it was like a job that you could have so like growing up you know i was playing in bands and i was doing that kind of thing and so we would write our own songs and i probably started doing that when i was um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 116.02,
+      "endSec": 129.51999999999998,
+      "text": "you know more seriously in high school and things like that and before that you know when I was starting out making music like just learning how to play guitar and piano and stuff early on I would of course like always sort of even in classical piano lessons like go off script and be like writing",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 129.51999999999998,
+      "endSec": 148.292,
+      "text": "Yes. riffs and licks and like that kind of stuff and songs so I've been like writing for a long time but getting into it as a career was something that I think I just sort of happened into like I was I'm from Chicago originally, but I was I went to school for jazz guitar in Miami.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 148.292,
+      "endSec": 160.79200000000003,
+      "text": "And so I spent most of my, you know, the next like 10 years based out of Miami and I started off just doing like gigs sessions, whatever anybody would have me on as a guitar player.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 161.14200000000002,
+      "endSec": 161.64200000000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 161.64200000000002,
+      "endSec": 174.948,
+      "text": "And then that sort of like morphed its way into like helping producers write tracks and like at that point I didn't even really know that. producing was like a thing or like what",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 174.948,
+      "endSec": 175.348,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 175.348,
+      "endSec": 195.098,
+      "text": "that even really looked like and all the different kinds that there were i was just so stoked to be in the studio doing anything so i was going in like just doing guitar sessions for people which turned into like helping make tracks and then uh helping co-write and doing all that stuff and doing the production and so i just sort of fell into it i can't can't remember if i'm answering your question or not but",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 195.098,
+      "endSec": 195.198,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 195.198,
+      "endSec": 195.448,
+      "text": "yeah that's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 195.448,
+      "endSec": 195.64800000000002,
+      "text": "that's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 195.64800000000002,
+      "endSec": 195.89800000000002,
+      "text": "that's sort",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 195.89800000000002,
+      "endSec": 196.048,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 196.048,
+      "endSec": 196.298,
+      "text": "of how it",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 196.298,
+      "endSec": 196.39800000000002,
+      "text": "good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 196.39800000000002,
+      "endSec": 197.14800000000002,
+      "text": "all started yeah yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 197.14800000000002,
+      "endSec": 201.49800000000002,
+      "text": "Yeah, yeah, yeah. No, that's super interesting. I'm actually, I want to latch on to the very beginning.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 201.49800000000002,
+      "endSec": 228.202,
+      "text": "thing of kind of your musical journey um always curious about like people that have like the writer spirit I feel like there's a different thing between being like necessarily just like I I play songs and I excel at like improvisation and and like laying it down every single night and then the types that like immediately when they start learning stuff they start like being like oh I could go over here or I could improvise on this or like one of my problems when I was younger is I would learn the vocabulary",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 228.532,
+      "endSec": 245.132,
+      "text": "very so i'd learn like my favorite phrase or riff totally or something like that and then build something weird off of it my parents would be like why aren't you just playing the damn song like just play it down i'm like no you know i'm trying to like mess with it like figure it out and get inside of it did you have a similar experience when you were like getting into music did you feel that writer energy or did that grow over",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 245.132,
+      "endSec": 245.33200000000002,
+      "text": "i",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 245.33200000000002,
+      "endSec": 245.382,
+      "text": "time",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 245.382,
+      "endSec": 254.382,
+      "text": "mean i think there was just a curiosity for like what these sounds are like we just had a piano in our house like my parents neither of them were musical",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 254.676,
+      "endSec": 283.026,
+      "text": "old like did anything professionally my dad used to kind of mess around on the piano sometimes he had like i think a really strong ear and could sing and and all that but um i always just had a curiosity for like the piano just sitting in our house and so like before i started taking lessons or anything like that i would just kind of go over there and explore and kind of like play whatever so i think it started off being like just this sort of curious exploration of sounds and things that sound cool and then of course like you know that i think opens you up to listening to stuff more critically and so you're",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 283.026,
+      "endSec": 283.176,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 283.176,
+      "endSec": 283.38,
+      "text": "like listening like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 283.38,
+      "endSec": 283.38,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 283.38,
+      "endSec": 288.38,
+      "text": "listening differently even at a really young age and you're just like oh man that thing on that recording is",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 288.38,
+      "endSec": 288.48,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 288.48,
+      "endSec": 291.28,
+      "text": "fucking amazing can i sorry i don't know if Yeah, i can cuss",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 291.28,
+      "endSec": 291.58,
+      "text": "you can cuss.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 291.58,
+      "endSec": 291.78,
+      "text": "but yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 291.78,
+      "endSec": 292.13,
+      "text": "You can cuss.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 292.13,
+      "endSec": 292.78,
+      "text": "it's that fucking amazing yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 292.78,
+      "endSec": 295.58,
+      "text": "We'll throw the E on there and then we're good for the rest of the episode.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 295.58,
+      "endSec": 309.258,
+      "text": "uh sorry but amazing and then you want to copy that and so then you know my parents of course like wanted to like encourage me to do it and they didn't really know any other way than to like do classical piano lessons or whatever it was so the",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 309.258,
+      "endSec": 309.508,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 309.508,
+      "endSec": 311.808,
+      "text": "structure i think came then and you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 311.808,
+      "endSec": 312.208,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 312.208,
+      "endSec": 322.808,
+      "text": "know that became like a complicated relationship in its own like i loved learning the technique and things like that but i didn't function so well with like structure and lessons became",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 322.808,
+      "endSec": 323.008,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 323.008,
+      "endSec": 337.832,
+      "text": "this sort of anxious thing about performance rather than about freely creating and i so i think i always latched on to well this feels like more of an escape and it's more collaborative you know so that that part of it i think was always you Was always there for sure.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 338.082,
+      "endSec": 346.132,
+      "text": "yes and I think it's funny when when I don't know the modern way of teaching classical which already sounds like an oxymoron is like so performance focused when",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 346.132,
+      "endSec": 346.532,
+      "text": "Yeah.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 346.532,
+      "endSec": 364.272,
+      "text": "like if you look at like Bach and stuff these dudes improvise like Mozart improvised like they they were they were players and they would write kind of more like the way the jazz players do today that's kind of how they would do like Bach would sit down at the organ and play his tune but then like go off and do do some exploration and come back back back to the head like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 364.272,
+      "endSec": 365.822,
+      "text": "yeah i mean totally totally",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 365.822,
+      "endSec": 366.222,
+      "text": "built in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 366.222,
+      "endSec": 366.472,
+      "text": "yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 366.472,
+      "endSec": 366.772,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 366.772,
+      "endSec": 367.022,
+      "text": "i",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 367.022,
+      "endSec": 372.872,
+      "text": "we don't we don't really teach it that way anymore and and i think that i think that i don't know your instincts were right yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 372.872,
+      "endSec": 393.386,
+      "text": "mean i don't know listen i think it's a great thing for some people like there's obviously a balance no matter how far you are along in what part of music or really anything you're doing there's a balance between like your craft and your technical ability and then like some a totally different uh skill set which is you know creativity i mean this works in anything anything not just like music i mean i",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 393.386,
+      "endSec": 393.786,
+      "text": "Yep,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 393.786,
+      "endSec": 405.43600000000004,
+      "text": "think yep, people who are great at decision making for large companies that can both understand how something works and then also you know think outside the box and be able to be at like 10 000 feet a little bit sometimes too and that's a hard",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 405.43600000000004,
+      "endSec": 405.586,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 405.586,
+      "endSec": 413.836,
+      "text": "thing to do inside your own brain is like a musician and a songwriter of course too because you have to sort of play both those roles sometimes in the same day you know so",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 413.836,
+      "endSec": 419.37,
+      "text": "Absolutely. And I'm moving between craft and creativity or intuition because,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 419.37,
+      "endSec": 419.92,
+      "text": "Right.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 419.92,
+      "endSec": 427.52000000000004,
+      "text": "yeah, this is super interesting interplay. And one can benefit the other. When you reach the end of your intuition, you can go back to your craft and vice versa.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 427.77000000000004,
+      "endSec": 436.024,
+      "text": "Yeah. Oh, I mean, totally. I think it's a good way to. I think when you're neglecting either of those things, and this is like a bit of a deeper thing,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 436.024,
+      "endSec": 458.83,
+      "text": "That's like good. then I That's what this think, pod's yeah, for. I think like then you sort of like get into trouble and you lose inspiration, you can lose like forward motion. So I think like always trying to be learning and improving things, at least I find that to be some of the most inspiring stuff, like just watching other people who I really respect work or whatever it might be even watching like like tutorials like all",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 458.83,
+      "endSec": 459.08,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 459.08,
+      "endSec": 479.78,
+      "text": "the time i'm always trying to like learn different ways to look at things and stuff like that so that i can then be free but then also taking time away from music taking going outside you know i mean doing stuff like that to just sort of like you know be away from it enough and like be able to have some perspective on everything that you're doing is i think also equally important",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 480.33,
+      "endSec": 481.17999999999995,
+      "text": "I like that a lot.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 481.684,
+      "endSec": 485.23400000000004,
+      "text": "Yeah. Um, on that, on that. So I'm a, I'm a distance runner. Yeah, I don't there you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 485.23400000000004,
+      "endSec": 488.134,
+      "text": "know go. if you're a, you're a, you're an endurance athlete as well. Cycling, right?",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 488.134,
+      "endSec": 493.53400000000005,
+      "text": "Yes, exactly. I think I don't that this think anyone's ever called me an endurance athlete, but I like that.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 495.252,
+      "endSec": 499.252,
+      "text": "Well, I like that phraseology because it relates really well to music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 499.252,
+      "endSec": 499.302,
+      "text": "yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 499.302,
+      "endSec": 499.752,
+      "text": "Music",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 499.752,
+      "endSec": 499.902,
+      "text": "well",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 499.902,
+      "endSec": 502.652,
+      "text": "is an endurance athletic activity",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 502.652,
+      "endSec": 502.902,
+      "text": "i",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 502.902,
+      "endSec": 502.952,
+      "text": "as",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 502.952,
+      "endSec": 503.502,
+      "text": "mean",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 503.502,
+      "endSec": 503.752,
+      "text": "well.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 503.752,
+      "endSec": 523.652,
+      "text": "i think there's the thing about i don't know if you feel this way but like i have no fucking control over whether or not i'm going to get a good day or a bad day uh like writing i mean i've been in rooms with people who uh like just incredible rooms and we've gotten terrible songs i mean it happens all the time and and i think you know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 524.276,
+      "endSec": 535.776,
+      "text": "there's something about just like showing up every day and just like being there and like making time to do it that's like the important metric to watch and i feel that way about cycling too or running",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 535.776,
+      "endSec": 552.7719999999999,
+      "text": "Yeah, any endurance sport is like some days you're gonna have good days and some days you're gonna have bad days you just get out there and train you just get out there and run and like just see what happens you have no idea how you're gonna feel 15 minutes into the thing versus how you felt when you started and that can totally be true with music too You know,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 552.7719999999999,
+      "endSec": 553.5219999999999,
+      "text": "Absolutely. I don't know. Yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 553.872,
+      "endSec": 561.432,
+      "text": "And in the same way, like you could like. i i just did a i did a 16 miler i haven't done that in like a year i'm training for chicago marathon um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 561.432,
+      "endSec": 562.032,
+      "text": "Nice. Great marathon.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 562.032,
+      "endSec": 562.432,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 562.432,
+      "endSec": 562.932,
+      "text": "Great marathon.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 562.932,
+      "endSec": 584.52,
+      "text": "super stoked and it's actually a flat one which is a first for me uh so um but i got my ass kicked i i i like i'm like oh i'm a good runner i've done multiple marathons whatever and i just absolutely hit the wall and it broke me and it was that was that feeling of like what am i doing why did i pick such a stupid activity and then yesterday ran a tempo i'm like i feel great Feel great like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 584.52,
+      "endSec": 585.52,
+      "text": "yeah i mean it",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 585.52,
+      "endSec": 585.72,
+      "text": "this rocks",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 585.72,
+      "endSec": 607.87,
+      "text": "it really is just like music in so many ways because like you can have all the hits in the world or successful songs or feel really accomplished one day and then just have like two weeks of just how what is happening like making just the most garbage stuff and it just you just have no control over it so you just have to laugh at it and try to move on and keep keep writing keep working you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 607.87,
+      "endSec": 608.42,
+      "text": "And that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 608.42,
+      "endSec": 608.52,
+      "text": "know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 608.52,
+      "endSec": 610.0699999999999,
+      "text": "the stuff that people on the outside don't see",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 610.356,
+      "endSec": 629.006,
+      "text": "Oh, it's yeah. like instagram and stuff you know like you think that i i i tell i tell mixing clients this often too is like hey man don't compare my mix necessarily to that guy's master it's like this is the first mix like we're working on it we're getting there it's like it's not a one-to-one apple to apple kind of comparison like it's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 629.006,
+      "endSec": 635.256,
+      "text": "Yeah, no, I mean, a process I think, you know, I don't know about you, but like, I probably bat like.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 636.052,
+      "endSec": 642.152,
+      "text": "i don't know one out of every 30 or 40 songs is good you know what i mean like i think i'm really proud of like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 642.152,
+      "endSec": 661.5020000000001,
+      "text": "Yeah, totally. granted there's great ideas and stuff in there and but the thing is i think you sort of almost have to work through all the puzzles of like and sort of fail at them in order to like get to anything good ever anyways so there's there's learning in all of it even if it feels like just soul crushing after a few days of like not doing well in the studio you know um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 661.5020000000001,
+      "endSec": 672.2220000000001,
+      "text": "Totally. Yeah, just remembering that it'll come and trying, I try not to control it, you know, there are certain things you can do, but I think the less you try to control it, the better off you are, you know.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 672.2220000000001,
+      "endSec": 692.1519999999999,
+      "text": "I'm curious about that process. So say you've been working on a few, it's not quite coming. How do you rinse and repeat? How do you re-approach that moment and say, okay, no, let's attack this kind of idea in a different way or let's switch up the chords, let's switch up the form. What's your process to like? Keep going.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 692.252,
+      "endSec": 704.852,
+      "text": "I Keep mean, to that so next level. I think this changes all the time and it's evolving all the time. So like. I guess that's a good question. I think I think sometimes even in the course of one session, you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 704.852,
+      "endSec": 724.852,
+      "text": "Mm hmm. can do this mostly by a not being too precious about any one idea and like not and it's like sort of this mentality of like not editing while you're creating. So it's just sort of like you've got to just get these ideas out. You got to like get stuff down before you can decide if it's good or bad anyway. So I",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 724.852,
+      "endSec": 735.952,
+      "text": "Yeah. don't know. I feel like If you've been struggling, the best thing to do sometimes is number one, take a break for 15 minutes. You know what I mean? Like that's the main thing. Like go outside, change the environment.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 736.852,
+      "endSec": 754.452,
+      "text": "I think if things aren't coming like at least to get like a good framework that everyone's really excited about pretty quickly, it's almost always better to pivot and just switch gears, switch topics, start something completely new at a different tempo. I can't remember who I got this from. It was probably Mike Karen or something like that.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 754.452,
+      "endSec": 781.238,
+      "text": "that but um that like the second idea of the day is typically better than the first idea of the day especially if you're working with new people I feel like just getting the cobwebs off and getting comfortable with one another and like sort of like getting the ball really rolling is its own thing and it's really rare that the first idea is going to be the best one I think once people have kind of gotten their nerves off and we can all laugh and be like that was fucking terrible then like you know you can break and then",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 781.172,
+      "endSec": 788.772,
+      "text": "And then start something with like no pretense, like oftentimes, Yeah. even if we're writing for a specific artist or specific brief or the artist is in the room and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 788.772,
+      "endSec": 800.572,
+      "text": "Mm-hmm. they're very passionate about a concept, sometimes like the random second idea you have that is coming from totally left field is going to be the winner or third idea. So.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 800.8720000000001,
+      "endSec": 811.066,
+      "text": "Yeah. that I think in a in like is one way that you can sort of like get through things is sort of just kind of not be afraid to start again start something new um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 811.066,
+      "endSec": 816.116,
+      "text": "Mm-hmm. and I think another thing that I do this is like more of a big picture thing is",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 816.116,
+      "endSec": 832.356,
+      "text": "Yeah. um you know try to find balanced time for like aimless creativity i'm trying to do this more now where there's no purpose to like what i'm doing like if it's like sit down at the guitar or the piano or something in my house even and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 833.172,
+      "endSec": 859.272,
+      "text": "just sit for 30 or 40 minutes and play for no reason don't think about trying to record these ideas don't think about any of that like and just throw it away I mean just getting like the creative juices kind of like making it not attached to any sort of goal or any sort of anything else just to like abstractly make things up I think is a great way to get your mind out of these patterns that we get ourselves into or sort of refresh yourself",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 863.5768706666667,
+      "endSec": 877.8008706666667,
+      "text": "yeah i i so resonate with that last bit because you know i voice not on voice not on my phone but i a lot of them are not for the purpose of actually turning them into a song a lot of them A lot of them are just like the stupidest thing I could think of right there. Just like a dumb.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 877.8008706666667,
+      "endSec": 896.1268706666667,
+      "text": "lyric collection or I'm sitting in traffic losing my mind and I'm just going to record it just so that I have this weird thing and every once in a while one of those little nuggets turns into like a seed of a song but it gets me in the process of I'm in the shower I'm writing something and I always try to write at least one awful thing a day and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 896.1268706666667,
+      "endSec": 896.6268706666667,
+      "text": "yeah that's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 896.6268706666667,
+      "endSec": 896.9768706666667,
+      "text": "I've always",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 896.9768706666667,
+      "endSec": 897.6768706666667,
+      "text": "great that's a great tool",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 897.6768706666667,
+      "endSec": 897.8768706666667,
+      "text": "had that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 897.8768706666667,
+      "endSec": 897.9268706666667,
+      "text": "people",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 897.9268706666667,
+      "endSec": 898.2268706666667,
+      "text": "bad",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 898.2268706666667,
+      "endSec": 898.3268706666667,
+      "text": "people",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 898.3268706666667,
+      "endSec": 898.5768706666667,
+      "text": "idea",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 898.5768706666667,
+      "endSec": 907.0548706666667,
+      "text": "love doing like that sort of like let's intentionally write a bad song for 10 minutes you know what i mean like it again it's a thing that i think takes the pressure off um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 907.0548706666667,
+      "endSec": 907.2048706666667,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 907.2048706666667,
+      "endSec": 907.5048706666666,
+      "text": "because",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 907.5048706666666,
+      "endSec": 907.6048706666667,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 907.6048706666667,
+      "endSec": 931.1048706666667,
+      "text": "I think you know if you're a professional songwriter or producer or whatever like there is an inevitability to like the idea that you know you're going to have pressure to create things or to control success or control like okay well if I catalog all these ideas and I'm super organized and I go through them and I have this like process and I think that might work for some people but for me I'm already so",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 931.7728706666667,
+      "endSec": 943.2228706666667,
+      "text": "sort of like analytical and and judgy in certain ways and self-critical that um and i think this is true for a lot of people the best thing that i can do is just focus on um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 944.2528706666667,
+      "endSec": 957.1528706666667,
+      "text": "finding ways to take the pressure off and like remove the expectation piece so that I can just make a lot of stuff first and then let that like analytical instinct in later on and not try to control the process you know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 957.4028706666667,
+      "endSec": 973.2908706666667,
+      "text": "exactly and i love that i love that perspective too of make the thing and then assess the thing and then do it again um like separating the the critic but not abolishing the critic like still Well, making them important, but not necessarily completely in the moment.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 973.2908706666667,
+      "endSec": 975.8408706666667,
+      "text": "Yeah, I think that's almost impossible to do like there",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 975.8408706666667,
+      "endSec": 976.2408706666668,
+      "text": "Yeah, for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 976.2408706666668,
+      "endSec": 976.4408706666667,
+      "text": "are certainly",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 976.4408706666667,
+      "endSec": 976.5408706666667,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 976.5408706666667,
+      "endSec": 980.7908706666667,
+      "text": "there are people where their balance is going to be a little different like I know certain people are",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 982.6528706666667,
+      "endSec": 1009.7528706666667,
+      "text": "like uh irrationally overconfident which i almost wish that i had that you know what i mean like this sort of like uh i don't know dj khaled vibe where you're just like dude you are just insanely confident for no fucking reason but it totally works for you that which is amazing like i i wish i had more of that sometimes but um yeah like those people certainly are are you know maybe more at danger of having to remember to judge themselves but like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1009.7888706666668,
+      "endSec": 1009.7888706666668,
+      "text": "Honestly,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1009.7888706666668,
+      "endSec": 1009.9888706666667,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1009.9888706666667,
+      "endSec": 1018.5388706666668,
+      "text": "I'd rather err on that side of things, of overconfidence, than I would like being crippled by fear of failure or something like that, you know?",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1018.9388706666667,
+      "endSec": 1035.1388706666667,
+      "text": "On this point, I'm curious what you would do in a session like this, because I've been in a few of these where the ideas are flowing, the song's coming along, but there's a writer in the room that doesn't really believe in editing. They believe like first pass, those are the lyrics, everything's in stone.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1035.1388706666667,
+      "endSec": 1053.6508706666666,
+      "text": "And that's hard for me to work with because I like to get stuff done and then let's go back and tweak some things and reassess. Maybe we'll sing it and realize these syllables don't hit. But some other writers will be like, no, as we're going, we are editing and we are getting each line perfect. Have you been in that situation? How would you navigate that?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1053.6508706666666,
+      "endSec": 1064.8248706666668,
+      "text": "I mean, I think... i guess it really like isn't something that if you don't have if it's a session you're already in you don't have control over the room and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1064.8248706666668,
+      "endSec": 1065.1248706666668,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1065.1248706666668,
+      "endSec": 1082.8248706666668,
+      "text": "like you know these are things that i think you try to ideally pay attention to um for future sessions where like if you know certain writers work well with other writers that have similar tendencies and and complement each other well then of course you try to put those people together um and uh but if you if you can't in that situation i think you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1082.8488706666667,
+      "endSec": 1092.9988706666668,
+      "text": "The best thing to do is just like, I don't know, I'm a believer that like I try to be as hands off as possible until as late as possible just to see",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1092.9988706666668,
+      "endSec": 1093.1488706666667,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1093.1488706666667,
+      "endSec": 1093.4988706666668,
+      "text": "like how",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1093.4988706666668,
+      "endSec": 1094.1488706666667,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1094.1488706666667,
+      "endSec": 1115.2268706666666,
+      "text": "things can go like naturally without, you know, me having to sort of like direct the flow of the session. So if somebody's I think typically the faster moving person usually wins and that's fine. I'm cool with that. And then I think maybe if you're noticing the other person wants to go back and edit, then maybe I give them a little bit of support later on and say, hey, you know,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1115.2268706666666,
+      "endSec": 1115.2768706666666,
+      "text": "For",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1115.2768706666666,
+      "endSec": 1115.3268706666668,
+      "text": "what",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1115.3268706666668,
+      "endSec": 1115.5268706666666,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1115.5268706666666,
+      "endSec": 1132.1508706666668,
+      "text": "do you guys think about this lyric or this lyric or does anyone have any thoughts? Like sort of make it just an open conversation so that that person has their time to sort of get in there too and sort of and then, you know. we'll judge the ideas together because at the end of the day you want the best possible product everybody's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1132.1508706666668,
+      "endSec": 1132.3508706666667,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.3508706666667,
+      "endSec": 1134.8508706666667,
+      "text": "in it-hmm. for the same thing and you're supposed to fight over stuff like if",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1134.8508706666667,
+      "endSec": 1135.3008706666667,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1135.3008706666667,
+      "endSec": 1139.4008706666668,
+      "text": "it's a good song it's a good collaboration there should be some passion there like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1139.4008706666668,
+      "endSec": 1139.7508706666667,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1139.7508706666667,
+      "endSec": 1143.6508706666668,
+      "text": "the worst thing that can happen is for people to come in and just kind of not care that's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1143.6508706666668,
+      "endSec": 1144.1008706666667,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1144.1008706666667,
+      "endSec": 1153.4508706666668,
+      "text": "a waste of the day you know what i mean like it's you should care you should want it to be um the best that it possibly can be that day you know and also try to have some fun you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1153.4508706666668,
+      "endSec": 1153.5508706666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1153.5508706666667,
+      "endSec": 1154.1008706666667,
+      "text": "know what i mean like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1154.1008706666667,
+      "endSec": 1154.6008706666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1155.1188706666667,
+      "endSec": 1162.2188706666666,
+      "text": "it's still got to be fun i think 90 of the time it's a pleasant process writing the good ones you know like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1162.2188706666666,
+      "endSec": 1170.4188706666666,
+      "text": "Yeah. Yeah. I get it. Totally get it. What's the biggest session you ever done? Because I know I like,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1170.4188706666666,
+      "endSec": 1170.6188706666667,
+      "text": "in",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1170.6188706666667,
+      "endSec": 1170.6688706666666,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1170.6688706666666,
+      "endSec": 1172.3188706666667,
+      "text": "terms of number of people oh",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1172.3188706666667,
+      "endSec": 1172.7688706666668,
+      "text": "number of people.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1172.7688706666668,
+      "endSec": 1178.8348706666666,
+      "text": "that's a good question um I mean, like, so some of these like writing camp sessions,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1178.8348706666666,
+      "endSec": 1178.9348706666667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1178.9348706666667,
+      "endSec": 1190.2188706666666,
+      "text": "like there's the like sort of like the famous Warner Chapel who I'm published by right now there they do like this Vegas camp every year with like, I don't know, there's a hundred people there at a time um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1190.2188706666666,
+      "endSec": 1191.0188706666668,
+      "text": "what like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1191.0188706666668,
+      "endSec": 1193.5688706666667,
+      "text": "not in the not in one studio but like you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1193.5688706666667,
+      "endSec": 1193.7188706666666,
+      "text": "yeah but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1193.7188706666666,
+      "endSec": 1194.0188706666668,
+      "text": "know they're",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1194.0188706666668,
+      "endSec": 1194.8188706666667,
+      "text": "like in the other couches",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1194.8188706666667,
+      "endSec": 1216.1208706666666,
+      "text": "they're staying we stay at like a hotel in vegas and they stick send everybody out to sessions and i've definitely been in in sessions with like seven or eight people um like collaborating at one time um and then other people in the room like kind of hanging out like especially like i think in like a camp setting like that like a hip-hop session you'll have like three producers couple",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1216.1208706666666,
+      "endSec": 1216.4708706666668,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1216.4708706666668,
+      "endSec": 1216.6708706666668,
+      "text": "of writers",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1216.6708706666668,
+      "endSec": 1216.8208706666667,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1216.8208706666667,
+      "endSec": 1219.3208706666667,
+      "text": "and artists you know what i mean maybe two artists and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1219.3208706666667,
+      "endSec": 1219.9708706666668,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1219.9708706666668,
+      "endSec": 1240.3208706666667,
+      "text": "um those can be super fun because it's just if everyone's plugged in you're just jamming i mean like i'm like making a guitar lick over here and then passing it over this guy who's fucking it up a little bit and then somebody else is like taking that and doing some drums and then like all of a sudden we have a beat in seven minutes that someone's writing on and we're like off to the next beat and that's like that can be a really fun way to work for sure",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1240.8088706666667,
+      "endSec": 1241.8088706666667,
+      "text": "That sounds super fun.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1241.8088706666667,
+      "endSec": 1251.3588706666667,
+      "text": "I don't think sitting around writing like a like a folk like a you know like a piano song with eight people is probably gonna be that good but it's probably happened too I don't know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1251.6088706666667,
+      "endSec": 1259.6588706666666,
+      "text": "Yeah, no, and actually that's probably a question that some listeners would be having because they'll see, you know, they'll open up the credits and see a bunch of names.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1260.5088706666668,
+      "endSec": 1268.3168706666668,
+      "text": "Maybe can you explain kind of like how that works? So like you look at, I don't know. like Beyonce, just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1268.3168706666668,
+      "endSec": 1268.7668706666668,
+      "text": "Sure,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1268.7668706666668,
+      "endSec": 1269.0168706666668,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1269.0168706666668,
+      "endSec": 1269.2668706666668,
+      "text": "sure.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1269.2668706666668,
+      "endSec": 1269.4168706666667,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1269.4168706666667,
+      "endSec": 1269.5668706666668,
+      "text": "Or yeah,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1269.5668706666668,
+      "endSec": 1269.9668706666666,
+      "text": "you see.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1270.2168706666666,
+      "endSec": 1274.0168706666668,
+      "text": "I mean, I think there's a lot of artists that have different processes for how this all works.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1275.4668706666666,
+      "endSec": 1295.2168706666666,
+      "text": "You know, it can be you're in just different situations all the time, at least for me, like oftentimes, sometimes there'll be an artist in the room in the session and it'll be myself that artist myself that artist a couple of co writers, you know, sort of start off with maybe three, even in a situation where you have the artist in the room, and then, you know, we'll finish and I'll say, you know what?",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1295.2168706666666,
+      "endSec": 1311.3148706666666,
+      "text": "I have a friend who I'd love to collaborate on the production with here. It'd be perfect for this sort of production. So I pull him in and then there's an extra name on the list there as a writer because he's helped me with the track. And then, you know, that's one way that that happens. But I think for someone like Beyonce.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1311.3148706666666,
+      "endSec": 1333.3628706666666,
+      "text": "typically it's gonna probably go through the hands of a few different producers so what'll happen oftentimes is at least my experience in in having a record with Beyonce was I wrote that song with Diana Gordon and Kevin Costum in Miami it was just the three of us and we were sitting we wrote it on a guitar it was like almost like a country song and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1333.3628706666666,
+      "endSec": 1334.9128706666665,
+      "text": "yeah yeah totally I know this like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1334.9128706666665,
+      "endSec": 1343.5728706666666,
+      "text": "and so that sat on i think we definitely had her in mind when we wrote it was for album prior like it was",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1343.5728706666666,
+      "endSec": 1343.6228706666666,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1343.6228706666666,
+      "endSec": 1344.7728706666667,
+      "text": "two years before and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1344.7728706666667,
+      "endSec": 1345.4228706666668,
+      "text": "got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1345.4228706666668,
+      "endSec": 1346.1228706666666,
+      "text": "um it's sad",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1346.1228706666666,
+      "endSec": 1346.2728706666667,
+      "text": "this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1346.2728706666667,
+      "endSec": 1346.7728706666667,
+      "text": "on not",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1346.7728706666667,
+      "endSec": 1348.5728706666666,
+      "text": "you weren't even thinking like lemonade yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1348.5728706666666,
+      "endSec": 1350.6228706666666,
+      "text": "at all we didn't i didn't know i mean not at all",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1350.6228706666666,
+      "endSec": 1350.7228706666667,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1350.7228706666667,
+      "endSec": 1353.0728706666666,
+      "text": "um we had no idea that that was even being",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1353.0728706666666,
+      "endSec": 1353.7228706666667,
+      "text": "didn't know that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1353.7228706666667,
+      "endSec": 1368.6228706666666,
+      "text": "made i mean but anyway so diana um gordon had it on her laptop for like she was like that's one of my favorite songs like but we have no fucking idea what to do with it um and so like two years later i get a text message from her and she's like yo can you you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1368.4768706666669,
+      "endSec": 1383.7268706666669,
+      "text": "can you send me like you know the chords and like some other stuff from like basically right out the form and all that stuff for for uh daddy lessons and i said um yeah sure so i just sent it to her and then i got a call like maybe three months later and they were like um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1385.0048706666666,
+      "endSec": 1404.6548706666667,
+      "text": "so we can't really tell you uh if we're using the song or not but beyonce is gonna buy like the song anyways and so like you know you're gonna do a producer deal whatever and it may or may not be on this next thing that's coming out sometime in the near future so yeah so like then lemonade dropped and it was on there and the production was like way beefed up like they",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1404.6548706666667,
+      "endSec": 1404.7548706666666,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1404.7548706666666,
+      "endSec": 1412.3168706666668,
+      "text": "kept some of my guitar stuff but like i don't even know if it's me playing i think it got replayed even and they they hooked me up with a uh uh producer credit because they kept",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1412.3168706666668,
+      "endSec": 1412.4668706666666,
+      "text": "a Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1412.4668706666666,
+      "endSec": 1413.416870666667,
+      "text": "lot of the parts um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1413.416870666667,
+      "endSec": 1414.0168706666668,
+      "text": "Got it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.0168706666668,
+      "endSec": 1414.0668706666668,
+      "text": "but",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1414.0668706666668,
+      "endSec": 1414.4668706666666,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.4668706666666,
+      "endSec": 1428.0168706666668,
+      "text": "basically her band like replayed the song so um yeah like that one obviously she went in and edited a bunch she like rewrote a bunch of lyrics and like rewrote the whole bridge um and then uh",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1429.1488706666667,
+      "endSec": 1436.7488706666668,
+      "text": "obviously some other people that she works with ended up touching the production so that that probably added some names on there too i think that's a typical process is like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1436.7488706666668,
+      "endSec": 1437.2488706666668,
+      "text": "yeah that's it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1437.2488706666668,
+      "endSec": 1437.3488706666667,
+      "text": "right",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1437.3488706666667,
+      "endSec": 1437.5988706666667,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1437.5988706666667,
+      "endSec": 1450.6488706666667,
+      "text": "short answer is like you know you get a song to an artist they have a whole team that they like to make it their style and sort of help them you know rewrite some stuff or whatever to make it more personal and then that's how you end up with essentially two writing sessions worth of people on credits",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1451.1988706666666,
+      "endSec": 1466.4728706666667,
+      "text": "that makes a lot of sense that makes a lot of sense and that also makes sense why you know a song like that that feels very personal and and folk and country and like you know it feels like a writing session time you do in Nashville or Miami or whatever like around an acoustic guitar around a folk instrument you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.4728706666667,
+      "endSec": 1467.0728706666669,
+      "text": "yeah i mean",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1467.0728706666669,
+      "endSec": 1467.1728706666668,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1467.1728706666668,
+      "endSec": 1467.2728706666667,
+      "text": "i",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1467.2728706666667,
+      "endSec": 1467.4228706666668,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1467.4228706666668,
+      "endSec": 1478.7228706666667,
+      "text": "definitely definitely was not the brief that we had that day either it was just again that might have been like i think a second or third song thing like kevin called me and he was just like yo bring a guitar we want to do something different than we've been doing all day i said all right cool but um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1479.7408706666668,
+      "endSec": 1488.8908706666666,
+      "text": "yeah that was a crazy one and i i guess like when when diana had played it for beyonce she was just like damn like i really can relate to that like i need to have that song you know what i mean so it's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1488.8908706666666,
+      "endSec": 1489.7908706666667,
+      "text": "Yes, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1489.7908706666667,
+      "endSec": 1504.4408706666668,
+      "text": "crazy how music does that like you know so many shared experiences through people who you know seemingly would be so different you know what i mean i that's obviously a very broad simple statement but i think it's true",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1504.6408706666666,
+      "endSec": 1513.5928706666668,
+      "text": "But it's profound at the same time. It's like, you know. that there's that's a reason why we have hits and stuff is it it taps into like a cultural consciousness",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1513.7928706666667,
+      "endSec": 1516.0428706666667,
+      "text": "yeah yeah i guess yeah no",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1516.0428706666667,
+      "endSec": 1518.9928706666667,
+      "text": "yeah not that i have hits i meant like the royals",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1518.9928706666667,
+      "endSec": 1534.1428706666666,
+      "text": "i mean well yeah sure no but i mean you know any music it doesn't matter if it's 10 people or 100 people or a billion people like you know i think that's that's what's cool about right now in music is for artists i think if you can find",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1535.1008706666667,
+      "endSec": 1552.0508706666667,
+      "text": "you know your little small group of like passionate fans that really love you you can make a career out of this it doesn't it's not either like you're Beyonce or you're nothing you know what I mean like there is like this at least for artists like a middle class that sort of exists now that I think hasn't existed for a long time",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1552.4508706666666,
+      "endSec": 1568.8768706666667,
+      "text": "totally totally and i and i i like i like that there are more fans that are adapting that too that's part of the reason why i wanted to do this podcast so that the people that want to like get heavier into the process understand the nuts and bolts not necessarily even if they wanted want to do it just to like get the behind the scenes like the dvds and stuff and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1568.8768706666667,
+      "endSec": 1569.2768706666666,
+      "text": "i mean",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1569.2768706666666,
+      "endSec": 1569.4268706666667,
+      "text": "you're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1569.4268706666667,
+      "endSec": 1569.4768706666669,
+      "text": "yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1569.4768706666669,
+      "endSec": 1572.4268706666667,
+      "text": "like i know the lord of the rings better now because i watched the extended right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1572.4268706666667,
+      "endSec": 1578.0768706666668,
+      "text": "like i can't drive an f1 car and i never will but i still like watching drive and survive you know that's exactly pretty cool totally",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1578.0768706666668,
+      "endSec": 1586.0268706666666,
+      "text": "it makes you appreciate the the races more because you're like now i understand the personalities and the teams and what all goes into this and yeah changes it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1586.0268706666666,
+      "endSec": 1596.5948706666668,
+      "text": "yeah i mean definitely and i think you know i'm not sure that i would wish upon any normal person like learning how to listen to music as critically as maybe you or i do",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1596.5948706666668,
+      "endSec": 1596.6948706666667,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1596.6948706666667,
+      "endSec": 1597.1448706666665,
+      "text": "like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1597.1448706666665,
+      "endSec": 1597.3948706666665,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1597.3948706666665,
+      "endSec": 1597.5448706666666,
+      "text": "just",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1597.5448706666666,
+      "endSec": 1597.6948706666667,
+      "text": "don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1597.6948706666667,
+      "endSec": 1597.8448706666668,
+      "text": "like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1597.8448706666668,
+      "endSec": 1597.9448706666667,
+      "text": "wish that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1597.9448706666667,
+      "endSec": 1598.1448706666665,
+      "text": "breaking",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1598.1448706666665,
+      "endSec": 1598.2448706666667,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1598.2448706666667,
+      "endSec": 1599.8948706666665,
+      "text": "all the parts down and everything you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1599.8948706666665,
+      "endSec": 1600.2448706666667,
+      "text": "no yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1600.2448706666667,
+      "endSec": 1609.2448706666667,
+      "text": "know and not having trouble enjoying things as like a full just like wonder wonderment type experience but like 10 of that is nice i think to have you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1609.2448706666667,
+      "endSec": 1609.3448706666668,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1609.3448706666668,
+      "endSec": 1610.1448706666665,
+      "text": "know a little bit more context",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1610.1448706666665,
+      "endSec": 1616.9788706666668,
+      "text": "i actually i kind of had an existential crisis for a little while like when when my ears changed finished to like music school years i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1616.9788706666668,
+      "endSec": 1617.2788706666665,
+      "text": "yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1617.2788706666665,
+      "endSec": 1627.7288706666668,
+      "text": "was like i don't like music as much anymore because like i hear all the parts and how they all interlocked and i'm thinking all the time i've kind of i've gotten to the other end of that but there were there was like there were a couple years in there that was they were scary",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1628.1788706666666,
+      "endSec": 1636.0288706666665,
+      "text": "i mean i think they tell you like you learn these rules and then you're supposed to forget them you know what i mean like i think that that's something people say um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1636.8928706666666,
+      "endSec": 1643.6928706666667,
+      "text": "and uh yeah like it took me a long time to forget all the rules i still feel like i know too many of them i don't want them you know sure",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1643.6928706666667,
+      "endSec": 1651.4928706666667,
+      "text": "Totally. Actually, I want to talk to you, I guess, about my favorite songwriting rule, songwriting form.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1652.0928706666668,
+      "endSec": 1652.4428706666667,
+      "text": "Okay.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1652.5428706666667,
+      "endSec": 1679.7928706666667,
+      "text": "I've been noticing some really interesting trends in songwriting form Yeah. and I'm just curious about like how you how you approach a tune and obviously this can change midstream I do this all the time where like oh I'm gonna move the bridge over here instead or I'm gonna take away this first pre-chorus but leave in leave in a second pre-chorus but like the pacing of the song and like going to the different sections curious like how your your thought process of that has maybe evolved like I know that like Max Martin's got like his thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1679.9328706666665,
+      "endSec": 1694.2828706666667,
+      "text": "thing he's got like a certain way that he he wants to like pace out a tune but i'm just i'm just curious like do you think about form or do you kind of like let it flow or how do you interact with like that specific technique based bit of songwriting",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1694.2828706666667,
+      "endSec": 1702.9748706666667,
+      "text": "Well, I mean, again, I think it's a thing where. i used to worry about it a lot more than i do now um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1702.9748706666667,
+      "endSec": 1703.2748706666666,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1703.2748706666666,
+      "endSec": 1709.0248706666666,
+      "text": "like you know i think when you're it's important to learn like the shit that's worked forever in like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1709.0248706666666,
+      "endSec": 1709.2248706666667,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1709.2248706666667,
+      "endSec": 1728.8248706666668,
+      "text": "in your medium like i always tell people like you know if you if you want the song to be for a specific medium like if you want it to be pop music if you want it to be then don't make it eight minutes long and don't make like the chorus come in at four minutes you know what i mean like but if you want to just make a piece of art then that's awesome do that like radiohead has songs that are crazy",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1711.2537413333334,
+      "endSec": 1730.5037413333334,
+      "text": "always tell people like you know if you if you want the song to be for a specific medium like if you want it to be pop music if you want it to be then don't make it eight minutes long and don't make like the chorus come in at four minutes you know what i mean like but if you want to just make a piece of art then that's awesome do that like radiohead has songs that are crazy like that that are amazing but like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1730.6217413333334,
+      "endSec": 1730.6217413333334,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1730.6217413333334,
+      "endSec": 1752.7217413333333,
+      "text": "i'm not sure that they work today on like pop whatever radio but who cares like it just depends on what you're trying to accomplish so i think you know if you're trying to make a pop song there's certain things that you know work or are working better now than they were before um and you know you try to pay attention to like the trends and so so you know stay",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1754.0137413333334,
+      "endSec": 1759.4637413333335,
+      "text": "to stay like to make sure that whatever you're making sort of can fit loosely in this mold of stuff right um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1759.4637413333335,
+      "endSec": 1759.5137413333334,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1759.5137413333334,
+      "endSec": 1760.0137413333334,
+      "text": "so",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1760.0137413333334,
+      "endSec": 1760.2137413333335,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1760.2137413333335,
+      "endSec": 1779.6637413333333,
+      "text": "i do pay attention to that but uh yeah there's no like rules to it i don't think you know it's not like i'm i mean maybe like six years ago or 10 years ago you'd be like oh if your chorus hasn't come in by 38 seconds and you know you're not cutting the second half of your uh second pre-chorus then this isn't a correct pop song but i don't think that really applies anymore",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1780.1577413333334,
+      "endSec": 1786.7577413333333,
+      "text": "I agree. I agree. I mean, it's also interesting to look at the ways that song form changed from like, you know, Beatles, Beach",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1786.7577413333333,
+      "endSec": 1787.0577413333333,
+      "text": "totally",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1787.0577413333333,
+      "endSec": 1802.2577413333333,
+      "text": "Boys era, like traditional more AABA kind of song form like yesterday, like a good example of kind of a weirder form of that to, you know, what it is today with like, I kissed a girl or something like that on kind of the Yeah, other.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1802.2577413333333,
+      "endSec": 1806.0577413333333,
+      "text": "I think that that almost has run its course in some ways too like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1806.0577413333333,
+      "endSec": 1806.2077413333334,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1806.2077413333334,
+      "endSec": 1806.4077413333334,
+      "text": "even",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1806.4077413333334,
+      "endSec": 1806.5077413333333,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1806.5077413333333,
+      "endSec": 1818.0597413333335,
+      "text": "like modern like pop pop songs like yeah of course they have like formats but they're i don't think it's quite as um like syntax oriented um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1818.0597413333335,
+      "endSec": 1818.4097413333334,
+      "text": "Agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1818.4097413333334,
+      "endSec": 1818.7597413333333,
+      "text": "i actually",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1818.7597413333333,
+      "endSec": 1819.0097413333333,
+      "text": "Agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1819.0097413333333,
+      "endSec": 1836.2757413333334,
+      "text": "think that the biggest songs now are the ones that tend to um or the ones that people feel like are classic tend to sort of step outside the box and refer to periods like that beatles beach boys period um almost like directly you know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1836.2757413333334,
+      "endSec": 1836.3257413333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1836.3257413333333,
+      "endSec": 1854.3257413333333,
+      "text": "what i mean and so it feels like a renewed sort of thing because everything is cyclical trends come and go you know people get tired of 128 to 135 dance music after a while and then they want to hear something slower and then you know a couple years later they you know they want to party again so i",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1854.3257413333333,
+      "endSec": 1854.6757413333335,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1854.6757413333335,
+      "endSec": 1869.3897413333334,
+      "text": "mean it's it's it's it's sort of like and i'm trying to like fit into that too much i think he's a you're chasing your own tail i think you just make what you make and and you just try to be um like loosely aware of what works and doesn't work you know yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1869.3897413333334,
+      "endSec": 1878.3897413333334,
+      "text": "yeah that's a great point it's a great point and i agree with you in terms of the overly syntactical like um i think artists like remy wolf is a good example of somebody that kind of just like has hooks",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1878.3897413333334,
+      "endSec": 1879.5897413333334,
+      "text": "she's so sick so",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1879.5897413333334,
+      "endSec": 1880.6897413333334,
+      "text": "she's so sick yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1880.6897413333334,
+      "endSec": 1881.4897413333333,
+      "text": "sick yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1883.1977413333334,
+      "endSec": 1892.2977413333333,
+      "text": "it's refreshing i don't know it's nice to like not and not have to like think as like squarely like this is the chorus it's just like here's another hook and here's an even better hook",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1892.2977413333333,
+      "endSec": 1892.4977413333334,
+      "text": "yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1892.4977413333334,
+      "endSec": 1892.6477413333334,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1892.6477413333334,
+      "endSec": 1892.9477413333334,
+      "text": "just like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1892.9477413333334,
+      "endSec": 1893.5977413333335,
+      "text": "then like here's one more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1893.5977413333335,
+      "endSec": 1895.5977413333335,
+      "text": "just like write cool shit right just",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1895.5977413333335,
+      "endSec": 1896.7477413333334,
+      "text": "yeah right exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1896.7477413333334,
+      "endSec": 1899.5977413333335,
+      "text": "like do cool stuff and make it sound good",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1900.2857413333334,
+      "endSec": 1900.3357413333333,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1900.3357413333333,
+      "endSec": 1900.8357413333333,
+      "text": "Yeah, that's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1900.8357413333333,
+      "endSec": 1901.2357413333334,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1901.2357413333334,
+      "endSec": 1901.8857413333335,
+      "text": "the job.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1901.8857413333335,
+      "endSec": 1902.1857413333335,
+      "text": "the job.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1902.1857413333335,
+      "endSec": 1903.1357413333335,
+      "text": "That's the gig.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1903.5857413333333,
+      "endSec": 1915.1357413333335,
+      "text": "There's your golden nugget, everybody. One of the things that I've been maybe falling too prey to right now, but if I don't have a good enough second verse idea, I just don't.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1915.7417413333333,
+      "endSec": 1916.2917413333334,
+      "text": "you just don't",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1916.2917413333334,
+      "endSec": 1916.5417413333334,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1916.5417413333334,
+      "endSec": 1917.5417413333334,
+      "text": "do the second you don't write it",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1917.5417413333334,
+      "endSec": 1931.8417413333334,
+      "text": "don't do the second verse you're like i do either like a new section or variation on the second verse turn it into an instrumental but i've just like i i i can't bring myself to write a crappy second verse anymore i just can't it has to be good or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1931.8417413333334,
+      "endSec": 1932.4917413333333,
+      "text": "yeah well what's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1932.4917413333333,
+      "endSec": 1932.6417413333334,
+      "text": "it has",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1932.6417413333334,
+      "endSec": 1932.7917413333334,
+      "text": "the point",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1932.7917413333334,
+      "endSec": 1932.9917413333333,
+      "text": "to change",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1932.9917413333333,
+      "endSec": 1943.6417413333334,
+      "text": "yeah i mean to be fair like yeah if you're not absolutely thrilled with something by the end of the first chorus you probably probably don't need to write the second verse at all you can just write something new",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1943.8377413333333,
+      "endSec": 1944.4877413333334,
+      "text": "Oh, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1944.4877413333334,
+      "endSec": 1945.0377413333333,
+      "text": "you know what i mean",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1945.0377413333333,
+      "endSec": 1956.8377413333333,
+      "text": "But sometimes it just feels like, okay, I said it. What else am I going to say? It's like, oh, you know, you could do the Nashville thing and change perspective or change time period or whatever. It's like, or you just don't do it and do a different hook.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1956.8377413333333,
+      "endSec": 1959.1377413333335,
+      "text": "sure yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1959.1377413333335,
+      "endSec": 1959.3377413333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1959.3377413333333,
+      "endSec": 1959.9377413333334,
+      "text": "no",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1959.9377413333334,
+      "endSec": 1961.8377413333333,
+      "text": "I'm bringing my chaos into this conversation too much.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1961.8377413333333,
+      "endSec": 1964.9877413333334,
+      "text": "no i like it i like it i like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1964.9877413333334,
+      "endSec": 1965.4377413333334,
+      "text": "I'm curious,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1965.4377413333334,
+      "endSec": 1966.0377413333333,
+      "text": "energy is good",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1966.0377413333333,
+      "endSec": 1970.8297413333335,
+      "text": "talking Nashville, the Hunter Hayes song that you just . you just uh worked on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1970.8297413333335,
+      "endSec": 1971.0297413333333,
+      "text": "Yeah.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 1971.0297413333333,
+      "endSec": 1980.5797413333335,
+      "text": "sober i'm curious curious how that goes um you know country artist how did how was that process were you pitching the tune was that through through warren chapel like how did that how did that come about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1980.5797413333335,
+      "endSec": 2007.4697413333333,
+      "text": "Let me think about that. I think. yeah i think uh that was something that uh came through my yeah through warner um hunter had just i think moved or was in the process of like moving either full-time or part-time to la and was looking for some like new people to collaborate with um that had a little bit different perspective i think he wanted to move a little bit away from like just being seen strictly as like a nashville country guy",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2007.4697413333333,
+      "endSec": 2008.2197413333333,
+      "text": "Oh, for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2008.2197413333333,
+      "endSec": 2008.3197413333332,
+      "text": "um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2008.3197413333332,
+      "endSec": 2008.6697413333334,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2008.6697413333334,
+      "endSec": 2011.0697413333335,
+      "text": "and so um that's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2011.0697413333335,
+      "endSec": 2011.3197413333335,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2011.3197413333335,
+      "endSec": 2037.7697413333335,
+      "text": "great we wrote that one. I think we did maybe four or five days spread out over a couple of months with Hunter. It was myself, my friend Aaron Zuckerman, who I collaborate and co-produce with quite a bit. And Rolo Spreckley is an amazing artist and writer signed to Atlantic or APG. And yeah, so it was the three of us and Hunter. And we just one of the songs that we wrote was was that one.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2037.7697413333335,
+      "endSec": 2066.071741333333,
+      "text": "one um and then i think it went through a few different iterations of production some i think was more uh like program sounding some of it the latest version is almost all hunter playing so he he really took took that to the finish line production wise um and so yeah it was it was a fun process to do something a little bit more live sounding and a little bit more like just like leave it in the hands of the artist to sort of do his thing to finish which was which was cool",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2066.013741333333,
+      "endSec": 2066.1137413333336,
+      "text": "Cool.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2066.513741333333,
+      "endSec": 2080.303741333333,
+      "text": "That is cool. And it's cool to be, I don't know, part of that. kind of crossroads of that that artist career where they're saying like I want to evolve in this way and then like you can kind of help them you know explore different parts of their sound different parts of their personality",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2080.303741333333,
+      "endSec": 2097.553741333333,
+      "text": "yeah i mean he's such a nice guy and like was so easy to collaborate with and like it's so generous and open um like with us just from the beginning which is so nice and i think one of the things that makes any artist really great to work with is just he has a he has a very specific",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2098.5577413333335,
+      "endSec": 2122.1077413333333,
+      "text": "perspective and he really knows what he's trying to accomplish or at least the feeling that he's trying to achieve and so when you have some sort of north star in that way i think as an artist it's really powerful because then the people around you can can really figure out how to help you and and try to execute that vision or explore it with you rather than you know sometimes that's not so clear and so it was really nice for him he came in uh super prepared it was great",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2122.6577413333334,
+      "endSec": 2126.4817413333335,
+      "text": "Yeah, I mean, I feel like that's the number one thing that an artist needs is like This is like vision",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2126.5817413333334,
+      "endSec": 2145.1837413333333,
+      "text": "yeah no absolutely absolutely yeah and it's um it's it's it's more rare than i think um that i think a lot of people would would would guess like like a true like kind of uh big picture kind of vision for sure i mean",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2145.1837413333333,
+      "endSec": 2153.4337413333333,
+      "text": "and i and sometimes it exhausts sometimes people have vision for the first like record or two and then beyond that they're like i don't know where to evolve yet and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2153.4337413333333,
+      "endSec": 2153.6337413333335,
+      "text": "i think",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2153.6337413333335,
+      "endSec": 2153.6837413333333,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2153.6837413333333,
+      "endSec": 2153.7837413333336,
+      "text": "that's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2153.7837413333336,
+      "endSec": 2157.7837413333336,
+      "text": "it's natural right it is of course it is that's when you're that's when you run or take a long bike ride",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2157.7837413333336,
+      "endSec": 2168.7917413333334,
+      "text": "yeah man i mean i've never i've never been an artist so i just find it so impressive like just being able to negotiate all of these things and have it have it be so personal and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2168.7917413333334,
+      "endSec": 2169.0417413333334,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2169.0417413333334,
+      "endSec": 2178.7917413333334,
+      "text": "personal personal and like tied to your you know your identity and all that i mean i you know it's such a tough thing to do i have a lot of respect for for artists yeah",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2178.7917413333334,
+      "endSec": 2185.9417413333335,
+      "text": "totally and sometimes that's why uh you you know put on a stupid name like scoobert doobert and then uh it makes a little easier yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2185.9417413333335,
+      "endSec": 2190.341741333333,
+      "text": "yeah exactly yeah yeah then then then you can then you can have some room some",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2190.341741333333,
+      "endSec": 2190.3917413333334,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2190.3917413333334,
+      "endSec": 2190.7417413333333,
+      "text": "room to have",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2190.7417413333333,
+      "endSec": 2190.8917413333334,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2190.8917413333334,
+      "endSec": 2191.5417413333334,
+      "text": "fun you know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2191.5417413333334,
+      "endSec": 2195.9217413333336,
+      "text": "right right then i can write songs about shrimp burritos and nobody bats an",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2195.9217413333336,
+      "endSec": 2196.0217413333335,
+      "text": "There",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2196.0217413333335,
+      "endSec": 2196.2217413333333,
+      "text": "eye",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2196.2217413333333,
+      "endSec": 2198.3717413333334,
+      "text": "you go. Shrimp burrito sounds great.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2198.6217413333334,
+      "endSec": 2212.4717413333333,
+      "text": "they're pretty good man a lot of people that i i added that that was that was one of my like stupid shower songs and i was like i'm gonna i'm gonna track this one it was my birthday i'm like i'm gonna i'm just gonna spend my my morning recording this song that's really dumb um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2212.4717413333333,
+      "endSec": 2213.1717413333336,
+      "text": "Getting shrimp burritos.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2213.1717413333336,
+      "endSec": 2215.2217413333333,
+      "text": "getting shrimp burritos three-part harmony",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2215.2217413333333,
+      "endSec": 2215.4717413333333,
+      "text": "Let's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2215.4717413333333,
+      "endSec": 2223.513741333333,
+      "text": "on go. burrito um yeah it was great um um but yeah a lot of people reacted to that they're like ew shrimp burrito i'm like don't hate it it's delicious",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2224.1637413333333,
+      "endSec": 2225.9137413333333,
+      "text": "What's wrong with a shrimp burrito? Explain that",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2225.9137413333333,
+      "endSec": 2225.9637413333335,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2225.9637413333335,
+      "endSec": 2226.2137413333335,
+      "text": "one to me.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2226.2137413333335,
+      "endSec": 2233.6637413333333,
+      "text": "don't know i just think they don't they don't they like think of like you know burrito chicken or beef or something like that i i'm not i don't think that these are necessarily socal",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2233.6637413333333,
+      "endSec": 2234.3137413333334,
+      "text": "I mean, I think",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2234.3137413333334,
+      "endSec": 2237.2137413333335,
+      "text": "or miami natives that are used to different things in their burritos",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2237.2137413333335,
+      "endSec": 2240.1137413333336,
+      "text": "people just need to expand their burrito horizons, you know?",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2240.1137413333336,
+      "endSec": 2240.1637413333333,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2240.1637413333333,
+      "endSec": 2248.3937413333333,
+      "text": "It's a beautiful burrito world out there. There's a veritable cornucopia of burrito options. Uh, anyway,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2249.3437413333336,
+      "endSec": 2250.3937413333333,
+      "text": "um okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2250.3937413333333,
+      "endSec": 2250.4937413333337,
+      "text": "sure.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2250.4937413333337,
+      "endSec": 2255.9937413333337,
+      "text": "i want to i want to ask you just one last one last kind of thing it might it might span out for a bit because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2255.9937413333337,
+      "endSec": 2256.3437413333336,
+      "text": "Yeah, because I",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2256.3437413333336,
+      "endSec": 2256.4437413333335,
+      "text": "we've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2256.4437413333335,
+      "endSec": 2256.6437413333333,
+      "text": "can, if",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2256.6437413333333,
+      "endSec": 2256.7937413333334,
+      "text": "been talking",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2256.7937413333334,
+      "endSec": 2257.0937413333336,
+      "text": "you can a tell,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2257.0937413333336,
+      "endSec": 2257.2437413333337,
+      "text": "lot we've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2257.2437413333337,
+      "endSec": 2257.4437413333335,
+      "text": "I can talk",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2257.4437413333335,
+      "endSec": 2257.5937413333336,
+      "text": "been talking",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2257.5937413333336,
+      "endSec": 2257.7937413333334,
+      "text": "to a",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2257.7937413333334,
+      "endSec": 2258.0937413333336,
+      "text": "snake about dude",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2258.0937413333336,
+      "endSec": 2259.0437413333334,
+      "text": "for an hour.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2259.0437413333334,
+      "endSec": 2263.2437413333337,
+      "text": "this is great i know this is rad um we've been talking like folk instrument writing primarily",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2263.2437413333337,
+      "endSec": 2263.6437413333333,
+      "text": "Sure.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2263.6437413333333,
+      "endSec": 2275.5937413333336,
+      "text": "so far let's talk top line writing beat writing um so i i'm i'm certain that you've done this in a few different ways but uh writing on a beat that somebody like provided versus you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2275.6457413333333,
+      "endSec": 2290.3957413333333,
+      "text": "you know making a beat and then writing on it how do you usually split up those those times are you thinking of hooks as you're like playing the guitar part how do you navigate like the differences between you know folk-based writing and uh you know hip-hop or beat-based writing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2290.3957413333333,
+      "endSec": 2294.8457413333335,
+      "text": "I mean, I think it's all like more of a hybrid now even like,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2294.8457413333335,
+      "endSec": 2295.0957413333335,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2295.0957413333335,
+      "endSec": 2304.9877413333334,
+      "text": "I mean, I think when I first started out, like I was doing a lot more work in like. hip-hop and even like just hip-hop style like traditionally",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2304.9877413333334,
+      "endSec": 2305.437741333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2305.437741333333,
+      "endSec": 2309.7997413333333,
+      "text": "would be like we make a beat writers write on the beat and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2309.7997413333333,
+      "endSec": 2309.8997413333336,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2309.8997413333336,
+      "endSec": 2333.0497413333333,
+      "text": "there's no overlap and but like you know even then i think a lot of times like we weren't like bringing in fully finished beats like you go into the session with like maybe like a couple of loops or like instrumental ideas and then like whatever one starts sparking um like even in in hip-hop i think it's super important to sort of hear the cadence of someone like writing a hook or writing like a you know like",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2333.6617413333333,
+      "endSec": 2354.6617413333333,
+      "text": "you know and and and so that way you can sort of like be making it as you're hearing what's going on in the room and it's like you're making the beat they're writing and that happens for pop too i feel like you know you can start with a guitar part or like a drum loop or something and then um like you want to build it around what's going on because i think like doing them together gives you the ability to like sort of",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2355.3257413333336,
+      "endSec": 2360.0257413333334,
+      "text": "follow a melody here or like oh this is going to need a chord change based on where they're going or whatever it",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2360.0257413333334,
+      "endSec": 2360.0757413333336,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2360.0757413333336,
+      "endSec": 2360.7757413333334,
+      "text": "might be um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2360.7757413333334,
+      "endSec": 2361.1257413333333,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2361.1257413333333,
+      "endSec": 2362.8257413333336,
+      "text": "there's more flexibility but um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2362.8257413333336,
+      "endSec": 2363.9757413333336,
+      "text": "Yeah, I like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2364.4257413333335,
+      "endSec": 2379.6517413333336,
+      "text": "certainly have also like you know it can be fun to like i don't do a lot of it um because typically i'm like doing some more of the production but um it can be fun to just like flip through a folder of beats and just whip hooks on everything you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2379.6517413333336,
+      "endSec": 2379.8017413333337,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2379.8017413333337,
+      "endSec": 2381.1517413333336,
+      "text": "know what i mean like why not you know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2381.1517413333336,
+      "endSec": 2405.4517413333333,
+      "text": "i know that's that's one of the reasons why i like working with edm guys sometimes because they'll just send me something like this is done put a vocal on it it's like you got like this much space that you can fill and it's like kind of like it's kind of fun because it's like it's almost like writing to a to um a brief or something because it's kind of like you gotta you gotta hit this range you gotta kind of be in this space otherwise it's not gonna work yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2405.4517413333333,
+      "endSec": 2411.7117413333335,
+      "text": "i mean i think the the the fun part about writing to finish tracks the energy is already there for you you",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2411.7117413333335,
+      "endSec": 2412.3117413333334,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2412.3117413333334,
+      "endSec": 2412.611741333333,
+      "text": "know what i mean",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2412.611741333333,
+      "endSec": 2412.7117413333335,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2412.7117413333335,
+      "endSec": 2418.5617413333334,
+      "text": "the the other thing where it can be kind of like tricky is sometimes it's tougher to tell if it's a good song or not because",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2418.5617413333334,
+      "endSec": 2419.1617413333333,
+      "text": "I know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2419.1617413333333,
+      "endSec": 2428.9897413333333,
+      "text": "like if the production is fun and like you know you're just sort of like sometimes it automatically sounds too good like at the Yes. beginning and then like Yes. two days later you're like oh shit those lyrics are fucking terrible and",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2428.9897413333333,
+      "endSec": 2429.1397413333334,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2429.1397413333334,
+      "endSec": 2432.9397413333336,
+      "text": "like this melody is not that good and that beat was just kind of sick you know",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2432.9397413333336,
+      "endSec": 2433.0397413333335,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2433.0397413333335,
+      "endSec": 2433.4397413333336,
+      "text": "so",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2433.4397413333336,
+      "endSec": 2433.8897413333334,
+      "text": "Yep. Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2433.8897413333334,
+      "endSec": 2436.3897413333334,
+      "text": "you got to be careful with that but it can be really fun",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2436.6397413333334,
+      "endSec": 2440.589741333333,
+      "text": "Have you written multiple songs on the same beat, like just wiped it, written again?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2440.589741333333,
+      "endSec": 2450.5557413333336,
+      "text": "no never i mean like i don't i don't think so at least um it's funny like i think about recycling stuff sometimes damn that was a cool beat like i should pull",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2450.5557413333336,
+      "endSec": 2450.7557413333334,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2450.7557413333334,
+      "endSec": 2471.0057413333334,
+      "text": "like at least part of that back out um but i like never do it for some reason i definitely will pull like sounds and cool like cool parts out of productions like if i finish a production and it's like i made a cool snare that i like like you know i'll put that in my little sample library and keep creating like a you know bin of stuff that i've made over the years but um",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2471.2617413333332,
+      "endSec": 2474.2117413333335,
+      "text": "yeah never like full songs for whatever reason or full",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2474.2117413333335,
+      "endSec": 2474.2617413333332,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2474.2617413333332,
+      "endSec": 2474.5617413333334,
+      "text": "beats",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2474.5617413333334,
+      "endSec": 2478.7117413333335,
+      "text": "yeah it's actually i've done it a few times it's super hard it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2478.7117413333335,
+      "endSec": 2479.2617413333332,
+      "text": "yeah it's",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2479.2617413333332,
+      "endSec": 2479.611741333333,
+      "text": "is like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2479.611741333333,
+      "endSec": 2479.6617413333333,
+      "text": "not bad",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2479.6617413333333,
+      "endSec": 2483.861741333333,
+      "text": "you already breathed like life into this song and you're gonna take it back out and put it in a new soul",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2483.9617413333335,
+      "endSec": 2485.361741333333,
+      "text": "i mean we've definitely done",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2485.361741333333,
+      "endSec": 2485.4617413333335,
+      "text": "so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2485.4617413333335,
+      "endSec": 2485.5117413333332,
+      "text": "intense",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2485.5117413333332,
+      "endSec": 2485.7617413333332,
+      "text": "weird yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2485.7617413333332,
+      "endSec": 2487.4617413333335,
+      "text": "rewrites on stuff where it's like totally",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2487.4617413333335,
+      "endSec": 2487.611741333333,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2487.611741333333,
+      "endSec": 2499.4117413333333,
+      "text": "new verse melody totally new lyrics and those are tough man they they can be tough but sometimes it's worth doing if you have a really strong piece like it's worth going hard to get the other pieces up to up to snuff",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2499.9977413333336,
+      "endSec": 2516.147741333333,
+      "text": "I agree. I agree. Yeah, definitely. Especially, yeah, especially a verse that's just not quite hitting. If that was like, you know, a throwaway end of session, you know, like, oh, we just kind of want to get something in there and then you come back and like, but everything else is great. And that's the, that's the anchor around its neck. You gotta, you gotta get back in there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2516.147741333333,
+      "endSec": 2522.7977413333333,
+      "text": "Totally fight fight for the awesome pieces. I mean they're like like we said earlier they come rarely so you know use them",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2523.5177413333336,
+      "endSec": 2534.6677413333337,
+      "text": "Yes, that's great. Well, this is an awesome conversation. Is there any other like, I don't know, personal things about music or life and creativity that you'd love to kind of leave the listeners with?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2534.9177413333337,
+      "endSec": 2536.5677413333333,
+      "text": "I don't know. I mean, that's, damn,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2536.5677413333333,
+      "endSec": 2537.2177413333334,
+      "text": "We said a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2537.2177413333334,
+      "endSec": 2541.2177413333334,
+      "text": "I feel like, I feel like, I feel like there's like a lot of pressure on that question.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2541.2177413333334,
+      "endSec": 2542.2177413333334,
+      "text": "Yeah, I know, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2542.2177413333334,
+      "endSec": 2546.2177413333334,
+      "text": "No, no. But yeah, it's been, it's been awesome talking to you, man. And",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2546.2177413333334,
+      "endSec": 2546.2677413333336,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2546.2677413333336,
+      "endSec": 2550.7897413333335,
+      "text": "good to meet you. Like this is long overdue. Yeah, thanks for having me.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2550.9897413333333,
+      "endSec": 2557.0397413333335,
+      "text": "It's a pleasure. Thank you everybody. How can they find your stuff? I'll throw links in the bio and stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2557.0397413333335,
+      "endSec": 2557.2397413333333,
+      "text": "Yeah,",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2557.2397413333333,
+      "endSec": 2557.3897413333334,
+      "text": "It's always",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2557.3897413333334,
+      "endSec": 2557.589741333333,
+      "text": "links",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2557.589741333333,
+      "endSec": 2557.6897413333336,
+      "text": "good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2557.6897413333336,
+      "endSec": 2557.839741333333,
+      "text": "in",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2557.839741333333,
+      "endSec": 2558.089741333333,
+      "text": "to... You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2558.089741333333,
+      "endSec": 2558.4897413333333,
+      "text": "the bio.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2558.4897413333333,
+      "endSec": 2558.7897413333335,
+      "text": "got it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2558.7897413333335,
+      "endSec": 2560.2897413333335,
+      "text": "They'll be You there.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2560.2897413333335,
+      "endSec": 2572.1897413333336,
+      "text": "got it. Sounds good. Likewise, my stuff, scoobertdoobert.pizza is my website and I'll drop my links in there as well. So thank you so much, Alex, and wish you all the best. Looking forward to hearing more and more songs.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2572.1897413333336,
+      "endSec": 2573.089741333333,
+      "text": "Thanks, man. Take care.",
+      "speaker": "Alex Delicata"
+    },
+    {
+      "startSec": 2573.089741333333,
+      "endSec": 2574.6397413333334,
+      "text": "Thanks, dude. Take it easy.",
+      "speaker": "Luke F. Walton"
+    }
+  ],
+  "correctionsApplied": []
+}

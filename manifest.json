@@ -8,9 +8,9 @@
   "generatedAt": "2026-12-24",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "592a04ad4a1bbb509aa5da2e9b4ac4cf7c103b92"
+    "commit": "3e7fb9a80263f8587a8e37ea81d2a38491769b0f"
   },
-  "total": 961,
+  "total": 1192,
   "counts": {
     "songs": 404,
     "albums": 36,
@@ -25,7 +25,8 @@
   "records": {
     "collections": 710,
     "publisherStubs": 28,
-    "surfaces": 223
+    "surfaces": 223,
+    "transcripts": 231
   },
   "assets": {
     "manifest": "assets.json",

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "v1",
+  "slug": "intro-to-love-music-more",
+  "title": "Intro to Love Music More",
+  "kind": "solo",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Intro-to-Love-Music-More-evs958",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "whisper",
+    "model": "faster-whisper:base",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T09:27:07.898Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 2.48,
+      "endSec": 26.3,
+      "text": "To appreciate a good chef, you need to know a little bit about cooking, and music isn'ttoo different.So, let's talk about the techniques, ingredients, and happy accidents that turn notes into magic."
+    },
+    {
+      "startSec": 26.3,
+      "endSec": 36.7,
+      "text": "Join me and some friends as we break down musical concepts for musicians and non-musiciansalike.My name's Scoobert Doobert, and my goal is to make you love music more."
+    }
+  ],
+  "correctionsApplied": [
+    {
+      "id": "scoober-dubbert",
+      "count": 1,
+      "note": "Host intro name ASR typo"
+    }
+  ]
+}

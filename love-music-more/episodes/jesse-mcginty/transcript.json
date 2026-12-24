@@ -1,0 +1,4410 @@
+{
+  "schemaVersion": "v1",
+  "slug": "jesse-mcginty",
+  "title": "Getting at \"That Thing\" with saxophonist Jesse McGinty (Camila Cabello, Meghan Trainor, Scoobert Doobert)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Getting-at-That-Thing-with-saxophonist-Jesse-McGinty-Camila-Cabello--Meghan-Trainor--Scoobert-Doobert-e2knidr",
+  "contentStartSec": 173.908,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T22:36:19.798Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 173.908,
+      "endSec": 195.25799999999998,
+      "text": "What's good, everybody? This is Scoobert Doobert, and I'm joined with Jesse McGinty. We are going to be talking about life as a pro musician, experience recording horns and horn arrangements, of which you did one of my tunes, Michael Booth plays My Santa Buddy. So welcome to the podcast. I am excited to have this chat. Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 195.25799999999998,
+      "endSec": 195.70799999999997,
+      "text": "Oh, thanks",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 195.70799999999997,
+      "endSec": 195.808,
+      "text": "Jesse.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 195.808,
+      "endSec": 197.10799999999998,
+      "text": "for having me.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 197.308,
+      "endSec": 215.298,
+      "text": "Yeah, no, it's great. So I'd love to just kind of start off with... You know, it's a new year. What are what are you working on now kind of like to jump off this new year? I'm sure that all the different you know people are hitting you up or like thinking of new records or what's kind of floating out there in the air? What are you working on right now?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 215.798,
+      "endSec": 220.498,
+      "text": "Yeah. I mean, my studio is a new space the",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 220.498,
+      "endSec": 220.898,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 220.898,
+      "endSec": 221.048,
+      "text": "few",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 221.048,
+      "endSec": 222.248,
+      "text": "Awesome. I'd love to talk about that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 222.248,
+      "endSec": 241.19,
+      "text": "months in. So I'm trying to spend. spend time there be creative there rather than um you know uh at the end of last year it's like you know around the holidays you're doing a lot of stuff that isn't necessarily uh creative not",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 241.19,
+      "endSec": 241.74,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 241.74,
+      "endSec": 249.89000000000001,
+      "text": "not like your your song you know but especially as a horn player you know we're doing a bunch of christmas remakes and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 249.89000000000001,
+      "endSec": 250.24,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 250.24,
+      "endSec": 251.39000000000001,
+      "text": "yeah you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 251.39000000000001,
+      "endSec": 251.54,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 251.54,
+      "endSec": 256.894,
+      "text": "you so at the end of at the end of the holiday season feeling a little burnt i",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 256.894,
+      "endSec": 257.094,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 257.094,
+      "endSec": 257.494,
+      "text": "guess uh",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 257.494,
+      "endSec": 257.744,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 257.744,
+      "endSec": 259.694,
+      "text": "being seen in the recording",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 259.694,
+      "endSec": 259.744,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 259.744,
+      "endSec": 260.194,
+      "text": "uh",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 260.194,
+      "endSec": 260.394,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 260.394,
+      "endSec": 266.894,
+      "text": "jobs and so at the beginning of this year i would say trying to be creative a little bit you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 266.894,
+      "endSec": 267.244,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 267.244,
+      "endSec": 281.978,
+      "text": "know trying to bring that energy back into the uh into my daily life you know um and uh so i would say you know there's some things coming up that that i that i have to do or",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 281.978,
+      "endSec": 282.428,
+      "text": "yeah for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 282.428,
+      "endSec": 282.878,
+      "text": "whatever um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 282.878,
+      "endSec": 283.078,
+      "text": "sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 283.078,
+      "endSec": 293.628,
+      "text": "but uh more focusing more on creative projects and mine particularly so i'm uh i'm excited about that you know yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 293.628,
+      "endSec": 299.52799999999996,
+      "text": "yeah totally i feel like january's got a unique kind of energy to it especially like yeah with music like making",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 300.436,
+      "endSec": 316.58599999999996,
+      "text": "finishing up a bunch of the last year's gigs and people have got deadlines and mental deadlines of like i want to get this done before i go on holiday or whatever christmas music all that kind of stuff and then you get to january and you kind of go like okay like what do i actually want to do like how can i zoom out and like look at this thing on a broad sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 316.88599999999997,
+      "endSec": 321.818,
+      "text": "There's a lot of people that are. like oh i don't have things to do like let's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 321.818,
+      "endSec": 322.26800000000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 322.26800000000003,
+      "endSec": 326.76800000000003,
+      "text": "four things start getting crazy let's get together and do nothing or like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 326.76800000000003,
+      "endSec": 326.918,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 326.918,
+      "endSec": 328.618,
+      "text": "anything you know like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 328.618,
+      "endSec": 328.818,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 328.818,
+      "endSec": 333.068,
+      "text": "let's like turn on the press record just play um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 333.068,
+      "endSec": 333.51800000000003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 333.51800000000003,
+      "endSec": 336.818,
+      "text": "which uh has been happening which i'm really",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 336.818,
+      "endSec": 336.868,
+      "text": "Good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 336.868,
+      "endSec": 344.884,
+      "text": "happy about you know um but yeah yeah it's uh it's a it's gonna be a good year Getting",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 344.884,
+      "endSec": 345.284,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 345.284,
+      "endSec": 360.284,
+      "text": "a lot of a lot of new new energy happening in my house, in my life at the studio, you know, all that. So I'm real, real happy about that. It's important to keep that alive, you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 360.284,
+      "endSec": 360.634,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 360.634,
+      "endSec": 360.834,
+      "text": "know,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 360.834,
+      "endSec": 360.884,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 360.884,
+      "endSec": 367.73400000000004,
+      "text": "anytime you have the chance to bring that energy through.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 367.73400000000004,
+      "endSec": 368.82,
+      "text": "Okay. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 368.82,
+      "endSec": 394.178,
+      "text": "uh you need to you need to push you need to take advantage of that you know uh we get bogged down so easily with uh with everything with life with you know the family with work with all of it you know that uh you really got to push push through those moments um so i yeah right now it feels it feels good Yeah, yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 394.178,
+      "endSec": 416.528,
+      "text": "I think that's a really important point too is like the not taking creativity for granted or moments and inspiration for granted and using it to its fullest and setting time aside for it when it does strike. It's a really hard balance that I don't know if anybody's really figured it out, but I know that our creative artists and stuff have to kind of deal with that their entire lives.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 417.14,
+      "endSec": 420.03999999999996,
+      "text": "Oh, yeah. Well, I would say it's work to",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 420.03999999999996,
+      "endSec": 420.59,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 420.59,
+      "endSec": 420.84,
+      "text": "make",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 420.84,
+      "endSec": 421.19,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 421.19,
+      "endSec": 432.582,
+      "text": "it to that creative place takes work of, I guess the work is making that choice to stay there. you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 432.582,
+      "endSec": 432.832,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 432.832,
+      "endSec": 460.272,
+      "text": "know uh to make that choice rather than to you know whatever sit on your phone or go you know waste time um because okay so let's say you want to be you want to go to the studio and and a day of well what do you have to do to accomplish that after you have to get out make that choice get ready drive there set up all your gear,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 460.472,
+      "endSec": 460.522,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 460.522,
+      "endSec": 460.92199999999997,
+      "text": "you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 460.92199999999997,
+      "endSec": 461.022,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 461.022,
+      "endSec": 465.372,
+      "text": "know. like there's an hour of prep before",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 465.372,
+      "endSec": 465.722,
+      "text": "i don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 465.722,
+      "endSec": 466.17199999999997,
+      "text": "you even",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 466.17199999999997,
+      "endSec": 482.42199999999997,
+      "text": "think people realize the intricacies of like okay now i gotta like do all the linear problem solving of oh this mic cable is like on the fritz i gotta get a new mic cable like i gotta make sure this mic position they gotta go reference it before you even start the creative process really it's like the the pre-prep is huge yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 482.42199999999997,
+      "endSec": 502.978,
+      "text": "so so pushing through that time and those feelings of i don't want to or self-doubt or whatever hurts coming up because you you you also can get that feeling of you make it all the way there and you start to work and you're you're like well this wasn't worth all this trouble that's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 502.978,
+      "endSec": 503.878,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 503.878,
+      "endSec": 516.976,
+      "text": "another feeling that comes up that you have to push through and i'll say this it really helps to have uh other people to help help",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 516.976,
+      "endSec": 517.426,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 517.426,
+      "endSec": 518.776,
+      "text": "through that you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 518.776,
+      "endSec": 518.976,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 518.976,
+      "endSec": 519.226,
+      "text": "um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 519.226,
+      "endSec": 519.576,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 519.576,
+      "endSec": 542.364,
+      "text": "uh and so that's why i like to work with people i mean everybody does it's i think it's rare to find people that really work by themselves uh in music you know especially coming up in music i would say that um you know we all fell in love with it and started doing it as a group",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 542.614,
+      "endSec": 543.3140000000001,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 543.414,
+      "endSec": 553.764,
+      "text": "ever you know and it's it's very rare to find somebody that just learned to do it and loved doing it on their own i mean it happens really rare really",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 553.764,
+      "endSec": 554.0640000000001,
+      "text": "Well,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 554.0640000000001,
+      "endSec": 554.3140000000001,
+      "text": "rare",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 554.3140000000001,
+      "endSec": 560.414,
+      "text": "I mean, just from my perspective, I don't think I could have learned it without other people. I do it primarily alone now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 561.044,
+      "endSec": 561.044,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 561.044,
+      "endSec": 561.494,
+      "text": "i don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 561.494,
+      "endSec": 561.5939999999999,
+      "text": "I",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 561.5939999999999,
+      "endSec": 563.644,
+      "text": "which i don't prefer but it is like the reality",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 563.644,
+      "endSec": 563.8439999999999,
+      "text": "will",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 563.8439999999999,
+      "endSec": 563.894,
+      "text": "of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 563.894,
+      "endSec": 564.144,
+      "text": "say",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 564.144,
+      "endSec": 564.394,
+      "text": "it you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 564.394,
+      "endSec": 564.444,
+      "text": "that",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 564.444,
+      "endSec": 564.544,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 564.544,
+      "endSec": 569.644,
+      "text": "I'm amazed at anybody that can do that, you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 569.644,
+      "endSec": 569.694,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 569.694,
+      "endSec": 569.8439999999999,
+      "text": "know.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 569.8439999999999,
+      "endSec": 588.244,
+      "text": "i i had it took it took the village and the collaboration all that stuff to understand like i i couldn't have programmed drums without spending like a decade with incredible drummers and like touring with people like i couldn't do it i couldn't think like that without osmatically like learning",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 588.628,
+      "endSec": 613.528,
+      "text": "from all these different people and like based on the way that they all integrate is i'm just trying to you know in my head i've got like you know two of my friends nick campbell and logan shrewsbury like they their pocket i'm like i want to pull that and i just want to play both but without having those references like drill deep it'd be impossible to do you know it's just it wouldn't have the bag or the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 614.484,
+      "endSec": 616.234,
+      "text": "barometer you know yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 616.234,
+      "endSec": 622.884,
+      "text": "totally totally and and there's something different with playing with somebody and being in the room with somebody and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 622.884,
+      "endSec": 622.9340000000001,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.9340000000001,
+      "endSec": 646.832,
+      "text": "feeling what that feels like than listening record you know there's just it's just a different it's alive when you're there and it's yes a record you know the music is is living but it's a different kind of uh you know it's different it's like that moment you're encapsulating that moment when when you make a record but",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 646.832,
+      "endSec": 647.332,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 647.332,
+      "endSec": 655.932,
+      "text": "you're actually there in that moment like so much more when you're when you're when you're there with the musicians right so",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 655.932,
+      "endSec": 656.382,
+      "text": "Agreed.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 656.382,
+      "endSec": 666.8240000000001,
+      "text": "i yeah i i know exactly what you're saying so back back to what you were saying um Yeah, I need people to",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 666.8240000000001,
+      "endSec": 667.374,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 667.374,
+      "endSec": 678.8240000000001,
+      "text": "have that feeling in order to keep myself inspired to keep putting through and to keep working what I need to be working",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 678.8240000000001,
+      "endSec": 698.228,
+      "text": "It kind of reminds me, I don't know if you've had this feeling, I definitely have, where you like drive to the gym and you just kind of sit in your car for a while. Like, I don't know if this is just me. I see other people though in the gym parking lot doing this. of like i physically transported me to this space i do not want to work out it's cold outside of the car and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 698.228,
+      "endSec": 698.678,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 698.678,
+      "endSec": 718.428,
+      "text": "i'm just gonna like kind of like put it off and procrastinate just doing it but i would feel such shame that if i didn't like go to the gym like i just drove to the parking lot sat there for a while and left like i wouldn't be able to live with myself so like i already did what i needed to do i'm going into the gym i'm just a lame and inevitable and eventually i'm like okay i got this and then i go in and i think it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 718.708,
+      "endSec": 733.058,
+      "text": "funny that you know music has got some of that same energy of like yes i love music and i i want to have the record or i want to have the performance but there are so many like painful steps between here and there that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 733.058,
+      "endSec": 733.308,
+      "text": "Oh,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 733.308,
+      "endSec": 733.5079999999999,
+      "text": "you just got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 733.5079999999999,
+      "endSec": 739.0079999999999,
+      "text": "yeah. to get through you have to be so far into to see the payoff,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 739.0079999999999,
+      "endSec": 739.308,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 739.308,
+      "endSec": 755.346,
+      "text": "especially like to learn music as like I'm an instrumentalist. You know, I have, I play horns like at a level that people pay me to do it, right?",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 755.346,
+      "endSec": 756.196,
+      "text": "Right, exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 756.696,
+      "endSec": 767.028,
+      "text": "So the amount of time and you know not fun things that necessarily I mean you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 767.028,
+      "endSec": 767.228,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 767.228,
+      "endSec": 767.528,
+      "text": "know it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 767.528,
+      "endSec": 767.628,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 767.628,
+      "endSec": 768.128,
+      "text": "fun something",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 768.128,
+      "endSec": 768.328,
+      "text": "right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 768.328,
+      "endSec": 768.628,
+      "text": "to love",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 768.628,
+      "endSec": 768.828,
+      "text": "but...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 768.828,
+      "endSec": 786.424,
+      "text": "but the the repetition and the work that you have to put in that isn't necessarily a payoff in the moment you really have to have a lot of foresight in order to see in order to realize that this is going somewhere and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 786.424,
+      "endSec": 786.924,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 786.924,
+      "endSec": 803.7527671232876,
+      "text": "same thing is in the recording process you know it's it's like you have to have this picture way way down the line to to have the energy to put in the work in order you know Exactly.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 803.7527671232876,
+      "endSec": 825.0540000000001,
+      "text": "and so yeah it's just something that is it takes a special type of person in order to put in that work because you know everybody loves music and i see people try to write and try to create and try to make music that don't have that picture",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 825.0540000000001,
+      "endSec": 825.7040000000001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 825.7040000000001,
+      "endSec": 828.9540000000001,
+      "text": "at yet and they just don't have that energy",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 829.2040000000001,
+      "endSec": 829.904,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 830.9,
+      "endSec": 860.822,
+      "text": "to to to make it happen you know because it takes it takes so much it takes so much you know and um there's i don't know who said it but um there were you know it's kind of an idea that's been passed around i guess um but you have when you think something is actually possible when you believe in something you have endless energy to",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 860.822,
+      "endSec": 861.422,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 861.422,
+      "endSec": 862.272,
+      "text": "do it",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 862.272,
+      "endSec": 862.372,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 862.372,
+      "endSec": 874.522,
+      "text": "and the minute that you don't believe in it you lose all that energy you literally it's gone and i know as as musicians we've all experienced that um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 874.522,
+      "endSec": 874.872,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 874.872,
+      "endSec": 875.622,
+      "text": "like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 875.622,
+      "endSec": 875.922,
+      "text": "Last night.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 875.922,
+      "endSec": 892.674,
+      "text": "in real today if you and you you really feel inspired about something and you really see that picture and believe that you can create it you can stay up as long as you need you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 892.674,
+      "endSec": 892.724,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 892.724,
+      "endSec": 918.868,
+      "text": "can sit sit there and do it as long as you need but the minute that you have that that doubt that it's going to that you believe that that's going to be a creation that you you believe in um it's it's gone you can't do it anymore you have to leave and do something else that's it it's all gone and i don't know that's something that i keep in mind Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 918.868,
+      "endSec": 920.168,
+      "text": "you know yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 920.168,
+      "endSec": 920.518,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 920.518,
+      "endSec": 943.418,
+      "text": "no totally i mean i i felt literally last night i'm working on this song so i'm working on stuff because i'm trying to get uh some background vocals across like a record and i'm trying to get kind of similar headspace for the background vocalists so i'm trying to batch up a bunch of tunes and so it's it's actually proving very challenging to me and i like that because i like new challenges for different records but it's like i'm trying to make a bunch of songs",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 944.532,
+      "endSec": 945.9820000000001,
+      "text": "40 and that's really",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 945.9820000000001,
+      "endSec": 946.532,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 946.532,
+      "endSec": 965.9820000000001,
+      "text": "hard for me not to just like because i i end up losing energy at like because i know i'm not going to take it all the way so i'm like i'm just going to do a demo synth part and i'm like i hate this bridge i'm like but i have to tell myself like it's not going to be the bridge i'm going to change this this is just so i can sing vocals on it but it is so hard for me to like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 966.932,
+      "endSec": 971.682,
+      "text": "just do a scratch thing and and then put something professional and real on top of it um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 971.682,
+      "endSec": 972.032,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 972.032,
+      "endSec": 972.282,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 972.282,
+      "endSec": 972.332,
+      "text": "right.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 981.5333332499999,
+      "endSec": 996.29933325,
+      "text": "I literally felt that last night like I fell off a cliff with energy. It was after work. I was in the office doing my day job and I came home and I'm like I think I can't do this. But I just. pressed on fixed those things and i found that energy again but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 996.29933325,
+      "endSec": 996.44933325,
+      "text": "yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 996.44933325,
+      "endSec": 1005.24933325,
+      "text": "it was only because like i identified like this is the thing that sapped it from me i fixed that thing and then all of a sudden the whole song started to like come into perspective and then yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1005.24933325,
+      "endSec": 1005.39933325,
+      "text": "you're yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1005.39933325,
+      "endSec": 1007.34933325,
+      "text": "right i had energy it stayed up god",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1007.34933325,
+      "endSec": 1007.54933325,
+      "text": "yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1007.54933325,
+      "endSec": 1008.84933325,
+      "text": "damn you know it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1008.84933325,
+      "endSec": 1019.98333325,
+      "text": "it's wild it's really wild makes you think about just like what you know what's real about music what what is it you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1019.98333325,
+      "endSec": 1020.0333332499999,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1020.0333332499999,
+      "endSec": 1020.2833332499999,
+      "text": "magic",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1020.2833332499999,
+      "endSec": 1020.63333325,
+      "text": "don't know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1020.63333325,
+      "endSec": 1027.63333325,
+      "text": "what is it you know and in general in life you know um yeah very",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1027.63333325,
+      "endSec": 1030.83333325,
+      "text": "That's all of it. It's like perception too. It's like, what is cold?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1031.66533325,
+      "endSec": 1031.66533325,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1031.66533325,
+      "endSec": 1047.76533325,
+      "text": "you know i have friends in chicago they come to la or san diego and they're like this is great and everyone's like oh my god i'm freezing you know it's it's like there's different perceptions but like what is tired what is cold what is hungry like all these things are shifting especially with the medium yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1047.76533325,
+      "endSec": 1060.36733325,
+      "text": "Shift, like what you're talking about, tired shifts when you find something that inspires you. really what is it you know yeah things",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1060.36733325,
+      "endSec": 1060.5173332499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1060.5173332499999,
+      "endSec": 1061.21733325,
+      "text": "like that it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1061.21733325,
+      "endSec": 1061.61733325,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1061.61733325,
+      "endSec": 1063.86733325,
+      "text": "very that you know it's like playful you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1063.86733325,
+      "endSec": 1064.31733325,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1064.31733325,
+      "endSec": 1068.41733325,
+      "text": "know and uh i'll also say this about what you were saying um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1068.41733325,
+      "endSec": 1068.96733325,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1068.96733325,
+      "endSec": 1083.85733325,
+      "text": "with with your with your song last night Sure. um i think with music we i don't know if it's the way we were brought up or something that somebody told us or i don't know did you go to music school yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1083.85733325,
+      "endSec": 1085.05733325,
+      "text": "Yeah, I went to USC.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1085.05733325,
+      "endSec": 1087.05733325,
+      "text": "yeah uh to where yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1087.05733325,
+      "endSec": 1088.00733325,
+      "text": "Thornton to USC.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1088.00733325,
+      "endSec": 1103.24933325,
+      "text": "yeah um so you know it it has a lot to do with i think there's a lot of damage from music schools like the whole um surrounding of it and and also the people that teach us A",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1103.24933325,
+      "endSec": 1103.64933325,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1103.64933325,
+      "endSec": 1105.4493332499999,
+      "text": "lot of seriousness surrounding",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1105.4493332499999,
+      "endSec": 1105.9493332499999,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1105.9493332499999,
+      "endSec": 1119.99933325,
+      "text": "music and there's a lot of pressure that, you know, we put on ourselves and on music that I think is unnecessary, you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1119.99933325,
+      "endSec": 1120.24933325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1120.24933325,
+      "endSec": 1151.18733325,
+      "text": "know, and it's the reason why we fell in love with it is not. because it was perfect and it was not because it was the recreation of something else or some other moment and uh it just we all do it you know all put that unnecessary pressure for it to be better or for it to you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1151.82533325,
+      "endSec": 1164.67533325,
+      "text": "be something be anything but i've been trying to just do anything and not have it have to be anything you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1164.92533325,
+      "endSec": 1165.47533325,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1166.44933325,
+      "endSec": 1170.09933325,
+      "text": "And, you know, a lot of times that's not where the job part is.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1170.09933325,
+      "endSec": 1171.39933325,
+      "text": "Right. Yeah, exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1171.39933325,
+      "endSec": 1178.59933325,
+      "text": "The job part is recreating something almost exactly, almost all the time, you know.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1178.59933325,
+      "endSec": 1179.14933325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1179.14933325,
+      "endSec": 1198.75933325,
+      "text": "But yeah, this pressure that we put on it, you know, such a killer to the creative process, you know. And I feel like in media right now, in all... across the board it's all throwbacks to recreation of",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1198.75933325,
+      "endSec": 1199.25933325,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1199.25933325,
+      "endSec": 1200.00933325,
+      "text": "uh things",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1200.00933325,
+      "endSec": 1200.35933325,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1200.35933325,
+      "endSec": 1202.4593332499999,
+      "text": "that have worked in the past and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1202.4593332499999,
+      "endSec": 1202.60933325,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1202.60933325,
+      "endSec": 1219.9593332499999,
+      "text": "it's it's all right you know it's it makes us feel good you know but i don't think that's necessarily the best place for me to be in in in music and in the creative process when i'm doing it for myself you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1219.9593332499999,
+      "endSec": 1220.9593332499999,
+      "text": "Yes. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1220.9593332499999,
+      "endSec": 1225.42733325,
+      "text": "know um so yeah just a little aside on what you were saying there",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1225.42733325,
+      "endSec": 1225.57733325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1225.57733325,
+      "endSec": 1243.08533325,
+      "text": "because we're all we're all in that place where we're trying to make something and it's like oh this this isn't exactly right i gotta get this exactly right and you know i don't really like this it's like just power through that just leave it you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1243.08533325,
+      "endSec": 1243.18533325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1243.18533325,
+      "endSec": 1259.38533325,
+      "text": "and sometimes sometimes it works and sometimes you something else makes itself clear when you don't get stuck on something like that you know and and you end up uh it ends up blossoming blossoming into something that you never expected it",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1259.38533325,
+      "endSec": 1259.48533325,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1259.48533325,
+      "endSec": 1260.18533325,
+      "text": "to be you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1260.18533325,
+      "endSec": 1260.43533325,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1260.43533325,
+      "endSec": 1263.78533325,
+      "text": "uh and you can always go back and take",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1263.78533325,
+      "endSec": 1263.98533325,
+      "text": "You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1263.98533325,
+      "endSec": 1264.03533325,
+      "text": "it",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1264.03533325,
+      "endSec": 1264.28533325,
+      "text": "can always",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1264.28533325,
+      "endSec": 1264.68533325,
+      "text": "up pick or",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1264.68533325,
+      "endSec": 1265.33533325,
+      "text": "it and fix it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1265.33533325,
+      "endSec": 1265.48533325,
+      "text": "whatever",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1265.48533325,
+      "endSec": 1265.58533325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1265.58533325,
+      "endSec": 1266.08533325,
+      "text": "you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1266.08533325,
+      "endSec": 1266.23533325,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1266.23533325,
+      "endSec": 1270.70533325,
+      "text": "you But, yeah, that's just a little something that, yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1270.70533325,
+      "endSec": 1296.20533325,
+      "text": "no i i like it i've been thinking about that a lot too um i i'll probably do a solo pod on this because this is the thing i was going to talk about before this episode but you know i don't know how it'll work out in terms of like release times but um talking about like fear being a guide rather than something to hurt you so like i i've i've looked at my own creative process for this record that i'm working on now and um and i guess the one prior somewhat but i used to be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1296.2093332499999,
+      "endSec": 1323.4593332499999,
+      "text": "be kind of scared of just like doing straight vocal takes of the entire tune and like figure out the phrasing if the like lyrics doesn't work and you have to punch in to do this thing like change the lyrics like just like the old school kind of way of doing it i've also been like scared of being a singer songwriter because i thought that wasn't cool and it really kind of hasn't been cool like reacquainting with like singer songwriter music and being like i'm gonna try and write three chord songs and cowboy chords and try and make it cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1323.6333332499999,
+      "endSec": 1325.18333325,
+      "text": "because i'm scared of it and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1325.18333325,
+      "endSec": 1325.73333325,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1325.73333325,
+      "endSec": 1346.58333325,
+      "text": "using that as like a not something to run away from because music school kind of made me run away from those things like they made me want to be cool and impress my friends like and my teachers and stuff you know like i wanted that validation um and some of that's good because it makes you better but then i think the full circle is then to abandon it and start to go back uh that revolution that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1347.12133325,
+      "endSec": 1349.9213332499999,
+      "text": "revelation yeah yeah it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1349.9213332499999,
+      "endSec": 1350.4213332499999,
+      "text": "there's really",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1350.4213332499999,
+      "endSec": 1352.6713332499999,
+      "text": "hard though man it's really hard yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1352.6713332499999,
+      "endSec": 1363.9213332499999,
+      "text": "hard really hard it's like i kind of describe it as like a black ball of gunk that's inside you and you can't operate like you're worse and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1363.9213332499999,
+      "endSec": 1364.57133325,
+      "text": "i like that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1364.57133325,
+      "endSec": 1368.92533325,
+      "text": "you're like your creative energy and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1368.92533325,
+      "endSec": 1369.12533325,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1369.12533325,
+      "endSec": 1369.47533325,
+      "text": "uh",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1369.47533325,
+      "endSec": 1369.87533325,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1369.87533325,
+      "endSec": 1373.67533325,
+      "text": "like the way you make a living and you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1373.67533325,
+      "endSec": 1373.72533325,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1373.72533325,
+      "endSec": 1374.42533325,
+      "text": "all the things how",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1374.42533325,
+      "endSec": 1374.97533325,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1374.97533325,
+      "endSec": 1375.02533325,
+      "text": "to",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1375.02533325,
+      "endSec": 1375.0753332499999,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1375.0753332499999,
+      "endSec": 1397.4873332500001,
+      "text": "separate them and and again like the the how your peers look at you and how you look at yourself you know as two different things and you know separating those things it's it's like it's impossible i mean it you know you can do it but it's still stuck together It can still stick so easily.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1397.93733325,
+      "endSec": 1398.38733325,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1398.38733325,
+      "endSec": 1398.9873332500001,
+      "text": "You know what I mean?",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1398.9873332500001,
+      "endSec": 1415.16933325,
+      "text": "Yes, totally. I do know what you mean. Hey guys, I have a new record coming out and I just wanted to announce it here. The record is called I like the letter I and it'll be out on all streaming platforms and I'm also pressing vinyl for it. So really excited for that would love it if you're able to pick up a copy of the vinyl.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1415.16933325,
+      "endSec": 1432.67933325,
+      "text": "It's not quite out yet but you can check out the merch shop in anticipation of it and there's also cool podcast merch on there too. Just go to scoobertdoobert.pizza you'll find all my links and we'll also add a link there when the vinyl comes out. When the vinyl is ready to purchase and we will ship it out to you and it's going to be awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1432.67933325,
+      "endSec": 1458.90333325,
+      "text": "So definitely check out the merch store and listen to the album coming out this Friday, the 17th of June 2024. I, from my Mobius series of albums, this one is called I. Hope you enjoy it. And one of the things that was kind of a light bulb for me is I'm, you know, I'm reading some Beatles stuff and I listened to Obla Di Obla Da and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1458.90333325,
+      "endSec": 1458.95333325,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1458.95333325,
+      "endSec": 1463.25333325,
+      "text": "I'm like, you know what? It's cool because it's lame.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1463.30333325,
+      "endSec": 1474.50333325,
+      "text": "Didn't care is the point. And, and there's something so, what's the word of like.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1967.1166665,
+      "endSec": 1968.9666665,
+      "text": "uh pathfinder you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1968.9666665,
+      "endSec": 1969.1666665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1969.1666665,
+      "endSec": 1969.5166665,
+      "text": "know and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1969.5166665,
+      "endSec": 1969.8166664999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1969.8166664999999,
+      "endSec": 1977.3366664999999,
+      "text": "and and if you can trust that intuition to to um and it's super hard or",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1977.3366664999999,
+      "endSec": 1978.3866665,
+      "text": "Oh yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1978.3866665,
+      "endSec": 1983.3866665,
+      "text": "super hard it goes against everything that's going on up here you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1983.3866665,
+      "endSec": 1984.1366665,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1984.1366665,
+      "endSec": 1996.6866665,
+      "text": "know if you trust that then uh and put put put work into whatever it is you're doing put energy into it something the universe will give you something you don't know what it is",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1996.6866665,
+      "endSec": 1997.1366665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1997.8626665,
+      "endSec": 1997.9626665,
+      "text": "And,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 1997.9626665,
+      "endSec": 1998.3126665,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1998.3126665,
+      "endSec": 2002.5626665,
+      "text": "and, and you have to trust, it's a big, it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2002.5626665,
+      "endSec": 2002.8626665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2002.8626665,
+      "endSec": 2007.0626665,
+      "text": "a big exercise in trusting what's coming.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2007.0626665,
+      "endSec": 2007.4626665,
+      "text": "And,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2007.5126665,
+      "endSec": 2014.5626665,
+      "text": "and it seems bad or feels weird if you have to realize that you don't know where that's leading,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2014.5626665,
+      "endSec": 2014.7626665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2014.7626665,
+      "endSec": 2016.0126665,
+      "text": "you know, continuously.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2016.0126665,
+      "endSec": 2023.4626665,
+      "text": "Yes. Like, because no, no, I, I, right along with where you're saying is, like, I, I started practicing Japanese.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2024.5186664999999,
+      "endSec": 2025.0186664999999,
+      "text": "Mm-hmm.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2025.5686665,
+      "endSec": 2031.2186665,
+      "text": "nine years ago something like that and when I started everyone was like why are you doing that I'm like I don't know I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2031.2186665,
+      "endSec": 2031.7186665,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2031.7186665,
+      "endSec": 2032.7286665,
+      "text": "like it I'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2032.7286665,
+      "endSec": 2033.0786665,
+      "text": "Yep,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2033.0786665,
+      "endSec": 2059.7486665,
+      "text": "not sure and it's been like foundational to my happiness in my career and all these things and it just seems like it's becoming even more so and that was not the goal it became the goal but it started as just this is a thing that is hard and I enjoy and why aren't you learning Spanish it's like I probably should be like I understand that logically I should be speaking Spanish and like at some point I hope I do but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2059.7486665,
+      "endSec": 2060.1486664999998,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2060.1486664999998,
+      "endSec": 2076.8986665,
+      "text": "it's like for some reason I want to learn this I'm going to learn this and I feel like it could apply to anything in anybody's life I want to learn woodworking like okay just okay figure it out why I don't know I just I'm going to you know like that kind of a I'm not learning woodworking but just the example you absolutely know what I mean yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2076.8986665,
+      "endSec": 2080.8486665,
+      "text": "agreed agreed that's awesome about the Japanese.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2080.9486665,
+      "endSec": 2081.0486665,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2081.0486665,
+      "endSec": 2081.3986665,
+      "text": "Yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2081.3986665,
+      "endSec": 2086.2986665,
+      "text": "love it but it's you know it was it was years and years and years of hard work I'm still",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2087.1426665,
+      "endSec": 2102.0426665,
+      "text": "fine at like i've gotten to a point where i feel very proud of where i'm at but it's not like i've ascended the mountain or whatever um but it's like it didn't just go into nothing it didn't go into the void it wasn't something it was like oh i learned a parlour trick it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2102.0426665,
+      "endSec": 2102.8926665,
+      "text": "Right. Right.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2102.8926665,
+      "endSec": 2105.1426665,
+      "text": "like no this ended up being foundational you just didn't know it at the time",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2105.2426665,
+      "endSec": 2116.8046665,
+      "text": "Yeah. I will also say that any type of learning is important. It's important to continue learning because I know, you know, in music, people",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2116.8046665,
+      "endSec": 2117.3546665,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2117.3546665,
+      "endSec": 2122.0546665,
+      "text": "that just stop the learning process, you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2122.0546665,
+      "endSec": 2122.4546665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2122.4546665,
+      "endSec": 2128.0046665,
+      "text": "know, and that's, that just makes them become stagnant and,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2128.0046665,
+      "endSec": 2128.2046665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2128.2046665,
+      "endSec": 2138.1046665,
+      "text": "and it, nothing pushes forward after that. You know, they kind of stay, it can keep you in the same place.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2138.7586665,
+      "endSec": 2138.7586665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2138.7586665,
+      "endSec": 2143.6586665,
+      "text": "or in the same kind of like world hemisphere whatever whatever",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2143.6586665,
+      "endSec": 2143.8086665,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2143.8086665,
+      "endSec": 2149.5586665,
+      "text": "and that's not what we're trying to do it's this music is a lifelong journey",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2149.5586665,
+      "endSec": 2150.0586665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2150.0586665,
+      "endSec": 2187.5446665,
+      "text": "you know and process and and every situation every musical situation you're in and every day is an opportunity to learn something and to better yourself and have a better understanding and if you close yourself off to that then i don't think that you're truly embodying what it means to be a musician you know because the the people that i look up to that you that do music are never done learning they're just",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2187.5446665,
+      "endSec": 2187.7446664999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2187.7446664999998,
+      "endSec": 2203.1846665,
+      "text": "always trying to be better at it and or just have more of an understanding of it you know i guess it's more like um um what what darwin what was darwinism what what's the word i'm looking for",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2203.2846664999997,
+      "endSec": 2206.3846665,
+      "text": "uh natural selection like negative oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2206.3846665,
+      "endSec": 2210.3346665,
+      "text": "no like uh you know the monkey turns into the man and they",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2210.3346665,
+      "endSec": 2211.6346665,
+      "text": "okay yeah evolution okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2211.6346665,
+      "endSec": 2214.9346665,
+      "text": "evolution yeah trying to evolve as a music you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2214.9346665,
+      "endSec": 2215.5846665,
+      "text": "okay yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2215.5846665,
+      "endSec": 2220.8346665,
+      "text": "know rather than it doesn't necessarily mean you could play more uh ideas",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2220.8346665,
+      "endSec": 2221.7346665,
+      "text": "right totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2221.7346665,
+      "endSec": 2227.1106664999998,
+      "text": "or you know it's it might even mean you play less and that's bad Exactly.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2227.1106664999998,
+      "endSec": 2227.5606665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2227.7606665,
+      "endSec": 2229.6606665,
+      "text": "You know, do something that's simpler.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2229.6606665,
+      "endSec": 2233.6106664999998,
+      "text": "Most people that I talk to are better shredders when they're younger.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2234.4066665,
+      "endSec": 2234.4066665,
+      "text": "Totally.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2234.4066665,
+      "endSec": 2241.7566665,
+      "text": "they don't they don't become like increasingly better shredders they just go like okay that's enough time invested into that whole thing yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2241.7566665,
+      "endSec": 2261.8626665,
+      "text": "Exactly, exactly. There's a realization, a growing and evolution that happens that, you know, that all of a sudden you realize that, oh, I should be playing things that people want to listen to or I want to listen to. you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2261.8626665,
+      "endSec": 2262.1626665,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2262.1626665,
+      "endSec": 2262.3626665,
+      "text": "know or",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2262.3626665,
+      "endSec": 2262.7126665,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2262.7126665,
+      "endSec": 2265.7626665,
+      "text": "things that people can understand or you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2265.7626665,
+      "endSec": 2266.0626665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2266.0626665,
+      "endSec": 2281.8646665,
+      "text": "know and i think that's something that's lost a lot of times with young young people trying to especially in jazz you know that's what background is in and uh they're they're they're really trying to You know, be able to play everything and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2281.8646665,
+      "endSec": 2282.1646665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2282.1646665,
+      "endSec": 2297.8226665,
+      "text": "they lose the idea that a listener can digest the music that they're hearing. And that's always the music that. even as you grow older that i i listen to is",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2297.8226665,
+      "endSec": 2298.2226665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2298.2226665,
+      "endSec": 2301.1226665,
+      "text": "things that i can i can digest and aren't",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2301.1226665,
+      "endSec": 2301.5726665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2301.5726665,
+      "endSec": 2303.0726665,
+      "text": "abrasive to",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2303.0726665,
+      "endSec": 2303.1726665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2303.1726665,
+      "endSec": 2308.9226665,
+      "text": "my surroundings and my ears and everything you know my being uh",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2308.9226665,
+      "endSec": 2309.4226665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2309.4226665,
+      "endSec": 2316.5226665,
+      "text": "so yeah i think that's a a very interesting you know art",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2317.1266665,
+      "endSec": 2317.1266665,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2317.1266665,
+      "endSec": 2317.3766665,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2317.3766665,
+      "endSec": 2332.4866665,
+      "text": "is it is and it might be necessary you like you might need to do the chop thing so then now you've got that bag or you've got technical facility like your neurons and stuff is all in sync so now I can like focus on speaking with it rather than just like outputting soup Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2332.4866665,
+      "endSec": 2335.5866665,
+      "text": "yeah i mean the problem is is jazz school you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2335.5866665,
+      "endSec": 2336.4366665,
+      "text": "Yeah. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2336.4366665,
+      "endSec": 2358.2626665,
+      "text": "know it's a big problem but without it you know we wouldn't we wouldn't be we wouldn't have the community to to work also you know and that's something that is invaluable because that was is what created this life for me at least um so yeah it's a catch-22 there",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2358.2626665,
+      "endSec": 2376.9126665,
+      "text": "yeah yeah it totally is and i also like the way that you're positing like music learning in its broadest possible sense like i like i really like talking with with drummers um especially drummers that have been in the studio a lot because the nuance of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2377.3506665,
+      "endSec": 2389.7006665,
+      "text": "tuning or your heads or your beater choice like what's on your kick drum and what is hitting it with your foot pedal like oh this is like a felt beater this one i can turn around it can be like a harder attack all these like little tiny nuances where",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2390.5666665,
+      "endSec": 2416.2166665,
+      "text": "you know everybody's doing this the same four in the floor beat or whatever you know like everybody's doing the same thing so like where do you differentiate yourself on the tones on the mic placement on the way you're thinking about okay i'm going to play really quiet so you can turn up the preamps it's going to get more saturation in the preamp rather than in the drum like all these like little micro decisions and i like it from the perspective of a drum kit i also you know i think horns is also a really interesting thing of like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2417.0306665,
+      "endSec": 2438.2006665,
+      "text": "a lot of this is fairly static where on the margins can we change things and make a world of difference like totally change the output i i'd love it i find it like guitar is kind of the opposite like i have so many knobs and toys and pedals and like you can almost like lose yourself in the technology and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2438.2006665,
+      "endSec": 2438.3506665,
+      "text": "Yes.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2438.3506665,
+      "endSec": 2451.8006665,
+      "text": "you can miss like the little things like have you tried picking differently or like you know like you know like i'll use a different reverb and i'll turn this knob and automate that it's like yeah like what if you use your fingers like right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2451.8006665,
+      "endSec": 2464.2466665,
+      "text": "I mean, it's an interesting, that's a fun game, basically. It's like being as creative as you can within this very... specific box you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2464.2466665,
+      "endSec": 2464.5966665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2464.5966665,
+      "endSec": 2465.2466665,
+      "text": "know like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2465.2466665,
+      "endSec": 2465.4966665,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2465.4966665,
+      "endSec": 2466.7466665,
+      "text": "like being a drummer because",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2466.7466665,
+      "endSec": 2467.1966665,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2467.1966665,
+      "endSec": 2470.5966665,
+      "text": "you're playing a lot on a lot of music it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2470.5966665,
+      "endSec": 2470.7966665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2470.7966665,
+      "endSec": 2479.8466665,
+      "text": "the same beat you know you know tempo differentiates very very little on in certain in certain genres and things totally",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2479.8466665,
+      "endSec": 2482.3966665,
+      "text": "And they might even quantize you too. So, you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2482.3966665,
+      "endSec": 2482.5966665,
+      "text": "totally",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2482.5966665,
+      "endSec": 2482.8966665,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2482.8966665,
+      "endSec": 2499.5026665,
+      "text": "so yeah how can how can we set this apart how can these drums sound cool yeah Yeah, it's very, very interesting. That's a really. I know some engineers that are just so, so,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2499.5026665,
+      "endSec": 2500.2526665,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2501.8026664999998,
+      "endSec": 2506.8526665,
+      "text": "what's the word? They got to make everything exactly right.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2506.8526665,
+      "endSec": 2509.0026665,
+      "text": "Yeah. Fine-tuned. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2509.0026665,
+      "endSec": 2509.3526665,
+      "text": "And it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2509.3526665,
+      "endSec": 2510.1026665,
+      "text": "Zoomed in.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2510.1026665,
+      "endSec": 2510.7026665,
+      "text": "a difference.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2510.7026665,
+      "endSec": 2511.0026665,
+      "text": "It Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2511.0026665,
+      "endSec": 2512.1026665,
+      "text": "makes a difference. It does.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2512.1026665,
+      "endSec": 2512.4026665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2512.4026665,
+      "endSec": 2520.3526665,
+      "text": "You know, even putting that energy into it, just having that like energy behind what you're doing.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2521.4466665,
+      "endSec": 2536.7466665,
+      "text": "you know adds even if it like you go you separate the kick drum and it sounds exactly the same as some other one just having that uh that energy surrounding it is going to change it in some way you know um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2536.7466665,
+      "endSec": 2537.1466665,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2537.1466665,
+      "endSec": 2542.2466665,
+      "text": "and uh yeah that's where that magic that's where it's like what's real what's not and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2542.2466665,
+      "endSec": 2542.9466665,
+      "text": "Yeah. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2542.9466665,
+      "endSec": 2549.9566665,
+      "text": "uh and i think it's funny like that brings up this i've",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2549.9566665,
+      "endSec": 2550.5066665,
+      "text": "All right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2550.5066665,
+      "endSec": 2565.4066665,
+      "text": "been in some sessions with different you know with people that don't necessarily know so much about music and there's there's kind of a um especially",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2566.9566665,
+      "endSec": 2573.7066665,
+      "text": "in the hip-hop world there's like this this uh this feeling that like if you know too much",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2574.4706665,
+      "endSec": 2574.4706665,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2574.4706665,
+      "endSec": 2574.7706665,
+      "text": "about",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2574.7706665,
+      "endSec": 2574.9206665,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2574.9206665,
+      "endSec": 2578.5706665,
+      "text": "sick then there's like some magic loss you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2578.5706665,
+      "endSec": 2579.1206665,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2579.1206665,
+      "endSec": 2579.1706665,
+      "text": "what",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2579.1706665,
+      "endSec": 2579.2706665,
+      "text": "I've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2579.2706665,
+      "endSec": 2579.5706665,
+      "text": "i'm speaking",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2579.5706665,
+      "endSec": 2580.1706665,
+      "text": "heard that a lot.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2580.1706665,
+      "endSec": 2581.2706665,
+      "text": "yeah and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2581.2706665,
+      "endSec": 2590.5706665,
+      "text": "I think the general public too, like, like, like how many people have told me like that so and so didn't read music like you don't have you know, like, okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2590.5706665,
+      "endSec": 2600.6026665,
+      "text": "totally totally what's crazy is that people making music like don't want people around that",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2600.6026665,
+      "endSec": 2600.8026664999998,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2600.8026664999998,
+      "endSec": 2601.7026665,
+      "text": "know too much about",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2601.7026665,
+      "endSec": 2601.9026665,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2601.9026665,
+      "endSec": 2602.3526665,
+      "text": "music you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2602.3526665,
+      "endSec": 2603.0526664999998,
+      "text": "cool. That's cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2603.0526664999998,
+      "endSec": 2609.5526664999998,
+      "text": "know because they they think that like there's something that is lost there",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2609.5526664999998,
+      "endSec": 2611.0026665,
+      "text": "Yeah. Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2611.0026665,
+      "endSec": 2612.9526665,
+      "text": "which i don't know maybe",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2612.9526665,
+      "endSec": 2614.3026664999998,
+      "text": "I don't know. I'm not sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2614.3026664999998,
+      "endSec": 2615.0026665,
+      "text": "right maybe",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2615.0026665,
+      "endSec": 2615.2026665,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2615.2026665,
+      "endSec": 2615.8026664999998,
+      "text": "it's right. good i",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2615.8026664999998,
+      "endSec": 2616.9526665,
+      "text": "I get it. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2616.9526665,
+      "endSec": 2621.9906665,
+      "text": "mean I know, I feel where that's coming from.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2621.9906665,
+      "endSec": 2622.1406665,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2622.1406665,
+      "endSec": 2622.4406664999997,
+      "text": "I",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2622.4406664999997,
+      "endSec": 2622.5906664999998,
+      "text": "me too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2622.5906664999998,
+      "endSec": 2622.8406664999998,
+      "text": "understand",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2622.8406664999998,
+      "endSec": 2623.5906664999998,
+      "text": "Yeah, I get it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2623.5906664999998,
+      "endSec": 2627.9906665,
+      "text": "where that's coming from. And I think that is right in certain cases.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2628.3406664999998,
+      "endSec": 2634.7406665,
+      "text": "But you can also train for that too. Like I do that where like I last night when I was in that funk,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2634.7406665,
+      "endSec": 2634.8406664999998,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2634.8406664999998,
+      "endSec": 2638.9906665,
+      "text": "I pulled up a like Rhodes piano and I just played nonsense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2638.9906665,
+      "endSec": 2639.7406665,
+      "text": "yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2639.7406665,
+      "endSec": 2639.9406664999997,
+      "text": "Like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2639.9406664999997,
+      "endSec": 2640.2406665,
+      "text": "yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2640.2406665,
+      "endSec": 2646.4806665,
+      "text": "absolute just a nonsense improvisation like super. out whatever like a full",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2646.4806665,
+      "endSec": 2646.8306665,
+      "text": "Yep.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2646.8306665,
+      "endSec": 2655.1306665,
+      "text": "-on childlike playing and it reset me you know like i was like okay i can re-approach this thing because i just did 30 minutes of just gobbledygook you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2655.1306665,
+      "endSec": 2655.6806665,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2655.6806665,
+      "endSec": 2671.0406665,
+      "text": "know but like that's the thing you can train to try to get yourself back into that mindset of the unlearned musician and then you can get the best of both worlds because like when you don't know the musical terms you can't communicate with anybody you're like hey like can you can you play the third in the bass and they're like what's a third word it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2671.0406665,
+      "endSec": 2671.5906664999998,
+      "text": "yeah i",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2671.5906664999998,
+      "endSec": 2685.7906665,
+      "text": "like oh okay um uh fred three uh the you know a string like yeah like oh no you know it's like this is gonna take so long now um yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2685.7906665,
+      "endSec": 2699.7366665,
+      "text": "well basically i've i always think this like learning the theory and learning to read is just a way to put words and communication to something that we all know intrinsically you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2699.7366665,
+      "endSec": 2700.1866665,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2700.1866665,
+      "endSec": 2700.6366665,
+      "text": "know and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2700.6366665,
+      "endSec": 2700.9866665,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2700.9866665,
+      "endSec": 2701.1866665,
+      "text": "so",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2701.1866665,
+      "endSec": 2701.6866665,
+      "text": "That's what I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2701.6866665,
+      "endSec": 2701.7366665,
+      "text": "i'm",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2701.7366665,
+      "endSec": 2701.9866665,
+      "text": "do too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2701.9866665,
+      "endSec": 2709.5306665,
+      "text": "always fascinated by people who who learned on their own or learn by ear and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2709.5306665,
+      "endSec": 2709.8806665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2709.8806665,
+      "endSec": 2737.7986665,
+      "text": "they always want to say oh i'm not like you you know i don't know it and i'm like no i like i wish i had what you have but you wish you had what i had but i need you know i can maybe communicate what you're playing but you can just do it without even thinking you just know what it is you know And that's always a fascinating, you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2737.7986665,
+      "endSec": 2738.4986665,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2738.4986665,
+      "endSec": 2741.8486665,
+      "text": "know, difference there between",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2741.8486665,
+      "endSec": 2742.0986665,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2742.0986665,
+      "endSec": 2743.5986665,
+      "text": "musicians, you know.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2743.5986665,
+      "endSec": 2758.8486665,
+      "text": "I agree. But I think that sometimes people use it as an excuse or as like a thing that ends up holding them back ultimately, where it's like, if you talk to somebody that was illiterate, but they could full on speak English at a great vocabulary.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2760.2946665,
+      "endSec": 2768.6446665,
+      "text": "you say and then you use a very literary word they're like I don't it's like hey man if you just learn how to read you know that word and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2768.6446665,
+      "endSec": 2769.8946665,
+      "text": "Yeah, yeah, right",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2769.8946665,
+      "endSec": 2782.5946665,
+      "text": "then you could take this thing and you could like go anywhere and you could read on the bus and you could use that language and no one has to talk to you anymore you're like you can do it it's like no it's not cool like I'll be a worse speaker if I can read",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2783.3666665,
+      "endSec": 2783.5666665,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2783.5666665,
+      "endSec": 2783.8166665,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2783.8166665,
+      "endSec": 2784.0666665,
+      "text": "something",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2784.0666665,
+      "endSec": 2786.0666665,
+      "text": "like really are you sure i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2786.0666665,
+      "endSec": 2787.4666665,
+      "text": "like that, something like that.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2792.9666665,
+      "endSec": 2800.7666664999997,
+      "text": "a little faulty on it like i i think that people should just do it like learn as much as as you want to but if it's holding you back like learn a little bit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2801.1906665,
+      "endSec": 2801.1906665,
+      "text": "yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2801.1906665,
+      "endSec": 2801.4406665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2801.4406665,
+      "endSec": 2806.3906665,
+      "text": "definitely if you feel that way definitely learn it you know um but",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2806.3906665,
+      "endSec": 2812.8406665,
+      "text": "It would have held me back. I think that's what I'm trying to say is my perspective. If I didn't develop that bag, I couldn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2812.8406665,
+      "endSec": 2813.2906665,
+      "text": "i mean that's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2813.2906665,
+      "endSec": 2813.8406665,
+      "text": "have made money doing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2813.8406665,
+      "endSec": 2813.9906665,
+      "text": "how i",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2813.9906665,
+      "endSec": 2814.0906665,
+      "text": "what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2814.0906665,
+      "endSec": 2814.1906665,
+      "text": "made",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2814.1906665,
+      "endSec": 2814.2406665,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2814.2406665,
+      "endSec": 2819.5406665,
+      "text": "a living knowing what people were talking about i mean",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2819.5406665,
+      "endSec": 2820.2406665,
+      "text": "That's true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2820.2406665,
+      "endSec": 2838.2686665,
+      "text": "i mean i'm like the extreme example of like a person who studied everything and oh no you know whatever you try to tell me to do i can like figure out what you're saying you know in terms of like musical language",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2838.2686665,
+      "endSec": 2838.4686665,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2838.4686665,
+      "endSec": 2838.8686665,
+      "text": "right but",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2838.8686665,
+      "endSec": 2839.4686665,
+      "text": "yes yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2839.4686665,
+      "endSec": 2843.5686665,
+      "text": "but uh but again i i'm like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2843.5686665,
+      "endSec": 2844.6686664999997,
+      "text": "yeah please yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2844.6686664999997,
+      "endSec": 2852.2186665,
+      "text": "there's certain people that i'm like do not just don't don't even order it like there's no reason for you to do this you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2852.2186665,
+      "endSec": 2852.8186665,
+      "text": "I love it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2853.3506665,
+      "endSec": 2856.0506665000003,
+      "text": "and uh yeah one example specifically is",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2856.0506665000003,
+      "endSec": 2856.4006664999997,
+      "text": "Yeah, please.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2856.4006664999997,
+      "endSec": 2859.4006664999997,
+      "text": "is pharrell you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2859.4006664999997,
+      "endSec": 2859.7006665,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2859.7006665,
+      "endSec": 2860.0006665,
+      "text": "know yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2860.0006665,
+      "endSec": 2861.5506665000003,
+      "text": "Okay. That's a good example.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2861.5506665000003,
+      "endSec": 2885.2286665,
+      "text": "he just he's like i don't know i now he's like taking classes to learn music theory you know yeah yeah but uh but uh you know somebody made him feel bad about it point and uh i just i just think that um he doesn't need to do that there's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2885.2286665,
+      "endSec": 2885.6286665,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2885.6286665,
+      "endSec": 2885.7286665,
+      "text": "that",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2885.7286665,
+      "endSec": 2885.8786665,
+      "text": "clear",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2885.8786665,
+      "endSec": 2893.4786665,
+      "text": "has that much you know what i mean but it is good to know it is good to know you know um yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2893.4786665,
+      "endSec": 2902.1286665,
+      "text": "primarily for communication that that's the thing that i that i reach for the most is to be able to share like here's the idea very quickly in words that you understand",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2902.9286665,
+      "endSec": 2907.4486665,
+      "text": "yeah totally um And it's a very helpful, very,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2907.4486665,
+      "endSec": 2907.9986665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2907.9986665,
+      "endSec": 2908.5986665,
+      "text": "very helpful.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2908.5986665,
+      "endSec": 2909.1486665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2909.1486665,
+      "endSec": 2913.1986665,
+      "text": "And again, in what we're talking about, the work situation,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2913.1986665,
+      "endSec": 2913.5486665,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2913.5486665,
+      "endSec": 2913.8986665,
+      "text": "rather",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2913.8986665,
+      "endSec": 2914.2986665,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2914.2986665,
+      "endSec": 2917.2486665,
+      "text": "than like the creative.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2917.2486665,
+      "endSec": 2918.9486665,
+      "text": "It's different. It is different.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2918.9986665,
+      "endSec": 2927.1986665,
+      "text": "And, you know, if you don't have to be in the work environment, in the music work environment in that way, then don't do it if it's not.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2927.7826665000002,
+      "endSec": 2927.8826665,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2927.8826665,
+      "endSec": 2928.3326665,
+      "text": "Well,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2928.3326665,
+      "endSec": 2934.9826665,
+      "text": "well that's honestly that's very similar to our shredding conversation is like hey that's out of scope that's cool like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2934.9826665,
+      "endSec": 2935.0326665000002,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2935.0326665000002,
+      "endSec": 2939.1826665,
+      "text": "and i i get that if you're if you're gonna hire people like you that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2947.3239997499995,
+      "endSec": 2947.3739997499997,
+      "text": "of",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2947.3739997499997,
+      "endSec": 2959.8739997499997,
+      "text": "well course you need to practice it now because you you hired that out it's like i if i was able to hire a recording engineer i wouldn't have needed to learn all this recording engineering crap you know i love it but like you know what i mean like if if you had a scope i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2959.8739997499997,
+      "endSec": 2964.7239997499996,
+      "text": "yes yes um yeah anyway i don't know to each",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2964.7239997499996,
+      "endSec": 2964.8239997499995,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2964.8239997499995,
+      "endSec": 2965.7239997499996,
+      "text": "his own you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2965.7239997499996,
+      "endSec": 2966.67399975,
+      "text": "soon yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2966.67399975,
+      "endSec": 2978.8419997499996,
+      "text": "and and there's no rules there's no rules to any of this and and i i just think that people who who think that they should that it's greener on the other side it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 2978.8419997499996,
+      "endSec": 2979.19199975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2979.19199975,
+      "endSec": 3003.69199975,
+      "text": "it's it's up to you how you want to live your life if you want those skills and you put energy into it and you learn those skills then it's going to come back to you and you're going to be able to use those skills just like we're saying whatever it is you put energy into whatever you learn there's going to be a time that it's going to be useful to you but but if you don't want to be in that position if you don't want",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3004.15599975,
+      "endSec": 3004.15599975,
+      "text": "And",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3004.15599975,
+      "endSec": 3005.15599975,
+      "text": "right right totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3005.15599975,
+      "endSec": 3006.90599975,
+      "text": "don't do it. There's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3006.90599975,
+      "endSec": 3006.9559997499996,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3006.9559997499996,
+      "endSec": 3007.1059997499997,
+      "text": "something.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3007.1059997499997,
+      "endSec": 3018.1059997499997,
+      "text": "it's okay it's okay to have a list of things that you want to get to someday you know like that's okay too um like like flea he did he did classes at usc because he wanted to learn music theory and stuff like that but it was not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3018.7799997499997,
+      "endSec": 3024.2799997499997,
+      "text": "it was because it was just kind of like a thing that like when i'm older and middle-aged like that sounds interesting so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3024.2799997499997,
+      "endSec": 3024.32999975,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3024.32999975,
+      "endSec": 3034.97999975,
+      "text": "he did it you know it's like when i'm older middle-aged i want to do um like i want to learn how to do more hard composition like actual like choral music kind of composition i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3034.97999975,
+      "endSec": 3035.4299997499998,
+      "text": "yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3035.4299997499998,
+      "endSec": 3045.92399975,
+      "text": "don't care if anyone wants to listen to it it's something that i want to do it's not something i want to do now maybe not even next 20 years but hopefully i live a long varied life and i can get I can get to that someday, but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3045.92399975,
+      "endSec": 3046.17399975,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3046.17399975,
+      "endSec": 3050.5739997499995,
+      "text": "like I'm not putting pressure on myself to go get that textbook on counterpoint right now. You know, I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3050.5739997499995,
+      "endSec": 3050.6239997499997,
+      "text": "exactly.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3050.6239997499997,
+      "endSec": 3052.77399975,
+      "text": "did enough of that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3053.6239997499997,
+      "endSec": 3062.90199975,
+      "text": "I mean, back to bringing it back to what we were saying before that that music wouldn't have. occurred those",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3062.90199975,
+      "endSec": 3063.25199975,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3063.25199975,
+      "endSec": 3063.35199975,
+      "text": "bass",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3063.35199975,
+      "endSec": 3063.65199975,
+      "text": "-huh right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3063.65199975,
+      "endSec": 3068.85199975,
+      "text": "wouldn't have been played if he had all this music",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3068.85199975,
+      "endSec": 3069.10199975,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.10199975,
+      "endSec": 3069.3019997499996,
+      "text": "knowledge",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3069.3019997499996,
+      "endSec": 3069.60199975,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3069.60199975,
+      "endSec": 3069.75199975,
+      "text": "you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3069.75199975,
+      "endSec": 3070.00199975,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3070.00199975,
+      "endSec": 3070.4519997499997,
+      "text": "know like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3070.4519997499997,
+      "endSec": 3070.5519997499996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3070.5519997499996,
+      "endSec": 3070.75199975,
+      "text": "if",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3070.75199975,
+      "endSec": 3070.9519997499997,
+      "text": "Yeah. Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3070.9519997499997,
+      "endSec": 3080.2019997499997,
+      "text": "there is some magic in that because there's he's doing something that nobody else did because he doesn't have all the vocabulary that he was taught from",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3080.2019997499997,
+      "endSec": 3080.75199975,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3080.75199975,
+      "endSec": 3083.50199975,
+      "text": "some bass player at some music school you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3083.50199975,
+      "endSec": 3083.5519997499996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.5519997499996,
+      "endSec": 3089.7399997499997,
+      "text": "know and like now stuck with all this same vocabulary that every other bass player has you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3089.7399997499997,
+      "endSec": 3089.78999975,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3089.78999975,
+      "endSec": 3090.3399997499996,
+      "text": "know and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3090.3399997499996,
+      "endSec": 3090.6899997499995,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3090.6899997499995,
+      "endSec": 3116.90399975,
+      "text": "and you know that's that's i think the the problem is the the kind of whitewashing of of musicians through school where we all learn the same thing and we all learn the the the scales that we should be using and the the chord patterns that we should be you know using in our songs and and all this and so You know, the people that break out of that, even though it's a risk, huge",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3116.90399975,
+      "endSec": 3118.9539997499996,
+      "text": "yeah oh totally maybe no to listen to you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3119.75399975,
+      "endSec": 3120.25399975,
+      "text": "risk.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3120.25399975,
+      "endSec": 3120.50399975,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3120.50399975,
+      "endSec": 3144.59599975,
+      "text": "I mean, the risk is that you're not going to work, you know, and if you want to be a musician, like you don't have the skills to work a lot of the jobs that are in music. So it's a real big risk, but the people who are willing to take that risk and do something really, really creative because",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3144.59599975,
+      "endSec": 3144.84599975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.84599975,
+      "endSec": 3150.19599975,
+      "text": "they're not inundated by everything that has already happened,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3150.19599975,
+      "endSec": 3150.2459997499996,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3150.2459997499996,
+      "endSec": 3154.9959997499996,
+      "text": "then, you know, I have so much respect for those people.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3154.9959997499996,
+      "endSec": 3158.3639997499995,
+      "text": "But I feel like you can get to the other end of it. or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3158.3639997499995,
+      "endSec": 3158.6139997499995,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3158.6139997499995,
+      "endSec": 3168.6639997499997,
+      "text": "at least maybe this is a myth i tell myself too but like i think that there is a there is a place beyond the tradition where you have so much tradition that you can get like bored of it and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3168.6639997499997,
+      "endSec": 3169.3639997499995,
+      "text": "Yes.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3169.3639997499995,
+      "endSec": 3171.5139997499996,
+      "text": "it it gets fully internalized and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3171.5139997499996,
+      "endSec": 3172.1139997499995,
+      "text": "Yes.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3172.1139997499995,
+      "endSec": 3176.9139997499997,
+      "text": "then now you can you know write a song with a song form that no one's ever heard",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3177.5639997499998,
+      "endSec": 3178.1639997499997,
+      "text": "Definitely.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3178.1639997499997,
+      "endSec": 3178.3139997499998,
+      "text": "You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3178.3139997499998,
+      "endSec": 3178.6639997499997,
+      "text": "I",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3178.6639997499997,
+      "endSec": 3178.7639997499996,
+      "text": "know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3178.7639997499996,
+      "endSec": 3183.9139997499997,
+      "text": "think, oh, absolutely no question about that. I'm not saying you can't do it at",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3183.9139997499997,
+      "endSec": 3184.1639997499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.1639997499997,
+      "endSec": 3184.46399975,
+      "text": "all.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3184.46399975,
+      "endSec": 3184.6139997499995,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3184.6139997499995,
+      "endSec": 3189.4139997499997,
+      "text": "Not at all. I'm just saying that it's harder. You have to do",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3189.4139997499997,
+      "endSec": 3189.71399975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3189.71399975,
+      "endSec": 3193.6139997499995,
+      "text": "some work in order to get to that place to escape or",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3193.6139997499995,
+      "endSec": 3194.21399975,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3194.21399975,
+      "endSec": 3197.9139997499997,
+      "text": "set aside rather not escape.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3197.9139997499997,
+      "endSec": 3199.71399975,
+      "text": "Cool. To set aside. I like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3199.71399975,
+      "endSec": 3200.96399975,
+      "text": "Set aside everything",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3200.96399975,
+      "endSec": 3201.3139997499998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3201.3139997499998,
+      "endSec": 3207.25199975,
+      "text": "that you've already. that's like so internalized right",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3207.25199975,
+      "endSec": 3207.4519997499997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3207.4519997499997,
+      "endSec": 3208.00199975,
+      "text": "and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3208.00199975,
+      "endSec": 3208.40199975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3208.40199975,
+      "endSec": 3215.15199975,
+      "text": "and so sometimes it takes something drastic to to get to that place you know and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3215.15199975,
+      "endSec": 3215.60199975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3215.60199975,
+      "endSec": 3223.25199975,
+      "text": "it happens for me i don't know how often but it's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3223.25199975,
+      "endSec": 3225.60199975,
+      "text": "Yeah, it's a it's flashes thing for me too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3225.60199975,
+      "endSec": 3227.4519997499997,
+      "text": "not it's not all the time i'll",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3227.4519997499997,
+      "endSec": 3227.85199975,
+      "text": "No, either.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3227.85199975,
+      "endSec": 3227.9519997499997,
+      "text": "say",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3228.10199975,
+      "endSec": 3228.7019997499997,
+      "text": "No way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3229.2759997499998,
+      "endSec": 3231.4759997499996,
+      "text": "it's like when I'm in a specific mood and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3231.4759997499996,
+      "endSec": 3232.17599975,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3232.17599975,
+      "endSec": 3238.92599975,
+      "text": "and it's it's almost like impossible to recreate that",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3238.92599975,
+      "endSec": 3239.6259997499997,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3239.6259997499997,
+      "endSec": 3247.2259997499996,
+      "text": "moment or you can't you can't figure out how to get back there it's like the it's like the mirage you Yeah, know like you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3247.2259997499996,
+      "endSec": 3249.0259997499998,
+      "text": "yeah. There's no way to put it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3249.0259997499998,
+      "endSec": 3250.2759997499998,
+      "text": "know like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3250.2759997499998,
+      "endSec": 3250.3759997499997,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3250.3759997499997,
+      "endSec": 3252.4759997499996,
+      "text": "place that's not on the map you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3252.4759997499996,
+      "endSec": 3252.6259997499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3252.6259997499997,
+      "endSec": 3258.7759997499998,
+      "text": "um and yeah when that when that does come you still got to go an hour shut",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3258.7759997499998,
+      "endSec": 3259.2759997499998,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3259.2759997499998,
+      "endSec": 3280.79199975,
+      "text": "off all your cables and turn on your computer and all that that it said push through that to get to that you still you know and so you you always got to remember that there's work involved in all of it you know and so yeah it's just um it's fun it's just fun you know no",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3280.79199975,
+      "endSec": 3281.0919997499996,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3281.0919997499996,
+      "endSec": 3281.3919997499997,
+      "text": "pressure",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3281.3919997499997,
+      "endSec": 3290.6419997499997,
+      "text": "right well that that's the beautiful balance it's that paradox and i almost liked the way you put it with to set aside without like an object to that verb",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3291.3559997499997,
+      "endSec": 3291.3559997499997,
+      "text": "Mm",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3291.3559997499997,
+      "endSec": 3291.6059997499997,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3291.6059997499997,
+      "endSec": 3291.8059997499995,
+      "text": "-hmm.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3291.8059997499995,
+      "endSec": 3294.3559997499997,
+      "text": "just this unknown like set aside we",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3294.3559997499997,
+      "endSec": 3294.9559997499996,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3294.9559997499996,
+      "endSec": 3297.0559997499995,
+      "text": "have those flashes where you actually do and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3297.0559997499995,
+      "endSec": 3297.5559997499995,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3297.5559997499995,
+      "endSec": 3315.13599975,
+      "text": "um and i like you know some some other people like rick rubens and stuff they talk about this esoteric thing which i do resonate with of this like essential nature of things or the source that you can tap into briefly you get like a little thimble of water from it you know every",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3315.13599975,
+      "endSec": 3315.38599975,
+      "text": "yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3315.38599975,
+      "endSec": 3319.88599975,
+      "text": "once in a while and the only way that it really shows up is if you like show up every day too you know other",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3319.88599975,
+      "endSec": 3326.0859997499997,
+      "text": "definitely definitely that and also again other people can bring it out in you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3326.0859997499997,
+      "endSec": 3328.13599975,
+      "text": "people can bring it out in you i totally agree you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3328.13599975,
+      "endSec": 3333.23599975,
+      "text": "and and like when you find that person and you don't know if it's gonna be who",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3333.23599975,
+      "endSec": 3334.38599975,
+      "text": "i want to talk about that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3334.38599975,
+      "endSec": 3335.5859997499997,
+      "text": "it's gonna be you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3335.5859997499997,
+      "endSec": 3336.48599975,
+      "text": "yeah yeah oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3336.8919997499997,
+      "endSec": 3346.4919997499996,
+      "text": "To find that person, it's important to, you know, try to continue to spend time with them in a creative way,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3346.4919997499996,
+      "endSec": 3346.69199975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3346.69199975,
+      "endSec": 3363.32599975,
+      "text": "you know, and when it doesn't work anymore, you don't do it anymore. It's fine, you know. But yeah, it's so, so interesting. I like that, that little symbol of magic water.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3364.92599975,
+      "endSec": 3381.82599975,
+      "text": "it doesn't have to sustain me for another record sorry to interrupt this very important broadcast but it's time for one more advertisement for myself for this podcast um what i what i'm asking for is for you to rate it five stars share it with your friends this is like the most important thing for this podcast to grow so if you want to do this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3381.75599975,
+      "endSec": 3407.75599975,
+      "text": "this you go into the podcast screen right you click on the dot dot dot on spotify under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all this stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and a five star it would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3407.8039997499995,
+      "endSec": 3425.4539997499996,
+      "text": "like subscribe all that good stuff thank you so much and here's the rest of the episode i'd love to talk a little bit about mike and your kind of your collaboration like talking about kind of just the work with the trumpet player mike and and kind of the way that you've developed developed that and other musical",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3425.4539997499996,
+      "endSec": 3425.8539997499997,
+      "text": "I mean,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3425.8539997499997,
+      "endSec": 3426.00399975,
+      "text": "relationships",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3426.00399975,
+      "endSec": 3440.2179997499998,
+      "text": "me and Mike have been, his name is Mike Cordone, he's a trumpet player and we've been working together for i mean coming up on 20 years now",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3440.2179997499998,
+      "endSec": 3440.5679997499997,
+      "text": "Whoa,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3440.5679997499997,
+      "endSec": 3440.7179997499998,
+      "text": "you",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3440.7179997499998,
+      "endSec": 3440.76799975,
+      "text": "20",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3440.76799975,
+      "endSec": 3441.1679997499996,
+      "text": "know yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3441.1679997499996,
+      "endSec": 3442.2179997499998,
+      "text": "years. That's awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3442.2179997499998,
+      "endSec": 3442.6679997499996,
+      "text": "we",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3442.6679997499996,
+      "endSec": 3443.1679997499996,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3443.1679997499996,
+      "endSec": 3443.26799975,
+      "text": "went",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3443.26799975,
+      "endSec": 3443.36799975,
+      "text": "incredible.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3443.36799975,
+      "endSec": 3444.61799975,
+      "text": "to um together",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3444.61799975,
+      "endSec": 3444.6679997499996,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3444.6679997499996,
+      "endSec": 3445.2179997499998,
+      "text": "and started",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3445.2179997499998,
+      "endSec": 3445.51799975,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3445.51799975,
+      "endSec": 3448.3179997499997,
+      "text": "uh doing recordings together like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3448.3179997499997,
+      "endSec": 3448.7179997499998,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3448.7179997499998,
+      "endSec": 3449.76799975,
+      "text": "roommate and played",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3449.76799975,
+      "endSec": 3450.1679997499996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3450.1679997499996,
+      "endSec": 3474.25199975,
+      "text": "in you know tons of bands together gigs and stuff back then in miami and uh And then came out here, started working, still continue to work together, got a studio in downtown, just been. i don't know you know like he's my partner on all this horn stuff you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3474.25199975,
+      "endSec": 3474.35199975,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3474.35199975,
+      "endSec": 3474.60199975,
+      "text": "so i",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3474.60199975,
+      "endSec": 3474.7019997499997,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3474.7019997499997,
+      "endSec": 3487.35199975,
+      "text": "do do the the saxes and woodwinds and trombones and low brass and he does the trumpets and flugelhorns and yeah we kind of just switch off as engineer and uh",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3487.35199975,
+      "endSec": 3487.50199975,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3487.50199975,
+      "endSec": 3491.25199975,
+      "text": "because our studio is a two-room you know like recording",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3491.25199975,
+      "endSec": 3491.40199975,
+      "text": "nice,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3491.40199975,
+      "endSec": 3491.5519997499996,
+      "text": "record",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3491.5519997499996,
+      "endSec": 3492.50199975,
+      "text": "cool, mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3492.50199975,
+      "endSec": 3505.92399975,
+      "text": "room with a booth or a control room rather and And yeah, so, you know, we both have the skills to do, to do both, both things, you know,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3505.92399975,
+      "endSec": 3506.0739997499995,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3506.0739997499995,
+      "endSec": 3512.9739997499996,
+      "text": "and yeah, it's been a great, I mean, he's an incredible trumpet player,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3512.9739997499996,
+      "endSec": 3513.1239997499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3513.1239997499997,
+      "endSec": 3519.2039997499996,
+      "text": "you know. I'm super happy to work with him all the time.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3519.3539997499997,
+      "endSec": 3519.9539997499996,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3520.2039997499996,
+      "endSec": 3521.6039997499997,
+      "text": "I mean, he's my guy, you know?",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3521.6039997499997,
+      "endSec": 3540.00399975,
+      "text": "Yeah, right. And how special is that? And to be able to maintain that, any tips for somebody that like say, say, for example, they're in college music school or they listen to this, and they're finding these people, they're like, yo, you fill in the gaps in my skills, I fill in the gaps in yours, we're able to collaborate and we can each engineer each other, all those kind of things, you need other people.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3540.00399975,
+      "endSec": 3548.00399975,
+      "text": "Any tips on like how to maintain those kind of friendships and relationships? in business partners like 20 years that's a really long time yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3548.00399975,
+      "endSec": 3551.25399975,
+      "text": "I'll say this, you have to get work.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3551.80399975,
+      "endSec": 3553.1539997499995,
+      "text": "okay yeah right that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3553.1539997499995,
+      "endSec": 3553.4039997499995,
+      "text": "Like,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3553.4039997499995,
+      "endSec": 3560.80399975,
+      "text": "that's a great yeah exactly same thing like any team like like a basketball player is like how are you guys like such a good team it's like we win you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3560.80399975,
+      "endSec": 3561.3539997499997,
+      "text": "yeah, exactly.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3561.3539997499997,
+      "endSec": 3561.4539997499996,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3562.30399975,
+      "endSec": 3568.6259997499997,
+      "text": "It has to work. And then you have to like get. money for it",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3568.6259997499997,
+      "endSec": 3568.7759997499998,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3568.7759997499998,
+      "endSec": 3569.2759997499998,
+      "text": "and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3569.2759997499998,
+      "endSec": 3569.7259997499996,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3569.7259997499996,
+      "endSec": 3574.6259997499997,
+      "text": "if you get money for it somebody else will want this you the same two people again",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3574.6259997499997,
+      "endSec": 3574.7759997499998,
+      "text": "yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3574.7759997499998,
+      "endSec": 3585.9759997499996,
+      "text": "and like you have to look out for each other too obviously you know yeah, like if if somebody calls me you know i.e you and",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3585.9759997499996,
+      "endSec": 3586.4759997499996,
+      "text": "yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3586.4759997499996,
+      "endSec": 3593.2259997499996,
+      "text": "you're like i want horns a horn section on this and i'm like cool and then i'm like yo mike we got this job",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3593.75599975,
+      "endSec": 3593.75599975,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3593.75599975,
+      "endSec": 3594.45599975,
+      "text": "You know what I mean?",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3594.45599975,
+      "endSec": 3594.50599975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3594.50599975,
+      "endSec": 3597.5559997499995,
+      "text": "It's like never bring something to the job.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3597.5559997499995,
+      "endSec": 3597.8059997499995,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3597.8059997499995,
+      "endSec": 3598.1059997499997,
+      "text": "You",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3598.1059997499997,
+      "endSec": 3598.3059997499995,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3598.3059997499995,
+      "endSec": 3604.40599975,
+      "text": "have to be willing to, you know, sacrifice a little bit of the money to",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3604.40599975,
+      "endSec": 3604.8059997499995,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3604.8059997499995,
+      "endSec": 3618.15599975,
+      "text": "bring on another guy because you know that that'll bring up your brand or your product or, you know, it'll make it better and it'll make it more enjoyable to do the work too.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3618.15599975,
+      "endSec": 3618.5559997499995,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3618.8559997499997,
+      "endSec": 3622.61999975,
+      "text": "So. It has to be a friendship.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3622.9699997499997,
+      "endSec": 3623.5199997499994,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3623.5199997499994,
+      "endSec": 3631.2699997499994,
+      "text": "It has to be trust and it has to be like you work well together, you know, and there has to be kind of.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3632.53999975,
+      "endSec": 3638.88999975,
+      "text": "i don't know if in some cases it's one person that is the managerial find the work type",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3638.88999975,
+      "endSec": 3639.3399997499996,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3639.3399997499996,
+      "endSec": 3639.4899997499997,
+      "text": "person",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3639.4899997499997,
+      "endSec": 3639.88999975,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3639.88999975,
+      "endSec": 3640.13999975,
+      "text": "um",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3640.13999975,
+      "endSec": 3640.6899997499995,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3640.6899997499995,
+      "endSec": 3661.7439997499996,
+      "text": "but in our case it's we both bring stuff to you know and so yeah it's just like you just have to make it work you have to you have to be like all right we're gonna do this we're gonna be a team and it's like okay how do we get work like i don't know you hit up your guys i'll hit up my guy Hi guys, let's",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3661.7439997499996,
+      "endSec": 3662.1439997499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3662.1439997499997,
+      "endSec": 3663.29399975,
+      "text": "get to work, you know,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3663.29399975,
+      "endSec": 3663.34399975,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3663.34399975,
+      "endSec": 3667.29399975,
+      "text": "and yeah, I mean that's that's basically it I guess",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3667.29399975,
+      "endSec": 3668.04399975,
+      "text": "I love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3668.19399975,
+      "endSec": 3668.2439997499996,
+      "text": "Yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3668.2439997499996,
+      "endSec": 3689.98399975,
+      "text": "I've got one final question for you. So this show is called Love Music More. The segment is called Love Music Why? And I'd love to just throw this your way, take this wherever you'd like. Why do you keep doing it? Why do you choose music? Why has this been such a foundational part of your life? What would you say to yourself in sixth grade or something like that? Now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3689.98399975,
+      "endSec": 3696.63399975,
+      "text": "well sixth grade i knew i was going to be professionally session like there was no like in third grade i",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3696.63399975,
+      "endSec": 3696.8339997499997,
+      "text": "Hell yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3696.8339997499997,
+      "endSec": 3697.23399975,
+      "text": "knew like",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3697.23399975,
+      "endSec": 3697.88399975,
+      "text": "Hell yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3697.88399975,
+      "endSec": 3713.7839997499996,
+      "text": "my parents are musicians um uh and yeah my whole family's musicians and that's basically what i did my for my whole life since i was like a little little kid you know um but",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3714.7799997499997,
+      "endSec": 3734.47999975,
+      "text": "um why do i do it i mean music has given me everything you know i mean it's it's the guiding light for me and it's magic and i'm obsessed with it and it's um the truth you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3736.7639997499996,
+      "endSec": 3767.73599975,
+      "text": "it's making creating something out of nothing it's it's the moment it's it's it disappears it's just that moment and it's gone you know um and you can't see it you know uh it's it's something that everybody understands and it's the way that i express myself you know Um, but me as a, would you say a sixth grader,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3767.73599975,
+      "endSec": 3767.8359997499997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3767.8359997499997,
+      "endSec": 3768.48599975,
+      "text": "what",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3768.48599975,
+      "endSec": 3769.3359997499997,
+      "text": "What would you say?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3769.3359997499997,
+      "endSec": 3813.07599975,
+      "text": "I say to a sixth grader, um, I probably would say like. learn as many skills as you possibly can in music because that's what you need to do in order to work in music is be super diversified in what you can do and um i knew that at that time like i was already doing that but i had this teacher His name was Joel Siegel, and he was a saxophone player and a pastor, and he said to me, either you're going to be the very best,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3813.17599975,
+      "endSec": 3825.4759997499996,
+      "text": "the very best at one thing, which in my case would be playing jazz tenor saxophone, right, or you...",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3825.4759997499996,
+      "endSec": 3842.1059997499997,
+      "text": "are gonna be really good at a lot of things and guess what you're not going to be the best so you better be good at a lot of things and uh that that always kind of stuck with me you know",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3842.3559997499997,
+      "endSec": 3842.6059997499997,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3842.6059997499997,
+      "endSec": 3846.75599975,
+      "text": "and he told me that in high school but you know same difference yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3846.75599975,
+      "endSec": 3848.15599975,
+      "text": "that's beautiful.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3849.00599975,
+      "endSec": 3849.15599975,
+      "text": "yeah",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3849.15599975,
+      "endSec": 3857.8359997499997,
+      "text": "And that's a really good one. That's a really good one. I really resonate with that because like I don't know. You could apply that to so many different things. Like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3857.8359997499997,
+      "endSec": 3858.03599975,
+      "text": "Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3858.03599975,
+      "endSec": 3870.28599975,
+      "text": "what, you know, small odds pursuit do you want in your life? It's like apply that same mentality. Like are you going to be the best basketball player? It's like probably not.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3871.19599975,
+      "endSec": 3872.3959997499996,
+      "text": "You got to be the best.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3872.3959997499996,
+      "endSec": 3874.2959997499997,
+      "text": "you got to be the absolute best exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3874.2959997499997,
+      "endSec": 3876.3459997499995,
+      "text": "You have to like be the best. Yeah.",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3876.3459997499995,
+      "endSec": 3894.61999975,
+      "text": "are you already seven foot six like you know victor wembe yama or like are you built that way it's like no sorry you're probably not going to be the best so what are you going to do with that like yeah you're going to you got to you're going to diversify your skills you're going to have a reason why other people want to work with you you got to win You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3894.61999975,
+      "endSec": 3894.8199997499996,
+      "text": "Yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3894.8199997499996,
+      "endSec": 3897.0699997499996,
+      "text": "got to go take it out. So I love that. That was a really great answer.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3897.9199997499995,
+      "endSec": 3898.0199997499994,
+      "text": "yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3898.0199997499994,
+      "endSec": 3901.0199997499994,
+      "text": "Thank you so much for chatting with me, Jesse. This is super,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3901.0199997499994,
+      "endSec": 3901.36999975,
+      "text": "totally yeah,",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3901.36999975,
+      "endSec": 3907.1699997499995,
+      "text": "super fun. I loved it. I'm feeling very inspired. And let's make some more music together.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3907.86999975,
+      "endSec": 3908.2199997499997,
+      "text": "totally",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3909.8199997499996,
+      "endSec": 3911.0199997499994,
+      "text": "All right. Have a great rest of your day.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3911.0199997499994,
+      "endSec": 3912.0199997499994,
+      "text": "Yeah, you too, man",
+      "speaker": "Jesse McGinty"
+    },
+    {
+      "startSec": 3912.2199997499997,
+      "endSec": 3912.7199997499997,
+      "text": "Take it easy.",
+      "speaker": "Luke F. Walton"
+    }
+  ],
+  "correctionsApplied": []
+}

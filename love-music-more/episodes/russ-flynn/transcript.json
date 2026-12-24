@@ -1,0 +1,4146 @@
+{
+  "schemaVersion": "v1",
+  "slug": "russ-flynn",
+  "title": "Perpetually Propelled to Create with Russ Flynn (X Ambassadors, Sean Lennon, Rubblebucket)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Perpetually-Propelled-to-Create-with-Russ-Flynn-X-Ambassadors--Sean-Lennon--Rubblebucket-e324u7a",
+  "contentStartSec": 20.084,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T02:31:09.281Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 20.084,
+      "endSec": 39.634,
+      "text": "What's good, everybody? Scoobert Doobert here. Welcome back to Love Music More. My guest today is Russ Flynn, principally known as the touring member of alternative rock band X Ambassadors. He's toured all over the world with them. We got really deep into touring stories. It was absolutely awesome. He's also an incredible jazz performer.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 39.634,
+      "endSec": 51.258,
+      "text": "He has played with all sorts of different artists like Great Good Fine OK and Sean Lennon. and he's also really schooled within music in a bunch of different genres.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 51.258,
+      "endSec": 73.858,
+      "text": "So that was one of my favorite things about this conversation was talking about cross-genre work and the ways that both playing guitar and playing bass is better at that than I am, but I understand a little bit, and how they can kind of inform each other and the different paths that are available to multi-instrumentalists. He studied jazz performance at the University of Vermont.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 73.858,
+      "endSec": 96.14899756690997,
+      "text": "Mach and then jazz composition and arranging at the Aaron Copland School of Music. Great conversation. I'm really excited for it. Before we get there. I want to introduce you to DistroKid. DistroKid makes music distribution fun and easy, and I actually mean that. I use them. They are awesome. They are both fun and easy. With unlimited uploads and artists get to keep 100% of royalties and earnings.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 96.14899756690997,
+      "endSec": 116.816,
+      "text": "And again, mean it, you get 100% of what you put up there, unlike some other places. You can go to distrokid.com slash VIP slash love music more. You can get a 30% off discount and you also support the show. A million plus artists rely on DistroKid to get... get to get their music out of Spotify, Apple Music, YouTube, TikTok, Tidal, Instagram, and all of the other major streaming services.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 116.816,
+      "endSec": 137.116,
+      "text": "And one of the things that I love is they've got a little mobile app that I'm able to pull up and check all of my stuff. I can send splits, I can add my lyrics, I can check my bank account, send my royalties to my bank. It is wonderful. And it's really nice to be able to do that on the go. And again, keep 100%. So check it out at distrakid.com.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 137.116,
+      "endSec": 147.284,
+      "text": "dot com slash vip slash love music more and get started with a 30% off discount getting unlimited music up there enjoy the episode what's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 157.034,
+      "endSec": 163.334,
+      "text": "good everybody i'm Scoobert Doobert welcome back to love music more i am joined with russ flynn welcome to the show russ",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 164.052,
+      "endSec": 165.25199999999998,
+      "text": "Thanks for having me, I'm David",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 165.25199999999998,
+      "endSec": 183.80979944289692,
+      "text": "so excited to talk about touring, talk about guitars, talk about the ways that musicians can actually have other hobbies, which is something I've only sort of heard about. One of my recent guests, he was really into gastronomy and cooking and food chemistry and stuff like that, and he saw these parallels into his audio plugins.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 183.80979944289692,
+      "endSec": 192.73,
+      "text": "I'm excited to talk mixology, homebrewing and all that and maybe see if we could find some parallels to... to making the music. So I'm really excited for this conversation.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 193.428,
+      "endSec": 194.328,
+      "text": "Likewise, sounds good",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 194.328,
+      "endSec": 194.378,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 194.378,
+      "endSec": 194.528,
+      "text": "to me.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 194.528,
+      "endSec": 210.328,
+      "text": "So I got to ask, first off, what's it like to be playing with, you know, ex-ambassadors internationally navigating other cultures, playing these big stages? What's it actually really like? Put somebody in your shoes to be living that as a day to day.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 210.328,
+      "endSec": 221.128,
+      "text": "Well, I will say I don't think it's quite as glamorous as most people might think it is. I joke that I'm in places like Indianapolis a lot more frequently than I'm in places like Paris.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 221.204,
+      "endSec": 221.25400000000002,
+      "text": "First.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 221.25400000000002,
+      "endSec": 244.554,
+      "text": "It's a mixed bag in the sense that we do a lot of festival gigs, we do a lot of headline touring, private events, we do plenty of college shows, we do everything under the sun. You know, sometimes that means you're on a plane heading back home and you're on cloud nine and sometimes you're like, oh man, what am I doing with my life, you know?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 244.554,
+      "endSec": 265.286,
+      "text": "The band has really passionate fans and I love playing headline shows and seeing people sing the words to all the music, you know, sometimes you need to get more energy than the audience is giving and sometimes they're giving more energy than you're giving and you have to rise to that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 266.58,
+      "endSec": 281.03,
+      "text": "Love that. I love that. And also, it's such a good point about, yeah, Indianapolis. No hate to Indianapolis, but I understand in terms of the relative excitement or out of your day-to-day norm. Yes, that is a very fair point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 281.556,
+      "endSec": 306.056,
+      "text": "I do need to find a new way of phrasing that because the last time we played in Indianapolis was this past fall and we did an event for the Colts Cool and we noticed someone setting up some guitars elsewhere in another room. I was like, I'm going to go take a peek at those. And lo and behold, the guitars that were being set up were some of Jim Irsay's private collection, which happened to include.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 306.056,
+      "endSec": 309.238,
+      "text": "Jerry Garcia's Tiger,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 309.388,
+      "endSec": 310.588,
+      "text": "Oh, wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 310.588,
+      "endSec": 319.838,
+      "text": "the guitar that Kurt Cobain used in the Smells Like Teen Spirit video, George Harrison's SG from Rubber Soul,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 319.838,
+      "endSec": 320.088,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 320.088,
+      "endSec": 325.388,
+      "text": "the drum head from Ringo's bass drum from the Ed Sullivan show.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 325.388,
+      "endSec": 326.288,
+      "text": "No, no.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 326.688,
+      "endSec": 327.638,
+      "text": "I swear,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 327.638,
+      "endSec": 328.438,
+      "text": "Oh my God.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 328.438,
+      "endSec": 330.338,
+      "text": "David Gilmour's Black Strat,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 330.788,
+      "endSec": 331.088,
+      "text": "What?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 331.088,
+      "endSec": 331.638,
+      "text": "Eric",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 331.638,
+      "endSec": 333.088,
+      "text": "I didn't even know he sold that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 333.088,
+      "endSec": 338.836,
+      "text": "Clapton's The Fool guitar, the crazy psychedelic... dog painted one that sg",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 338.836,
+      "endSec": 338.88599999999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 338.88599999999997,
+      "endSec": 359.234,
+      "text": "and then non-musical items too like jfk's rocking chair and the boots that muhammad ali wore in one of the really famous fights i forget which fight it was maybe the thriller in manila I don't know, but it was, and this guy, bless him,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 359.234,
+      "endSec": 359.384,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 359.384,
+      "endSec": 372.384,
+      "text": "he like talked me through the whole collection for like 40 minutes and he gave me his card and I was like, holy cow, this is not what I expected and just wandering in some catering hall room, but you know, Indianapolis, it surprises you.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 372.784,
+      "endSec": 378.234,
+      "text": "that and actually i think that guitar collecting is a really fascinating thing because you have these",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 379.028,
+      "endSec": 394.62800000000004,
+      "text": "these pieces but they're really they're meant to be played but they're also like they're historical entities onto themselves so you want to put them in a museum there's this weird tension in between like a living breathing instrument and one that you want to like retire in a gawk at or take a picture with",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 395.178,
+      "endSec": 403.37800000000004,
+      "text": "Very much so. And I believe what he, Jim, the owner of the Colts, what he does is he will take them on the road, take some of these pieces on the road.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 404.116,
+      "endSec": 411.666,
+      "text": "and book shows in you know maybe like 500 to a thousand capped venues and play with his band",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 411.666,
+      "endSec": 412.566,
+      "text": "No way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 413.01599999999996,
+      "endSec": 416.616,
+      "text": "play with his band and his band will have like penny aronoff in",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 416.616,
+      "endSec": 416.666,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 416.666,
+      "endSec": 417.216,
+      "text": "it and like like crazy",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 417.216,
+      "endSec": 417.416,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 417.416,
+      "endSec": 418.116,
+      "text": "session dudes",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 418.116,
+      "endSec": 418.666,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 419.166,
+      "endSec": 427.466,
+      "text": "and then besides that performance then he'll have people speaking about the pieces in the collection and he just wants to share them with folks hey",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 427.466,
+      "endSec": 430.416,
+      "text": "That's the right way to be a billionaire, man. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 430.416,
+      "endSec": 431.966,
+      "text": "it's how i would be a billionaire",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 432.116,
+      "endSec": 440.77,
+      "text": "Exactly. that's why we need more music education out there so we can get the billionaires before they're billionaires and then they end up being cool guys that hire us to play",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 440.77,
+      "endSec": 440.87,
+      "text": "That's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 440.87,
+      "endSec": 440.97,
+      "text": "fun",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 440.97,
+      "endSec": 441.17,
+      "text": "so true.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 441.17,
+      "endSec": 441.47,
+      "text": "gigs",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 441.47,
+      "endSec": 441.52,
+      "text": "Yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 441.52,
+      "endSec": 442.02,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 442.02,
+      "endSec": 444.97,
+      "text": "They have a passion when they're flying to Mars.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 446.02,
+      "endSec": 466.874,
+      "text": "well that's such a good example i think of the chaos of tour you never know what you're gonna find like you're saying good bad i'd love to hear some stories of both sides of the aisle if possible of just like anything that comes to mind anywhere on that spectrum of just like yeah what am i doing What am I doing with my life? Why did we play this venue or how do we get hired here?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 466.874,
+      "endSec": 487.524,
+      "text": "Like a good example for one of mine is I was playing opening up with the Dewey Brothers and we played Moose Jaw, Canada and it was totally just a booming oil town that got had enough money that they hired and we played for like 400 people in this like weird empty hockey arena.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 488.244,
+      "endSec": 488.244,
+      "text": "yeah",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 488.244,
+      "endSec": 488.54400000000004,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 488.54400000000004,
+      "endSec": 488.694,
+      "text": "i",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 488.694,
+      "endSec": 493.09400000000005,
+      "text": "the whole band was like what what was that what did we just do we're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 493.09400000000005,
+      "endSec": 493.34400000000005,
+      "text": "know",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 493.34400000000005,
+      "endSec": 493.494,
+      "text": "the tune",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 493.494,
+      "endSec": 493.694,
+      "text": "and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 493.694,
+      "endSec": 493.79400000000004,
+      "text": "brothers",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 493.79400000000004,
+      "endSec": 498.29400000000004,
+      "text": "the joke is like then then you look at the check and you're like okay",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 498.29400000000004,
+      "endSec": 498.494,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 498.494,
+      "endSec": 498.84400000000005,
+      "text": "okay",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 498.84400000000005,
+      "endSec": 499.29400000000004,
+      "text": "yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 499.29400000000004,
+      "endSec": 499.644,
+      "text": "i",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 499.644,
+      "endSec": 501.79400000000004,
+      "text": "exactly exactly yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 501.79400000000004,
+      "endSec": 511.944,
+      "text": "hate i hate to talk about it that way but you know it's like at the end of the day it's still the greatest job in the world to play music for people it's not always great you don't get paid for the good days you",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 511.944,
+      "endSec": 512.644,
+      "text": "that's a good one",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 512.644,
+      "endSec": 513.1940000000001,
+      "text": "know right and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 513.1940000000001,
+      "endSec": 513.644,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 514.932,
+      "endSec": 518.6320000000001,
+      "text": "Sometimes you just got to suck it up and do the job.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 518.6320000000001,
+      "endSec": 519.082,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 519.782,
+      "endSec": 528.134,
+      "text": "I think that. certainly as I get older I am 39 now and I don't love bus touring I don't sleep well on",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 528.134,
+      "endSec": 528.184,
+      "text": "hmm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 528.184,
+      "endSec": 534.934,
+      "text": "a bus try as I might I get on a bus tour I get into the rhythm of getting four hours a night and it just is what it is and so there's that",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 534.934,
+      "endSec": 546.034,
+      "text": "I don't actually i don't know if people know what it's like to actually sleep on a tour bus it's like i feel like people have an image of this big tour bus everyone has a queen-sized bed but no it's like kind of coffin-y",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 546.934,
+      "endSec": 571.078,
+      "text": "unless you're Bon Jovi and you have a star bus which is one person per bus where you have like a back lounge that's been converted into a king-size or queen-size bedroom most bus touring is sleeping 12 people to a bus or at best you have condo bunks so you're sleeping eight people to a bus if you have three berths that are stacked",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 572.148,
+      "endSec": 589.61,
+      "text": "You take out the subdividers and divide them into two, and that would be the kind of buck. So in most situations, you have three, three, three, and three. That's on an American bus. In Europe, typically they're 12 14 or 16 birth buses and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 589.61,
+      "endSec": 590.41,
+      "text": "I didn't know that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 590.41,
+      "endSec": 590.71,
+      "text": "i",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 590.71,
+      "endSec": 591.56,
+      "text": "I've never done a Eurotrip.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 591.56,
+      "endSec": 614.06,
+      "text": "find i sleep better on european buses they're usually double decker in europe and you have more separation between like the galley area and the bathroom which is typically downstairs and then the bunk area is typically upstairs often there's a forward lounge on the european buses that'll be situated above the driver a lot of american buses you'll have",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 614.836,
+      "endSec": 629.2339999999999,
+      "text": "doors between a back lounge and a bunk area and then a bunk area and a front lounge area slash driver area but sometimes those doors are really noisy and I always sleep passenger side rear middle you",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 629.2339999999999,
+      "endSec": 629.7339999999999,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 629.7339999999999,
+      "endSec": 652.684,
+      "text": "know sometimes there's a door that's closing right in my face if people are getting up early it's hard it's just really hard uh again with the European buses I find I sleep better but the problem there is I'm six foot four and all those ceilings are like six one six two so I'm walking with my neck twisted for a month or six weeks whatever it is",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 652.684,
+      "endSec": 653.384,
+      "text": "Oh my god.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 653.876,
+      "endSec": 660.976,
+      "text": "I mean, the benefit of bus touring is that you wake up in a city and you can go out and explore immediately before loading.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 662.026,
+      "endSec": 670.376,
+      "text": "But, you know, the downside is that you just if you're me, you don't sleep well. And I don't hate flying, but.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 670.376,
+      "endSec": 703.2900000000001,
+      "text": "I hate long haul flying like we were just in Australia for two and a half weeks and we finished the run in Perth and I had to fly Perth to Sydney on a red eye uh Virgin Australia and then Sydney to LA on a red eye so I woke up on Friday whatever day it was in Sydney and then I also woke up on Friday the same day in LA it was like five-hour flight sit in the airport for five hours get on a 15-hour flight wake",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 703.2900000000001,
+      "endSec": 703.59,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 703.59,
+      "endSec": 711.09,
+      "text": "up it's the same day basically the same time as when I had landed in Sydney and then I flew to New York and then I drove to Philly",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 711.09,
+      "endSec": 711.1400000000001,
+      "text": "Oh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 711.1400000000001,
+      "endSec": 723.8900000000001,
+      "text": "so it was like 35 hours when all was said and done and all the while you need to sit there and you know remind yourself of the great show experiences you had",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 724.852,
+      "endSec": 745.502,
+      "text": "That's what gets you through it. It's like, you know, especially if you're sitting seat 42F by the bathroom, you know, if you don't have status with a given airline or something like that, it can be physically grueling and mentally grueling. And, you know, you just get off the plane and go get a good massage and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 745.502,
+      "endSec": 745.9019999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 745.9019999999999,
+      "endSec": 751.052,
+      "text": "try to remind yourself that playing music for people is a beautiful thing.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 751.052,
+      "endSec": 773.61,
+      "text": "Yes. Yes. And, um, that. Like that, I think, puts it so in perspective because people, they'll have work travel or they'll have personal travel, they'll have group travel, but they don't, very few people have the combination of constant going all over the place and then the mixed. versions of travel like yeah being",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 773.61,
+      "endSec": 774.01,
+      "text": "Right.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 774.01,
+      "endSec": 787.71,
+      "text": "crammed into a bus and then flying on a plane and like doing all of these this this like long chain of things that i think is a is a certain kind of torture and a certain kind of mental test that i don't know if a lot of people get to experience yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 787.71,
+      "endSec": 797.8100000000001,
+      "text": "It's true. And I really get excited about going new places, like going new places, experiencing new culture, experiencing new cuisine is everything to me. I mean, music is.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 797.8100000000001,
+      "endSec": 819.0405438202248,
+      "text": "is absolutely my my first love but like food and culture are right there with me with with music and i was having dinner with my dad last night and i was looking at a u.s tour that we're gonna have coming a u.s tour that we're gonna have coming up in september and then also i was talking about european dates that we'll have this summer Nice.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 819.0405438202248,
+      "endSec": 827.63,
+      "text": "and you know even if it's tiny town in hungary or slovakia whatever it might be if it's someplace new I'm jonesed about it",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 827.63,
+      "endSec": 827.7800000000001,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 827.7800000000001,
+      "endSec": 828.23,
+      "text": "because",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 828.23,
+      "endSec": 828.7800000000001,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 828.7800000000001,
+      "endSec": 854.23,
+      "text": "I want to I want to experience the gamut of what the world has to offer you know like I there's something I love specifically about Eastern European towns where you know they don't get a lot of music and if they do it's not American bands I remember I played a jazz festival in Serbia like 12 or 13 years ago",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 854.996,
+      "endSec": 877.196,
+      "text": "And it was so fascinating to me because it was a pretty avant-garde outfit that I was playing with. I was playing with Elliot Sharp, who's like this iconic downtown jazz guitar player. It was so interesting because we were presenting the music of Willie Dixon. So like American blues music, but with this avant-garde downtown jazz twist to it.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 877.196,
+      "endSec": 904.276,
+      "text": "And I remember looking out in the audience there, it was like Injia or Novi Sad, Serbia, and you had the most wide range of folks in the audience. You had six-year-olds and 90-year-olds, and I couldn't help but sit there and think like, oh man, I'm sure everyone just comes out for anything that's going on in this town because... why not and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 904.276,
+      "endSec": 904.926,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 904.926,
+      "endSec": 913.6510000000001,
+      "text": "and so many of these folks especially the older folks like they were probably censored aggressively during the soviet era Interesting.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 913.6510000000001,
+      "endSec": 945.532,
+      "text": "and anything american jazz related that's like free expression oriented is going to be thrilling to them you know and i think of like japanese culture is sort of similar like that where jazz is such a thing in japan and i think largely because japanese culture is my absolute favorite but you know it's very structured and people find their niche and they operate in their niche and no one is too loud and i mean that metaphorically no one no one is like you know even like folks who are punks in japan",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 946.452,
+      "endSec": 975.202,
+      "text": "during the week nine to five they're they're straight-laced business persons who you know are wearing a very limited color palette and uh have a you know sort of static routine to their lives and then when they go out to a punk show or whatever you know they throw on a mohawk and they wear like the ripped jacket and stuff but like every rip in the jacket has been placed precisely so it's a very structured culture and i think that they have such an affinity",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 975.156,
+      "endSec": 978.506,
+      "text": "eternity for jazz because it's so antithetical to",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 978.506,
+      "endSec": 978.5559999999999,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 978.5559999999999,
+      "endSec": 979.9559999999999,
+      "text": "their everything",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 979.9559999999999,
+      "endSec": 980.2059999999999,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 980.2059999999999,
+      "endSec": 981.156,
+      "text": "you",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 981.156,
+      "endSec": 981.656,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 981.656,
+      "endSec": 991.972,
+      "text": "know so I I want to experience it all that's the point and I especially love places that might make the average person scratch their head like, why are you going there?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 991.972,
+      "endSec": 1005.3854615384615,
+      "text": "Yeah, what's good guys Scoobert Doobert here for the love music more podcast and I want to let you in on a little secret one of my favorite new things minuendo lossless earplugs So these are really really really cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1005.3854615384615,
+      "endSec": 1028.79100125,
+      "text": "I've got two of them here It comes in this awesome sweet box, but it comes with a bunch of little goodies like carrying case tether cleaning tools One, you can swap out any of the included tips, so depending on the size of your ear canal, we're all built different, you can get a nice comfortable fit.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1028.79100125,
+      "endSec": 1048.24100125,
+      "text": "But there's also this little lever on these adjustable versions that can go from 7 to 25 decibels of cutting. So depending on if you're listening to new metal or jazz, you can just hit the little lever and adjust in real time and I think that's really really cool. You know, for the longest time I was listening in those awful foam earplugs and it makes the music sound like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1048.24100125,
+      "endSec": 1061.63700125,
+      "text": "It just cuts off all of those high frequencies. And so I was always tempted to sneak them out a little bit. Oh, it's my favorite song. No earplugs. And you get hearing damage. You have tinnitus after the show and then you come back, you want to work in the studio and guess what? Your ears aren't right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1061.63700125,
+      "endSec": 1086.39700125,
+      "text": "And that's why I love Minuendo because you can just pop these in and have full, full, full fidelity with these lossless earplugs. They're two different versions. One is adjustable with a little lever and then this one is fixed at 17 decibels. So check out Minuendo, M-I-N-U-E-N-D-O dot com, where you can search them on Amazon and find Minuendo earplugs today. Get cracking.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1086.49700125,
+      "endSec": 1087.39700125,
+      "text": "Like, I want that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1087.39700125,
+      "endSec": 1087.89700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1088.4650012500001,
+      "endSec": 1089.2150012500001,
+      "text": "You know, yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1089.2150012500001,
+      "endSec": 1112.01500125,
+      "text": "Totally. Well, this is where I think we could circle back to the initial tease of your love of spirits and brewing and all that, because I think that all those things are intertwined where like you're saying food and drink and language and music, all those are means by which to communicate culture from one person and to like share and have community.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1112.01500125,
+      "endSec": 1117.65300125,
+      "text": "Could you talk a little bit about how maybe that might all align in your head? In your head or in ways that they might intersect?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1118.90300125,
+      "endSec": 1121.75300125,
+      "text": "Yeah, I will say when I'm cooking and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1121.75300125,
+      "endSec": 1122.15300125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1122.15300125,
+      "endSec": 1132.35700125,
+      "text": "when I'm making music, be it as an improviser or... purely as a mixing engineer whatever it might be",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1132.35700125,
+      "endSec": 1132.4070012500001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1132.4070012500001,
+      "endSec": 1160.08900125,
+      "text": "you know I have a lot of irons in the fire at any given time but like my headspace is very very similar when I'm cooking in a kitchen and I want to make something new it's very rare that I'm following a recipe explicitly more often than not I will take a survey of like six to ten recipes see what the integral components are the integral ingredients are art and then take it from there with some improvisation I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1160.08900125,
+      "endSec": 1160.58900125,
+      "text": "I like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1160.58900125,
+      "endSec": 1179.28900125,
+      "text": "guess growing up like I never really saw the distinction between one medium and another you know it was maybe I found myself reaching a higher level of proficiency more quickly in one medium than another like I feel like I understood cooking quickly and I understood music",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1180.4650012500001,
+      "endSec": 1204.61500125,
+      "text": "somewhat quickly uh and so i pursued those disciplines but you know i feel like if you're a creative individual and i mean that like there's like the big c creative you know like in like corporate speech people are like oh that person's a creative like a capital c you know and i kind of i don't know i feel uncomfortable with that a little bit but like when i say a creative person i mean someone who's just",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1205.52100125,
+      "endSec": 1229.12100125,
+      "text": "perpetually propelled to create I've always been blessed and plagued with that you know I remember having a conversation with my tour manager years ago about that and he's like I love music and I love food but I'm not a creative person because I don't lose sleep on a Tuesday because I'm not doing enough and I lose sleep on a Tuesday because I'm not doing enough",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1229.96900125,
+      "endSec": 1229.96900125,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1229.96900125,
+      "endSec": 1230.56900125,
+      "text": "You know, like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1230.56900125,
+      "endSec": 1230.81900125,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1230.81900125,
+      "endSec": 1230.91900125,
+      "text": "I'm",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1230.91900125,
+      "endSec": 1231.06900125,
+      "text": "do.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1231.06900125,
+      "endSec": 1256.5719138713591,
+      "text": "constantly hit with the idea of like, you know, what is my legacy and am I engaged enough creatively to be happy, blah, blah, blah, blah, blah. And that's the downside of it. The upside of it is, of course, that creating is a beautiful thing and I love waking up and feeling inspired and making something that wasn't there yesterday. Be it food, be it beer, I've been homebrewing for. 20 years now.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1256.5719138713591,
+      "endSec": 1288.50100125,
+      "text": "Be it a song, even if no one hears it. like i love that i love that and i have to constantly stay engaged with that in some capacity but that's all to say if it's cooking if it's brewing if it's music i can go to bed and rest easy if i did something and made something that day and i don't know if that that's the way that everyone operates you joked earlier about musicians with other hobbies it's true like i have lots of friends who are musicians who don't have other hobbies or if they do you know they're a guitar player and like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1288.30500125,
+      "endSec": 1311.15500125,
+      "text": "and like they have the hobby of collecting vintage gear or something and like I do that too I love collecting vintage gear and I love collecting guitars I also love collecting spirits and when I'm out on the road if I find myself with downtime I'll go to six or seven stores hunting for specific bottles or great deals or something and maybe I won't even buy anything and that can really",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1311.88900125,
+      "endSec": 1334.23900125,
+      "text": "tick people off that i'm on the road with it's like you want to go to a liquor store with me and you're like sure yeah and they don't realize what a commitment that is because i might walk around for an hour and just leave without getting anything or talk to the clerk for half an hour and learn something or teach them something just because i'm walking away physically empty-handed doesn't mean that i'm walking away empty-handed metaphorically i guess um",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1334.23900125,
+      "endSec": 1335.53900125,
+      "text": "Yep, yep, experientially.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1335.53900125,
+      "endSec": 1357.45500125,
+      "text": "experientially yeah yeah i feel the need to create stuff and it doesn't always have to be music and I feel like that's a blessing in some ways because if I get burnt out on music for a while I can just say you know what I'm not going to play for a week and I'm gonna make ramen every day and try to dial that in you",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1357.45500125,
+      "endSec": 1358.95500125,
+      "text": "It's so cool. That's so cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1358.95500125,
+      "endSec": 1359.15500125,
+      "text": "know",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1359.15500125,
+      "endSec": 1370.39300125,
+      "text": "I do. And I actually, I have, I've gone through that myself. I was so music obsessed for so long. And then I started to allow myself to have other hobbies and then my music got better.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1370.89300125,
+      "endSec": 1370.99300125,
+      "text": "Yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1370.99300125,
+      "endSec": 1385.19300125,
+      "text": "I really think that one cup filled the other in not just just taking the break, but honestly, like one thing I'd like to zero in on is your concept of influence. Like as an accomplished, you've played so many different genres, you've played with so many different acts and.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1385.19300125,
+      "endSec": 1399.51900125,
+      "text": "also the way that you were talking about surveying and taking the essential nature and then improvising on top of it i just in my head i was like oh yeah that's like one of the best advices to be like how do i learn how to do a guitar solo it's like try that huh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1399.51900125,
+      "endSec": 1411.96900125,
+      "text": "I think with food or with music, and this is in particular with working for other people as a side person, I liken working with someone as a side person to cooking for a specific set of people.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1412.81700125,
+      "endSec": 1412.81700125,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1412.81700125,
+      "endSec": 1438.36700125,
+      "text": "And I love cooking for large groups, like 20 people. I love knowing the tastes of a given group because like I love so many different genres of music and I love so many different genres of food and I've never like really settled on my identity being like a jazz bass player or like a rock guitar player or whatever else. I love just.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1438.36700125,
+      "endSec": 1444.43900125,
+      "text": "serving the moment and wanting to share in a great musical experience with people so",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1445.1370012500001,
+      "endSec": 1460.98700125,
+      "text": "If I'm playing a jazz gig or if I'm playing a rock gig or it's a Latin gig or whatever it is, I don't want to know what the band leader or the person in charge wants from me because I want to like pander to them.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1460.98700125,
+      "endSec": 1461.48700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1461.83700125,
+      "endSec": 1468.58700125,
+      "text": "It's it's so much more positive and genuine and authentic than that. I want to serve the music in the best way I can possible.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1469.55300125,
+      "endSec": 1482.85300125,
+      "text": "so i want to know what do you what do you want from me what's the gig do you want me to improvise and stretch or do you want me to play like clean and concise solos do you want me to move on stage or do you not want me to move on stage there's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1482.85300125,
+      "endSec": 1484.05300125,
+      "text": "Right. Physical.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1484.05300125,
+      "endSec": 1494.05300125,
+      "text": "so much more than just like the musical too it's like what's the sound i'm going for and you're not going to insult me by telling me you want this that or the other thing like i love rising the challenge of",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1495.05700125,
+      "endSec": 1523.9070012500001,
+      "text": "nailing the gig you know I love playing lots of different music and I love stepping away from the gig and being like okay I gave it my best uh I could improve in this way or that way the band leader would have been more pleased with my work if I had done x y or z I want to know these things I'm not going to get butthurt about it that's taken time I think my younger self when there was more ego in what I was doing I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1523.76100125,
+      "endSec": 1529.91100125,
+      "text": "I think it was easy for me to get insulted and not take criticism constructively.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1529.91100125,
+      "endSec": 1537.9610012500002,
+      "text": "How do you work on that? Like, what are some tips if somebody was like, hey, that's me. That's where I'm at. Russ is where I want to get to. How do I bridge that gap?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1538.16100125,
+      "endSec": 1545.36100125,
+      "text": "I think I always want to be the most complete musician that I can. And that's not to say I want to be like a jack of all trades.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1545.36100125,
+      "endSec": 1572.96700125,
+      "text": "because that can work against you I think when I was younger it was like okay I you know because my identity wasn't resting in one particular instrument it's like I was getting high off the the initial rush of immediate gratification with specific instruments like okay I'm gonna play mandolin today and I can get good quickly up to a point here and I can play piano tomorrow and get good quickly up to a point and I would just move on instead of like working past these",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1573.9050012500002,
+      "endSec": 1585.30500125,
+      "text": "entropy plateaus but I think making the decided choice to want to be the best musician that I can be and if someone finds gaps in my playing",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1586.1290012499999,
+      "endSec": 1612.0790012500001,
+      "text": "to want to address thing from like a mindset of positivity years ago i realized that and i was having a conversation with some guy i was working with this is actually when we were in undergrad we were in undergrad together and we both came out of practice rooms and he was like how long have you been here today because it was really late and i was like oh i've been i've been practicing for 10 hours and he was like have you been practicing or have you been playing and that was a really insightful moment to me and i was like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1612.72100125,
+      "endSec": 1631.3210012499999,
+      "text": "Okay, yeah, and I guess I was just playing all day, because it's important to play, but playing is usually for me. Practicing is also for me, but it's hard. Practicing means sounding bad.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1631.5710012499999,
+      "endSec": 1632.0710012499999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1632.0710012499999,
+      "endSec": 1655.81700125,
+      "text": "Like, in order to practice, you should sound bad and that's not always an easy pill to swallow you know if I try to balance it when I sit down and pick up a guitar pick up a bass I try to like improvise for a little while or play something that I know well and that reassures me that I know what I'm doing and I can play and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1655.81700125,
+      "endSec": 1656.61700125,
+      "text": "Cool. Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1656.61700125,
+      "endSec": 1684.41500125,
+      "text": "then it's time to practice And practicing means sounding bad, in my mind, that's my perspective, I take that as a challenge now. Again, come at it positively, make a commitment to be able to do whatever it is I'm working on, you know, by the end of next week. I've been working through a book recently called The Subversive Guitar Player by this guy, I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1684.41500125,
+      "endSec": 1685.1150012500002,
+      "text": "I haven't heard of it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1685.1150012500002,
+      "endSec": 1712.60500125,
+      "text": "think his name is Joe Gore. he was a contributing writer for Premiere Guitar for a long time and it's really interesting he's a classically trained musician but he's also improvising musician he played with I think PJ Harvey for a while and maybe Tom Waits for a while or something and there's lots of stuff in the book that is really easy for me to do and there's lots of stuff in the book that's really hard for me to do and I kind of love it becomes a game it's like sitting down and finding something that you can't do at all",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1712.60500125,
+      "endSec": 1713.55700125,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1713.55700125,
+      "endSec": 1721.6570012500001,
+      "text": "and then by the end of the day or end of the week whatever end of the month whatever it is being able to do it that feels like playing a great show to me Yeah, the",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1721.6570012500001,
+      "endSec": 1722.35700125,
+      "text": "yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1722.35700125,
+      "endSec": 1730.25700125,
+      "text": "thing that I was working on recently out of that book was like moving a clave around between my feet and my hands and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1730.25700125,
+      "endSec": 1730.6570012500001,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1730.6570012500001,
+      "endSec": 1735.7450012499999,
+      "text": "I remember like When I was younger, I was really into Al Di Meola.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1735.7450012499999,
+      "endSec": 1736.34500125,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1736.34500125,
+      "endSec": 1738.34500125,
+      "text": "And I was really into Charlie Hunter too.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1738.34500125,
+      "endSec": 1738.4450012500001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1738.4450012500001,
+      "endSec": 1740.29500125,
+      "text": "And both those players,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1740.29500125,
+      "endSec": 1740.89500125,
+      "text": "Both awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1740.89500125,
+      "endSec": 1745.09500125,
+      "text": "like Charlie Hunter would have a pandero play with his foot sometimes and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1745.09500125,
+      "endSec": 1745.7450012499999,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1745.7450012499999,
+      "endSec": 1748.39500125,
+      "text": "do these really complicated rhythms. I mean, he's doing everything that's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1748.39500125,
+      "endSec": 1748.59500125,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1748.59500125,
+      "endSec": 1748.9450012500001,
+      "text": "really complicated.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1748.9450012500001,
+      "endSec": 1749.29500125,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1749.29500125,
+      "endSec": 1749.54500125,
+      "text": "But I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1749.54500125,
+      "endSec": 1749.89500125,
+      "text": "Type of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1749.89500125,
+      "endSec": 1749.9950012499999,
+      "text": "remember",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1749.9950012499999,
+      "endSec": 1750.04500125,
+      "text": "guy.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1750.04500125,
+      "endSec": 1751.9950012499999,
+      "text": "being so in awe of that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1751.9950012499999,
+      "endSec": 1752.1950012500001,
+      "text": "Is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1752.1950012500001,
+      "endSec": 1752.34500125,
+      "text": "And then",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1752.34500125,
+      "endSec": 1752.4450012500001,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1752.4450012500001,
+      "endSec": 1752.4950012499999,
+      "text": "Al",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1752.4950012499999,
+      "endSec": 1753.09500125,
+      "text": "part of Di the Meola reason",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1753.09500125,
+      "endSec": 1753.6950012500001,
+      "text": "was doing things",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1753.6950012500001,
+      "endSec": 1755.84500125,
+      "text": "why you do bass and guitar?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1756.1950012500001,
+      "endSec": 1757.2450012499999,
+      "text": "Yeah, kind of,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1757.2450012499999,
+      "endSec": 1757.54500125,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1757.54500125,
+      "endSec": 1757.7450012499999,
+      "text": "kind",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1757.7450012499999,
+      "endSec": 1757.84500125,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1757.84500125,
+      "endSec": 1758.4450012500001,
+      "text": "of. Yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1759.56900125,
+      "endSec": 1759.86900125,
+      "text": "Charlie",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1759.86900125,
+      "endSec": 1759.96900125,
+      "text": "it's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1759.96900125,
+      "endSec": 1760.31900125,
+      "text": "Hunter level.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1760.31900125,
+      "endSec": 1763.91900125,
+      "text": "funny i saw one of those novak guitars on craigslist yesterday and i was like no",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1763.91900125,
+      "endSec": 1764.7690012500002,
+      "text": "Is it time?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1764.7690012500002,
+      "endSec": 1768.61900125,
+      "text": "yeah um but",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1768.61900125,
+      "endSec": 1768.66900125,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1768.66900125,
+      "endSec": 1784.61900125,
+      "text": "aldi miola would often play you know he showed schools in the flamenco thing and he would often play with a clave in one of his feet and that was mind-boggling to me and in this book by joe gore he he talked about doing it and i was like i'm not skipping any exercises in this book",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1785.6170012500002,
+      "endSec": 1801.31700125,
+      "text": "whatever it is as long as it as long as it takes me I'm gonna do it and the end of those days where I finally was like playing something really simple in the hands but like tapping a clave with my foot which I know the drummers out there Yes. sounds so incredibly easy but",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1801.31700125,
+      "endSec": 1801.81700125,
+      "text": "Not to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1801.81700125,
+      "endSec": 1801.96700125,
+      "text": "to me",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1801.96700125,
+      "endSec": 1802.1170012500002,
+      "text": "me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1802.1170012500002,
+      "endSec": 1802.1670012499999,
+      "text": "me",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1802.1670012499999,
+      "endSec": 1803.46700125,
+      "text": "No, not to me either.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1804.6670012499999,
+      "endSec": 1806.01700125,
+      "text": "never using my feet",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1806.01700125,
+      "endSec": 1806.46700125,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1808.5610012500001,
+      "endSec": 1808.5610012500001,
+      "text": "That's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1808.5610012500001,
+      "endSec": 1808.96100125,
+      "text": "also",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1808.96100125,
+      "endSec": 1809.16100125,
+      "text": "all right.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1809.16100125,
+      "endSec": 1809.3610012499998,
+      "text": "and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1809.3610012499998,
+      "endSec": 1810.26100125,
+      "text": "Now it's everything.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1810.26100125,
+      "endSec": 1820.0610012500001,
+      "text": "also and for the people that don't know clave like it's not like tapping a quarter note you know like now you're internalizing a different rhythm a different set of like strong weak and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1821.0730012499998,
+      "endSec": 1840.37300125,
+      "text": "that alone is difficult on its own and then to internalize that and play guitar at the same time like playing two instruments using your body in a new way that is more than just mind over matter it is physically like you your neurons have to reshuffle and resync you are doing stuff that necessitates practice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1841.0730012499998,
+      "endSec": 1855.55100125,
+      "text": "yeah and it can be so incredibly frustrating and you take the metronome all the way down as low as it goes and you're like i'm never gonna do this And then suddenly it clicks and you have those like synapses in your brain, I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1855.55100125,
+      "endSec": 1856.10100125,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1856.10100125,
+      "endSec": 1856.85100125,
+      "text": "don't know what's going on,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1856.85100125,
+      "endSec": 1857.15100125,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1857.15100125,
+      "endSec": 1864.20100125,
+      "text": "but they form in a new way and you feel like a million bucks. It's like playing in front of 10,000 people to me.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1864.20100125,
+      "endSec": 1873.65100125,
+      "text": "Do you need sleep in order to like get over some humps or are you able to kind of get it in the course of a long practice session or taking breaks throughout like one day?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1874.1290012499999,
+      "endSec": 1879.0790012500001,
+      "text": "I think because of the bus touring, I'm pretty well practiced with having very little sleep. If I can get six hours,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1879.1290012499999,
+      "endSec": 1879.17900125,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1879.17900125,
+      "endSec": 1879.5790012500001,
+      "text": "I'm good.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1880.22900125,
+      "endSec": 1880.67900125,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1880.67900125,
+      "endSec": 1881.17900125,
+      "text": "Honestly,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1881.17900125,
+      "endSec": 1881.27900125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1881.27900125,
+      "endSec": 1881.72900125,
+      "text": "yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1881.72900125,
+      "endSec": 1882.8290012500001,
+      "text": "It's a superpower too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1883.92900125,
+      "endSec": 1896.44700125,
+      "text": "I'm pretty useless on less than five hours. I can still play a show because like... Well, I guess the way I share it with X Ambassadors is because I've done it so many times",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1896.44700125,
+      "endSec": 1896.69700125,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1896.69700125,
+      "endSec": 1898.94700125,
+      "text": "and music is so ingrained.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1899.44700125,
+      "endSec": 1899.79700125,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1899.79700125,
+      "endSec": 1907.5970012500002,
+      "text": "I wouldn't feel comfortable going out and playing like an improvised set with new people on five hours of sleep. I would be doing them a disservice and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1907.5970012500002,
+      "endSec": 1907.94700125,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1907.94700125,
+      "endSec": 1911.74700125,
+      "text": "I would make sure that I wasn't in that physical state going and playing with people.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1911.74700125,
+      "endSec": 1912.04700125,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1912.04700125,
+      "endSec": 1917.44700125,
+      "text": "I never want to let an audience down, but also I never want to let the people down who I'm playing with on stage.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1918.4170012499999,
+      "endSec": 1939.496344026204,
+      "text": "And, you know, we talked about my love of spirits and my love of home brewing and stuff like that. I always play sober, stone cold sober. And people make fun of me for that. You know, people joke like if Jimi Hendrix came back from the grave and asked you to play after you had a beer, you'd say no. And I'd like, yeah, I would.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1939.496344026204,
+      "endSec": 1959.13300125,
+      "text": "Or like Obama, if Obama, you know, called you after a couple of beers and wanted you to go play at the White House, I'd say, sorry, Mr. President, I'm not in the headspace to do that. Just because I feel like playing under the influence takes practice and that's not something I want to practice. If you want to do that, that's cool. I do not judge anybody for anything, but I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1959.13300125,
+      "endSec": 1959.5330012499999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1959.5330012499999,
+      "endSec": 1969.0990012500001,
+      "text": "feel like I am most committed to the audience and I'm most committed to people on stage with me when I'm sober. And that's just a choice that I made. i know i was talking about horror stories",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1969.0990012500001,
+      "endSec": 1969.19900125,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1969.19900125,
+      "endSec": 1969.54900125,
+      "text": "not",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1969.54900125,
+      "endSec": 1969.94900125,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1969.94900125,
+      "endSec": 1983.8990012499999,
+      "text": "to go on too much of a tangent but on that same tour where i played that jazz festival in serbia i was playing the manheim jazz festival and i had done the gig and i was wandering around town with two of the guys in the band and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 1984.9450012500001,
+      "endSec": 2009.9450012500001,
+      "text": "we saw some people on on the street and started talking to them and it turns out that they were going to a jazz recital for some students and we were like oh cool can we come and so we tag along and went to this big ornate music building and I walk in the room and the drummer is my friend David Anlauf who I went to grad school with amazing jazz drummer amazing jazz drummer I used him",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2029.1900025,
+      "endSec": 2056.4900025,
+      "text": "and on this tour i was playing electric bass and i hadn't touched upright in years it had been a couple years and of course i wasn't carrying my instrument on me there was an upright there and so david's like come up and play and then introduces me to this auditorium of kids and their parents Russ Flynn from new york jazz bass player and i get up and i was like man i i haven't played upright in a long time and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2057.3820025,
+      "endSec": 2057.3820025,
+      "text": "The",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2057.3820025,
+      "endSec": 2057.7820025,
+      "text": "having",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2057.7820025,
+      "endSec": 2058.1820025,
+      "text": "most punishing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2058.1820025,
+      "endSec": 2058.4820025,
+      "text": "beer no",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2058.4820025,
+      "endSec": 2060.1320025,
+      "text": "instrument around.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2060.1320025,
+      "endSec": 2068.5320025,
+      "text": "i know and i made an absolute fool of myself and it that was the last time where i was like okay i should have said no i should have said no",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2069.4780025,
+      "endSec": 2090.4780025,
+      "text": "I've got some big news, everybody. My vinyl record is out. We didn't make a ton of these. These guys are going to sell out. And I'd love for you to get your hands on one of them because they're so dope. They're so dope. And it comes with a whole bunch of like liner notes and pictures and special stuff. The things that really went into making this record. And I want you to get your hands on it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2090.4780025,
+      "endSec": 2112.8160025,
+      "text": "So go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the show notes. The bio or wherever you're watching this to pick up your copy, you know, they're going to sell out. We really did not make very many of these and I want you to have it. It's like a collector's item. So thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2112.8160025,
+      "endSec": 2120.2160025,
+      "text": "Enjoy the rest of the episode. Everybody needs to figure out their own personal ethos and what do they stand for? What do they, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2120.8380025,
+      "endSec": 2121.1880025,
+      "text": "For sure.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2121.1880025,
+      "endSec": 2137.7380025,
+      "text": "even if you're religious even if you come from a school of thought all ultimately the decision is up to you like what are you going to stand for what are you going to what are you going to do how are you what are you going to live by ultimate flexibility person to person but i i respect and understand that of this is my relationship to music i want to maintain it that way",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2138.2460025,
+      "endSec": 2145.8460025,
+      "text": "yeah and you know i'm routine oriented to some degree so many great musicians i've worked with are routine oriented and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2145.8460025,
+      "endSec": 2146.0960025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2146.0960025,
+      "endSec": 2154.0460025,
+      "text": "it's like your routine is having two beers before you go on stage like the keyboard player and ex-bassers no more no less two beers always it's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2154.0460025,
+      "endSec": 2154.5460025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2154.5460025,
+      "endSec": 2161.5460025,
+      "text": "his routine uh the singer you know he's he does a half an hour of yoga then he does a half hour of vocal warm-ups",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2162.3740025,
+      "endSec": 2168.4240025,
+      "text": "I need metronome and to run through scales and I usually put a cough drop in my mouth before I go on stage.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2168.4240025,
+      "endSec": 2168.7740025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2168.7740025,
+      "endSec": 2169.5740025,
+      "text": "I know it's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2169.5740025,
+      "endSec": 2169.6240025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2169.6240025,
+      "endSec": 2169.9740025,
+      "text": "weird, but",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2169.9740025,
+      "endSec": 2170.7240025,
+      "text": "I love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2170.7240025,
+      "endSec": 2178.0720025,
+      "text": "it's my thing. And if your thing is. taking lsd before you go on stage groovy i don't care it's but",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2178.0720025,
+      "endSec": 2179.4220025,
+      "text": "gonna inform your music yeah but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2179.4220025,
+      "endSec": 2180.5220025,
+      "text": "that's that's make some music you",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2180.5220025,
+      "endSec": 2203.2220025,
+      "text": "like every pro athlete has got the same kind of thing they've got their rituals they've got their methods and there is something to it too of like sometimes i forget that i can play music if that makes sense just like you're saying like starting off a practice session like improvising or doing something to like remind yourself like you've practiced you've earned this but just me as a person it's like oh you didn't pick up a guitar today it's like can i still do this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2203.1740025,
+      "endSec": 2224.2740025,
+      "text": "this is like okay i can but easing into that state of mind of that connection of like mind and body all of those things it's not a light switch as much as people want it to be or expect it to be of like hey play something for me it's like yeah i can do that but it's not going to be you're gonna see some rough rough stage of warm-up yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2224.2740025,
+      "endSec": 2239.5980025,
+      "text": "Yeah. Yeah. It's, you know, it's the greatest job in the world. which i've said but sometimes it's hard and to go out on stage and give it 110 is not always easy i mean i've played gigs with the flu with",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2239.5980025,
+      "endSec": 2239.8980025,
+      "text": "Oh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2239.8980025,
+      "endSec": 2260.7520025,
+      "text": "like a torn ligament to my foot you know like with food poisoning i i remember i played a gig uh at brooklyn steel with ex ambassadors a few years ago and i grew up on long island all my family's on long island and my sister came and her husband and my dad came and all these friends came and I texted everyone before the show I was like I'm so sorry",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2261.2520025,
+      "endSec": 2275.2020025,
+      "text": "you will not see me tonight I have food poisoning I have a fever I'm doing the gig but it doesn't mean that I'm healthy I said to my dad I was like please meet me at the back door of the venue immediate after we're done I need you to take me home and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2275.2020025,
+      "endSec": 2276.6020025,
+      "text": "Wow. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2277.3500025,
+      "endSec": 2279.2500025,
+      "text": "and luckily the next day was an off day",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2279.2500025,
+      "endSec": 2279.3000025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2279.3000025,
+      "endSec": 2304.9000025,
+      "text": "the following show was in Boston and I was able to just not ride on the bus that night and stay in my own bed in Brooklyn I'm committed to the gig I always want to be tough as nails when it comes to the gig but anything else I try to be forgiving of myself and try to be easy on myself sometimes that means disappointing people socially it's tough though because the people coming to the show that's their getaway and that's an exciting night for them and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2305.8940025,
+      "endSec": 2320.5440025,
+      "text": "You want to be respectful of that and stuff. But doing it night after night takes energy. You know, I try to be as gracious as I can with my time and energy, but I always try to prioritize the gig because it's going to sit with me if I don't.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2321.0440025,
+      "endSec": 2327.1940025,
+      "text": "Yes. I just find it so fascinating, the parallels like an NBA player or something like that where, you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2327.1940025,
+      "endSec": 2327.3440025,
+      "text": "And",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2327.3440025,
+      "endSec": 2327.4940025,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2327.4940025,
+      "endSec": 2333.4440025,
+      "text": "very similar in the regard that NBA players have to be primed to be at their peak performance in the evening.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2334.2140025,
+      "endSec": 2338.1640025,
+      "text": "That's a good point, right? Which is exact opposite of most of the world.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2338.6940025,
+      "endSec": 2339.0440025,
+      "text": "Yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2339.0440025,
+      "endSec": 2339.1940025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2339.1940025,
+      "endSec": 2349.9440025,
+      "text": "yeah. And I've always been a night owl. When I was in grad school, I remember all my classes started after 4pm. It was meant to accommodate people who were getting their masters after teaching in",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2349.9440025,
+      "endSec": 2351.0940025,
+      "text": "Oh, cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2351.0940025,
+      "endSec": 2353.5940025,
+      "text": "like New York City public schools and stuff like that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2353.5940025,
+      "endSec": 2354.1940025,
+      "text": "Makes sense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2354.1940025,
+      "endSec": 2356.2940025,
+      "text": "That was a very common path.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2356.3940025,
+      "endSec": 2356.4940025,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2356.4940025,
+      "endSec": 2366.4940025,
+      "text": "And the days that I wasn't in class, I was teaching private lessons around New York and stuff. And so I most days didn't have anything to do until 4pm.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2366.4940025,
+      "endSec": 2388.1020025,
+      "text": "yeah and I would stay up till all hours of the evening and I'm I'm still kind of like that when I'm home and left my own devices it's kind of ironic but when I'm on the road I actually go to bed much earlier than I do when I'm home and it's not the case with the guys I tour with the folks I tour with because some of them have kids they're usually waking up at 5 a.m and when I'm home sometimes I'm going to bed at 5 a.m but",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2388.1020025,
+      "endSec": 2388.8520025,
+      "text": "Yes, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2388.8520025,
+      "endSec": 2419.5620025,
+      "text": "I do think that it's something that I've been conditioned i i have maybe a natural that is part of my natural rhythm but but also i've just been conditioned my whole life to be in peak performance at eight or nine p.m you know and you get off stage at 10 or 11 or midnight or whatever it is and you need a couple hours to unwind just the way that someone who's getting off a conventional job at 5 p.m you Needs a couple hours to unwind.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2419.6120025,
+      "endSec": 2420.2120025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2420.5120025,
+      "endSec": 2421.6620025,
+      "text": "It's just shifted.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2421.8120025,
+      "endSec": 2438.9120025,
+      "text": "Yes, exactly. Well, just like it's hard to turn the light switch on, it's also hard to turn it off. Where you come off of the stage, you can't just be like bedtime. It's like that is physically impossible. You've wound yourself up, your cortisol, everything is just so high. You have to have some sort of ramp off. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2439.3980025,
+      "endSec": 2442.3980025,
+      "text": "And sometimes I will take melatonin",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2442.3980025,
+      "endSec": 2442.4980025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2442.4980025,
+      "endSec": 2450.8480025,
+      "text": "to help with that. I take a very, very small dose. I take three milligrams and perhaps it's even placebo. It's just like the action of doing that physically.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2450.8480025,
+      "endSec": 2452.7980025,
+      "text": "It's the inverse cough drop, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2453.1980025000003,
+      "endSec": 2454.7480025,
+      "text": "And inverse cough drop.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2454.7480025,
+      "endSec": 2454.8480025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.8480025,
+      "endSec": 2458.9980025,
+      "text": "Yeah. I also just feel inspired at night.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2458.9980025,
+      "endSec": 2459.0980025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2459.0980025,
+      "endSec": 2481.2380025,
+      "text": "I think so many people I know find inspiration in quiet mornings before everyone was awake. break and the sort of solitude that that brings in a positive way and I feel the same on the opposite side of the clock 3 a.m when the world is quiet the ideas come most fluidly for me yeah",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2481.2380025,
+      "endSec": 2498.1380025,
+      "text": "All those things are really important markers to follow in terms like, yeah, where am I going to be most successful? Following on the NBA thing, NBA players always have a really hard time like West Coast players. They'll play a Sunday noon game on the East Coast. This was like 9 a.m. for them.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2498.1380025,
+      "endSec": 2516.9160025,
+      "text": "That's always like their worst game of the season because it's just completely inverted of what their performance tuned towards. They don't their routine is completely disrupted. No naps, no. no no workout in the morning it's just completely flipped like maybe like a radio spot or a good morning america or something like that might be the closest",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2516.9160025,
+      "endSec": 2525.0780025,
+      "text": "I remember we did Good Morning America one time and I think my call was like 4 a.m., but the poor crew,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2525.0780025,
+      "endSec": 2525.2280025,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2525.2280025,
+      "endSec": 2526.2780025,
+      "text": "their call was midnight.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2526.2780025,
+      "endSec": 2527.8780025,
+      "text": "oh god brutal",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2527.8780025,
+      "endSec": 2529.0280025,
+      "text": "That is brutal.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2529.0280025,
+      "endSec": 2533.7780025,
+      "text": "how do you even plan how do you plan your day for that wow you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2533.7780025,
+      "endSec": 2534.6280025,
+      "text": "You don't.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2534.6280025,
+      "endSec": 2535.4280025,
+      "text": "don't yeah exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2535.4280025,
+      "endSec": 2537.5780025,
+      "text": "You plan to sleep afterwards. Honestly,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2537.5780025,
+      "endSec": 2537.7280025,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2537.7280025,
+      "endSec": 2545.6160025,
+      "text": "when I go to the West Coast. I feel like a normal human being because suddenly instead of waking up at nine or 10, I'm waking up at six or seven and it's like, wow,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2545.6160025,
+      "endSec": 2545.7660025,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2545.7660025,
+      "endSec": 2545.8660025,
+      "text": "okay,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2545.8660025,
+      "endSec": 2546.0160025,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2546.0160025,
+      "endSec": 2546.3660025,
+      "text": "I'm a functioning",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2546.3660025,
+      "endSec": 2546.8660025,
+      "text": "That's true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2546.8660025,
+      "endSec": 2548.8660025,
+      "text": "member of society, you know, you know, yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2548.8660025,
+      "endSec": 2551.0660025,
+      "text": "Yeah, there's a line at Starbucks. How weird.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2551.3660025,
+      "endSec": 2551.7660025,
+      "text": "God.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2552.4660025000003,
+      "endSec": 2567.6240025,
+      "text": "I wanted to ask you about the guitar and bass connection for you, because I always find that interesting for people that specialize on both instruments rather than just dip into both instruments. How did that come about? What's your perspective on it? How do you see the similarities and differences between? This is between the two.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2567.6240025,
+      "endSec": 2576.3240025,
+      "text": "I started on guitar in middle school. It's a classic scenario where I was not as accomplished on the instrument as another friend of mine and we formed a band.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2576.7240025,
+      "endSec": 2576.9240025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2576.9240025,
+      "endSec": 2586.0740025,
+      "text": "And so because I was a lesser guitar player than he was, it was only logical that I would play bass. I didn't have a bass. I borrowed the drummer's older brother's bass.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2586.0740025,
+      "endSec": 2586.3240025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.5240025000003,
+      "endSec": 2603.6640025,
+      "text": "I don't even know what it was. It was probably like a Sam Ash in-house brand or something like that. And anyway, so I eventually got a bass. in eighth grade and i played bass in that band and then i also maintained practice with guitar and i formed another band and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2603.6640025,
+      "endSec": 2604.6140025,
+      "text": "Cool, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2604.6140025,
+      "endSec": 2618.3640025,
+      "text": "it was really just that simple it was like okay i still have a desire to play guitar and i have this other group of friends who i'm gonna play guitar with and then in that first band that i formed i was the bass player and that just maintained",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2618.3640025,
+      "endSec": 2620.3640025,
+      "text": "Cool. That's great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2621.2220025,
+      "endSec": 2625.2720025,
+      "text": "uh and i've never really thought about it as being as clear as that but",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2625.2720025,
+      "endSec": 2625.3720025000002,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2625.3720025000002,
+      "endSec": 2625.7720025,
+      "text": "that's what it was",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2625.7720025,
+      "endSec": 2626.0720025,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2626.0720025,
+      "endSec": 2626.3720025000002,
+      "text": "yeah",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2626.3720025000002,
+      "endSec": 2628.9720025,
+      "text": "you had a fork in the road you just chose both yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2628.9720025,
+      "endSec": 2649.0220025,
+      "text": "yeah yeah and then i went to undergrad and uh i was still pursuing guitar most passionately but there were so many guitar players i went to uvm university of vermont and everyone was obsessed with fish myself included everyone wanted to be trey my grandmother had taken me in sand ash",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2649.5420025,
+      "endSec": 2659.3920024999998,
+      "text": "Christmas in eighth grade and she said any bass you want and I still have that jazz bass an American standard jazz bass in Sunburst one of my most prized possessions because",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2659.3920024999998,
+      "endSec": 2659.9920025,
+      "text": "Love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2659.9920025,
+      "endSec": 2675.0420025,
+      "text": "she wasn't wealthy she was a nurse you know it was a huge financial commitment for her and so appreciative of that gift but I was at UVM so many guitar players and I was like whoa I can get work if I'm playing bass",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2676.3260025,
+      "endSec": 2691.6760025,
+      "text": "So I started doing that and then that became my academic focus and then faculty there said if you want to play bass you have to play the real bass. So then I had to play upright and I did so so begrudgingly. I did not have any interest in playing upright.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2691.6760025,
+      "endSec": 2703.2040025,
+      "text": "How did you get past that plateau? I've tried and it just tears up your hands. You feel like you just got beat up every time you play that damn instrument. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2703.2040025,
+      "endSec": 2729.8040025,
+      "text": "yeah and I remember you know I started playing so much of it and I would get all these blood blisters and have to like super glue my fingers and I didn't really fall in love with the upright bass until it wasn't a matter of people forcing it down my throat anymore I finished undergrad and because I went to grad school for composition and arranging I wasn't so much academically pursuing performance anymore anymore",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2730.5980025,
+      "endSec": 2735.0480025,
+      "text": "no one was forcing me to play upright and so then I could come at it on my own pace how",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2735.0480025,
+      "endSec": 2735.4980025,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2735.4980025,
+      "endSec": 2746.7480025,
+      "text": "I wanted to come at it which was not academic whatsoever like I play upright in a really unconventional way like I hold the bass in between my knees",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2746.7480025,
+      "endSec": 2746.8480025,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2746.8480025,
+      "endSec": 2752.4480025000003,
+      "text": "and I don't play I use both fingers I don't play with like one",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2752.4480025000003,
+      "endSec": 2752.8980025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2752.8980025,
+      "endSec": 2754.8480025,
+      "text": "finger and my technique's just all weird",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2754.8480025,
+      "endSec": 2755.4480025000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2756.1340025,
+      "endSec": 2758.2340025,
+      "text": "because it was what ergonomically made sense to me",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2758.2340025,
+      "endSec": 2758.4840025,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2758.4840025,
+      "endSec": 2763.2340025,
+      "text": "once people were telling me weren't telling me I had to do it a certain way Yeah, I studied",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2763.2340025,
+      "endSec": 2763.4340025,
+      "text": "okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2763.4340025,
+      "endSec": 2781.0340025,
+      "text": "with Ben Allison for a while who was a great New York upright player he's done a lot of music for NPR super great dude and someone I've always respected as a composer as well as a player and he has a really unconventional technique and so that made me feel feel comfortable that I could I could do",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2781.0340025,
+      "endSec": 2781.1840025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2781.1840025,
+      "endSec": 2781.5840024999998,
+      "text": "the same I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2781.5840024999998,
+      "endSec": 2781.9840025,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2781.9840025,
+      "endSec": 2793.4380025,
+      "text": "was playing upright I was playing electric bass I was playing guitar guitar and different people knew me for doing different things and a lot of people didn't necessarily know that I did whatever else you know",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2793.4380025,
+      "endSec": 2793.5880025,
+      "text": "Oh, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2793.5880025,
+      "endSec": 2794.1880025,
+      "text": "and I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2794.1880025,
+      "endSec": 2794.8880025,
+      "text": "That's cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2794.8880025,
+      "endSec": 2796.2380025,
+      "text": "kind of enjoyed that",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2796.2380025,
+      "endSec": 2798.8520025,
+      "text": "Yeah, right. That's pretty much right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2798.8520025,
+      "endSec": 2823.7520025,
+      "text": "cool i did feel like some things on bass helped me be a better guitar player and some things on guitar helped me be a better bass player at the same time there were things that hurt me i remember being in a jam session sometime and having a conversation after i'd been playing guitar and i was like oh i play bass too and the guy is somewhat older and he's like yeah you sound like a bass player and i was like what is that supposed to mean you know",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2824.4660025,
+      "endSec": 2826.0660024999997,
+      "text": "That's happened with me for a while.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2826.0660024999997,
+      "endSec": 2828.7660025,
+      "text": "Yeah, right. What a bird. Just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2828.7660025,
+      "endSec": 2829.1160025,
+      "text": "So",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2829.1160025,
+      "endSec": 2829.3160024999997,
+      "text": "kidding.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2829.3160024999997,
+      "endSec": 2835.4660025,
+      "text": "then I became hell-bent on being a convincing player on both instruments.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2835.4660025,
+      "endSec": 2836.5160025,
+      "text": "Yeah, right, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2836.5160025,
+      "endSec": 2846.2660025,
+      "text": "And I really, I love doing both. And when I don't do one for a little while, I do feel like my calluses change in a certain way.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2846.2660025,
+      "endSec": 2846.3660025,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2846.3660025,
+      "endSec": 2846.7660025,
+      "text": "And I'm",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2846.7660025,
+      "endSec": 2847.4660025,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2847.4660025,
+      "endSec": 2849.7160025,
+      "text": "most happy when I'm doing both consistently.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2850.6300025,
+      "endSec": 2850.9800025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2851.0300025,
+      "endSec": 2853.3800025,
+      "text": "And I love bouncing between roles, being",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2853.3800025,
+      "endSec": 2853.8300025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2853.8300025,
+      "endSec": 2870.8300025,
+      "text": "like just a pocket bass player who, you know, is hell bent on serving the moment and locking in with a drummer and not doing anything flashy and then playing guitar and maybe inserting a little bit more ego into it or something.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2870.8300025,
+      "endSec": 2871.7300025,
+      "text": "Right. Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2872.0800025,
+      "endSec": 2874.1800025000002,
+      "text": "It stays exciting for me like that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2874.7580024999997,
+      "endSec": 2875.7580024999997,
+      "text": "I love that. And yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2875.7580024999997,
+      "endSec": 2875.9580025,
+      "text": "Yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2875.9580025,
+      "endSec": 2883.7580024999997,
+      "text": "I mean, it is funny because a lot of people, I think, view them as it's a guitar with four strings, you know, but just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2883.7580024999997,
+      "endSec": 2883.9580025,
+      "text": "And",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2883.9580025,
+      "endSec": 2884.3080025,
+      "text": "that it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2884.3080025,
+      "endSec": 2885.6580025,
+      "text": "a lot of people think it's easier.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2885.6580025,
+      "endSec": 2887.6080025,
+      "text": "right, right, that it's easier. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2888.1580025,
+      "endSec": 2898.2080025,
+      "text": "I watched an interview with Michael League from Snarky Puppy a few weeks ago, and he said something that stuck with me. He said, I think bass is the easiest instrument.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2898.2080025,
+      "endSec": 2931.3020025,
+      "text": "to develop some level of fluency on but I think bass is the hardest instrument to master and I really agree with that I remember years ago in New York doing some gigs where I was on the same bill as Tim LaFave and him and I having some great conversations and something that Tim said that really stuck with me about bass playing was that A great bass player is thinking about the envelope of their notes,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2931.5020025,
+      "endSec": 2934.5520025,
+      "text": "almost like an ADS-R on a",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2934.5520025,
+      "endSec": 2934.6020025,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2934.6020025,
+      "endSec": 2934.9520025,
+      "text": "synth.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2934.9520025,
+      "endSec": 2937.0520025,
+      "text": "100%. 100%. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2937.0520025,
+      "endSec": 2945.9740025,
+      "text": "It really became something that I started thinking about consciously. Where does my note start, but where does my note end?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2945.9740025,
+      "endSec": 2946.2740025,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2946.2740025,
+      "endSec": 2950.2240025,
+      "text": "And how do I shape it with left hand muting or right hand muting?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2950.2240025,
+      "endSec": 2950.6740025,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2951.0740025,
+      "endSec": 2955.8740024999997,
+      "text": "You know, how does my right hand position affect the envelope of my note?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2955.8740024999997,
+      "endSec": 2956.7740025,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2956.7740025,
+      "endSec": 2968.7740025,
+      "text": "Am I playing back towards the bridge and, you know, getting a really sharp transient or am I playing towards the neck and having a very soft transient with a soft bloom to it?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2969.6380025,
+      "endSec": 2975.3880025,
+      "text": "you know there's like the old lee sklar thing where he has like a fake switch on his bass that",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2975.3880025,
+      "endSec": 2975.6380025,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2975.6380025,
+      "endSec": 2997.6180025,
+      "text": "he calls the producer switch and if the producer wasn't liking what he was doing he would flip this non-effective switch and just move his hand position and everyone undoubtedly would say like that's it that's the sound you know i think bass is really really hard to master and i'm not a master but i want to master",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 2997.6180025,
+      "endSec": 3020.1180025,
+      "text": "yeah yes totally the thing that still is uh hardest for me is i'm a guitarist that plays bass that is still what i am um but right hand technique and muting with my right hand i'm so used to muting with my left hand but it has such a different sound like i can mute with the two fingers but like i don't know just the the level of acuity that i watch really good bass players be able to do with",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.0060025000002,
+      "endSec": 3022.7060025,
+      "text": "do with their right hand to do that tone shaping to be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3022.7060025,
+      "endSec": 3022.8560025,
+      "text": "Yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3022.8610037500002,
+      "endSec": 3038.5110037500003,
+      "text": "like i'm going to cut the note off but i'm not just going to mute it like i would up here i am going to dampen it i'm going to roll it off it's like man i could do that in pro tools like i could hear what i i can hear what i want it to sound like too but uh gosh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3038.5110037500003,
+      "endSec": 3038.56100375,
+      "text": "Yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3038.56100375,
+      "endSec": 3038.8610037500002,
+      "text": "especially",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3038.8610037500002,
+      "endSec": 3039.06100375,
+      "text": "Someone like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3039.06100375,
+      "endSec": 3039.2610037500003,
+      "text": "speed",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3039.2610037500003,
+      "endSec": 3039.5110037500003,
+      "text": "Pino",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3039.5110037500003,
+      "endSec": 3039.7610037500003,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3039.7610037500003,
+      "endSec": 3041.46100375,
+      "text": "or Sean Burley. Oh",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3041.46100375,
+      "endSec": 3041.56100375,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3041.56100375,
+      "endSec": 3046.5470037500004,
+      "text": "my God. Those guys. I love the peanut thing of using your thumb.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3046.6470037500003,
+      "endSec": 3046.69700375,
+      "text": "Me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3046.69700375,
+      "endSec": 3047.0470037500004,
+      "text": "I use",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3047.0470037500004,
+      "endSec": 3047.24700375,
+      "text": "too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3047.24700375,
+      "endSec": 3048.3970037500003,
+      "text": "a lot of thumb.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3048.3970037500003,
+      "endSec": 3049.7970037500004,
+      "text": "I got a thumb callus.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3049.84700375,
+      "endSec": 3050.0470037500004,
+      "text": "Yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3050.0470037500004,
+      "endSec": 3050.6470037500003,
+      "text": "I got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3050.6470037500003,
+      "endSec": 3051.19700375,
+      "text": "yeah, man.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3051.19700375,
+      "endSec": 3052.7970037500004,
+      "text": "really excited about that. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3053.59700375,
+      "endSec": 3072.7790037500004,
+      "text": "I liken the playing with my thumb perhaps to like the James Jamerson claw thing where it's limiting and through that limitation it forces better rhythmic accuracy and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3072.7790037500004,
+      "endSec": 3073.1790037500004,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3073.1790037500004,
+      "endSec": 3077.07900375,
+      "text": "and i feel like speaking of mute right hand muting",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3077.07900375,
+      "endSec": 3077.3790037500003,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3077.94700375,
+      "endSec": 3082.84700375,
+      "text": "with the thumb and then placement of the palm behind it i",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3082.84700375,
+      "endSec": 3083.2970037500004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.2970037500004,
+      "endSec": 3085.94700375,
+      "text": "can have more control over muting so",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3085.94700375,
+      "endSec": 3086.84700375,
+      "text": "100%. Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3086.84700375,
+      "endSec": 3091.44700375,
+      "text": "i i find myself playing with thumb more than i find myself playing with fingers",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3091.44700375,
+      "endSec": 3091.5470037500004,
+      "text": "Hey,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3091.5470037500004,
+      "endSec": 3091.84700375,
+      "text": "i",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3091.84700375,
+      "endSec": 3093.69700375,
+      "text": "great. Me too. But I wasn't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3093.69700375,
+      "endSec": 3094.0470037500004,
+      "text": "should sure be if very",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3094.0470037500004,
+      "endSec": 3094.24700375,
+      "text": "I was just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3094.24700375,
+      "endSec": 3094.34700375,
+      "text": "anti",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3094.34700375,
+      "endSec": 3094.49700375,
+      "text": "unique.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3094.49700375,
+      "endSec": 3095.3970037500003,
+      "text": "-pick on bass it",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3095.3970037500003,
+      "endSec": 3095.94700375,
+      "text": "Anti-pick.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3095.94700375,
+      "endSec": 3103.0470037500004,
+      "text": "should be very very anti-pick i'm no longer anti-pick because i didn't think that was a healthy headspace to operate in open to everything",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3104.2830037500003,
+      "endSec": 3130.88300375,
+      "text": "but yeah thumb thumb is thumb is special like in like you're saying it unlocked the part uh that like of palm muting that i focus so much on guitar of like am i doing more of like a pizzicato kind of thing or am i like am i choking it am i doing like gruff power chords all of that work on like i don't know you know palm placement i was able to unlock once i started using the thumb and i was like okay another bridge across from the instrument i'm good at to the instrument i'm trying to be",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3130.74700375,
+      "endSec": 3131.6470037500003,
+      "text": "something to be good at yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3131.6470037500003,
+      "endSec": 3137.8970037500003,
+      "text": "Yeah, man, so much to get into with right hand technique and then uh like, you know, practicing playing",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3137.8970037500003,
+      "endSec": 3138.09700375,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3138.09700375,
+      "endSec": 3141.59700375,
+      "text": "the same passages alternating between thumb and fingers and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3141.59700375,
+      "endSec": 3144.84700375,
+      "text": "good i need to do that i need to do that that's smart right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.84700375,
+      "endSec": 3146.0470037500004,
+      "text": "pick two and trying",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3146.0470037500004,
+      "endSec": 3146.24700375,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3146.24700375,
+      "endSec": 3154.03900375,
+      "text": "to make them sound uniform in terms of like it's so nerdy but i i used to sit with a compressor and try to hit like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3154.03900375,
+      "endSec": 3154.18900375,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3154.18900375,
+      "endSec": 3155.78900375,
+      "text": "the same point in it with",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3155.78900375,
+      "endSec": 3161.38900375,
+      "text": "of how much like it's it's gain reduction gain reduction over and over that's cool that's a good idea it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3161.38900375,
+      "endSec": 3161.7390037500004,
+      "text": "yeah i",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3161.7390037500004,
+      "endSec": 3162.2390037500004,
+      "text": "a really good remember idea because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3162.2390037500004,
+      "endSec": 3166.3390037500003,
+      "text": "hearing about some session player in nashville doing that years ago and i was like oh",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3166.3390037500003,
+      "endSec": 3166.78900375,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3167.6430037500004,
+      "endSec": 3168.69300375,
+      "text": "That's badass. I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3168.69300375,
+      "endSec": 3168.94300375,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3168.94300375,
+      "endSec": 3169.1430037500004,
+      "text": "want to do",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3169.1430037500004,
+      "endSec": 3169.2430037500003,
+      "text": "is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3169.2430037500003,
+      "endSec": 3169.3930037500004,
+      "text": "that",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3169.3930037500004,
+      "endSec": 3193.4930037500003,
+      "text": "that is totally i mean i think the closest thing that i do is i'll loop you know i loop record like crazy i just burn through my disk space and that's when i'll you know i'll shuffle all the different positions because like it's just me like i'm not taking anybody else's time so i can use as much of it as i want it turns into a practice session sort of like that of like i have the exact sound that i'm trying to reach and i'm going to try like 15 different vistas to try to hit that sound um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3193.4930037500003,
+      "endSec": 3193.59300375,
+      "text": "for",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3193.59300375,
+      "endSec": 3193.84300375,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3193.84300375,
+      "endSec": 3193.9930037500003,
+      "text": "sure",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3193.9930037500003,
+      "endSec": 3199.4870037500004,
+      "text": "i really like the idea of actually trying to hit hit the meter and shit oh that that'll that'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3199.4870037500004,
+      "endSec": 3199.6870037500003,
+      "text": "it's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3199.6870037500003,
+      "endSec": 3200.03700375,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3200.03700375,
+      "endSec": 3200.0870037500003,
+      "text": "so",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3200.0870037500003,
+      "endSec": 3200.13700375,
+      "text": "hard",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3200.13700375,
+      "endSec": 3200.2370037500004,
+      "text": "hard",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3200.2370037500004,
+      "endSec": 3200.53700375,
+      "text": "that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3200.53700375,
+      "endSec": 3200.88700375,
+      "text": "it's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3200.88700375,
+      "endSec": 3202.6870037500003,
+      "text": "sounds super hard yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3202.6870037500003,
+      "endSec": 3206.28700375,
+      "text": "super hard and then it also makes you think about your instrument too and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3206.28700375,
+      "endSec": 3206.78700375,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3206.78700375,
+      "endSec": 3228.22900375,
+      "text": "i'm i'm passionate about guitar repair the way that i think a lot of folks are passionate about car repair like my dad my dad is a amazing mechanic and uh you know he he sees a car here's a car and if there's something awry with it he wants to get to the bottom of",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3228.22900375,
+      "endSec": 3228.32900375,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3228.32900375,
+      "endSec": 3228.7790037500004,
+      "text": "it and i'm",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3228.7790037500004,
+      "endSec": 3228.9290037500004,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3228.9290037500004,
+      "endSec": 3248.1290037500003,
+      "text": "the same way with instruments i do all my own work i don't really touch fret work but anything else i love swapping pickups and pots and whatever else and i remember talking to an engineer friend of mine a while back and he was like i hate it when bass players show up to gigs and the output of their instrument is",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3248.7630037500003,
+      "endSec": 3259.8130037500005,
+      "text": "you know all over the place from string to string there's no balance and how do they not hear that how do they not want to fix that and it made me go home and say all right let me look at the output of like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3259.8130037500005,
+      "endSec": 3259.86300375,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3259.86300375,
+      "endSec": 3260.2630037500003,
+      "text": "all",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3260.2630037500003,
+      "endSec": 3260.5630037500005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3260.5630037500005,
+      "endSec": 3271.8130037500005,
+      "text": "of my basses and if something isn't even let me try raising or lowering pickup heights and let me try swapping pickups whatever it is",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3271.8130037500005,
+      "endSec": 3271.9130037500004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3271.9130037500004,
+      "endSec": 3272.1630037500004,
+      "text": "because",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3272.1630037500004,
+      "endSec": 3272.36300375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3273.0510037500003,
+      "endSec": 3278.60100375,
+      "text": "You know, I want to have it. I want to provide the most even foundation that I can.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3278.65100375,
+      "endSec": 3281.10100375,
+      "text": "Yes. And it's Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3281.10100375,
+      "endSec": 3284.15100375,
+      "text": "And if it's going to be uneven, I want it to be conscious choice.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3284.15100375,
+      "endSec": 3300.204757596154,
+      "text": "you want it to be a cool, cool, uneven. Yeah. Choice. Yes. No, I mean, that's that's one of the things that I find most frustrating about my own bass playing is a lot of times I'll be writing and playing at the same time. And yeah, that will add more jaggedness because if I'm like.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3300.204757596154,
+      "endSec": 3320.7770037500004,
+      "text": "I'm like grooving on the same thing over and over like I can I can find those grooves in terms of dynamics, but I still lack a lot of facility and when I when I get a bass track from somebody like Bobby Lewis who's my go-to for a lot of these these things. it's like oh i can't compress if i i want the sound i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3320.7770037500004,
+      "endSec": 3320.97700375,
+      "text": "Yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3320.97700375,
+      "endSec": 3321.42700375,
+      "text": "don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3321.42700375,
+      "endSec": 3321.57700375,
+      "text": "yeah.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3321.57700375,
+      "endSec": 3333.2770037500004,
+      "text": "need to but like if it's if like if i want a little bit of the character the compressor i guess for me it's a little bit more of like a a prerequisite like we need to we need to get 1176 on this this thing stat but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3333.2770037500004,
+      "endSec": 3333.5270037500004,
+      "text": "And",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3333.5270037500004,
+      "endSec": 3333.72700375,
+      "text": "i mean",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3333.72700375,
+      "endSec": 3333.7770037500004,
+      "text": "this",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3333.7770037500004,
+      "endSec": 3333.8770037500003,
+      "text": "in my",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3333.8770037500003,
+      "endSec": 3335.97700375,
+      "text": "is something that we appreciate as musicians.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3335.97700375,
+      "endSec": 3336.22700375,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3336.22700375,
+      "endSec": 3339.07700375,
+      "text": "It's something that the non-musician has",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3339.07700375,
+      "endSec": 3339.42700375,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3339.42700375,
+      "endSec": 3344.5530037500002,
+      "text": "no understanding. I want to say they don't have appreciation for it. They don't know to appreciate. I would appreciate it.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3344.5530037500002,
+      "endSec": 3363.7796460857667,
+      "text": "Right. Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go into the podcast screen, right? You click on the dot dot dot on Spotify.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3363.7796460857667,
+      "endSec": 3371.15300375,
+      "text": "Under there, it says rate show, and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms, all this stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3371.15300375,
+      "endSec": 3388.9350037500003,
+      "text": "stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots on a five star it would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3389.1850037500003,
+      "endSec": 3396.05500375,
+      "text": "They don't know that it's a factor, but it can be the difference between something. making you move in",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3396.05500375,
+      "endSec": 3396.5050037500005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3396.5050037500005,
+      "endSec": 3397.6050037500004,
+      "text": "something not compelling",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3397.6050037500004,
+      "endSec": 3398.0050037500005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3398.0050037500005,
+      "endSec": 3399.5050037500005,
+      "text": "you to move",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3399.5050037500005,
+      "endSec": 3416.7447996683677,
+      "text": "100%. And it's also like all of these things are like platonic ideals that you'll never quite hit. And sometimes the tendencies that you'll have just naturally not equipment, you want to eliminate that as much as possible. But that's at least maybe the stories that I tell myself to make me go to bed at night.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3416.7447996683677,
+      "endSec": 3427.8790037500003,
+      "text": "But like I make music for myself, like I make my own artist stuff, I do less like it's like the side note stuff now um and so it's like you know some of the rough edges like that's just me that's just what i look like naked in the mirror like yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3427.97900375,
+      "endSec": 3447.0290037500004,
+      "text": "Totally. Yeah. I think in this day and age where it's so easy to get caught up in the minutiae and to endlessly melodyne or auto-tune or edit something and flex time something, it's so easy to take the humanity out of something.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3447.0290037500004,
+      "endSec": 3461.44500375,
+      "text": "I feel like we as a music culture are now starting to appreciate human idiosyncrasies Yeah. and imperfection.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3461.44500375,
+      "endSec": 3461.6450037500003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3461.6450037500003,
+      "endSec": 3467.8950037500003,
+      "text": "I remember a few years ago, Sam, the singer in X Ambassadors, he played Dijon for me Yeah. the first time.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3467.94500375,
+      "endSec": 3468.0450037500004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3468.0450037500004,
+      "endSec": 3480.07700375,
+      "text": "And I was like, oh, my God, this is amazing. Why is it amazing? Because it's so. human when it wants to be human",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3480.07700375,
+      "endSec": 3480.22700375,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3480.22700375,
+      "endSec": 3480.6270037500003,
+      "text": "and",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3480.6270037500003,
+      "endSec": 3481.0270037500004,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3481.0270037500004,
+      "endSec": 3500.21300375,
+      "text": "what I what I mean by that is it's imperfect in a beautiful way and it's so perfect when it wants to be perfect and the juxtaposition of those two ideologies or approaches is Really cool and really modern to me.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3500.21300375,
+      "endSec": 3500.71300375,
+      "text": "I agree.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3500.71300375,
+      "endSec": 3501.5130037500003,
+      "text": "I love that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3501.5130037500003,
+      "endSec": 3524.3130037500005,
+      "text": "I do too. It's a great point for us to arrive at with from the like hyper clean early digital that sounds sterile but also kind of has its own vibe to the like CD era all of the way that they were recording it and transitioning from the analog to the digital and it's kind of a hodgepodge in between and now we finally figured out how to replicate the analog in the digital.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3524.3130037500005,
+      "endSec": 3528.1210037500005,
+      "text": "the people go sometimes way too far and everything's way oversaturated um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3528.1210037500005,
+      "endSec": 3528.4710037500004,
+      "text": "I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3528.4710037500004,
+      "endSec": 3528.52100375,
+      "text": "but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3528.52100375,
+      "endSec": 3528.77100375,
+      "text": "know.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3528.77100375,
+      "endSec": 3541.0710037500003,
+      "text": "like it's it almost feels like it's we're figuring out the technology like 25 however long 35 40 years after it's introduced it's it's a special time I think no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3541.0710037500003,
+      "endSec": 3545.8210037500003,
+      "text": "It's been a really interesting evolution in our lifetime. Are you about my age? I'm 39.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3545.8210037500003,
+      "endSec": 3548.2210037500004,
+      "text": "I'm a bit younger I'm in my early 30s but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3548.2210037500004,
+      "endSec": 3548.52100375,
+      "text": "Okay.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3548.52100375,
+      "endSec": 3548.8210037500003,
+      "text": "like same",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3548.8210037500003,
+      "endSec": 3549.27100375,
+      "text": "But nonetheless,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3549.27100375,
+      "endSec": 3550.02100375,
+      "text": "same",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3550.02100375,
+      "endSec": 3550.27100375,
+      "text": "in",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3550.27100375,
+      "endSec": 3550.8710037500005,
+      "text": "gist yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3550.8710037500005,
+      "endSec": 3552.5710037500003,
+      "text": "our lifetimes, we've experienced.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3552.73100375,
+      "endSec": 3556.0810037500005,
+      "text": "I've been making music for 17 years so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3556.0810037500005,
+      "endSec": 3567.4310037500004,
+      "text": "Yeah, yeah. We've seen the light bulb go off and people arrive at the conclusion that maybe like cleaner is not always better.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3567.63100375,
+      "endSec": 3568.0310037500003,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3568.13100375,
+      "endSec": 3576.23100375,
+      "text": "And now we're still trying to find the balance. But it's a really interesting thing because folks an older generation older than us.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3577.0510037500003,
+      "endSec": 3582.7510037500006,
+      "text": "I think, you know, it was like progress is progress and you could you could make the same comparison with food, whereas",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3582.7510037500006,
+      "endSec": 3583.3010037500003,
+      "text": "Ooh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3583.3010037500003,
+      "endSec": 3585.65100375,
+      "text": "like in the 1950s and 1960s",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3585.65100375,
+      "endSec": 3585.9510037500004,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3585.9510037500004,
+      "endSec": 3600.0510037500003,
+      "text": "with our parents, this quick now with something or other, you know, it's progress in food was seen as nothing but beneficial. You know, we can we can synthesize things in the laboratory rather than grow them in a field.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3600.73100375,
+      "endSec": 3606.73100375,
+      "text": "or whatever it might be you know at some point in the 90s and early 2000s similarly with music we",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3606.73100375,
+      "endSec": 3607.13100375,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3607.13100375,
+      "endSec": 3628.4750037500003,
+      "text": "as a society said hold on a second maybe progress is not always progress you know and and there are things to be taken from pristine digital recording techniques you know like you know SSLs are great when you want an SSL but like There's something great about a 1073 when",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3628.4750037500003,
+      "endSec": 3628.6250037500004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3628.6250037500004,
+      "endSec": 3643.5630037500005,
+      "text": "you want a gritty Neve sound and in like high level you know cuisine i think there's now a very similar approach like one of my favorite chefs is francis malman the argentine patagonian open flame",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3643.5630037500005,
+      "endSec": 3643.91300375,
+      "text": "Cool. Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3643.91300375,
+      "endSec": 3660.2630037500003,
+      "text": "that's and what i love about him is like yeah he does all this sort of uses all these indigenous cooking techniques you know like bury gourds in the earth for with hot coals for a day or",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3660.7250037500003,
+      "endSec": 3677.52500375,
+      "text": "do like these salt bakes with fish you know everything is well in flame he's got a great cookbook on called on fire i highly recommend it but he's classically trained and has won the french grand prix i think he's got a few michelin stars a couple of michelin stars",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3677.52500375,
+      "endSec": 3677.6750037500005,
+      "text": "Wow.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3677.6750037500005,
+      "endSec": 3678.07500375,
+      "text": "he",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3678.07500375,
+      "endSec": 3678.52500375,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3678.52500375,
+      "endSec": 3701.27100375,
+      "text": "is like this ultimate hybridization of high-level classical technique and like gritty seemingly archaic technique i think that's where we're arriving as a music culture as well where like there's something to pull from both sides of the argument",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3701.42100375,
+      "endSec": 3706.52100375,
+      "text": "Yeah. And I mean, I like it. I like looking at it that way because it reflects what our.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3706.52100375,
+      "endSec": 3736.0230037500005,
+      "text": "what our revulsion and uh codependence on technology is just in our day-to-day lives with social media and traveling actually is really dangerous for me because i find myself investing so much on screen time that i come back home and i'm like what's wrong with me like i have a phone addiction now because i was on a plane for 15 hours but like those those things accurately reflecting it in culture and art and food all of those kind of areas i find that really fascinating because it feels like we're turning the page into a new",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3736.0270037500004,
+      "endSec": 3739.47700375,
+      "text": "new chapter of art history or cultural history that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3739.47700375,
+      "endSec": 3739.57700375,
+      "text": "Yeah,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3739.57700375,
+      "endSec": 3744.07700375,
+      "text": "um i like i like more than the last one personally yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3744.07700375,
+      "endSec": 3749.67700375,
+      "text": "I agree. Yeah, we have everything at our disposal. We should dip into everything in moderation.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3750.42700375,
+      "endSec": 3760.22700375,
+      "text": "yeah and you can't put it back in like social media is here like it doesn't matter what you do it that's part of what it's like to grow up now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3760.89100375,
+      "endSec": 3762.94100375,
+      "text": "Exactly. And it's an incredible achievement",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3762.94100375,
+      "endSec": 3763.04100375,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3763.04100375,
+      "endSec": 3764.89100375,
+      "text": "that connectivity that it provides for",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3764.89100375,
+      "endSec": 3765.3410037500003,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3765.3410037500003,
+      "endSec": 3767.8410037500003,
+      "text": "us as a society is amazing.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3767.8410037500003,
+      "endSec": 3768.3410037500003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3768.3410037500003,
+      "endSec": 3775.9910037500003,
+      "text": "But I feel the same way. Sometimes I travel and I'm on plane for eight hours and I realized, oh, I was on my phone for seven of those eight hours,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3775.9910037500003,
+      "endSec": 3776.04100375,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3776.04100375,
+      "endSec": 3778.8410037500003,
+      "text": "especially now that there's Wi-Fi on most",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3778.8410037500003,
+      "endSec": 3779.3410037500003,
+      "text": "I know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3779.3410037500003,
+      "endSec": 3779.5910037500003,
+      "text": "planes.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3779.5910037500003,
+      "endSec": 3780.89100375,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3781.39100375,
+      "endSec": 3788.36900375,
+      "text": "I'm happy that I can respond to an email quickly, but at the same time. I'm just doomscrolling",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3788.36900375,
+      "endSec": 3789.61900375,
+      "text": "Uh-huh. Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3789.61900375,
+      "endSec": 3789.9690037500004,
+      "text": "and it's",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3789.9690037500004,
+      "endSec": 3790.11900375,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3790.11900375,
+      "endSec": 3790.7190037500004,
+      "text": "not productive.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3790.7190037500004,
+      "endSec": 3792.11900375,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3792.11900375,
+      "endSec": 3804.0690037500003,
+      "text": "One thing that I've done in the past six months that I feel like has pushed me to utilize technology in the best way I can is I listen to a new record every day.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3804.0690037500003,
+      "endSec": 3805.9190037500002,
+      "text": "Cool. Yes. Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3806.4690037500004,
+      "endSec": 3809.8190037500003,
+      "text": "And as soon as anyone mentions anything to me,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3809.8190037500003,
+      "endSec": 3809.9690037500004,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3809.9690037500004,
+      "endSec": 3810.1690037500002,
+      "text": "I",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3810.1690037500002,
+      "endSec": 3810.3190037500003,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3810.3190037500003,
+      "endSec": 3812.26900375,
+      "text": "add it to my list.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3812.26900375,
+      "endSec": 3812.76900375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3813.3710037500005,
+      "endSec": 3816.3210037500003,
+      "text": "And then I spin a randomizer reel every",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3816.3210037500003,
+      "endSec": 3816.7210037500004,
+      "text": "No!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3816.7210037500004,
+      "endSec": 3817.02100375,
+      "text": "morning.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3817.02100375,
+      "endSec": 3820.17100375,
+      "text": "Awesome! That's fun! I haven't heard that twist.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3820.42100375,
+      "endSec": 3824.92100375,
+      "text": "Yeah, I'm really big on relieving myself of decision-making fatigue.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3824.92100375,
+      "endSec": 3826.27100375,
+      "text": "Yeah. Yeah. Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3826.27100375,
+      "endSec": 3841.84700375,
+      "text": "And if I have a non-essential choice to make, I will often leave it up to randomness. And I'll tell you, it actually does wonders for making decisions about like... where you and your girlfriend are going to go for dinner because",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3841.84700375,
+      "endSec": 3843.4470037500005,
+      "text": "Cool. Yes. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3843.4470037500005,
+      "endSec": 3844.9470037500005,
+      "text": "it takes the accountability out of it",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3844.9470037500005,
+      "endSec": 3844.99700375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3844.99700375,
+      "endSec": 3845.34700375,
+      "text": "you know like",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3845.34700375,
+      "endSec": 3845.99700375,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3845.99700375,
+      "endSec": 3856.34700375,
+      "text": "if you put italian chinese mexican or japanese into the wheel and one of you pushes it and you're committed to doing whatever it lands on",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3857.5630037500005,
+      "endSec": 3882.5130037500003,
+      "text": "there's no i told you so apple music and spotify as much as i lament the fact that they don't pay the royalties that they should it is awesome that we have as much at our fingertips as we do and i love the activity of now spinning this wheel every night and commit to listening to an album front to back and then i have a rating system i give it one to six points",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3883.4510037500004,
+      "endSec": 3899.0510037500003,
+      "text": "one is i turned it off and didn't make it through um but yeah it's cool it's cool to look back at it and see where i'm at now um having checked out a lot of music that i would have never checked out but like that's what we should do we",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3899.0510037500003,
+      "endSec": 3899.65100375,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3899.65100375,
+      "endSec": 3919.5870037500003,
+      "text": "have all this at our disposal now at our fingertips You know, someone in the 1950s, their mind would be blown that you have virtually every piece of commercial music ever released in an app on your phone at a moment's notice and they would want us to take advantage of that and I should take advantage of that.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3919.5870037500003,
+      "endSec": 3940.75300375,
+      "text": "Yes. And I also think that there's a responsibility and kind of a burden of you have all of these tools. What are you going to do with it? Like if I gave all of these tools to a lot of people in history, they'd be a lot better. and they're already better than i am so it's like how do i how do i like make up or do something different or do something me but like step",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3940.75300375,
+      "endSec": 3940.9530037500003,
+      "text": "And",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3940.9530037500003,
+      "endSec": 3941.25300375,
+      "text": "up to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3941.25300375,
+      "endSec": 3941.5530037500002,
+      "text": "no that excuse,",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3941.5530037500002,
+      "endSec": 3942.0530037500002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3942.0530037500002,
+      "endSec": 3942.3030037500002,
+      "text": "right?",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3942.3030037500002,
+      "endSec": 3948.15300375,
+      "text": "no exactly it's like i can listen to anything in the world why aren't you yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3948.15300375,
+      "endSec": 3948.6030037500004,
+      "text": "Exactly.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3948.6030037500004,
+      "endSec": 3960.61500375,
+      "text": "so i've got i've got one last question for you and let you go um this show is called love music more this little segment's called love music why and i'm going to ask you a very simple question Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3964.7650037500002,
+      "endSec": 3967.56500375,
+      "text": "I don't think I'll ever fall out of love with music.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3968.4150037500003,
+      "endSec": 3968.81500375,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3971.06500375,
+      "endSec": 3985.61500375,
+      "text": "And, you know, at the end of the day, I'm firstly a fan. Listening to Good Vibrations brings me as much excitement today as it did when I was six.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3985.61500375,
+      "endSec": 3986.2150037500005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3987.5470037500004,
+      "endSec": 3996.1470037500003,
+      "text": "And as much as I've committed my life since then to making music, I don't feel any closer to making something like Goodbye",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3996.1470037500003,
+      "endSec": 3996.24700375,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3996.24700375,
+      "endSec": 3996.6470037500003,
+      "text": "Britannia.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 3996.6470037500003,
+      "endSec": 3997.3970037500003,
+      "text": "yes, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3998.1470037500003,
+      "endSec": 4001.49700375,
+      "text": "And that doesn't mean I'm going to stop trying.",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 4001.74700375,
+      "endSec": 4008.38300375,
+      "text": "Yeah. Yeah. So Russ, where can people hear more of your music? Where can they connect with you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4008.63300375,
+      "endSec": 4020.7330037500005,
+      "text": "connect with me on instagram shoot me a message on my website come see x ambassadors i put out a little jazz record a couple years ago go check that out just under my name thank",
+      "speaker": "Russ Flynn"
+    },
+    {
+      "startSec": 4020.7330037500005,
+      "endSec": 4024.13300375,
+      "text": "Awesome. Well, thank you so much for this conversation. I thoroughly enjoyed it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4024.83300375,
+      "endSec": 4026.2330037500005,
+      "text": "you for having me i really appreciate it",
+      "speaker": "Russ Flynn"
+    }
+  ],
+  "correctionsApplied": []
+}

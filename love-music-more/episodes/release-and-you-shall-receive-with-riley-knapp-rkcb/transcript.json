@@ -1,0 +1,4337 @@
+{
+  "schemaVersion": "v1",
+  "slug": "release-and-you-shall-receive-with-riley-knapp-rkcb",
+  "title": "Release and You Shall Receive with Riley Knapp (RKCB)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Release-and-You-Shall-Receive-with-Riley-Knapp-RKCB-e2bp8of",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T02:12:36.758Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 17.654,
+      "endSec": 24.154000000000003,
+      "text": "What's up everybody? Welcome to Love Music More. I am joined with longtime collaborator, longtime friend.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 26.42,
+      "endSec": 52.120000000000005,
+      "text": "Riley Knapp, a great guy across from drumming to songwriting to mastering engineering, of which he does all of my masters, to the good ones, not the old ones, those ones are not very good, so don't put that evil on his name, to even starting his own business with some other friends of ours that I'm super, super hyped on that is using AI, I think in the right way, I've talked about that a lot on the podcast too,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 52.17,
+      "endSec": 56.202,
+      "text": "so I'm excited to dig in all of. of all of that what's up riley welcome to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 56.202,
+      "endSec": 56.502,
+      "text": "How",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 56.502,
+      "endSec": 56.602000000000004,
+      "text": "my",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 56.602000000000004,
+      "endSec": 56.802,
+      "text": "you doing?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 56.802,
+      "endSec": 57.402,
+      "text": "show good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 57.402,
+      "endSec": 57.652,
+      "text": "Thank",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 57.652,
+      "endSec": 57.802,
+      "text": "dude",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 57.802,
+      "endSec": 59.952,
+      "text": "you so much for having me. I'm super excited to be here.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 59.952,
+      "endSec": 75.702,
+      "text": "yeah it's gonna be so fun i'm i'm really excited to dig into this because we talk all the time but we don't get to necessarily like talk talk it's like more high level like hey this this master sounds good or this one's a little hot or like what's good with your life now let's uh we can deep dive it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 76.276,
+      "endSec": 78.12599999999999,
+      "text": "Absolutely. Yeah, let's get into it, man.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 78.226,
+      "endSec": 87.826,
+      "text": "Awesome. So I want to start with what I kind of ask every guest is what got you into music? What hooked you? What was the what was the kind of inception point of the whole thing?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 88.926,
+      "endSec": 105.08800000000001,
+      "text": "Well, I guess not to be cliche, but I come from a very musical family. My dad, his whole side is extremely musical and my mom's side are lovers of music. It was one of those things where it was natural for me. I was kind of forced into piano lessons at a very young age and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 105.08800000000001,
+      "endSec": 105.538,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 105.538,
+      "endSec": 125.638,
+      "text": "immediately started to understand, oh, there's something to this that I really enjoy, which then kind of transitioned into me negotiating with my parents. Well, if I quit piano lessons and I take up another instrument, can that be, is that okay? And that led me into my love for drumming. And the second I touched the drum set, it was game over for me.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 125.638,
+      "endSec": 148.89999999999998,
+      "text": "I had this innate connection to it. I realized there's an emotional connection to music that is a lot deeper than just listening to it. And once you kind of dig in and understand the roots of how music is made, the feelings behind that music can really impact how you listen to music and how music affects you on a day-to-day. And really not just music, but sound. I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 148.89999999999998,
+      "endSec": 149.14999999999998,
+      "text": "Ooh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 149.14999999999998,
+      "endSec": 149.45,
+      "text": "think I've",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 149.45,
+      "endSec": 149.6,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 149.6,
+      "endSec": 159.708,
+      "text": "always had a fascination with sound and how sound can affect. everyone people objects uh you know having sort of innate vibrations within us you know to get metaphysical but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 159.708,
+      "endSec": 160.008,
+      "text": "Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 160.008,
+      "endSec": 179.608,
+      "text": "uh the idea of sound was always fascinating to me as well so i think kind of uh you know drums was the the most visceral way to make those sounds and obviously a very uh upfront in your face sort of sound which i really enjoyed and uh my love for drums kind of led me into discovering other instruments and saying wait this is all",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 179.7,
+      "endSec": 203.54999999999998,
+      "text": "all interconnected once you learn one thing the others kind of begin to fall in place and if you have that curiosity you can really delve deep and figure out you know what specifically your your purpose your skill set is and how that can lend itself to the creative world and how music can then kind of become you know part of you in a way that is uniquely you which I think is the coolest thing about music",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 203.79999999999998,
+      "endSec": 207.79999999999998,
+      "text": "Totally. I love that. And I also think that there's an interesting, I don't know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 208.532,
+      "endSec": 228.532,
+      "text": "I know a lot of audio engineers or mastering engineers that are drummers, and I feel like if you don't blow out your hearing, you've got this like full frequency spectrum instrument that other instrumentalists might not have, where it's like you're attuned to everything from the highest highs to the lowest lows. And I feel like, yeah, there's a through line. There's something I'm reading there.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 228.73200000000003,
+      "endSec": 232.23200000000003,
+      "text": "there's something there man there's something there yeah if you don't blow out your ears i",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 232.23200000000003,
+      "endSec": 232.98200000000003,
+      "text": "Yeah, exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 232.98200000000003,
+      "endSec": 247.324,
+      "text": "tell everybody always wear your earplugs you know young people that i meet i'm like wear your earplugs you're not going to look dumb or whatever you think it is please do it you know it really does you know keeps you sane and aside from hearing loss tinnitus is my biggest nightmare so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 247.324,
+      "endSec": 247.574,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 247.574,
+      "endSec": 269.70000000000005,
+      "text": "number one thing but yeah i think drums drums is like you mentioned the full spectrum full spectrum instrument i also think that with drums there is a a need for listening to other instruments maybe in a different way And, you know, understanding your role as a drummer, I think some of the best drummers understand their role and strictly adhere to that,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 269.8,
+      "endSec": 288.75,
+      "text": "you know, like the Josh Friezes of the world or whoever it may be. But just having that innate ability to listen deeply to other people and what's happening while maintaining your steady rhythm and sticking on your track, you know, your train is going, but you're looking around and making sure everyone is happy and everyone is happy.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 288.596,
+      "endSec": 288.596,
+      "text": "It's Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 288.596,
+      "endSec": 300.896,
+      "text": "kind of on the same page. So there is definitely something there, you know, a lot of drummers are producers, audio engineers and, you know, I think it's changing a lot more now and it's a lot more open ended, but it's always kind of been a thing.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 301.492,
+      "endSec": 318.54200000000003,
+      "text": "I agree. I agree. And then, yeah, it's like you're the quarterback, you're the heartbeat, you're so many things. And I also really appreciate the energy that you brought as a drummer and just as a person of like, yeah, checking in on everybody, making sure everybody's still on the train. Because there are some drummers that are just like, hey, you keep up.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 318.992,
+      "endSec": 323.892,
+      "text": "yeah for sure man oh for sure those are fun those are fun to watch for",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 323.892,
+      "endSec": 324.04200000000003,
+      "text": "They",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 324.04200000000003,
+      "endSec": 324.29200000000003,
+      "text": "sure but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 324.29200000000003,
+      "endSec": 324.392,
+      "text": "are.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 324.392,
+      "endSec": 324.59200000000004,
+      "text": "but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 324.59200000000004,
+      "endSec": 325.04200000000003,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 325.04200000000003,
+      "endSec": 331.3,
+      "text": "my skill set was always like you said being the quarterback and that's funny to say that when I was in high school there",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 331.3,
+      "endSec": 331.84999999999997,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 331.84999999999997,
+      "endSec": 342.84999999999997,
+      "text": "was like a super group that was developed by a bunch of older alumni and then they wanted one current student in high school to play with this band for this big auction that they hosted every year so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 342.84999999999997,
+      "endSec": 343.09999999999997,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 343.09999999999997,
+      "endSec": 358.96999999999997,
+      "text": "they came to me you know I had actually just gotten off of warp tour and it was kind of like one of these weird situations where I was having like a moment as a high schooler and a young player um and i remember right before our first show i was so nervous because these guys were pros i",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 358.96999999999997,
+      "endSec": 359.07,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 359.07,
+      "endSec": 367.072,
+      "text": "mean you know multi-platinum selling people you know all the credentials in the world total pros and then the singer comes up to me he's just like you're our quarterback we're",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 367.072,
+      "endSec": 367.67199999999997,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 367.67199999999997,
+      "endSec": 392.572,
+      "text": "going to defend you he's like whatever happens we're all in this together and we're following you so don't worry about mistakes don't worry about coming off the wrong way we are all here with you and for you and I was like okay okay and it really did it changed my life and ever since then I thought of it exactly like that you know and not that I'm as a drummer the leader but it's more so just the person responsible",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 393.62,
+      "endSec": 405.372,
+      "text": "for others and at least in my mind it was always that responsibility and it's great when everyone has that responsibility but just for me I think one of the biggest drivers and maybe this is Something to dig into. But",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 405.372,
+      "endSec": 405.572,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 405.572,
+      "endSec": 405.922,
+      "text": "one",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 405.922,
+      "endSec": 406.172,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 406.172,
+      "endSec": 409.422,
+      "text": "of my biggest drivers is not letting people down, you know,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 409.422,
+      "endSec": 409.622,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 409.622,
+      "endSec": 409.922,
+      "text": "and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 409.922,
+      "endSec": 410.22200000000004,
+      "text": "right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 410.22200000000004,
+      "endSec": 410.372,
+      "text": "on",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 410.372,
+      "endSec": 410.872,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 410.872,
+      "endSec": 421.072,
+      "text": "stage, I want to just make sure everyone's happy, the audience, my band, whoever it is, because I know that I'll be doing my part, but just making sure that it all blends together, you know.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 421.172,
+      "endSec": 430.414,
+      "text": "I like that. And that is an interesting thing to unpack too, because I think that that perspective is actually a less exhaustible form of motivation. where",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 430.414,
+      "endSec": 430.964,
+      "text": "Mm it's-hmm.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 430.964,
+      "endSec": 445.726,
+      "text": "like trying to keep the team going not letting other people down rising to the moment and pushing each other where if you're just focused on yourself that that well runs dry like once you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 445.726,
+      "endSec": 445.876,
+      "text": "Absolutely.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 445.876,
+      "endSec": 466.988,
+      "text": "get to be like i'm only i'm doing this for me it's like it's the same thing that i feel like with um with like working out if i think of it as i'm trying to get sexy it's like that doesn't work because i don't actually really care that much it's so selfish it just doesn't really work but if it's like i'm trying to climb a mountain it's like okay like i'm scared of that I'm doing that with friends.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 466.988,
+      "endSec": 474.238,
+      "text": "I don't want to let them down. I don't want to be the guy that's going to make us turn back. So then I'm going to show up and do my sprints or whatever. You know, it's like the framing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 474.238,
+      "endSec": 474.68800000000005,
+      "text": "100%.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 474.68800000000005,
+      "endSec": 476.68800000000005,
+      "text": "of those things are totally different for me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 477.108,
+      "endSec": 478.708,
+      "text": "Yeah, the mentality is super important.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 478.708,
+      "endSec": 478.958,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 478.958,
+      "endSec": 494.758,
+      "text": "And, you know, along the lines of working out, I also think there's a lot of parallels with sports and music and people and people don't speak about that. You know, I think honestly, some of the best experiences I've had in bands or even collaborative settings are with people who at least did team sports as",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 494.758,
+      "endSec": 495.308,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 495.308,
+      "endSec": 503.58826470588235,
+      "text": "a kid, you know, whether or not they were into it or good at it, just having that discipline and that understanding of this is for the greater whole. This is not.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 503.58826470588235,
+      "endSec": 518.138,
+      "text": "not just for me this is not about me it's a crucial thing you know and I think that there is that's kind of something that a lot of people don't speak about and especially in music school it can be very segmented in my opinion and it can be very clicky in a lot of ways and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 518.138,
+      "endSec": 518.338,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 518.338,
+      "endSec": 542.688,
+      "text": "they don't really advertise you know the team aspect of it i thought usc actually did a very good job of that uh you know making sure that people came together making sure that it was everyone is working towards the same goal the same vision um but it's the most important part right because at the end of the day you want to see people in harmony on stage you don't want to see five people doing their own thing you know those bands exist and we know who they are uh and it's and it's great",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 542.708,
+      "endSec": 561.208,
+      "text": "great to go for, you know, your specific niche, you know, only watching the drummer, only watching the keys player, whatever it may be. But at the end of the day, when you see five people or however many absolutely in unison, in harmony, having an amazing time with each other, that's the most magical experience in any aspect of the human existence, really.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 561.408,
+      "endSec": 586.086,
+      "text": "I agree. I agree. And it's that, yeah, from like one, from two many, it's not. it's that synergy it's that it's that one plus one equals three kind of thing that you can't get to if you're just trying to shred um just trying to show off like i've i i think about that a lot too like how much time i spent just trying to get fast at my instrument and technical and then like no one cares like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 586.086,
+      "endSec": 586.2860000000001,
+      "text": "Yeah.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 586.2860000000001,
+      "endSec": 611.692,
+      "text": "nobody cares anymore it's just i don't ever do that um i think that there's like a reason to practice those things other than just doing those things but at the same time it's like They care about are you having fun? Is it coming across? Is it interesting? I think that there's like a different hierarchy than a lot of young players approach learning an instrument versus what people actually want and listen to.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 612.276,
+      "endSec": 615.3259999999999,
+      "text": "Certainly. Yeah, now that the barrier to entry is",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 615.3259999999999,
+      "endSec": 615.4259999999999,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 615.4259999999999,
+      "endSec": 615.8259999999999,
+      "text": "so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 615.8259999999999,
+      "endSec": 616.1759999999999,
+      "text": "yeah. Same too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 616.1759999999999,
+      "endSec": 617.726,
+      "text": "low in so many ways, too,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 617.726,
+      "endSec": 618.026,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 618.026,
+      "endSec": 618.226,
+      "text": "it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 618.226,
+      "endSec": 618.6759999999999,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 618.6759999999999,
+      "endSec": 621.726,
+      "text": "really kind of purifies creation, in my mind.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 621.726,
+      "endSec": 622.0759999999999,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.0759999999999,
+      "endSec": 622.476,
+      "text": "You know,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 622.476,
+      "endSec": 622.626,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 622.626,
+      "endSec": 622.776,
+      "text": "I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 622.776,
+      "endSec": 623.626,
+      "text": "let's dig into that. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 623.626,
+      "endSec": 628.804,
+      "text": "think that... There are so many people with amazing ideas, Mm fantastic",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 628.804,
+      "endSec": 628.904,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 628.904,
+      "endSec": 638.104,
+      "text": "taste, great instincts that may not have the discipline, the time, didn't have the luxury as a kid to learn instruments, you know, like maybe you or I did.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 639.004,
+      "endSec": 652.254,
+      "text": "And with these new tools that are coming out and have been out and that lower barrier to entry, they're allowed to express themselves in this musical and creative way in a much simpler way to where they can simply adhere their taste.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 652.254,
+      "endSec": 679.31,
+      "text": "to something specific in the sonic realm or or maybe you know whatever whatever realm it is in the creative world but it's a lot easier for them to do that and it's an extremely pure and creative and admirable thing to see you know i think it's like the coolest thing in the world when someone sends me this thing and they're like i don't i've never made music before but i used x and y software i put together this three minute mashup whatever it is you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 679.252,
+      "endSec": 683.952,
+      "text": "and i listen to it i'm like there are unbelievably beautiful moments in here",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 683.952,
+      "endSec": 684.002,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 684.002,
+      "endSec": 685.002,
+      "text": "you know there might",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 685.002,
+      "endSec": 685.0519999999999,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 685.0519999999999,
+      "endSec": 706.452,
+      "text": "be wrong things there might be some some things that are you know maybe not you would maybe fail at music school or you know not actually hit the music theory notes or whatever it may be but it's beautiful and it's so cool and i think that's unbelievable and that's my favorite part about this and i think that's why you know the the shredders or the the player players who are you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 706.9,
+      "endSec": 715,
+      "text": "more out there to just kind of fulfill their own needs it doesn't really matter and of course there's niches for it i love watching all those videos",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 715,
+      "endSec": 715.85,
+      "text": "Totally, totally same way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 716.1,
+      "endSec": 734.6999999999999,
+      "text": "um but it's all acceptable now you know as where back in the day it was kind of a very streamlined path and if you were if you were somewhere off the beaten path you know you were kind of a weirdo or or you weren't totally socially accepted and maybe even shunned you know a lot of those a lot of those people didn't really enjoy the fact that people",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 735.22,
+      "endSec": 739.4200000000001,
+      "text": "Who didn't play music could make music and that is changing every day",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 739.62,
+      "endSec": 755.939018404908,
+      "text": "Yeah. And the definition of the artist is evolving a lot. And I actually think that that's a really cool perspective from drummer to songwriter, producer, and mastering engineer that you've had on kind of like the artist journey and then these different perspectives that you had.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 755.939018404908,
+      "endSec": 765.582,
+      "text": "So let's let's before we jump into mastering, I'd love to talk about kind of when you started songwriting, when you started producing and kind of how that. evolved for you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 766.082,
+      "endSec": 770.8820000000001,
+      "text": "Certainly, yeah. So it pretty much went drums into playing in the bands.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 770.932,
+      "endSec": 771.4820000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 772.692,
+      "endSec": 781.142,
+      "text": "finding that I love every instrument and finding all the similarities between those and kind of understanding, oh, I can actually do some of these other things.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 781.142,
+      "endSec": 781.292,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 781.292,
+      "endSec": 781.692,
+      "text": "So shortly",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 781.692,
+      "endSec": 782.192,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 782.192,
+      "endSec": 794.742,
+      "text": "after I started playing drums, I started learning other instruments just on my own. I re-approached piano. I started picking up the guitar and noodling with it. My dad's a phenomenal musician as well. So I would kind of watch him and just glean information from that.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 795.692,
+      "endSec": 807.142,
+      "text": "And it kind of got to the point where I fell in love with every single instrument. went sprint and had this unquenchable desire to learn as much as I could. understanding my skill sets and where my priorities were you know I couldn't",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 807.142,
+      "endSec": 807.292,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 807.292,
+      "endSec": 807.4920000000001,
+      "text": "practice",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 807.4920000000001,
+      "endSec": 807.5920000000001,
+      "text": "yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 807.5920000000001,
+      "endSec": 808.7420000000001,
+      "text": "everything equally you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 808.7420000000001,
+      "endSec": 808.792,
+      "text": "No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 808.792,
+      "endSec": 810.3420000000001,
+      "text": "so I kept drums as my main love but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 810.3420000000001,
+      "endSec": 810.4920000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 810.4920000000001,
+      "endSec": 829.7420000000001,
+      "text": "I realized that how much beauty there was and everything else and being in bands I would always kind of be in the studio and hear things and realize things and have these epiphanies that I then later in life was able to kind of say hey actually could I try that out could I try this guitar part out",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 829.876,
+      "endSec": 829.876,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 829.876,
+      "endSec": 832.826,
+      "text": "you actually sit down on the keys and show you what I'm hearing here.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 832.826,
+      "endSec": 833.376,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 833.376,
+      "endSec": 847.776,
+      "text": "And after having success with that, you know, even just internally, great feedback from my peers, I found that not only did I love it, but I had a knack for it. And that the collaborative aspect of music was my favorite part.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 847.776,
+      "endSec": 847.876,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 847.876,
+      "endSec": 856.126,
+      "text": "It wasn't necessarily, you know, playing shows live or anything like that. It was collaboration in whatever form that looks. So I really dove into that.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 856.126,
+      "endSec": 881.548,
+      "text": "that and that's what started my love for songwriting that's what started my love for production you know I've always been someone who who I feel like I have very a very tangible taste meaning I I have a taste that a lot of people seem to agree with sometimes you know being vague here but I think it was it was always something that led me to to want to explore that more and to give my input and and just simply",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 882.164,
+      "endSec": 891.314,
+      "text": "hold my hand up in a room where maybe before I was a little nervous or I wasn't totally confident in my abilities and I realized, listen, you don't have to be the best player. You don't have to be the fastest player.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 891.314,
+      "endSec": 891.614,
+      "text": "Nope.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 891.614,
+      "endSec": 905.764,
+      "text": "Everyone's idea is valuable and everyone's idea should be heard. So that really kind of started expanding my brain. And from there, I got deep into songwriting and production. I would say songwriting first. I always had...",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 906.42,
+      "endSec": 925.62,
+      "text": "Just I always had ideas floating around my head and I always had different ways of coming up with those ideas, you know, whether it was guitar, piano, lyrics, melodies first, whatever it was. So I'd always kind of been doodling around with that. I'd write songs with with my old bands and collaborate with those with those peers and learn from them as well.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 925.62,
+      "endSec": 926.27,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 926.27,
+      "endSec": 930.77,
+      "text": "But not until I got to USC that I actually really started getting into production.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 930.77,
+      "endSec": 931.3199999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 931.67,
+      "endSec": 935.202,
+      "text": "I met my roommate, Cary Singer. who was a it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 935.202,
+      "endSec": 935.252,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 935.252,
+      "endSec": 941.702,
+      "text": "was a phenomenal musician and just a really genius of a person and he told me you know you should download logic you should download",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 941.702,
+      "endSec": 941.852,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 941.852,
+      "endSec": 961.202,
+      "text": "logic and start putting these ideas down and I had never really thought about that before you know for some reason there was a mental block and and I said gosh I'm never going to be the guy behind the board I'm never going to be the dude doing that stuff and he kind of told me no do it start playing around you know start messing around with all your MIDI keyboard you know put ideas down see what happens and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 961.8474285,
+      "endSec": 963.7974285,
+      "text": "that kind of changed my life man I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 963.7974285,
+      "endSec": 963.9974285000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 963.9974285000001,
+      "endSec": 981.7974285,
+      "text": "would stay up and I would stay up in in the USC dorms literally all night like until 5 or 6 a.m just making beats finding things that I had liked finding cool new sounds finding ways to kind of to make things that are creative but also haven't that I hadn't heard before and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 981.7974285,
+      "endSec": 982.1474285,
+      "text": "Yes, yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 982.1474285,
+      "endSec": 988.3614285,
+      "text": "that was my goal you know I was like Because after a certain point, you have the wherewithal to say, oh, this sounds familiar. I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 988.3614285,
+      "endSec": 988.6114285,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 988.6114285,
+      "endSec": 988.8614285,
+      "text": "might be",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 988.8614285,
+      "endSec": 988.9614285,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 988.9614285,
+      "endSec": 990.8114285,
+      "text": "pulling influence from this or that.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 990.9614285,
+      "endSec": 991.0614285,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 991.0614285,
+      "endSec": 991.3614285,
+      "text": "And",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 991.3614285,
+      "endSec": 991.4614285,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 991.4614285,
+      "endSec": 996.6314285000001,
+      "text": "once you have that wherewithal. in my opinion it's a really healthy thing to say okay now I pivot you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 996.6314285000001,
+      "endSec": 996.8314285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 996.8314285,
+      "endSec": 997.2314285,
+      "text": "know now I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 997.2314285,
+      "endSec": 997.2814285000001,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 997.2814285000001,
+      "endSec": 1020.1314285000001,
+      "text": "completely go in another direction and let's let's acknowledge this but let's see where I can take it that's going to feel almost improvised or unique um and that is really having those epiphanies is what absolutely changed my life when it came to production you know it was just it was like it was a lot like a puzzle and it was a lot like a an ever-evolving puzzle that was up to me and it was a",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1020.3754285,
+      "endSec": 1047.7254285,
+      "text": "almost like a choose your own adventure puzzle you know what I mean and for every sure song every creative piece was a choose your own adventure adventure thing for me um so I started really just making all different kinds of music uh different beats different sounds uh and then after you know after a while I started to be able to put on melodies and lyrics to those things and I started to really approach the production and songwriting as one and I started to realize okay you know now that I'm kind of",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1048.3754285,
+      "endSec": 1066.2254285,
+      "text": "diligently working on this production thing and I have been working on the songwriting thing they start to blend together and everything becomes a lot more natural in a simultaneous fashion which I never really thought of before honestly you know I was always kind of in bands doing old school recordings you know having",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1066.2254285,
+      "endSec": 1068.2754285,
+      "text": "Yeah, you're you're you're laying like you were talking about. Yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1069.0154285,
+      "endSec": 1071.8154285,
+      "text": "yeah 100 you know like the songs would be done and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1071.8154285,
+      "endSec": 1071.9154285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1071.9154285,
+      "endSec": 1088.9654285000001,
+      "text": "we would write them and we'd jam them then we'd get into the studio and record them and then the idea of sitting down and making a beat and simultaneously coming up and singing vocal melodies over it you know placeholder whatever it was had never occurred to me so that was just an absolute game changer for me and that's uh you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1089.3994285,
+      "endSec": 1098.8494285,
+      "text": "I give a lot of credit to a lot of my early college peers for that and pushing me in that direction and inspiring me in that world because I honestly don't think I would have ever put those pieces together on my own.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1099.1994285,
+      "endSec": 1101.0494285,
+      "text": "Me either. Me either.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1101.0494285,
+      "endSec": 1101.1494285,
+      "text": "Yeah,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1101.1494285,
+      "endSec": 1109.2494285,
+      "text": "And it's, I mean, maybe some people who listen to my music would have heard the thing that I did with Cary and Robel. But yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1109.2494285,
+      "endSec": 1109.6494285,
+      "text": "yeah.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1109.6494285,
+      "endSec": 1143.7114285,
+      "text": "I mean, you and Cary were super, super influential on my outlook on production. because yeah it was the same thing it was very like old school leaning to start like you hire musicians you let the musicians do their thing and that's the record um but yeah you you guys were super inspirational to me like to look at it the same way and then also like when you when you start to conceptualize music songwriting production recording all of that as one thing then you can grow it as one thing and then you get better at it as one thing",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1144.8874285,
+      "endSec": 1168.3114285000001,
+      "text": "when you're like just doing these little individual parts it doesn't it doesn't end up locking together in the way that now you can make a lot of music that's interesting pretty quickly because you've grown it all together as a unit and you've thought of it as that unit i don't without that epiphany that you guys shared with me as well um i don't know if i if i'd be making the music that i'm making i doubt it You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.3114285000001,
+      "endSec": 1168.6114285,
+      "text": "Yeah,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1168.6114285,
+      "endSec": 1168.8114285000001,
+      "text": "know, yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.8114285000001,
+      "endSec": 1177.1114285,
+      "text": "no, that's the best way to put that. You have to grow it all at once. You know, back to the exercise analogy, if you just work on your legs",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1177.1114285,
+      "endSec": 1177.2114285,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1177.2114285,
+      "endSec": 1177.5114285,
+      "text": "all",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1177.5114285,
+      "endSec": 1177.7614285,
+      "text": "-huh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1177.7614285,
+      "endSec": 1195.7994285,
+      "text": "day long, you know, you're going to be a little off balance if you just work on your arms, etc. So finding a way to grow it as a whole and realizing that this is all one thing, these are not separate things. Mixing, production, songwriting, mastering even, you know, sound design, sound replacement, sound choice. there",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1195.7994285,
+      "endSec": 1196.1494285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1196.1494285,
+      "endSec": 1212.8994285,
+      "text": "are so many different things that come into play and I think it's the coolest part of music is being able to say okay no I am not a mixer I am not a you know whatever technical word you want to use but I accomplish what I accomplish which most people would say is mixed or fully produced even",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1212.8994285,
+      "endSec": 1213.8494285000002,
+      "text": "Yes. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1213.8494285000002,
+      "endSec": 1213.8994285,
+      "text": "though",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1213.8994285,
+      "endSec": 1214.0994285000002,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1214.0994285000002,
+      "endSec": 1215.9494285,
+      "text": "I don't call myself that you know it's",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1215.9494285,
+      "endSec": 1216.2994285,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1216.2994285,
+      "endSec": 1217.2494285,
+      "text": "the coolest thing in the world",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1217.2494285,
+      "endSec": 1221.7994285,
+      "text": "It is super cool. And it's funny too, because it isn't, there is not like a clear threshold.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1221.7994285,
+      "endSec": 1250.2894285,
+      "text": "old that you once you cross you have now leveled up enough that you can call yourself a mixer or whatever it's just like cultural acceptance or personal acceptance that now you're there i mean i could i think that a good chunk of the reason why my music is doing better is because i've gotten better at mixing but i've only gotten better at mixing because like i've done it more and then i work with you so you give me like another set of perspective and then i work with collaborators and they give me a new set of perspective and then over time it's like oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1250.3274285,
+      "endSec": 1251.7274285,
+      "text": "Oh, I'm this now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1252.2274285,
+      "endSec": 1259.6274285,
+      "text": "Yeah, your journey in particular has been one of my favorites to watch. I mean, no, honest to God, it's so cool to see.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1260.3434285,
+      "endSec": 1264.3934285,
+      "text": "everything that you've done i mean you know obviously in college we were both kind of instrumentalists",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1264.3934285,
+      "endSec": 1264.4934285,
+      "text": "Uh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1264.4934285,
+      "endSec": 1264.9434285,
+      "text": "and in",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1264.9434285,
+      "endSec": 1265.3434285,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1265.3434285,
+      "endSec": 1276.0934285,
+      "text": "that lane and then you've blossomed into this unbelievable multi-talented entity that is crazy to see and and i've obviously been working with you for for quite a while now",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1276.0934285,
+      "endSec": 1276.3434285,
+      "text": "Before this,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1276.3434285,
+      "endSec": 1277.1434285,
+      "text": "and before before",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1277.1434285,
+      "endSec": 1279.0434285000001,
+      "text": "we're working together that long.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1279.0434285000001,
+      "endSec": 1288.2274285,
+      "text": "this exactly we're exactly this long no but but really just to see you and to see how incredible you've gotten not only",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1288.2274285,
+      "endSec": 1288.4274285000001,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1288.4274285000001,
+      "endSec": 1288.5774285,
+      "text": "you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1288.5774285,
+      "endSec": 1288.7274285,
+      "text": "thank you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1288.7274285,
+      "endSec": 1314.0774285,
+      "text": "know in the technical skills with production and mixing and songwriting but finding your lane and sticking within that and creating a sound is so admirable and that's the hardest part right everyone can everyone can come up and have their abilities shine through and it's clear okay this person can mix this person is a good producer but that cohesiveness and that that sound and that feeling",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1314.6794285,
+      "endSec": 1318.5794285,
+      "text": "That is consistent is the hardest thing consistency is the hardest thing",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1318.5794285,
+      "endSec": 1318.7794285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1318.7794285,
+      "endSec": 1323.2794285,
+      "text": "and I mean back You know when Casey and I started RKCB",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1323.4294285,
+      "endSec": 1323.9794285,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1323.9794285,
+      "endSec": 1326.5294285,
+      "text": "Which was you know my main musical project for",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1326.5294285,
+      "endSec": 1326.6294285,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1326.6294285,
+      "endSec": 1335.1034285,
+      "text": "years and years and years That was the biggest thing we struggled with because we had both basically met in a master class at USC with",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1335.1034285,
+      "endSec": 1335.5534285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1335.5534285,
+      "endSec": 1356.0034285000002,
+      "text": "young guru and Chris Sampson. And we could not have been more opposite in our skill sets, our tastes and everything. And we kind of came together and started making this music that had this sound and that was cohesive. And we didn't know where it was coming from. So when you don't know where it's coming from, how do you recreate it?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1356.0874285,
+      "endSec": 1356.0874285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1356.0874285,
+      "endSec": 1365.9374285000001,
+      "text": "uh and at the beginning stages I just distinctly remember sitting there and being like how did we do you know we finish a song we bounce it out final final 19 whatever it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1365.9374285000001,
+      "endSec": 1366.0874285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1366.0874285,
+      "endSec": 1366.3874285000002,
+      "text": "was and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1366.3874285000002,
+      "endSec": 1366.6874285000001,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1366.6874285000001,
+      "endSec": 1372.4374285000001,
+      "text": "uh and I was like how are we gonna ever follow this up and that was actually kind of an early stressor you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1372.4374285000001,
+      "endSec": 1372.7874285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1372.7874285,
+      "endSec": 1386.2414285,
+      "text": "know that was something that really stressed me out early on because I just didn't know where it was coming from it's the classic pulling things from the ether and creating something and saying this wasn't really fully me you know this was this is not there's that higher power coming in so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1386.2414285,
+      "endSec": 1386.4914285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1386.4914285,
+      "endSec": 1391.2414285,
+      "text": "you know then you then you get into well I drank gin that day I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1391.2414285,
+      "endSec": 1391.6414285,
+      "text": "Yes, exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1391.6414285,
+      "endSec": 1408.1914285,
+      "text": "I slept for nine hours the night before so you try to start replicating the process and finding that consistency and I just think it's such a cool thing and I think that you are the ultimate example of that I think I'm I'm biased because I get to I've been able to watch your journey and see how that's grown",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1408.1914285,
+      "endSec": 1412.0794285,
+      "text": "And you've listened intently like you've had you've been i've been forced to like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1412.0794285,
+      "endSec": 1412.7794285,
+      "text": "Right. Right.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1412.7794285,
+      "endSec": 1413.1794285,
+      "text": "hear",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1413.1794285,
+      "endSec": 1413.3294285,
+      "text": "Yes.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1413.3294285,
+      "endSec": 1414.4794285,
+      "text": "everything all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.4794285,
+      "endSec": 1414.6294285,
+      "text": "I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1414.6294285,
+      "endSec": 1414.9294285,
+      "text": "along",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1414.9294285,
+      "endSec": 1414.9794285,
+      "text": "know,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1414.9794285,
+      "endSec": 1415.1794285,
+      "text": "the way",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1415.1794285,
+      "endSec": 1415.4294285,
+      "text": "man,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1415.4294285,
+      "endSec": 1415.8294285,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1415.8294285,
+      "endSec": 1417.7294285,
+      "text": "I feel like I know your music so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1417.7294285,
+      "endSec": 1418.2794285,
+      "text": "too i've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.2794285,
+      "endSec": 1419.3794285,
+      "text": "well.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1419.3794285,
+      "endSec": 1430.3794285,
+      "text": "heard all sorts of my nonsense side project things like you you've got you probably have as good of a representation of the stuff that i make as i do or as anybody else yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1430.3794285,
+      "endSec": 1435.4794285,
+      "text": "If you ever like needed a drummer last minute, I guarantee you I could hop in and play your songs.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1435.4794285,
+      "endSec": 1436.8794285,
+      "text": "i believe it i believe it yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1436.8794285,
+      "endSec": 1439.9134285,
+      "text": "I know, I know your sound. I know your music. I know your your instincts now",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1439.9134285,
+      "endSec": 1440.0134285,
+      "text": "Cool,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1440.0134285,
+      "endSec": 1440.5134285,
+      "text": "and and it's",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1440.5134285,
+      "endSec": 1440.9634285,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1440.9634285,
+      "endSec": 1445.0634285,
+      "text": "just it's cool to watch you know because at the end of the day that is art and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1445.0634285,
+      "endSec": 1445.2634285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1445.2634285,
+      "endSec": 1446.2134285,
+      "text": "that consistency is",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1446.2134285,
+      "endSec": 1446.6634285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1446.6634285,
+      "endSec": 1451.9634285,
+      "text": "what makes you an artist that being said you know you can deliberately veer off path and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1451.9634285,
+      "endSec": 1452.1134285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1452.1134285,
+      "endSec": 1452.3634285,
+      "text": "and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1452.3634285,
+      "endSec": 1452.6634285,
+      "text": "for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1452.6634285,
+      "endSec": 1452.8134285,
+      "text": "try",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1452.8134285,
+      "endSec": 1452.9634285,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1452.9634285,
+      "endSec": 1459.8134285,
+      "text": "new things and all of that but it's kind of hard to escape your own artistry you know it's it's hard to cover up your soul",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1459.8634285,
+      "endSec": 1466.8774285,
+      "text": "That's a, that's the thing that I, I've actually been struggling with because I've been trying to do like do like commercial music, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.8774285,
+      "endSec": 1467.0774285,
+      "text": "Mm",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1467.0774285,
+      "endSec": 1482.8774285,
+      "text": "Like make some money with like, I mean, score an Apple commercial or whatever. As my internal like artistic voice and instinct and whatever has grown, I've gotten worse at that. Like to composing debris for whatever I am.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1482.8774285,
+      "endSec": 1497.5334285,
+      "text": "pretty bad at it now where it's like i thought i was getting better at music is like you're getting more specific and that actually makes you worse at some of these other jobs just curious like what do you i don't know do you have a take on that i've never actually expressed this opinion but it's kind of a light bulb moment for me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1497.8334285,
+      "endSec": 1499.0334285,
+      "text": "I relate to that.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1499.7674285,
+      "endSec": 1499.7674285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1499.7674285,
+      "endSec": 1527.5674285,
+      "text": "so intensely I can't even tell you the amount of times that I've tried to write briefs I've tried to you know I've gone out for things for specific sync spots and at the end of the day it comes back sounding like one of my tracks that I could release for one of my projects and I'm like but but there's something there's something beautiful there and I think that you know I think that that actually has a lot more longevity and I think that and sticking to that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1528.1834285,
+      "endSec": 1530.7834285,
+      "text": "At the end of the day, when people come to you for those things,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1530.8334285,
+      "endSec": 1530.9334285,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1530.9334285,
+      "endSec": 1534.7834285,
+      "text": "they come to you because they've probably heard something that you've done that they enjoy.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1535.1834285,
+      "endSec": 1535.3334285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1535.3334285,
+      "endSec": 1535.5334285,
+      "text": "So",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1535.5334285,
+      "endSec": 1535.7334285,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1535.7334285,
+      "endSec": 1535.8834285,
+      "text": "they",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1535.8834285,
+      "endSec": 1536.0334285,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1536.0334285,
+      "endSec": 1547.8334285,
+      "text": "enjoy your sound. They enjoy what your soul creates. You know, maybe you put a different hat on it and maybe you kind of dress it up differently, but at the end of the day, it's going to be unavoidable for you. And I think that.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1548.5034285000002,
+      "endSec": 1554.4534285,
+      "text": "you know maybe there's not a lot of immediate payoff if you need to you know write a samsung commercial hit these spots and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1554.4534285,
+      "endSec": 1554.5034285000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1554.5034285000002,
+      "endSec": 1561.2534285000002,
+      "text": "and it's not fully your thing you know like i could never do those hype tracks those rb style but you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1561.2534285000002,
+      "endSec": 1561.4534285,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1561.4534285,
+      "endSec": 1562.3034284999999,
+      "text": "know what i mean like that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1562.3034284999999,
+      "endSec": 1562.6534285,
+      "text": "They're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1562.6534285,
+      "endSec": 1562.9034285,
+      "text": "i mean",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1562.9034285,
+      "endSec": 1563.0034285000002,
+      "text": "so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1563.0034285000002,
+      "endSec": 1575.5534284999999,
+      "text": "as hard. hard as i it's so difficult and as hard as i tried and as much as i knew specifically what i needed to do i mean down to a t i was like i've got all these i've got the same sound the same samples i i know i could break",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1575.6074285,
+      "endSec": 1591.4574285,
+      "text": "each song down note for note I know exactly what's happening but it just wasn't my soul and and it was kind of soul-sucking after a while I mean I tried to do it man for probably two and a half years and I didn't land one thing one thing that I that I tried to go",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1591.4574285,
+      "endSec": 1591.5574285000002,
+      "text": "out Gosh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1591.5574285000002,
+      "endSec": 1591.9074285000002,
+      "text": "and get",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1591.9074285000002,
+      "endSec": 1593.0074285,
+      "text": "that's so painful.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1593.8794285,
+      "endSec": 1598.0294285,
+      "text": "It was painful, but Yeah. I also realized, you know, I'm just going to keep doing me.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1598.0294285,
+      "endSec": 1598.1294285,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1598.1294285,
+      "endSec": 1620.1794285,
+      "text": "And I kind of turned that energy into, okay, well, I've got this project, this RKCB thing, that's my bread and butter and my baby. Why don't I start collaborating with other people and releasing music myself under side projects and just start releasing all of this stuff that I'm creating that I want to be heard that I think is cool that I think would work for.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1620.1794285,
+      "endSec": 1629.6614285,
+      "text": "all these different things but don't really have a plan for it and just kind of start creating that and once i started doing that i started landing all these random things uh",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1629.6614285,
+      "endSec": 1630.3114285000001,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.3114285000001,
+      "endSec": 1630.8114285000001,
+      "text": "and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1630.8114285000001,
+      "endSec": 1630.9114285,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1630.9114285,
+      "endSec": 1646.2114285,
+      "text": "it turned the most unbelievably rewarding feeling where i said no i'm gonna do me and i'm gonna stick with my gut and maybe it took years longer i mean dude i just had a song uh synced in the apple um vision pro commercial",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1646.2114285,
+      "endSec": 1647.8614284999999,
+      "text": "Oh, cool. Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1648.0234285000001,
+      "endSec": 1674.5234285000001,
+      "text": "that was a side project that that me and Amon one of our old college friends that we did five and a half years ago and the project had under a thousand monthly listeners it was a total nothing burger right and somehow they found this song and they wanted this song and it was you know it was a huge fun a huge opportunity out of nowhere and it was honestly it was so rewarding I they if they didn't pay me I wouldn't have cared honestly I just thought it was so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1674.5194285,
+      "endSec": 1674.9194284999999,
+      "text": "So cool that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1674.9194284999999,
+      "endSec": 1675.4694285,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1675.4694285,
+      "endSec": 1686.8614284999999,
+      "text": "it was that they chose to use this indie artist song and I thought it was so cool that this thing that I was so passionate about that we were so passionate about we decided to follow through with it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1686.8614284999999,
+      "endSec": 1686.9114285,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1686.9114285,
+      "endSec": 1702.4433433936172,
+      "text": "despite all of the weirdness and and you know oh is this the right thing to do oh should I even have side projects will that kind of blur you know blur where my head is at and and make people question okay what are his intentions and has he really focused you know all those weird thoughts that Yeah.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1702.4433433936172,
+      "endSec": 1722.2794285,
+      "text": "get in your head and it was such an amazing feeling of saying no did the right thing followed through played the long game wasn't trying to adhere to anyone's specific thoughts or opinions or or just trying to you know make what i thought other people would like i was making what i liked and that's the most cliche thing in the world but that is the secret and the key in",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1722.2794285,
+      "endSec": 1722.6794285,
+      "text": "and you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1722.6794285,
+      "endSec": 1722.8294285000002,
+      "text": "my opinion",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1722.8294285000002,
+      "endSec": 1724.0294285,
+      "text": "release it and you release",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1724.0294285,
+      "endSec": 1726.7794285,
+      "text": "and we release it and we release that absolutely",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1726.7794285,
+      "endSec": 1727.1294285,
+      "text": "a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1727.1294285,
+      "endSec": 1727.3294285000002,
+      "text": "absolutely",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1727.3294285000002,
+      "endSec": 1729.9294285,
+      "text": "lot of people make what they like and then they just sit on it forever",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1731.0314285,
+      "endSec": 1740.3814285,
+      "text": "The amount of stuff that I've worked on that has not seen the light of day bums me out so hard. I mean, I'm not talking about created. I'm talking about mixed and mastered,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1740.3814285,
+      "endSec": 1740.5314285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1740.5314285,
+      "endSec": 1741.6814285,
+      "text": "you know, like I've",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1741.6814285,
+      "endSec": 1741.9314285,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1741.9314285,
+      "endSec": 1762.0954285,
+      "text": "mastered albums where I reach out to the artist and I'm like, this is unbelievable. You should be so proud of this, you know, as your first project, as your second project. I'm blown away. You know, people deserve to hear this. Three years later, nothing. And the amount of times that I've actually reached back out to those artists. And I'm like, hey, I just wanted to check in here.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1762.0954285,
+      "endSec": 1764.5954285,
+      "text": "I still love this. I think about this often.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1764.6454285,
+      "endSec": 1764.6954285,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1764.6954285,
+      "endSec": 1769.4954285,
+      "text": "You hmm. know, what are you doing? And a lot of the times there's kind of like, I wasn't confident. It didn't",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1769.4954285,
+      "endSec": 1769.6954285,
+      "text": "feel Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1769.6954285,
+      "endSec": 1771.0954285,
+      "text": "right. The time has passed and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1771.0954285,
+      "endSec": 1771.5954285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1771.5954285,
+      "endSec": 1775.7454285,
+      "text": "it bums me out. I'm like, I'm like, I want to leak this. I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1775.7454285,
+      "endSec": 1776.0454285,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1776.0454285,
+      "endSec": 1776.1954285,
+      "text": "want",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1776.1954285,
+      "endSec": 1776.4454285,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1776.4454285,
+      "endSec": 1776.5954285,
+      "text": "to leak",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1776.5954285,
+      "endSec": 1776.7454285,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1776.7454285,
+      "endSec": 1777.2954285,
+      "text": "this so bad.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1777.2954285,
+      "endSec": 1777.6954285,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1777.6954285,
+      "endSec": 1778.2954285,
+      "text": "You know, people",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1778.2954285,
+      "endSec": 1778.8454285,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1778.8454285,
+      "endSec": 1779.9454285,
+      "text": "deserve to hear it.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1779.9454285,
+      "endSec": 1787.1454285,
+      "text": "Yeah, I believe that. It's funny, too, because there are all of these like conflicting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1788.7914285000002,
+      "endSec": 1797.1414285,
+      "text": "internal monologue stuff that plays into that i think um i think first among them is looking for the ideal release partner like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1797.1414285,
+      "endSec": 1797.8414285,
+      "text": "Mm-hmm.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1797.8414285,
+      "endSec": 1806.8414285,
+      "text": "kind of the cavalry like the cavalry will come any day now and then they will swoop in and make my release huge so i'll wait for the cavalry and not release it until they come and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1806.8414285,
+      "endSec": 1807.9914285,
+      "text": "Mm-hmm. Oh,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1807.9914285,
+      "endSec": 1808.5414285000002,
+      "text": "then they yeah. never come",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1809.0154284999999,
+      "endSec": 1812.9654285000001,
+      "text": "Absolutely. Absolutely. And I think a lot of that can come from outside pressures, you know, once",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1812.9654285000001,
+      "endSec": 1813.2154285000001,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1813.2154285000001,
+      "endSec": 1813.5154284999999,
+      "text": "you start getting",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1813.5154284999999,
+      "endSec": 1813.7654284999999,
+      "text": "you know,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1813.7654284999999,
+      "endSec": 1814.3654285,
+      "text": "management.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1814.3654285,
+      "endSec": 1815.0154284999999,
+      "text": "and all sorts",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1815.0154284999999,
+      "endSec": 1815.1654285,
+      "text": "Oh,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1815.1654285,
+      "endSec": 1815.4154285,
+      "text": "of stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1815.4154285,
+      "endSec": 1815.4654285000001,
+      "text": "yeah,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1815.4654285000001,
+      "endSec": 1815.6154285,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1815.6154285,
+      "endSec": 1816.0154284999999,
+      "text": "sure.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1816.0154284999999,
+      "endSec": 1816.2154285000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1816.2154285000001,
+      "endSec": 1822.2154285000001,
+      "text": "Absolutely. Seeing it's all comes down to seeing what other people have done that made them successful,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1822.2154285000001,
+      "endSec": 1822.2654284999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1822.2654284999999,
+      "endSec": 1843.2694285,
+      "text": "and then trying to replicate it, which sure there is credence to and that does make sense for some situations. And there's always something to be learned from people. But it can really kind of They can really muddy the waters of your soul, you know, and it can really change the way that you approach.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1843.2694285,
+      "endSec": 1852.9754285,
+      "text": "how you think about your art and that can be a very slippery slope you know I've experienced that for sure where other people's opinions come in you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1852.9754285,
+      "endSec": 1853.1754285,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1853.1754285,
+      "endSec": 1855.7754285,
+      "text": "know you sign a record deal you sign a publishing deal",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1855.7754285,
+      "endSec": 1855.9754285,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1855.9754285,
+      "endSec": 1875.7114285,
+      "text": "and all of a sudden this thing that was free and exciting and up to you doesn't feel so free exciting enough to you anymore and and you do have to wait for those perfect times or you know give Spotify you know four to six weeks for us to get our job done or you know whatever it is and it's like you but this is a St. Paddy's Day song and it's on Friday",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1875.7114285,
+      "endSec": 1875.7614285,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1875.7614285,
+      "endSec": 1877.1114284999999,
+      "text": "so shouldn't you know what I mean it's",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1877.1114284999999,
+      "endSec": 1877.2114285,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1877.2114285,
+      "endSec": 1877.4114285,
+      "text": "like what",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1877.4114285,
+      "endSec": 1878.0114285,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1878.0114285,
+      "endSec": 1899.3954285,
+      "text": "are we doing here it's like the point of my creation was for this specific moment in time this specific feeling this is what should happen I don't care about these partners and and at the end of the day if it's gonna if it's gonna do something it's gonna do something And I'm a firm believer in that, you know, even in the day and age now of 120,000 songs a day being uploaded to Spotify,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1899.5954285,
+      "endSec": 1905.4954285,
+      "text": "I think that things will find homes and people will find art that is meant to be found.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1905.9954285,
+      "endSec": 1909.0954285,
+      "text": "Great. Especially, I mean, just look at the example you just gave.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.6234285,
+      "endSec": 1909.7734285000001,
+      "text": "Mm",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1909.7734285000001,
+      "endSec": 1909.8734285,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1909.8734285,
+      "endSec": 1931.422857,
+      "text": "-hmm. super good lessons to keep in mind. I like having these conversations, too, because they help reinforce stuff that, you know, I need to hear because I'm going into next year's writing cycle now and it's like, OK, what am I going to do? But I love the idea of like you have a plan.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1931.422857,
+      "endSec": 1957.1688570000001,
+      "text": "you're going to release this song then whatever but you have a spark and you go i've got i just wrote a saint patty's day song saint patty's day is next week let's just move every other release over slightly and then drop that in the middle and if you have a label or management that's down with that it's like you already have got a leg up on so many people because you're able to be creatively free you're able to explore and you're able to meet those moments when they come",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1957.778857,
+      "endSec": 1962.478857,
+      "text": "Mm hmm. Absolutely. And it gives you confidence that, oh, look, Yeah. I am doing the right thing. Oh,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1962.478857,
+      "endSec": 1990.452857,
+      "text": "Yeah. I can't be spontaneous. Yeah. Sometimes, sometimes the point of creating art is just, it could be just to release something, you know, like it honestly, like, it doesn't have to be to have it successful. It doesn't have to be because you think it's the best thing ever. Sometimes there are just these little moments that just need to be put out there in whatever capacity that is. I wrote I wrote a song to my old cats and it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 1990.452857,
+      "endSec": 2012.998857,
+      "text": "Oh. was this joke song I woke up one morning I was I like had a session that day I would always kind of sit around and kind of just warm myself up and start creating ideas and I was like to kind of come in come in with ideas or at least just things in the back of my head that I could bring to the table and this one morning I just wrote this song to my cats and I was like, I love this. I was like,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2012.998857,
+      "endSec": 2013.248857,
+      "text": "this Yeah!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2013.248857,
+      "endSec": 2030.348857,
+      "text": "feels, this feels incredible, you know, and I was like, it's this whole thing. And I ended up, you know, showing it to some friends and stuff. And, and people were like, dude, can you send me this? You know what I mean? And it kind of got sent around and people would kind of send it around to people. And it was one of those things where it felt so good.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2030.348857,
+      "endSec": 2038.8988570000001,
+      "text": "And I would meet literally a friend would introduce me to a mutual and they'd be like, you're the guy who wrote Honeycomb. You know, I was like, oh my God. God.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2038.8988570000001,
+      "endSec": 2041.748857,
+      "text": "Oh my And it gosh. was never out there, never even on a sound file, Yeah. right?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2041.748857,
+      "endSec": 2049.498857,
+      "text": "Yeah. Just an MP3. So just feeling those urges and again, to your point, releasing them in whatever capacity that is.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2049.498857,
+      "endSec": 2052.748857,
+      "text": "Right. Yeah, that could just be, that could be sending it to a few friends as an MP3 on",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2052.748857,
+      "endSec": 2065.234857,
+      "text": "Exactly. a voice message. Exactly. It doesn't matter what Yep. it is, right? You created the point of that creation is just to get it out there, you know, and sometimes the point of the creation is just to create, acknowledge, delete the whole session. You",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2065.234857,
+      "endSec": 2078.384857,
+      "text": "yeah know, yeah like yeah sometimes totally you never need to revisit it. and but you'll know and it's like follow the that instinct i don't know like the the person that ended up tweaking my head in that way was uh jai paul it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2078.384857,
+      "endSec": 2084.858857,
+      "text": "Oh, yeah. was like Oh, yeah. i thought that he was the perfect example i just saw him at coachella It's crazy.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2084.858857,
+      "endSec": 2110.908857,
+      "text": "oh my god so cool so cool after almost a decade of anonymity and secrecy behind this project man that was one of my early goals when i you know first got signed and everything i was like who is jai paul i was like you know i first with people from the uk and i was like do you know this artist and if so how do i get in touch you know it was like the biggest secret in the world but that project was so cool and the fact that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2111.154857,
+      "endSec": 2114.304857,
+      "text": "it happened in a legitimate way like that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2114.304857,
+      "endSec": 2114.754857,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2114.754857,
+      "endSec": 2136.754857,
+      "text": "was a leaked album right it was truly leaked in it and it was so good and it came off so well that a lot of people said there's no way this was this is a PR stunt to say it's leaked and now you know it's so good and he's he was fuming he was so mad that it got leaked you know it's just the ultimate irony and it's like sometimes things do need to see the light of the day",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2137.266857,
+      "endSec": 2142.3168570000003,
+      "text": "and you the universe will tell you when it's time even if that means it's leaked you know what i mean like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2142.3168570000003,
+      "endSec": 2147.866857,
+      "text": "totally for it's sure yeah gonna happen and you can't avoid it don't try to push against the major force of the universe",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2148.616857,
+      "endSec": 2157.766857,
+      "text": "man i mean like think about that leak doesn't happen in the way that it changes your music Cary's music my music it's it's like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2158.834857,
+      "endSec": 2165.334857,
+      "text": "that leak ends up, I feel like kind of creating a little bit of what the USCE sound was that we were exploring",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2165.334857,
+      "endSec": 2173.134857,
+      "text": "100%. and have continued to explore in our own genres and our own ways. But that was a spark that I think lit a lot of our fuses.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2173.810857,
+      "endSec": 2200.110857,
+      "text": "Absolutely. Absolutely. The influence that art can create is Yeah. it has no value. It is literally invaluable. And the impact that it has on even one person. I mean, it's the butterfly effect. It truly, truly is. And people don't realize that. I mean, now more than ever, that butterfly effect is in full effect. I mean, I can be scrolling through Instagram or something and hear like a random person.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2200.110857,
+      "endSec": 2207.9888570000003,
+      "text": "five seconds of their clip and i'll scroll past it and then two days later i'll be like what what is this melody that i'm",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2207.9888570000003,
+      "endSec": 2226.638857,
+      "text": "Yeah, hearing what is this yeah thing that's going on in my head i'm like i think it was from that random guitar lick from that random person that i didn't even look at their name didn't follow them nothing like that and it's just these these small moments of inspiration so that can't happen unless it's in a public domain in whatever capacity that is so people need to you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2227.218857,
+      "endSec": 2244.468857,
+      "text": "get less precious you know obviously be diligent with with your creativity and stick to your guns but be less precious because you might be holding on to something that would change someone's life that they that then may change the whole music industry you have no idea you know truly",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2244.468857,
+      "endSec": 2253.318857,
+      "text": "literally don't yeah truly and you never know how these things spiral you never know when these things pop off it could be five years like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2254.418857,
+      "endSec": 2262.418857,
+      "text": "Music, when it's out there, now it has that life and the chaos of the internet and the universe and stuff can...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2262.802857,
+      "endSec": 2285.402857,
+      "text": "can reward it and breathe more into it and Yeah. even if it doesn't i mean like the i was i can't i'm gonna feel bad for forgetting his name but i was reading about the history of hyper pop um which Cary Singer is super into uh and has turned turned me on to several years ago and um i'm super into it now too but um i was reading about it there's this one dude who i think he lived in",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2286.706857,
+      "endSec": 2298.7568570000003,
+      "text": "i don't really remember but he he basically i think it was in mexico he wrote a bunch of like hand punch card player piano stuff that was absolutely impossible for anyone to ever play and then a bunch of the",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2299.954857,
+      "endSec": 2325.6048570000003,
+      "text": "music was just lost to time never released and then his son was like you're not cool dad you've never done anything cool he's like oh really i'm this badass composer i've got all this stuff in my garage i'm gonna release it he ends up taking over this like weird classical world thing of just computer music player piano music classical music all this mishmash and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2325.842857,
+      "endSec": 2351.992857,
+      "text": "that ends up really really inspiring a bunch of the people that end up making hyper pop music like in its in its history but it's like this one dude if he wasn't challenged by his son to release his music to prove that he was a cool dad like almost cuts off this this arm of electronic music from ever existing and and turning into this crazy phenomenon that it is today",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2352.594857,
+      "endSec": 2355.194857,
+      "text": "It's No, amazing. isn't that crazy? I So think it's the cool cool. thing in the world.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2355.194857,
+      "endSec": 2362.194857,
+      "text": "I I think it's love the coolest it. thing in the world. Yeah. Makes me so happy. And, you know, now being more on the post-production end of things,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2362.194857,
+      "endSec": 2365.744857,
+      "text": "Yeah, it's yeah, yeah. cool to kind of be able to witness it That's and cool too.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2365.744857,
+      "endSec": 2371.444857,
+      "text": "be a part Yes. of these projects that honestly, I could never create, you You're know?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2371.444857,
+      "endSec": 2387.142857,
+      "text": "a huge part of it and you get to be a part of a ton of them, which I'm a little jealous of. I feel like that's super cool. You're able to put your music. people stamp and taste across a whole bunch of genres across a huge volume of work so let's talk a little bit post-production did",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2387.142857,
+      "endSec": 2405.242857,
+      "text": "Sure. you start it because no one else did was that was that how it started because i remember when you when you started being like hey i'm mastering stuff now and i was like oh yeah nobody's mastering stuff i was like okay yeah i'll send it to riley was that was that how it started or was it a passion or was it just because nobody else did it you had to fill that void like where where did it begin",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2405.842857,
+      "endSec": 2415.260857,
+      "text": "uh it was a it was a scratcher on itch passion so Cool. when i was doing RKCB stuff i had to you know we would make these demos we we'd",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2415.260857,
+      "endSec": 2439.360857,
+      "text": "Yeah, work five or six days a week sometimes two a day session so at the end of the week we could have 12 14 songs that were pretty chaotic you know pretty pretty messy vocals needed comping tuning tracks needed mixing some form of mastering to make these demos listenable and then the environment where our publisher and our label were playing them so it was straight out of necessity um but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2439.634857,
+      "endSec": 2443.384857,
+      "text": "I always had this love for it. It wasn't like this thing that I dreaded doing.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2443.384857,
+      "endSec": 2443.584857,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2443.584857,
+      "endSec": 2464.034857,
+      "text": "I would always spend like Sunday and sometimes on Saturday, like late into the night, just messing around with stuff because I had such a passion for it. And it was just this exciting time for me. It was this time of discovery. I didn't necessarily have the technical know-how and I wasn't ever specifically trained in mixing or mastering.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2464.034857,
+      "endSec": 2464.634857,
+      "text": "Right. Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2464.634857,
+      "endSec": 2471.972857,
+      "text": "Even at USC, I never... I never took a class. Yeah. I actually think maybe I took a Garver's mastering class, but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2471.972857,
+      "endSec": 2478.6228570000003,
+      "text": "Cool. I think I, I think I did terrible. Yeah, And I think, right? I think he was kind of like, what are you doing? Why are you using the, why are you processing things like this?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2478.6228570000003,
+      "endSec": 2484.972857,
+      "text": "I Yeah. was like, listen to it. It sounds Sounds fucking sick. sick, yeah. Yeah. It was like, he's like, what are you talking? He's like, it's pumping. I'm like, that's the point.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2484.972857,
+      "endSec": 2490.022857,
+      "text": "That's the point, you're supposed to pump. It's supposed to pump. But yeah, Totally.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2490.022857,
+      "endSec": 2494.194857,
+      "text": "man, it was, it was, it was necessity. And then And then it turned into a huge passion.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2494.244857,
+      "endSec": 2503.1988570000003,
+      "text": "Yeah. And I realized, hey, I have a sound. I have a way of doing this that I can replicate.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2503.2988569999998,
+      "endSec": 2514.148857,
+      "text": "Mm hmm. I think it works. People are commenting on my own work of my project and saying, hey, this engineering, this mixing and mastering, this is good.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2514.148857,
+      "endSec": 2529.556857,
+      "text": "Yeah. And so I knew I had that feedback and I wanted to test myself. You know, I always like to challenge myself because obviously growth is everything and that's what keeps you fresh and in it. So I would start reaching out to different peers at USC and I'd be like, hey, you know, I'll make. I'll mix your album for literally nothing, you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2529.556857,
+      "endSec": 2549.310857,
+      "text": "Mm know, I'll, hmm. I'll do it for 10 bucks a song and Yep. a bottle of wine, whatever it was. Uh, and it was. it was a stressful time of my life I mean I distinctly remember I was mixing two different people's albums and it was like finals time and I was like what am I doing right now I was like this is a nightmare",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2550.160857,
+      "endSec": 2566.484857,
+      "text": "especially because I had such a passion for the mixing and mastering part that I would just totally ignore the school part and I was like oh no I'm gonna totally I'm gonna totally ruin myself but yeah dude that that's honestly how it happened and you know mixing mixing is a lot more complex and a",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2566.484857,
+      "endSec": 2576.022857,
+      "text": "Yeah. lot more touchy and and I learned that early on I learned that you know there's a reason why Chris Lord Algie is known as the rock guy and why he doesn't really touch R&B, you know, there,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2576.022857,
+      "endSec": 2576.1228570000003,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2576.1228570000003,
+      "endSec": 2584.522857,
+      "text": "there, there are reasons why people have their specific sound and stuff, the same reasons that, you know, when I was trying to write pitch songs that were dubstep or whatever,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2584.522857,
+      "endSec": 2584.6228570000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2584.6228570000003,
+      "endSec": 2586.572857,
+      "text": "I wasn't, I wasn't doing it well,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2586.572857,
+      "endSec": 2586.672857,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2586.672857,
+      "endSec": 2587.072857,
+      "text": "you know, I just,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2587.072857,
+      "endSec": 2587.222857,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2587.222857,
+      "endSec": 2595.472857,
+      "text": "it just wasn't that thing in that it sounded like passable, but it wasn't, didn't have the gut feeling you said, this is a mask on something else, you know?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2595.472857,
+      "endSec": 2616.316857,
+      "text": "So I learned that early on and that was that was an important lesson to learn early on and that made me realize that I want to learn as much as I can about all these different styles and try to be as much of a chameleon as possible work on these different styles work on different projects that are different forms of production different qualities you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2616.316857,
+      "endSec": 2616.916857,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2616.916857,
+      "endSec": 2622.316857,
+      "text": "know some things were nearly finished some things were completely raw and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2622.316857,
+      "endSec": 2622.7168570000003,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2623.762857,
+      "endSec": 2648.362857,
+      "text": "learning you know learning the difference between overdoing it underdoing it and then doing what's right and man that was a huge thing you know I think I think that was the most the most important lessons I learned and the the most valuable experiences I had were not those that were incredibly challenging and time-consuming they were the simplest ones and you know I feel like I'm saying so many cliche things here",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2648.362857,
+      "endSec": 2648.4128570000003,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2648.4128570000003,
+      "endSec": 2648.6628570000003,
+      "text": "but no, that's",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2648.6628570000003,
+      "endSec": 2648.862857,
+      "text": "this is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2648.862857,
+      "endSec": 2649.062857,
+      "text": "the truth",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2649.062857,
+      "endSec": 2649.1628570000003,
+      "text": "good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2649.1628570000003,
+      "endSec": 2659.978857,
+      "text": "you Yeah, you yeah. know like I would work on I would get sent a song to mix and I would throw all the stems in and I'd press play and I was like I don't know what I can do here.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2659.978857,
+      "endSec": 2682.328857,
+      "text": "Right. I was like, this is incredible. And, you know, kind of just getting in the mindset of, okay, well, what is, what is my gut saying? What would I want from this? Obviously this person is wanting something else or wanting something slightly different and finding and finding a way to put myself in their shoes and try to kind of just really be true to their art.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2682.328857,
+      "endSec": 2687.840857,
+      "text": "And I think that coming from such a creative background and producing and writing so much I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2687.840857,
+      "endSec": 2698.3168570000003,
+      "text": "Yep. had a I had a leg up on that and I was able to kind of understand and respect that a lot more um but I was humbled so many times I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2698.3168570000003,
+      "endSec": 2701.5668570000003,
+      "text": "Mm mean you know -hmm. there were times Oh, when when for sure. I when I did too little and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2701.5668570000003,
+      "endSec": 2706.7168570000003,
+      "text": "Uh I sent -huh. it back and they were like did you touch this and Yeah. then there were times when I did too much and they're like dude you ruined my thing and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2706.7168570000003,
+      "endSec": 2728.934857,
+      "text": "Yep. I was like okay okay Totally, okay man. okay and it's just all getting inside the head understanding what you think is right in your gut and then applying that to what their artistry is you know and that's that's the coolest part about mixing aside from you know working on all these cool different projects and being able to meet cool new people who are genuinely doing cooler shit than I ever could you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2729.134857,
+      "endSec": 2733.984857,
+      "text": "Cool. And I like what you're saying too about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2734.9308570000003,
+      "endSec": 2762.686857,
+      "text": "like i i think i i think i'm i'm not a great chameleon mixing engineer i think i'm like i'm more developing in the lane of my thing ish with you know there's a there's a there's a fan effect like i could go more dance i can go more hip-hop go more funk but it's like kind of my thing um like i wouldn't i wouldn't be a good classical mixing engineer or um I don't know if I'd do Latin too well, really,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2762.786857,
+      "endSec": 2772.8368570000002,
+      "text": "unless it was like my kind of like, you know, lo-fi Latin. Mm-mm, mm-mm. But I think it's interesting that you took such a cool approach so early on in.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2773.746857,
+      "endSec": 2793.2968570000003,
+      "text": "your kind of mixing journey and i remember that i remember seeing like damn like this guy's just hustling like he's mixing another thing and being really inspired because i i i loved your pace and uh and you were one of the people in college that helped me like think of like the pace is only where you set your limiter at you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2793.2968570000003,
+      "endSec": 2814.458857,
+      "text": "Mm can always -hmm. do more if you're fully focused always getting better and hungry for a new opportunity And I saw that from you and I saw it a ton when you did the switch to mastering because then you were able to like crank quicker because how I mean mastering doesn't take nearly the time investment, does it in terms of like a single track mixing versus mastering it.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2815.218857,
+      "endSec": 2819.218857,
+      "text": "no and you know a lot of that does come down to organization and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2819.218857,
+      "endSec": 2819.318857,
+      "text": "Of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2819.318857,
+      "endSec": 2819.568857,
+      "text": "session prep",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2819.568857,
+      "endSec": 2819.918857,
+      "text": "course. No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2819.918857,
+      "endSec": 2820.218857,
+      "text": "and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2820.218857,
+      "endSec": 2820.268857,
+      "text": "totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2820.268857,
+      "endSec": 2820.668857,
+      "text": "right",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2820.668857,
+      "endSec": 2826.168857,
+      "text": "Like fast does not mean it should be cheap or that it's devalued. It just means, you know,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2826.168857,
+      "endSec": 2826.218857,
+      "text": "right",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2826.218857,
+      "endSec": 2827.618857,
+      "text": "I can get through more. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2827.618857,
+      "endSec": 2833.868857,
+      "text": "right the process is totally different and you know i envy mixers who have assistants that you know get everything",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2833.868857,
+      "endSec": 2833.918857,
+      "text": "Me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2833.918857,
+      "endSec": 2834.168857,
+      "text": "ready",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2834.168857,
+      "endSec": 2834.318857,
+      "text": "too,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2834.318857,
+      "endSec": 2834.518857,
+      "text": "even",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2834.518857,
+      "endSec": 2835.068857,
+      "text": "man. Me too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2835.068857,
+      "endSec": 2838.668857,
+      "text": "kind of get get base eq and compression and stuff done and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2838.668857,
+      "endSec": 2839.068857,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2839.068857,
+      "endSec": 2840.068857,
+      "text": "then you know like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2840.068857,
+      "endSec": 2840.168857,
+      "text": "Clean",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2840.168857,
+      "endSec": 2840.718857,
+      "text": "i've got i've met",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2840.718857,
+      "endSec": 2840.868857,
+      "text": "those rumbles",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2840.868857,
+      "endSec": 2841.468857,
+      "text": "some dude",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2841.468857,
+      "endSec": 2842.068857,
+      "text": "and yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2842.068857,
+      "endSec": 2847.172857,
+      "text": "exactly exactly so you're approaching coaching it as a as 100 a creative oh Yeah.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2847.172857,
+      "endSec": 2848.7228569999997,
+      "text": "my god that would be the best gig in the",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2848.7228569999997,
+      "endSec": 2849.422857,
+      "text": "That'd be so nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2849.422857,
+      "endSec": 2853.422857,
+      "text": "talking with some of these mixers i'm like that's really how you work I'm i'm",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2853.422857,
+      "endSec": 2853.522857,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2853.522857,
+      "endSec": 2862.272857,
+      "text": "like and they're like yeah i mixed x song in literally 45 minutes and all the engineers are saying that's the truth and i'm like what are you talking about",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2862.272857,
+      "endSec": 2862.322857,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2862.322857,
+      "endSec": 2864.422857,
+      "text": "like that's incredible you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2864.422857,
+      "endSec": 2864.572857,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2864.572857,
+      "endSec": 2868.072857,
+      "text": "know how fun how inspiring and it's a performance at that point you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2868.072857,
+      "endSec": 2868.2228569999997,
+      "text": "It",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2868.2228569999997,
+      "endSec": 2868.4728569999997,
+      "text": "know you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2868.4728569999997,
+      "endSec": 2868.922857,
+      "text": "really is.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2868.922857,
+      "endSec": 2871.8508570000004,
+      "text": "get in there and it's a performance the performance and you leave the room and the performance is done uh",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2871.8508570000004,
+      "endSec": 2895.8062855,
+      "text": "Yeah, that's it's so cool mastering cool. I mean, you know, it's called the dark arts for a reason. People don't really understand what it is and people don't really understand the secrets behind it. And it used to be there used to be a technical wall in front of it where you needed gear.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2895.8062855,
+      "endSec": 2896.0062855,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2896.0062855,
+      "endSec": 2896.2062855,
+      "text": "You",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2896.2062855,
+      "endSec": 2896.5062855,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2896.5062855,
+      "endSec": 2896.8562855,
+      "text": "needed specific,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2896.8562855,
+      "endSec": 2897.5062855,
+      "text": "expensive gear",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2897.5062855,
+      "endSec": 2900.8562855,
+      "text": "expensive. You needed two Labradoodles. You",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2900.8562855,
+      "endSec": 2901.0062855,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2901.0062855,
+      "endSec": 2910.3602855,
+      "text": "know what I mean? Like you needed you needed PMCs. You needed these things in order to achieve those sounds because a lot of that. a lot of that secret sauce clipping",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2910.3602855,
+      "endSec": 2910.8602855,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2910.8602855,
+      "endSec": 2932.3602855,
+      "text": "uh you know soft clip all of that no one ever talked about you know the fact that the tubes added different saturations and colors and you needed all these different things no one talked about that like honestly i think not until maybe like five or six years ago did mastering engineers finally and it was probably you know with the whole era of mix with the masters and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2932.3602855,
+      "endSec": 2932.5102855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2932.5102855,
+      "endSec": 2933.9102855,
+      "text": "a lot of these online tutorials but",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2933.9102855,
+      "endSec": 2934.5102855,
+      "text": "Yeah, yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2934.5102855,
+      "endSec": 2941.4062855,
+      "text": "not until then did it and the people start saying okay well now i gotta start showing people what i'm doing and here's what we've all been doing you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2941.4062855,
+      "endSec": 2941.5062855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2941.5062855,
+      "endSec": 2967.5762855,
+      "text": "like uh like i think big bass brian who's an old school hip-hop mastering engineer a lot of hip a lot of like 50 cent eminem stuff like that he originally was the first person to say i'm gonna clip this through my converter i'm gonna i know that if i pump these 808s these songs with loud 808s and all this stuff into my limiters it's going to start bouncing and pumping and doing all this weird",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2967.5762855,
+      "endSec": 2967.7262855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2967.7262855,
+      "endSec": 2968.0762855,
+      "text": "stuff so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2968.0762855,
+      "endSec": 2968.4762855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2968.4762855,
+      "endSec": 2988.6262855,
+      "text": "i'm going to chop that shit off and i'm going to saturate those things and then i'm going to be able to make this loud in the way that i want to make it loud you know which is why he got the name big bass brian because he would maintain that bass and he wouldn't suck it out with any limiters or anything he'd barely use a limiting you know limiting was just a was a brick wall to prevent any digital clipping uh",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2989.1662855,
+      "endSec": 2992.2162855,
+      "text": "but that sort of learning those secrets completely",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 2992.2162855,
+      "endSec": 2992.7162855,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2992.7162855,
+      "endSec": 3000.5662855,
+      "text": "changed my life like once I started to get into that and I realized oh not only are there no rules but breaking the rules is the standard I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3000.5662855,
+      "endSec": 3001.0162855,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3001.0162855,
+      "endSec": 3020.1782855,
+      "text": "was like I'm all in I was like I gotta I gotta know more about this and I gotta know like all the different things and you know which digital EQs sound good when you over overdrive them and what things you know actually work and the different versions of like linear phase EQ and what the different what a spleen eq is and just kind of all the cool technical",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3020.1782855,
+      "endSec": 3020.4782855,
+      "text": "I do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.4782855,
+      "endSec": 3020.6282855,
+      "text": "stuff",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3020.6282855,
+      "endSec": 3020.9282855,
+      "text": "not know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3020.9282855,
+      "endSec": 3021.1282855,
+      "text": "yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3021.1282855,
+      "endSec": 3023.8782855,
+      "text": "I do not know the difference between EQ, but I don't know if I need",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3023.8782855,
+      "endSec": 3023.9282855,
+      "text": "yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3023.9282855,
+      "endSec": 3024.9282855,
+      "text": "to. I got you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3024.9282855,
+      "endSec": 3029.4282855,
+      "text": "no but but but those were the things that i then started hyper focus on",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3029.4282855,
+      "endSec": 3029.7282855,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3029.7282855,
+      "endSec": 3029.9282855,
+      "text": "i would",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3029.9282855,
+      "endSec": 3030.1782855,
+      "text": "for sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3030.1782855,
+      "endSec": 3032.4282855,
+      "text": "have dreams i would have dreams about clippers like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3032.4282855,
+      "endSec": 3033.0282855,
+      "text": "Yes, that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3033.0282855,
+      "endSec": 3033.7782855,
+      "text": "i'm not",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3033.7782855,
+      "endSec": 3034.0282855,
+      "text": "awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3034.0282855,
+      "endSec": 3034.4782855,
+      "text": "kidding you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3034.4782855,
+      "endSec": 3034.8782855,
+      "text": "That's awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3034.8782855,
+      "endSec": 3044.2762855,
+      "text": "dude i would have dreams and i was like i was fascinated and i would go through and i would do these little tests and i'd clip things and i go look at the waveforms and i'm like oh what's what's happening here",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3044.2762855,
+      "endSec": 3044.6262855,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3044.6262855,
+      "endSec": 3045.0762855,
+      "text": "you know just",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3045.0762855,
+      "endSec": 3045.7262855,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3045.7262855,
+      "endSec": 3071.2262855,
+      "text": "for for no reason you know I think it was kind of one of those hyper focused niches but but it's it's a totally different love and passion than mixing is and I think my favorite part about it is what you've touched on is the fact that I can work on so many projects at once and kind of be able to hear all these things and be a part of them because at the end of the day I love listening to music",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3071.5342855,
+      "endSec": 3074.4342855,
+      "text": "And mastering is pretty much listening to just",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3074.4342855,
+      "endSec": 3074.9342855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3074.9342855,
+      "endSec": 3075.8342855,
+      "text": "finished track,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3075.8342855,
+      "endSec": 3076.0342855,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3076.0342855,
+      "endSec": 3076.6842855,
+      "text": "you know what I mean?",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3076.6842855,
+      "endSec": 3076.8342855,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3076.8342855,
+      "endSec": 3078.1342855,
+      "text": "And then finishing it,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3078.1342855,
+      "endSec": 3078.1842855,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3078.1842855,
+      "endSec": 3078.5842855,
+      "text": "finish finishing",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3078.5842855,
+      "endSec": 3078.7342855,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3078.7342855,
+      "endSec": 3079.0342855,
+      "text": "it.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3079.0342855,
+      "endSec": 3079.4342855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3079.4342855,
+      "endSec": 3098.7542855,
+      "text": "And when I was mixing a lot, I would really try to focus on maybe one or two projects at a time. And I was trying to back to that consistency thing and back to kind of pulling from the ether. I thought it was almost sacrilegious if I were to work on a lot of different projects at once, obviously being a solo. solo person if I had engineers and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3098.7542855,
+      "endSec": 3098.9542855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3098.9542855,
+      "endSec": 3099.3542855,
+      "text": "assistants under",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3099.3542855,
+      "endSec": 3099.8042855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3099.8042855,
+      "endSec": 3126.5082855,
+      "text": "me that could kind of do some stuff for me it's a very different thing but I was trying to be really really um cognizant of what the artist wanted for the particular projects and things like that so so I was pretty I was you know pretty respectful to that process and it was it was good and bad uh you know it was it was it was a great learning experience and I think I did good work but it was a little bit Um,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3126.7082855,
+      "endSec": 3128.1082855,
+      "text": "it was just draining. It",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3128.1082855,
+      "endSec": 3128.2582855,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3128.2582855,
+      "endSec": 3128.5082855,
+      "text": "was a",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3128.5082855,
+      "endSec": 3128.6082855,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3128.6082855,
+      "endSec": 3150.9142855,
+      "text": "lot more, it was a lot more. mentally consuming energetically consuming uh I would start to you know have specific songs on replay in my head I would start to you know get all these crazy things that that made me feel kind of crazy to where I was like okay I can't listen to music anymore you know I would I would drive 45 minutes with nothing on you know what I mean and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3150.9142855,
+      "endSec": 3151.4142855,
+      "text": "I've totally been",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3151.4142855,
+      "endSec": 3152.2642855,
+      "text": "I started to",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3152.2642855,
+      "endSec": 3152.4142855,
+      "text": "in those",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3152.4142855,
+      "endSec": 3152.4642855,
+      "text": "yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3152.4642855,
+      "endSec": 3153.4642855,
+      "text": "places that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3153.4642855,
+      "endSec": 3156.7642855,
+      "text": "exactly and I started to just kind of not enjoy that so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3156.7642855,
+      "endSec": 3156.9142855,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3156.9142855,
+      "endSec": 3157.1142855,
+      "text": "you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3157.5182855,
+      "endSec": 3157.7182855,
+      "text": "No.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3157.7182855,
+      "endSec": 3161.1682855,
+      "text": "so that's where I that's where I said okay well mastering is the best of both worlds you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3161.1682855,
+      "endSec": 3161.4182855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3161.4182855,
+      "endSec": 3183.2042855,
+      "text": "know I could I could master six different albums and you know a few different singles and then I could go into my car on that same 45 minute drive and I'd listen to those songs and do car tests and I was like hell yeah you know this is so weak this is fun you know not only because it's less time consuming but just because at the end of the day you're just you're presented with what someone loves and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3183.2042855,
+      "endSec": 3183.5042855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3183.5042855,
+      "endSec": 3190.1042855,
+      "text": "with what someone is happy with most of the time Right. and and you're all you're doing is making their smile bigger you know and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3190.1042855,
+      "endSec": 3190.7042855,
+      "text": "I love that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3190.7042855,
+      "endSec": 3194.7542855,
+      "text": "it's the cool it's the coolest thing in the world and that's where I really started to fall in love with mastering",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3194.7542855,
+      "endSec": 3209.6422855,
+      "text": "I really love that. And you're, it's, it's fun too. Cause you're like. your your game to mix it up for the different projects and stuff like that like when i like i've got i've got one for you maybe we'll talk about a little bit of life so people can get in on it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3209.6422855,
+      "endSec": 3209.8922855,
+      "text": "Yeah, yeah, yeah,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3209.8922855,
+      "endSec": 3226.4422855000003,
+      "text": "um but like when when we moved from the koan records to the moonlight beach record like i was like hey this isn't quite hitting and then you're like oh it's it's a new record i was like yes and you're like okay i'm gonna change this stuff up and you did and it was like there it is we're good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3226.4422855000003,
+      "endSec": 3226.6422855,
+      "text": "yes.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3227.0222855,
+      "endSec": 3227.3722855,
+      "text": "it was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3227.3722855,
+      "endSec": 3227.7222855,
+      "text": "Yes,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3227.7222855,
+      "endSec": 3247.8222855,
+      "text": "just in the wrong box and and i i love that i don't i don't know of a lot of mastering engineers that are necessarily like on that tip of like oh i see what you're doing artistically differently here like your master bus is different my master bus is going to be different we're going to build that together that's a really special and really really cool thing that i think",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3247.8222855,
+      "endSec": 3247.9222855,
+      "text": "absolutely.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3247.9222855,
+      "endSec": 3252.4222855,
+      "text": "is impactful for mixing engineer especially if you're mixing engineer and the artist you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3253.2622855,
+      "endSec": 3269.4622855,
+      "text": "who like i don't have anybody else it's like you're it you're the you're the the the back line the the foundation that you know if i if i'm if i'm doing something dumb it's like i i need you to tell me it's like hey this is not working yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3269.4622855,
+      "endSec": 3281.7542855,
+      "text": "that's that's such an honor i i love that so much and i i it's the coolest thing i mean i i really that's my other favorite part is that people do trust me and and back to that you know the first thing I talked about when being a drummer not",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3281.7542855,
+      "endSec": 3281.9042855,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3281.9042855,
+      "endSec": 3283.7542855,
+      "text": "letting people down Yep. you know that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3283.7542855,
+      "endSec": 3284.2042855,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3284.2042855,
+      "endSec": 3291.3042855,
+      "text": "drives me and that motivates me and you know in the example you just brought up it's just a simple mindset shift of",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3291.3042855,
+      "endSec": 3291.4542855,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3291.4542855,
+      "endSec": 3304.4542855,
+      "text": "oh wait he's he's closed a chapter and he's opening a new chapter I have to do the same I at least have to approach it with that mindset even if at the end of the day the right thing to do is the same thing I've been doing just approaching it with a different mindset",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3304.9102855,
+      "endSec": 3304.9102855,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3304.9102855,
+      "endSec": 3328.2102855,
+      "text": "is how you grow and how you respect the artist because there are a lot of engineers mastering engineers mixing engineers who are very stubborn you know and very stuck Yes. In their own ways and they'll tell you you know no that's not what we should be doing for this or something it's like but wait it's my music what are you talking about I do want it that loud and I do want it this bright you know whatever it",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3328.2102855,
+      "endSec": 3328.3602855,
+      "text": "may Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3328.3602855,
+      "endSec": 3332.3442855,
+      "text": "be so at the end of the day it's all about respecting the growth of an artist and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3332.3442855,
+      "endSec": 3332.4942855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3332.4942855,
+      "endSec": 3335.3942855,
+      "text": "you're one of the few artists that i've gotten to grow with in",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3335.3942855,
+      "endSec": 3335.6942854999998,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3335.6942854999998,
+      "endSec": 3336.1442855,
+      "text": "this capacity",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3336.1442855,
+      "endSec": 3336.5442855,
+      "text": "Yeah, man.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3336.5442855,
+      "endSec": 3338.3442855,
+      "text": "i mean really i mean",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3338.3442855,
+      "endSec": 3338.4442854999998,
+      "text": "Love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3338.4442854999998,
+      "endSec": 3338.8442855,
+      "text": "you you're probably",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3338.8442855,
+      "endSec": 3339.0942855,
+      "text": "that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3339.0942855,
+      "endSec": 3343.3442855,
+      "text": "i've probably grown with you more than any other artist it's been i've years and years",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3343.3442855,
+      "endSec": 3343.4942855,
+      "text": "It's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3343.4942855,
+      "endSec": 3343.6442855,
+      "text": "of working",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3343.6442855,
+      "endSec": 3343.8442855,
+      "text": "been years.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3343.8442855,
+      "endSec": 3344.2442855,
+      "text": "yeah yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3344.2442855,
+      "endSec": 3345.7942855,
+      "text": "I know. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3345.7942855,
+      "endSec": 3350.2942855,
+      "text": "and it's it's inspiring and it's cool and you have challenged me to keep growing as well",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3350.2942855,
+      "endSec": 3350.3942855,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3350.3942855,
+      "endSec": 3350.6442855,
+      "text": "like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3350.6442855,
+      "endSec": 3351.0442855,
+      "text": "love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3351.0442855,
+      "endSec": 3360.8822855,
+      "text": "it's it's not like i get another scoobert song and i say oh you know throw it in these settings Every time I listen to it and I'm like, okay, I see it's improv,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3360.8822855,
+      "endSec": 3361.0322855,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3361.0322855,
+      "endSec": 3361.6822855,
+      "text": "right? It's Yes, yes and.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3361.6822855,
+      "endSec": 3361.9822855,
+      "text": "yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3361.9822855,
+      "endSec": 3362.2322855,
+      "text": "And I say,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3362.2322855,
+      "endSec": 3362.4822855,
+      "text": "yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3362.4822855,
+      "endSec": 3367.6322855,
+      "text": "I get it. I understand what this project is, but I understand these differences.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3367.6322855,
+      "endSec": 3367.7822855,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3367.7822855,
+      "endSec": 3383.9682855,
+      "text": "And it's also nice because your mixing skills and your production skills are really kind of bolstering the whole project and you're leveling up in ways that. it's not even like uh linear leveling up it's like lateral movement you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3383.9682855,
+      "endSec": 3384.0682855,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3384.0682855,
+      "endSec": 3384.3682855,
+      "text": "know like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3384.3682855,
+      "endSec": 3384.9682855,
+      "text": "man sweet",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3384.9682855,
+      "endSec": 3393.3682855,
+      "text": "you were always kind of like hitting that hitting that peak but now you're kind of over you're just encompassing this gigantic portion of the sonic spectrum and and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3393.3682855,
+      "endSec": 3393.6682855,
+      "text": "thank",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3393.6682855,
+      "endSec": 3393.8682855,
+      "text": "you're yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3393.8682855,
+      "endSec": 3394.8182855,
+      "text": "you i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3394.8182855,
+      "endSec": 3396.1682855,
+      "text": "and i love it so much so",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3396.1682855,
+      "endSec": 3396.2682855000003,
+      "text": "so glad",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3396.2682855000003,
+      "endSec": 3396.5682855,
+      "text": "yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3396.5682855,
+      "endSec": 3396.6682855,
+      "text": "i'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3396.6682855,
+      "endSec": 3398.1682855,
+      "text": "that's a great great example of that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3398.1682855,
+      "endSec": 3404.5682855,
+      "text": "so glad it's working okay so uh real quick what's coming what's coming next year um this is my crazy idea is uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3405.3262855000003,
+      "endSec": 3423.0262855,
+      "text": "instead of doing one album cycle and then another album cycle i'm thinking about doing them in tandem and then like releasing singles from each and then both of the albums like almost back to back like two weeks apart so that it's it just kind of i'm gonna i'm trying to figure out how to do this with the album art too but like there is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3423.7902855,
+      "endSec": 3445.8402855,
+      "text": "obviously they'll be sonically linked because they'll be being made at the same time but finding the ways to differentiate them so they really do feel like different records on every step of the process like i'm going to do different stuff on the signal chains the um the samples that i use the guitar tones like i'm going to do slightly different things between the two and um i want to challenge you to try to do the same thing in tandem so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3445.8402855,
+      "endSec": 3445.9902855,
+      "text": "Oh,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3445.9902855,
+      "endSec": 3451.5562855,
+      "text": "it's not like that's... album a is done album b is done it's like album a and b are both Chugging along on parallel tracks.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3452.1562855,
+      "endSec": 3460.1062855,
+      "text": "Dude, I so love that. And I think you're one of the few artists who can do that and have your audience enjoy it beyond belief.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3460.1562855,
+      "endSec": 3460.3062855,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3460.3062855,
+      "endSec": 3474.7582855,
+      "text": "I think you've done such a good job of being so unique and creative and so yourself. You haven't confined any boundaries or stuck yourself in any sort of box to where that would. absolutely work and that is the dream to be able to do that right like",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3474.7582855,
+      "endSec": 3475.1582855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3475.1582855,
+      "endSec": 3487.0582855000002,
+      "text": "when i was when i was making music i would you know have an ep or album coming out obviously would be working on the next one or on music simultaneously in parallel and the amount of times when i was like well can we just release this song too with",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3487.0582855000002,
+      "endSec": 3487.2582855,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3487.2582855,
+      "endSec": 3487.6582855,
+      "text": "that or",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3487.6582855,
+      "endSec": 3487.7582855,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3487.7582855,
+      "endSec": 3489.5582855000002,
+      "text": "how about can we release these four songs",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3489.5582855000002,
+      "endSec": 3489.7582855,
+      "text": "Mix",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3489.7582855,
+      "endSec": 3489.9582855,
+      "text": "with",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3489.9582855,
+      "endSec": 3490.1082855,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3490.1082855,
+      "endSec": 3490.6582855,
+      "text": "those up. four songs",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3490.6582855,
+      "endSec": 3490.9082855,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3490.9082855,
+      "endSec": 3491.1582855,
+      "text": "you",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3491.1582855,
+      "endSec": 3491.5582855000002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3491.5582855000002,
+      "endSec": 3499.4582855,
+      "text": "know they're clearly very different sounds they're clearly different projects but i like them both equally and i want them both out now you know",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3499.5982855,
+      "endSec": 3499.5982855,
+      "text": "oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3499.5982855,
+      "endSec": 3499.5982855,
+      "text": "yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3499.5982855,
+      "endSec": 3499.7482855,
+      "text": "you're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3499.7482855,
+      "endSec": 3499.9482855,
+      "text": "and",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3499.9482855,
+      "endSec": 3500.0982855,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3500.0982855,
+      "endSec": 3521.7482855,
+      "text": "and you know very rarely we were able to a few times do that um and it ended up being more more collaborative like bringing on another artist or a feature or something like that right to kind of justify that difference in sound and that release schedule but man that's the best thing to do and now I don't think that shit matters at all I",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3521.7482855,
+      "endSec": 3522.2982855,
+      "text": "I don't think so don't either",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3522.2982855,
+      "endSec": 3522.4982855,
+      "text": "that there's",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3522.4982855,
+      "endSec": 3522.7482855,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3522.7482855,
+      "endSec": 3523.1482855,
+      "text": "no",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3523.1482855,
+      "endSec": 3523.7482855,
+      "text": "think they one's gotta",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3523.7482855,
+      "endSec": 3523.7982855,
+      "text": "gonna",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3523.7982855,
+      "endSec": 3523.8982855,
+      "text": "cast",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3523.8982855,
+      "endSec": 3524.0982855,
+      "text": "gatekeep",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3524.0982855,
+      "endSec": 3524.5482855,
+      "text": "it yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3524.5482855,
+      "endSec": 3531.5162855,
+      "text": "that yeah like how cool would that be man you have two singles on two different different projects simultaneously doing fantastic under",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3531.5162855,
+      "endSec": 3531.9662854999997,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3531.9662854999997,
+      "endSec": 3542.7162854999997,
+      "text": "different playlists yeah so different genres how cool is that and they're not like features it's not like remix like Skrillex remix for the dance world you know I think that's incredible",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3542.7162854999997,
+      "endSec": 3573.4582855,
+      "text": "cool man i'm i'm really excited i think it's gonna also like help me justify almost keeping each album a little bit more narrow like i always have this album creep thing where i have this like idea of what i want the record to be but then i get other ideas i'm like oh but i want an uptempo song like oh but i want a little this and then the scope widens which is fine but i think that this would allow me to make like a little bit of like two tighter works um just because it's like i've no okay i have an idea that's actually for this record i have an idea that's actually for that record and i don't have to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3574.0622855,
+      "endSec": 3576.7122855,
+      "text": "necessarily blend the streams it'll be fun i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3576.7122855,
+      "endSec": 3577.0122855,
+      "text": "that",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3577.0122855,
+      "endSec": 3577.1122855,
+      "text": "don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3577.1122855,
+      "endSec": 3577.1622855,
+      "text": "blows",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3577.1622855,
+      "endSec": 3577.7122855,
+      "text": "know we'll my see mind we'll",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3577.7122855,
+      "endSec": 3582.2122855,
+      "text": "yeah you're also so prolific that that you can do that if i try to",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3582.2122855,
+      "endSec": 3582.2622855,
+      "text": "see",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3582.2622855,
+      "endSec": 3582.3122855,
+      "text": "do",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3582.3122855,
+      "endSec": 3582.4122855,
+      "text": "well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3582.4122855,
+      "endSec": 3598.8122855,
+      "text": "that it'd be three songs max three songs on each project and and you're done but i mean like dude the amount of like the amount of stuff that you send me that's months out and months in advance and i'm like how do you create this much how do you how do you have time how do you even do it i'm serious like you're the most prolific",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3598.8122855,
+      "endSec": 3599.1122855,
+      "text": "thank you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3599.1122855,
+      "endSec": 3601.1622855,
+      "text": "artist i've ever worked with for sure",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3601.4862855,
+      "endSec": 3601.8362855,
+      "text": "I really",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3601.8362855,
+      "endSec": 3601.8862854999998,
+      "text": "It's",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3601.8862854999998,
+      "endSec": 3602.2862855,
+      "text": "appreciate that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3602.2862855,
+      "endSec": 3602.5362855,
+      "text": "crazy.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3602.5362855,
+      "endSec": 3602.7862855,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3602.7862855,
+      "endSec": 3602.8862854999998,
+      "text": "Yeah,",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3602.8862854999998,
+      "endSec": 3603.3362855,
+      "text": "want to no, get that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3603.3362855,
+      "endSec": 3603.4862855,
+      "text": "it's awesome.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3603.4862855,
+      "endSec": 3617.8073155429183,
+      "text": "mantle. I really do appreciate it. And I don't know, man, I don't know, like, I don't know the next day that I'll be able to do it again. I just kind of wake up and start working. And I love it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3617.8073155429183,
+      "endSec": 3634.9042855,
+      "text": "I love it so much that it's, it's just making myself like you're saying the smile wider just chipping away at that doing it again it's like i've always wanted to do a drum feel like like feel like this or like oh i got these new drum samples like that sounds fun i want to play with those and it's like oh there's a song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3635.5662855,
+      "endSec": 3657.7662855,
+      "text": "Yeah. yeah just kind of yes-ended your way until like oh oh yeah i love it that's a single let's let's release that and sometimes those tributaries just like go into a dead end and then you just make a cool little loop and now you're like familiar with that bit of gear or whatever um but that's that's how i end up doing it is it's like less master planning and more just kind of like doing it as often and as long as i possibly can",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3658.5422854999997,
+      "endSec": 3663.5422854999997,
+      "text": "Yeah, beautiful. The fact you enjoy it is the reason why that's happening. And it's crazy",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3663.5422854999997,
+      "endSec": 3667.4422855,
+      "text": "it's to keep enjoying it as much as you do. it I think that's is it's rare. That's rare.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3667.4422855,
+      "endSec": 3687.7262855,
+      "text": "weird i've surprised myself i keep thinking that i'm gonna get bored or i'm gonna really want to mix it up or something like that and it's like no i i like music that sounds like this and it's it still has got a decent amount of variance but i feel like i've developed a thumbprint that um doesn't feel forced it doesn't feel like i have to be in this this little world um",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3687.7262855,
+      "endSec": 3711.6262855,
+      "text": "Certainly. i want to talk about ai uh and i want to talk about your company so um first of all i very recently when i was doing the podcast theme song i which you mastered um i did a lander version because i was like oh i don't know if you'll be able to turn around quickly enough i'll just throw that in there and then yours came in and i was like oh my god thank god his came in because then i didn't have to release that abomination onto the world dude",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3711.6262855,
+      "endSec": 3714.3262855000003,
+      "text": "Oh my, how was the land of virgins? Curious. it sucked",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3714.3502855,
+      "endSec": 3741.8502855,
+      "text": "sucked it sucked it was crazy and it was so weird because it was like i can't even completely place it and if you a beat it you'd win a hundred times out of a hundred to anybody but i couldn't quite like be like oh it's because x y and z it was just like no this one has soul and vibe and this one is just checking boxes and you can feel it it made everything thinner and just less musical and i understand that it does some cool stuff and it's gotten",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3741.8702855,
+      "endSec": 3764.8302855,
+      "text": "It's gotten a lot better, but Mm-hmm. it is a really interesting use case of one kind of AI, the like, let's take jobs and take the creativity or whatever and smash it and put it in a box and the box can be that tool versus your kind of AI and what you're doing with your company that's empowering, that is creator focused, that I think is gaining real steam and will continue to gain steam.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3764.8302855,
+      "endSec": 3778.2822855,
+      "text": "But I just I just want to start off that conversation there before you even dig into the company, just like what are your thoughts on that interplay of generative AI of like creator focus versus creator replacing i guess yeah",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3778.2822855,
+      "endSec": 3782.3822855,
+      "text": "For sure. For sure. How much longer do we have? Oh boy, I just came i into know this dude",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3782.3822855,
+      "endSec": 3800.1322855,
+      "text": "deep i deep know that's so true maybe we could do this two-parter do you want to do i could do a two-parter we could end it here like check it out next week we're gonna come back yeah all right let's let's do that um where can people find your stuff then then riley uh because we'll end the podcast here and then we'll we'll pick it up with ai stuff",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3800.8462855,
+      "endSec": 3815.2462855,
+      "text": "Beautiful. Yeah, Yeah. you can find my music under RKCB on any streaming platform. Mixing and mastering, just Google my name, you'll find me. I'm on Sound Better, I'm on all those things. Send me an email. Yeah, we'd love to hear from you. Love working with everybody.",
+      "speaker": "Riley Knapp"
+    },
+    {
+      "startSec": 3815.9962855,
+      "endSec": 3827.0462855,
+      "text": "Awesome. Really appreciate it. And we'll pick this up again next week. I am Scoobert Doobert once again. My website is scoobertdoobert.pizza. You can find my links and subscribe, five star, all that good stuff. I'm going to say a fake goodbye now.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3827.2462855,
+      "endSec": 3828.0962855,
+      "text": "Bye, Riley.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3828.6962855,
+      "endSec": 3829.9962855,
+      "text": "Bye. See you soon.",
+      "speaker": "Riley Knapp"
+    }
+  ],
+  "correctionsApplied": []
+}

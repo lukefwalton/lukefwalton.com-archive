@@ -1,0 +1,1914 @@
+{
+  "schemaVersion": "v1",
+  "slug": "eliott-glinn",
+  "title": "Blending and Balancing the Session Layers with Eliott Glinn",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Blending-and-Balancing-the-Session-Layers-with-Eliott-Glinn-e2if6o0",
+  "contentStartSec": 236.18,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T20:18:18.208Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 236.18,
+      "endSec": 243.98000000000002,
+      "text": "What's good everybody? This is Scoobert Doobert. Welcome back to Love Music More. I'm joined with Eliott Glinn. What's up? How you doing?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 243.98000000000002,
+      "endSec": 244.18,
+      "text": "Hey, buddy.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 244.53,
+      "endSec": 256.83,
+      "text": "We're going to talk about mixing, creating a mode of mixes, being able to pull the best out of artists and, you know, releasing music that you can be proud of. So how are you doing Eliott? Let's dig into this.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 257.396,
+      "endSec": 260.296,
+      "text": "Yeah, I'm doing really well. Thanks for having me on, man. I really appreciate it.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 260.696,
+      "endSec": 262.796,
+      "text": "And yeah, hopefully you can share some wisdom,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 262.99600000000004,
+      "endSec": 273.046,
+      "text": "some experience for people can take away and kind of see the other side of the glass and how mixed engineers or myself anyway kind of navigate this career and what I do.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 273.396,
+      "endSec": 285.116,
+      "text": "I love mixing because it is to so many artists, it's kind of this thing that's like I give them my music and it comes out and now it sounds like a record and it's like, how did they get from it? from a to z um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 285.116,
+      "endSec": 299.51599999999996,
+      "text": "Yeah. so i i just like to first kind of start off with how do you define mixing like what what is what is if somebody goes i don't know what they do i just send them files and it comes back a song like how would you define just a super zoomed out level kind of what you do",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 300.084,
+      "endSec": 327.134,
+      "text": "yeah i my kind of thing i always tell people is yeah artists and bands record their music whether it's at home or in a studio they send it to me and i just make it sound good um you would think that you know going into a studio and recording your song it should come out amazing straight away out of the microphone and but it's not there's a whole extra step that's where mixing comes in then mastering you know and it's just making all those individual tracks that you've slaved over and got as good as you can to translate across multiple different playback systems systems",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 327.348,
+      "endSec": 345.998,
+      "text": "make sure all the emotion and the intent that you have in the song is portrayed and that basically there's nothing in there which makes somebody go hang on that sounds a bit weird or that sounds a bit odd kind of a mix of job should be invisible to the end listener you know if you've done a good job people won't be sure you've done anything at all I think is a good way of putting it",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 346.148,
+      "endSec": 354.124,
+      "text": "I like that. I like that. And sometimes the way that I mix, too, is like. If there's ever any moment that snags me, it's not done yet, you know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 354.874,
+      "endSec": 375.324,
+      "text": "yeah that's it that's the kind of thing a lot of people when they first start out mixing they're like oh how do you know a mix is done or you know what's your process for finishing a song i don't know when it's when it's finished and that's exactly it it's like if i play it and sit back and listen and nothing waves its hand going hey sort me out then we're done um but you know on the same on the same side of that",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 375.924,
+      "endSec": 393.07350649350656,
+      "text": "You could you could keep going and going and going so there is a point where you have to be restrained and be like Okay, although I could end up tweaking for hours on end here, this is a point where the song is good and I should just leave it alone because I'm sure you'll have a similar thing where you just go down a rabbit hole and you can make things a lot worse that way.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 393.07350649350656,
+      "endSec": 408.274,
+      "text": "So yeah, there's some restraint involved for sure. I like that it is endless and that that's also part of the reason why I find it such an interesting part of like what we do is that there's not necessarily always a right decision there's a right for the song decision and then there's also like you did too much decision. So it's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 408.274,
+      "endSec": 432.724,
+      "text": "Yeah. an interesting navigation. And we were just talking about like illness before the pod and mixing is like another like it's like a humbling thing, especially in the beginning. But every every tune that you come to is like this is a new mountain to climb. This is a new challenge. You develop techniques, you develop skills, you develop your intuition, but you have to apply it like from the jump from zero yet again.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 432.724,
+      "endSec": 463.128,
+      "text": "Yeah. Yeah, exactly. That's it. You can learn all the techniques you want. and you could think there's a formulaic way to to approach mixes and whilst you know you probably have a system that you how you approach and I'll have my own system there's no one way to to do it you know I could give you the same files that I mix and we'd have two completely different mixes and neither of them are right neither of them are better than each other they are my opinion your opinion the artist's opinion in those things and that's just such a joy about mixing it really for me the reason I kind of got into it was it",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 462.996,
+      "endSec": 475.69599999999997,
+      "text": "it was it marries the two you know a creative and a technical side that I really enjoy it's not purely technical it's not purely artistic it is a real mix of both and that's just a really a place that my kind of brain is happy to sit",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 475.69599999999997,
+      "endSec": 480.096,
+      "text": "Yeah in um you know I'm not in either camp completely I'm down the middle and that's where I find joy",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 480.724,
+      "endSec": 488.37399999999997,
+      "text": "I love that. So on that note, how did you get started? What kind of drew you to it? What was your first mix sound like?",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 488.724,
+      "endSec": 509.024,
+      "text": "oh okay well my first mix is terrible absolutely terrible and as everyone should be i'd be surprised if anyone um mixes something incredible from the outset but um i'm like a lot of mix engineers and a lot of engineers in general producers started doing the whole band thing when you're younger you know you pick up a guitar in your teen years start a band and think this is going to be awesome i'm going to be a rock star",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 509.204,
+      "endSec": 509.204,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 509.204,
+      "endSec": 509.204,
+      "text": "um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 509.204,
+      "endSec": 509.454,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 509.454,
+      "endSec": 523.354,
+      "text": "and then you got to figure out a way to get your music out there so I started learning how to record at home had a really crappy old computer in a shed and I had my mum's old hi-fi speakers which are still got as speaker stands today that they're not plugged in",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 524.084,
+      "endSec": 549.834,
+      "text": "But those are my kind of speakers to learn on and you know everything was awful It sounded rubbish But just the joy of being able to have an idea in my head and play it and put it down and create something was really really cool to me And I think through that process I kind of enjoyed the whole recording side the whole trying to do producing and stuff I went to university for music production at Leeds Met in in England and it was a very broad very broad course So we did lots of different things like",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 550.132,
+      "endSec": 556.5319999999999,
+      "text": "production mixing recording Oh, awesome. there was other things like composing you know for film and things like that",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 557.044,
+      "endSec": 585.544,
+      "text": "it was very broad and I kind of left feeling like what the hell do I want to do I was no yeah I had even less idea going into you know leaving university than I did going in um I ended up getting an internship at a recording studio in London called the church studios which is Paul Leppworth's um studio he's you know recorded Adele and amazing other bands um and artists and that was amazing for me I was in there for two months basically every day unpaid but I was doing 10-12 hour days and I was like this is the coolest thing ever",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 585.492,
+      "endSec": 592.842,
+      "text": "ever for the first couple of weeks um Mm and -hmm. then after about two months of doing that i was like how do these guys you know do this job day",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 592.842,
+      "endSec": 609.864,
+      "text": "Yeah. in day out 12 hour days all the time don't kind of see their family don't see their friends that much and that kind of got me thinking like is this the route i want to go down um i don't know if it's a self-awareness thing i had or a kind of I don't know I just felt like I wanted more from life than just it to be my career I",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 609.864,
+      "endSec": 631.614,
+      "text": "Yeah. wanted to have a balance I wanted to think about the future and you know family and all that kind of stuff and so that's why I kind of started digging into mixing it's the thing I was I thought I was worse at as well at the time so I really invested in you know education and improving as a mix engineer and I grew to love it and I was like actually this is something I could do on my own time in the comfort of my own home you know still make music still be creative",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 631.892,
+      "endSec": 658.8480000000001,
+      "text": "but doing it how I want and not really having to deal with the kind of um social side of having people in the studio having to you know cater to other people's needs i could work by myself send it off to somebody get all the notes and then work on it again you know and that kind of again i think that's why it really resonates with me that just i could be a bit of a hermit with it get on with it but still be creative and then collaborate virtually so yeah that's kind of a long way long-winded way to say that's kind of how i ended up yeah being a mix engineer",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 659.048,
+      "endSec": 664.898,
+      "text": "I like it. I think that's really instructive. I mean, a lot of people when they find their ultimate.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 664.852,
+      "endSec": 687.202,
+      "text": "ultimately like eventual career yeah they've they've tried a lot of different things especially in music because there's there's so many different hats you can wear and that's like my one of my buddies became a tour manager and it's because he was an artist and then he didn't really like the studio but he loved being on the road but he was a little bit more organized and didn't really like partying it's like boom you're a tour tour manager that's your that's your lane um and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 687.202,
+      "endSec": 693.452,
+      "text": "Yeah, like on on my end i actually didn't love like always being on the road's for the same reasons i was like well",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 693.556,
+      "endSec": 699.9060000000001,
+      "text": "call okay i'm gonna miss another holiday with my family and it's like is this gonna be the rest of my life is like every",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 699.9060000000001,
+      "endSec": 700.356,
+      "text": "Yeah,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 700.356,
+      "endSec": 704.7560000000001,
+      "text": "single important event i'm just gonna be gone on the road um at",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 704.7560000000001,
+      "endSec": 704.806,
+      "text": "yeah,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 704.806,
+      "endSec": 712.7560000000001,
+      "text": "a hotel bar you know um it's and i'm sure it would be very different if i was playing my own music but like playing other people's music you know um still",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 712.7560000000001,
+      "endSec": 712.856,
+      "text": "of",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 712.856,
+      "endSec": 713.2560000000001,
+      "text": "fun but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 713.2560000000001,
+      "endSec": 713.356,
+      "text": "course.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 713.356,
+      "endSec": 722.206,
+      "text": "but anyway like like what you're saying mixing is a really unique blend of yeah you fill yourself up creatively but you also are able to set your own",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 722.068,
+      "endSec": 737.3679999999999,
+      "text": "your own hours. You can set, Yeah. you can temper your own creative inputs and outputs in really cool ways. But it's very difficult. And so that's kind of the challenge. I'd love to dig into a few parts of kind of that journey before we go deeper",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 737.3679999999999,
+      "endSec": 746.912,
+      "text": "Yeah. into mixing. Being an intern. I know that a lot of people like I see it on the audio engineer subreddit and stuff like that. They think like, okay, that's my path. I",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 746.912,
+      "endSec": 753.8620000000001,
+      "text": "Yeah. go, I get an internship with a big name, you know, and they're a big artist, and then it advances.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 755.54,
+      "endSec": 766.39,
+      "text": "could you could you spread a little bit of like what that really looks like what is your what is your day like obviously the long hours but it's so easy to be like i can handle long hours i'm in my 20s like whatever you know yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 766.39,
+      "endSec": 783.2860000000001,
+      "text": "yeah yeah it's so true i think a lot of people myself included thought this is the way you do it and that and it was the way you did it for decades it was you go to the studio you become a t-boy and you stay there for a couple years and then if you're lucky you get to engine you know assistant engineer because some guy didn't show up that of that day and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 783.2860000000001,
+      "endSec": 789.336,
+      "text": "Yeah. if you're lucky you did a good job and it was that whole thing that we'd all heard before so i was like this is what i need to do um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 789.972,
+      "endSec": 815.172,
+      "text": "left university managed to get that internship and I think I was only meant to be there for a week or two and obviously in a studio that amazing and with a producer that amazing I was like can I just stay and I just said at the end of each week can I come back next week and they were like yeah sure because they weren't paying me and I was just another guy you know to help out and do things and on the weekends I was working in a pub as well so I was doing 10 hour days Saturday Sunday you know just to get the money",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 815.172,
+      "endSec": 822.74,
+      "text": "Right. um but yeah the non-glamorous side of it was Yeah. i was living in west london it took an hour and a half to get to the studio every day um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 822.74,
+      "endSec": 842.44,
+      "text": "Wow. it took an hour and a half to get back and i i had to leave the studio at like nine ten o'clock if i wanted to get the last tube home um to get home in time and one time i was like sod it i'm going to stay around um because it was a big session i was like i'm going to stay around and just show my face and do whatever i can and then i end up leaving at midnight having to get",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 842.644,
+      "endSec": 864.344,
+      "text": "two night buses to get back home it was like a three hour journey Oh my gosh. fell asleep fell asleep on one bus and missed my connecting one and you know so that's that's all the kind of stuff you have to think about on the outside of the studio um inside it was just a lot of standing around just waiting to be helpful you know not being in the way not kind of",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 865.204,
+      "endSec": 879.2539999999999,
+      "text": "I was basically just silent the whole time unless somebody asked for an opinion or they needed help doing something or they needed coffees or food or whatever I was that guy it was like cool it's lunchtime it's going to go what do you want you know from the shop and I'd go or what do you want from a sandwich place and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 879.2539999999999,
+      "endSec": 892.3259999999999,
+      "text": "Yeah. that was essentially what it was but in that process obviously I got to be in the room experience how these people worked and kind of peer over the shoulder of the engineers he's tweaking this massive 84 channel Neve console and just you know I was drooping over all the gear yeah um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 892.3259999999999,
+      "endSec": 913.478,
+      "text": "Yeah. but yeah it wasn't as glamorous as i think a lot of people hope it kind of is in studios and i'd say you know even for seasoned engineers it's not glamorous like we say it's 10 hour 12 hour days you don't stop until the artist is really happy um you know you're not on the kind of clock watching oh it's it's eight o'clock we'll go home now it was like until the song's done you're all there",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 913.478,
+      "endSec": 930.04,
+      "text": "Mm really um hmm. Mm and hmm. yeah it was just that whole side of it it was exciting and being there but after a couple of weeks i was like i'm drained and it's just i don't see myself doing this as a as a future career i really think you have to be a certain type of person to commit to that lifestyle",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 930.04,
+      "endSec": 939.89,
+      "text": "Yeah, and for sure. you have to really really want it and you have to really really love it much like touring musicians have to love what they do and you can't half arse that you can't half arse the studio life as well",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 940.04,
+      "endSec": 940.6899999999999,
+      "text": "I like that.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 940.89,
+      "endSec": 949.7959999999999,
+      "text": "In terms of how you give an opinion in that kind of stakes, how do you go about like, they turn to you and go, what do you think of the reverb? like how",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 949.7959999999999,
+      "endSec": 949.9459999999999,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 949.9459999999999,
+      "endSec": 956.496,
+      "text": "do you navigate that because i feel like some some young guns would just be like it's crap like throw on a plate like you got to do this how do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 956.496,
+      "endSec": 956.646,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 956.646,
+      "endSec": 960.4459999999999,
+      "text": "you subtly give the opinions so you stay in the studio and get called back the next day cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 960.4459999999999,
+      "endSec": 980.632,
+      "text": "i'm probably the complete opposite of that i'm far too diplomatic and nice and i'm like oh yeah sounds great cool done and just not not wanting to piss anyone off not wanting to step on any toes um and again i think that's probably why i quite like working in solitude and having you know my own time to work on things and if I need to express an idea or an issue with somebody I've got time to type it up or",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 980.632,
+      "endSec": 1002.632,
+      "text": "Hmm. or leave a voice note or something it's not a face-to-face interaction I've always been kind of um against yeah I'm not very assertive so putting myself out there and giving my opinion I didn't always find too easy you know um so yeah if it was ever something like yeah what do you think of that I was like yeah cool sounds great you're the expert I'm the lowly tea boy um whereas you're right I think other people on the other hand would be more",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1002.708,
+      "endSec": 1016.2579999999999,
+      "text": "or you know I want to show them I know Yes. what I'm talking about I want to show them that I'm amazing at this and then you could easily step on some toes piss the wrong person off and not be invited back so it's a really really hard gig to balance and get right yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1016.2579999999999,
+      "endSec": 1026.898,
+      "text": "Yeah. Especially with distress. I can only imagine just like. it's like you you you have to go back to the studio the next night after falling asleep on your night bus and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1026.898,
+      "endSec": 1030.848,
+      "text": "yeah uh and then like something goes wrong and you gotta stay you gotta stay yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1030.848,
+      "endSec": 1049.0993349999999,
+      "text": "completely exactly you got to stay calm and it's and it's always going to be the lowest person's fault as well in the studio like that again it seems to be the kind of ethos and mentality that people have like whoever was the lowest person and if they had an involvement it's their fault it's never going to be the top dog um and you know rightly or wrongly that is how it is",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1049.425335,
+      "endSec": 1057.2753349999998,
+      "text": "So yeah, you have to have a kind of a fortitude and an attitude of being like I'm in this for the long haul and if I eat enough shit then I'm going to get where I",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1057.2753349999998,
+      "endSec": 1057.425335,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1057.425335,
+      "endSec": 1057.825335,
+      "text": "want to be",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1057.825335,
+      "endSec": 1058.7753349999998,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1058.7753349999998,
+      "endSec": 1063.125335,
+      "text": "So yeah I think that's the kind of that's the kind of person you have to be if you want to stick that out",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1063.825335,
+      "endSec": 1072.829335,
+      "text": "like it I mean the the it's so weird hearing these stories because it feels like almost a bit of the 70s and 80s is still like in this little bubble that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1072.829335,
+      "endSec": 1073.1293349999999,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1073.1293349999999,
+      "endSec": 1086.979335,
+      "text": "it doesn't really exist that much in the music industry like most of us are recording ourselves at home or have homies and it's like the totally different vibe than that but then there's still this little bubble in the middle it feels like a time capsule it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1086.979335,
+      "endSec": 1087.3793349999999,
+      "text": "that's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1087.3793349999999,
+      "endSec": 1087.6293349999999,
+      "text": "wild yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1087.6293349999999,
+      "endSec": 1107.231335,
+      "text": "exactly what it's like it is just this old the old guard kind of way and as much as people are doing different things and making amazing music now in our respective home studios and things like that you can do amazing things there's still that studio um etiquette and vibe that people want and i think labels assume is what is needed to make an album amazing um and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1107.231335,
+      "endSec": 1108.031335,
+      "text": "And what makes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1108.031335,
+      "endSec": 1108.131335,
+      "text": "as",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1108.131335,
+      "endSec": 1108.8313349999999,
+      "text": "them different?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1109.425335,
+      "endSec": 1135.675335,
+      "text": "Yeah, we're not a home studio thing. yeah We've got the ADA channel Neve. exactly like this is how you do it and this is you know this is the only way to make a record and I don't want to make it sound like the guys at the studio were amazing Paulette Wolf is amazing like all of that was they were great but the whole just I think it's the same in any studio you go to that is the expectation that you do these long hours you work as hard as you can and like you take as little you know take as little breaks as you kind of you",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1135.5053349999998,
+      "endSec": 1160.805335,
+      "text": "can um but yeah it's it's definitely a different way and i'm so glad that there is the opportunity for musicians and artists to make in home studios and i mean you're probably the same when we first started out in or you know recording audio at home and stuff the the quality of equipment wasn't there and it was just that is a lot different now the kind of apollos that you can get the microphones you get are incredible and that's all you need at home now to make a good record",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1160.9553349999999,
+      "endSec": 1162.105335,
+      "text": "Totally. It was like around.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1163.057335,
+      "endSec": 1168.9073349999999,
+      "text": "2014 2015 where i started to start being like oh okay this sounds good now like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1168.9073349999999,
+      "endSec": 1169.4073349999999,
+      "text": "Yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1169.4073349999999,
+      "endSec": 1172.757335,
+      "text": "where it's you know i got sound toys you know Yeah, something somewhere",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1172.757335,
+      "endSec": 1172.9073349999999,
+      "text": "yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1172.9073349999999,
+      "endSec": 1184.4073349999999,
+      "text": "right around there it's like oh okay like i can saturate things and it like sounds like i'm running it into gear it's like all right and now we have a million tools but like it was it hasn't been that long",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1185.073335,
+      "endSec": 1188.5233349999999,
+      "text": "no that's no true yep actually it really hasn't and everything's getting cheaper and better and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1188.5233349999999,
+      "endSec": 1202.5233349999999,
+      "text": "totally yes the knowledge is out there now as well like 20 20 years ago you had to dive into like you say the forums and stuff and you'd get some crusty old guy yeah be like oh this is the only way that you can record an acoustic guitar and you're like oh crap okay i've",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1202.5233349999999,
+      "endSec": 1205.173335,
+      "text": "gotta got to get a listen new 87 to him no yeah yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1205.173335,
+      "endSec": 1214.817335,
+      "text": "there is so much crap on gear sluts of just um just yeah just nonsense but said so confidently and then a whole bunch of other posters that are all backing it up like i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1214.817335,
+      "endSec": 1214.9173349999999,
+      "text": "Yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1214.9173349999999,
+      "endSec": 1220.817335,
+      "text": "guess i have to buy that really expensive neumann microphone otherwise it's impossible to record vocals",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1221.367335,
+      "endSec": 1249.969335,
+      "text": "Yeah, they can't all be wrong, surely. So that must be the way to do it. Yeah. exactly it's on weird little hive mind but yeah i'm with you um I also want to ask, did some of that in-person studio experience, and also this would probably apply to your schooling, but help you with digitally modeled versions of the same gear, like getting on a Neve console or seeing the way that they were manipulating that or outboard gear or whatever, and then you see the virtual version,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1250.1193349999999,
+      "endSec": 1269.757335,
+      "text": "does that pay dividends? I think it did in a way. I saw again how... how high level the high level productions were made and it was with a lot of expensive outboard gear and a lot of cool stuff interestingly because of the way the church studio is set up the Neve console is in the live room it's like one big",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1269.757335,
+      "endSec": 1272.107335,
+      "text": "Whoa, room and they I have didn't it know that. yeah Oh wait, and they've no, got",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1272.107335,
+      "endSec": 1282.807335,
+      "text": "I've seen pictures of this. I have. yeah you would have seen yeah and so they've got the cloud above the Neve console to kind of contain it but a lot of the time the engineer will be on headphones and he would actually pull up the UAD",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1283.185335,
+      "endSec": 1299.535335,
+      "text": "um neve channel strip tweak it and headphones whilst they're playing and then apply it to the console after the fact so um it was a very cool way of seeing them utilize both both kind of um you know modeled and actual analog gear yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1299.535335,
+      "endSec": 1304.0233349999999,
+      "text": "That's so cool. Yeah, I'm looking at the pictures. I have seen this before yeah it's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1304.0233349999999,
+      "endSec": 1329.473335,
+      "text": "That's a really an incredible cool point, yeah. place and they've got below so that's on the second floor um below that they've got an ssl room with um i can't remember which model is but they've got the the osbergers speakers as well and it's and it's a much more modern kind of mixing room so they had the best of both worlds they had this really incredible space where you could record and you know everyone's in the same room together and it's a real vibe and then they had the more cleaner sterile",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1329.681335,
+      "endSec": 1339.031335,
+      "text": "more up-to-date kind of studio below so it kind of catered for every um every artist that came through but yeah it was cool to see them just how they would use the gear in",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1339.031335,
+      "endSec": 1353.945335,
+      "text": "Yeah. in the in their space I think around that time though is also where I've kind of swore off ever getting into outboard gear because I saw I was a guy taking recall notes you know and taking all the photos and helping them catalogue it all and i",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1353.945335,
+      "endSec": 1358.395335,
+      "text": "Wait, was like man what yeah is that? Just in case somebody that might pass by somebody they're like what is recall now?",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1358.995335,
+      "endSec": 1378.645335,
+      "text": "so when you're recording in a session you've got all your outboard gear you're setting everything up putting all the settings how you like and you record and i'll mix or whatever it's doing at the end of the day after the artist leaves you need to take a record of where all the settings were on that piece of gear because you might not be coming back in that studio tomorrow it might be somebody else who comes twiddles and changes everything again",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1379.057335,
+      "endSec": 1405.7073349999998,
+      "text": "so everything needs to be documented and captured so that when they come back to record or mix again in the same space they can set everything exactly how they had it before which is such a long-winded process and a very difficult thing you know a lot of the gear didn't have indented knobs so it was a real guessing game as to where you know you put your mark and stuff and that's kind of where I got the idea I just want to be in the box I don't want to faff around",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1405.8413349999998,
+      "endSec": 1433.0913349999998,
+      "text": "and ever you know we we always hear again on the forums like oh you need the gear you need the outboard stuff to do great mixes and especially this is what was being kind of pushed 15 20 years ago um whereas now you know you've got big mixers like Andrew Sheps who's one of my my mixing idols he's just in the box on a pair of headphones you know and he makes amazing mixes so it's it's all about the knowledge not the gear but knowing how to use the gear and what is appropriate for different sound sources is a massive",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1432.977335,
+      "endSec": 1444.1773349999999,
+      "text": "massive part of being a mixed engineer and I think definitely seeing different tools being used in that aspect in a live situation did help me kind of internalize that and understand it a bit better.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1444.689335,
+      "endSec": 1466.3893349999998,
+      "text": "What's good, guys? Scoobert Doobert here for the Love Music More podcast, and I want to let you in on a little secret. One of my favorite new things, Minuendo lossless earplugs. So these are really, really, really cool. I've got two of them here. It comes in this awesome sweet box, but it comes with a bunch of little goodies like carrying case, tether, cleaning tools.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.3893349999998,
+      "endSec": 1486.9542554819275,
+      "text": "But the real tech is in these little tiny lossless earplugs. My favorite thing about it is, one, you can swap out any of the included tips. So depending on the size of your ear canal, we're all built different. You can get a nice, comfortable fit. But there's also this little lever on these adjustable versions that can go from 7 to 25 decibels of cutting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1486.9542554819275,
+      "endSec": 1499.945335,
+      "text": "So depending on if you're listening to new metal or jazz, you can just hit the little lever and adjust in real time. And I think that's really, really cool. You know, for the longest time, I was listening in those awful foam earplugs, and it makes the music sound like that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1500.049335,
+      "endSec": 1525.549335,
+      "text": "it just cuts off all of those high frequencies um and so i was always tempted to sneak them out a little bit oh it's my favorite song no earplugs and you get hearing damage you have tinnitus after the show and then you come back you want to work in the studio and guess what your ears aren't right and that's why i love minuendo because you can just pop these in and have full full full fidelity with these lossless earplugs they're two different versions one is adjustable with the little lever and then this one is fixed",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1525.809335,
+      "endSec": 1538.1593349999998,
+      "text": "That's 17 decibels. So check out minuendo.com where you can search them on Amazon and find minnuendo earplugs today. Get cracking.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1539.559335,
+      "endSec": 1550.797335,
+      "text": "I love that. Great answer. Yeah. And it is a. it is hilarious especially with because you don't people just think oh okay like i used one thing and i set mine up like a guitar amp and you go yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1550.797335,
+      "endSec": 1563.547335,
+      "text": "Yeah, take a picture of the guitar amp and that's done it's like in the studio sometimes you route this thing into that thing into that thing into that thing and you got to keep track of this like permutation of this beast that you recreate because you have these patch bays and you",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1563.547335,
+      "endSec": 1565.997335,
+      "text": "yeah, plug all of it needs to be noted down. Yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1567.057335,
+      "endSec": 1567.107335,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1567.107335,
+      "endSec": 1567.357335,
+      "text": "Yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1567.357335,
+      "endSec": 1579.257335,
+      "text": "and I've been to the Audio Engineering Society show in New York a couple times, and to try to solve that problem, they have these digitally controlled outboard gear where you can press a button.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1579.9853349999998,
+      "endSec": 1588.1853350000001,
+      "text": "yeah it just all the knobs but it also that also kind of feels like a little bit like a solution running after a problem where it's like why just do you really need to",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1588.1853350000001,
+      "endSec": 1606.585335,
+      "text": "yeah that literally that was my that was the final nail in the coffin for me as i i a few years ago i think it's probably about five years ago i was like oh maybe i should get like an outboard compressor for my mix bus that'd be really cool and i was like oh yeah but then you're gonna have to recall it every time you want to pull up a mix i was like okay maybe i'll get one of those ones that's digitally controlled by a plug-in",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1606.481335,
+      "endSec": 1610.431335,
+      "text": "plugin so you know i'll do that i'll route the audio out and i was like but then i'm just tweaking a",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1610.431335,
+      "endSec": 1627.941335,
+      "text": "Totally! plugin like so what's the point in having the box that costs two grand and and i think that was really where i just went that's it i like i don't want outboard gear because if the thing if the thing doesn't the box does something slightly different Is it better is or is it just slightly different",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1627.941335,
+      "endSec": 1640.671335,
+      "text": "Mm in -hmm. my opinion is probably just slightly different others may disagree and think that they need the Apple gear to get their sound and that's fine I'm not here to argue their case but for me I can get the sound I'm looking for completely in the box.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1640.721335,
+      "endSec": 1655.271335,
+      "text": "Yes. I've got a really well kind of thought out template that I've been developing for years with certain choice pieces of plugins and things in certain places. So I know if I want a sound, I can reach for a certain plugin or a certain fader and push it up and it will do that for me.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1655.271335,
+      "endSec": 1665.021335,
+      "text": "Much like old studios were set up with tons of outboard gear and they would have things already patched in ready to go when they're mixing. I've kind of adopted that, but just strictly with plugins.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1665.425335,
+      "endSec": 1691.925335,
+      "text": "awesome i'd love to dig into that and on that point though with the with guitar my primary instrument um i've like i can spend a million dollars on pedals and i like pedals and i sometimes buy pedals and a million dollars on amps and i like amps and i have an amp but it's like if i buy stuff that's in the box i can use it on anything easily and having a guitar pedal and patching into that's fine it's i do that sometimes but it's like if i just get a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1692.5613349999999,
+      "endSec": 1697.261335,
+      "text": "Cool bit of software it can translate across everything I do and Yeah, you it's flexible",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1697.261335,
+      "endSec": 1702.6113349999998,
+      "text": "can use it multiple times, whereas I use Distressors all the time in my mixing. Cool",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1702.6113349999998,
+      "endSec": 1709.6993349999998,
+      "text": "I don't know how much they cost, but if I was to have a wall I need probably about... 10 20 to stressors in",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1709.6993349999998,
+      "endSec": 1730.549335,
+      "text": "Yes, one studio to to do what i do in the box and it's the same for you with your guitar pedals like okay i could buy that one pedal but i could only use it once on this one audio i can't use it across my mixer on these 10 different things so yeah it's a convenience thing at this point the sound doesn't matter anymore that or the sound quality is isn't an issue you know um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1730.549335,
+      "endSec": 1738.931335,
+      "text": "it's come every up to par, exactly yeah. it's come up to par now so um Yeah, I think for ease of use and recallability and just I can switch from one project to the next.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1738.931335,
+      "endSec": 1745.8313349999999,
+      "text": "Mm-hmm. I can work for an hour, I think, all right, I'm losing this or I'm kind of not vibing with this, switch to another project and it takes me two minutes for",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1745.8313349999999,
+      "endSec": 1761.031335,
+      "text": "Yes. my computer to load, you know, that's it. And think about the value that you're getting from that, being able to put that down, pick this up, pick that back up, that already, that jump in audio quality rather than I have to grind it out and get to the end because I don't want to have to.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1761.201335,
+      "endSec": 1761.501335,
+      "text": "patch",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1761.501335,
+      "endSec": 1761.801335,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1761.801335,
+      "endSec": 1769.451335,
+      "text": "everything again that that already is going to sound better than the outboard gear just the the human mental shift yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1769.451335,
+      "endSec": 1786.901335,
+      "text": "exactly and you can be in that be in the right creative space and then when it when you feel like you're losing it you can stop and you can come back to it again when you feel like you're in the right creative space like you're saying otherwise we'll be having to force ourselves to finish the mix no matter what because i'm gonna have to recall this gear anyway so um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1787.249335,
+      "endSec": 1801.199335,
+      "text": "yeah it's just it's just a great time to be a mix engineer or just somebody creating music themselves in a home studio the quality of gear that's available in plug-in form is amazing so just it's it's not a barrier anymore to entry",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1801.799335,
+      "endSec": 1812.049335,
+      "text": "I'd love to talk about templating and kind of the way that you're applying some of those classic studio techniques to the way that you build your sessions. First of all, what DAW do you prefer to mix in?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1812.6573349999999,
+      "endSec": 1818.6573349999999,
+      "text": "so i'm in logic um and i've always been in logic i Nice. think i started in cubase le that was the free thing i had in my old you",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1818.6573349999999,
+      "endSec": 1829.557335,
+      "text": "Yeah. know windows computer but as soon as when i went to university got a macbook pro got logic and i've been on it ever since um so yeah i've used studio one i've started dabbling with that a little bit more recently um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1829.557335,
+      "endSec": 1839.959335,
+      "text": "Cracking mix. which is cool it's got some cool um you know what you call it um quirks to it things that are quite helpful for mixing but yeah logic is like um it's like an extension of me at this point",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1839.959335,
+      "endSec": 1840.1093349999999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1840.1093349999999,
+      "endSec": 1840.809335,
+      "text": "so yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1841.059335,
+      "endSec": 1850.2593349999997,
+      "text": "I love that. In terms of the way that you kind of set up the session, has this been over time your template? Has this been over time you're adding things and kind of perfecting it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1850.993335,
+      "endSec": 1861.843335,
+      "text": "yeah definitely it's been something that again i don't know when i first made a template it's probably like five or six years ago i made my first one um and i've just been tweaking it ever since it's like as i learn new new",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1861.843335,
+      "endSec": 1862.243335,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1862.243335,
+      "endSec": 1869.843335,
+      "text": "skills new tools come out i try things and if i find myself doing something mix after mix i'm like well i should just put this in my template then",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1869.843335,
+      "endSec": 1883.8713349999998,
+      "text": "Yeah. so i'll note of things as i go um or a mental note just being like i really liked how that sounded and i could just copy it from a project where it sounded great you know copy it straight in so all the settings are there everything's how it was on that as a good starting point",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1885.073335,
+      "endSec": 1911.573335,
+      "text": "but yeah it's just been iterations um as i go and it's every month now i kind of update it or change it so i've kind of got it as a year i do the year then the month as as the kind of numbers and so i've got it all in a in an order and so whatever mix i'm working on i'll just open up my template drag and drop the files in and i don't have any processing on individual channels but i do have a lot of busing and that's how i kind of route things and there's plugins on the buses so i get that kind of",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1911.6973349999998,
+      "endSec": 1922.9473349999998,
+      "text": "analog tape saturation things from certain plugins at certain points I've also got a lot of parallel channels because I like doing parallel processing as well but yeah there's not it's not a cookie cutter kind of template",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1922.9473349999998,
+      "endSec": 1940.725335,
+      "text": "Yeah. where I put audio in and it sounds amazing or I'm just doing the same processing as the last song it's just a starting point for me so I don't have to go through the whole arduous process of making aux tracks and routing audio in certain places I just drag the tracks where they need to be everything's good to go And so I can just get down to mixing as quick as possible.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1940.875335,
+      "endSec": 1962.7753349999998,
+      "text": "I like it. So let's take, for example, just a standard arranging. You got bass, drums, synth, guitars, vocals. How are you organizing them? How is some of this stuff flowing, parallel processing? And could you give any tips to say somebody that's like, I've been mixing from scratch every time I want to build a template. Like, where do I even begin?",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1963.377335,
+      "endSec": 1986.0273349999998,
+      "text": "yeah that's a really good question i think for me i've again coming from that um working in the studio for a little bit and seeing how they set things up it was always drums drums on the left so in a door drums on the top drums bass i do drums bass sorry drums percussion bass keys acoustic guitars electric guitar synths strings and then vocals then backing vocals so",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 1986.0273349999998,
+      "endSec": 2008.305335,
+      "text": "Yep. it all feeds down um and then i basically have all of those individual instrument groups going through their own bus there's a drum bus there's a percussion bus a bass bus etc um i don't typically do much processing or eqing on the bus it's normally on the individual track when i get to it but the bus is there in case i'm doing you know i just need it and it's just it's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2008.305335,
+      "endSec": 2019.533335,
+      "text": "Yeah. a way to collect audio on the way to the mix bus for me um then either way i've got it set up i've kind of had a hybridized session from um what's his name michael brower who's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2019.533335,
+      "endSec": 2019.633335,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2019.633335,
+      "endSec": 2023.683335,
+      "text": "the guy who makes like coldplay and things like that his his whole browerized thing",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2023.683335,
+      "endSec": 2036.259335,
+      "text": "Browerize. where he has yeah he had the three four different buses um and i like that kind of idea so i've got an all rhythm bus which takes my drums and my bass through them Then I've got all music, which is everything that isn't drums, bass and vocals.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2037.059335,
+      "endSec": 2043.1593349999998,
+      "text": "I've got an all vocals, which takes the main vocal and the backing vocal through there. And then I've got all effects. And",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2043.1593349999998,
+      "endSec": 2066.675335,
+      "text": "All so effects. all Okay. four of those then Yes. feed into the mix bus. And that's where everything ends up going out. The reason I do that is just because on those all buses, as I call them, so the all rhythm, all music, all vocals, I can do kind of saturation or... you know console emulation things on there and it just gives a nice separation between certain elements I",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2066.675335,
+      "endSec": 2079.925335,
+      "text": "Yes. can do that further down the chain you know on the individual buses as well but I like to do them up there and it's also I mean it's getting a bit in the weeds I also have a sidechain thing with soothe on the all music bus so",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2076.7986699999997,
+      "endSec": 2084.4326699999997,
+      "text": "side chain thing with soothe on the all music bus so i put soup on my all music bus i side chain it to the lead vocal and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2084.4326699999997,
+      "endSec": 2084.88267,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2084.88267,
+      "endSec": 2106.03267,
+      "text": "so every time the lead vocal sings it's ducking the frequencies of the vocals out of the music bus so essentially it's kind of creating space for the vocal to sit on top of the music um and that's just something i've been doing recently which i love and that happens on like all mixes it's just in from the get-go so i always kind of hear it um but yeah that's generally how mine's set up and then within",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2106.5666699999997,
+      "endSec": 2128.1466699999996,
+      "text": "each of those i kind of have different parallel chains so in my drums i've got three or four different parallel compressors and distortions and and reverbs so i can kind of blend them in as i want same with the bass i've got parallel distortion and a parallel chorus for some widening and then the vocals i've got parallel distortion parallel compression and parallel widening as well Nice.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2128.1466699999996,
+      "endSec": 2131.46667,
+      "text": "um so again it's just on a fader down here i can push it up",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2131.46667,
+      "endSec": 2131.61667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2131.61667,
+      "endSec": 2135.78867,
+      "text": "and get it how i want and and move on um so hopefully that wasn't too",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2135.78867,
+      "endSec": 2136.03867,
+      "text": "no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2136.03867,
+      "endSec": 2137.28867,
+      "text": "much informational points but yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2137.28867,
+      "endSec": 2158.78867,
+      "text": "yeah i think that's i think that's really good and it's i i like the way that you broke it down in terms of just organizational structure because i think you know even if a listener is not a mix engineer i think that just being able to demystify some of this and then also just think through like logically like what are you doing and how are you thinking about the music helps the producer helps the musician helps the mastering engineer where it's like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2159.39867,
+      "endSec": 2163.0486699999997,
+      "text": "I am thinking of it really in those four tracks. That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2163.0486699999997,
+      "endSec": 2163.2986699999997,
+      "text": "Yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2163.2986699999997,
+      "endSec": 2174.07467,
+      "text": "the highest level of... you know stuff that's going to make you dance the the music that the vocals are going to sit on the vocals themselves and then the ambience and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2174.07467,
+      "endSec": 2174.22467,
+      "text": "Yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2174.22467,
+      "endSec": 2193.21667,
+      "text": "the effects the effects one is interesting because i do i do basically everything but the effects one so i would love to talk to you about that see if you can convince me to on my next mix to break that out is what's what's the purpose of that one is that just is that like in the same way to be able to create that separation or be able to like create more width with their like less",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2193.21667,
+      "endSec": 2193.51667,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2193.51667,
+      "endSec": 2193.66667,
+      "text": "muddiness",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2193.66667,
+      "endSec": 2193.96667,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2193.96667,
+      "endSec": 2195.21667,
+      "text": "or something like that yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2195.21667,
+      "endSec": 2203.8166699999997,
+      "text": "definitely so at first it was purely because i didn't want this was my i don't have ocd but my kind of wanting things to be clean i didn't want everything",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2203.8166699999997,
+      "endSec": 2204.26667,
+      "text": "yeah i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2204.26667,
+      "endSec": 2209.66667,
+      "text": "to go to its own bus and then the effects to go straight to the mix bus i wanted it to have its own thing",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2209.66667,
+      "endSec": 2209.91667,
+      "text": "like it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2209.91667,
+      "endSec": 2220.24867,
+      "text": "as well but at that same point it's really handy to if a mix is feeling overly wet or overly ambient i can just pull that down a bit and it's like okay there's there's the space or",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2220.24867,
+      "endSec": 2220.49867,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2220.49867,
+      "endSec": 2221.34867,
+      "text": "i can push it up or",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2221.34867,
+      "endSec": 2221.9486699999998,
+      "text": "I like it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2221.9486699999998,
+      "endSec": 2227.09867,
+      "text": "i can do things like carve out some muddiness if it's kind of there's way too much going on",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2228.39067,
+      "endSec": 2245.04067,
+      "text": "So it's just a handy way of being able to first of all route audio to where it needs to go and it kind of my brain understands where things are going to. But yeah, you can absolutely process on that bus and dip out some mids if it's getting a bit muddy, add some stereo width on the highs if",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2245.04067,
+      "endSec": 2245.19067,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2245.19067,
+      "endSec": 2246.9906699999997,
+      "text": "you need to get a bit more shimmer, that kind of thing.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2246.9906699999997,
+      "endSec": 2247.09067,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2247.09067,
+      "endSec": 2249.2406699999997,
+      "text": "It's just I super handy to have that there.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2249.79067,
+      "endSec": 2250.89067,
+      "text": "like it. I think I've convinced.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2251.46267,
+      "endSec": 2252.06267,
+      "text": "Yeah, nice.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2252.06267,
+      "endSec": 2252.26267,
+      "text": "give",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2252.26267,
+      "endSec": 2255.26267,
+      "text": "Give it it a go. Give it a go and you'll let me know if it's helped you out.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2255.26267,
+      "endSec": 2271.21267,
+      "text": "oh well i like it um yeah and i think it's i think it's interesting to like so you know people that that mix with their effects just on the bus or whatever like a or just like on an individual track like a snare reverb um you can only go down to one percent",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2272.61467,
+      "endSec": 2272.61467,
+      "text": "Yeah,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2272.61467,
+      "endSec": 2282.46467,
+      "text": "With this, you can go below 1% because you just pull that fader down right to that sweet spot rather than being limited by however the plug-in company decided this was your minimum value.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2283.11067,
+      "endSec": 2311.2606699999997,
+      "text": "yeah definitely and it's and there's there's a time and a place to put effects on a track if that's so like if you got a fender roads or something and you want it to be really spacey and washed out maybe then put your reverb directly on that but if you want to give it a bit of ambience why not have i've got at this point i think there's like 10 different reverbs and delays ready to go um you know starting from like a really small slap up to a really long quarter note delay and then a similar thing with reverbs and then i've got",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2311.30267,
+      "endSec": 2314.50267,
+      "text": "same thing but just for vocals that's something I've started doing recently",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2314.50267,
+      "endSec": 2314.65267,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2314.65267,
+      "endSec": 2314.90267,
+      "text": "where",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2314.90267,
+      "endSec": 2315.05267,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2315.05267,
+      "endSec": 2337.7026699999997,
+      "text": "so because I want the vocals to have their own space and their own character and I don't want to accidentally change the reverb for the vocal and it's changing the guitar because I sent it to the same thing but just having them on faders as well I've got the fader bank in front of me and it's just so nice to be able to sit here without using the mouse and just sit and kind of close my eyes and push it up until it feels right and then being like",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2337.76667,
+      "endSec": 2345.36667,
+      "text": "okay there it is and then and then let go instead of kind of being like is it 18.5 or 18.6 like it doesn't matter yeah oh",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2345.36667,
+      "endSec": 2352.01667,
+      "text": "and that's such a good point too because like when yeah that there's this i mean i've got one too um you know one of the personas ones",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2352.01667,
+      "endSec": 2352.21667,
+      "text": "nice yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2352.21667,
+      "endSec": 2352.6666699999996,
+      "text": "just it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2352.6666699999996,
+      "endSec": 2352.71667,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2352.71667,
+      "endSec": 2364.7766699999997,
+      "text": "only a solo fader but like i i like it too because for the same reason um when you're looking at the numbers it starts getting in your head a little bit of like i can i hear the 0.2 It might",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2364.7766699999997,
+      "endSec": 2364.92667,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2364.92667,
+      "endSec": 2371.3766699999996,
+      "text": "be the right thing at the point too, but it's like, no, you're not supposed to even be thinking about that. That's part of the wisdom of the non-digital mixing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2371.82667,
+      "endSec": 2380.72667,
+      "text": "completely this is something i was having a conversation with a friend with about yesterday and um we're just saying obviously we've got great tools like um fab filter pro q3",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2380.72667,
+      "endSec": 2380.82667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2380.82667,
+      "endSec": 2409.95467,
+      "text": "and and things like that which are great and they have so much they serve such a great purpose but at the same time it can be quite you're looking at going oh should i really be pulling out 12 db at this frequency it's like if i shut my eyes and just did it that's where it would end up so like what does it matter what i'm looking at and what the number is one of my favorite sayings from andrew scheps is like all that matters is what comes out of the speakers it doesn't matter how you get there or what was the processing involved or what numbers it's like it's irrelevant it's just",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2410.3746699999997,
+      "endSec": 2417.07467,
+      "text": "does it sound good and we could so easily get caught in that trap of like well i've been told i shouldn't pull out more than five db you know",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2417.07467,
+      "endSec": 2417.1246699999997,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2417.1246699999997,
+      "endSec": 2441.15067,
+      "text": "any type of an eq or something and it's just like it's just nonsense um which is where things like the old graphic style eqs and new console things are just nice because you just the bands are already set for you so you go oh is it 330 or is it 450 or you know you just select it dip it out boost it up yeah cool that's where i want it and and kind of move on if you can save some mental bandwidth by just",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2441.15067,
+      "endSec": 2441.65067,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2441.65067,
+      "endSec": 2461.0506699999996,
+      "text": "making a decision and then moving on and you can always come back to it later because again that's the joys of working in the box and this stuff but um yeah trying to not be visual with things trying to just feel the music because it's an emotional thing and you know at the end of the day that's what we're here for we're not here to get the award for the correct number that we've compressed the vocal to um yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2461.0506699999996,
+      "endSec": 2461.50067,
+      "text": "And no one's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2461.50067,
+      "endSec": 2461.65067,
+      "text": "it",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2461.65067,
+      "endSec": 2461.7006699999997,
+      "text": "going to",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2461.7006699999997,
+      "endSec": 2461.8006699999996,
+      "text": "all sounds",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2461.8006699999996,
+      "endSec": 2461.90067,
+      "text": "know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2461.90067,
+      "endSec": 2462.60067,
+      "text": "music better",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2462.9506699999997,
+      "endSec": 2463.65067,
+      "text": "They'll never know.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2464.1986699999998,
+      "endSec": 2467.24867,
+      "text": "They'll never know. Yeah. Exactly. Doesn't matter. Doesn't matter.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2467.49867,
+      "endSec": 2482.4486699999998,
+      "text": "Yeah. And I really liked one of my things I loved coming up as a guitarist and then going into the audio is the way that guitar amps are for equalization is you got high, you got low, you got mid.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2482.89867,
+      "endSec": 2482.99867,
+      "text": "That's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2482.99867,
+      "endSec": 2483.49867,
+      "text": "There's not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2483.49867,
+      "endSec": 2483.59867,
+      "text": "it.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2483.59867,
+      "endSec": 2486.64867,
+      "text": "a lot going on. Does it need to be brighter? Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2487.46267,
+      "endSec": 2487.46267,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2487.46267,
+      "endSec": 2487.86267,
+      "text": "Is it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2487.86267,
+      "endSec": 2487.96267,
+      "text": "that's",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2487.96267,
+      "endSec": 2488.26267,
+      "text": "too much?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2488.26267,
+      "endSec": 2488.4126699999997,
+      "text": "it yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2488.4126699999997,
+      "endSec": 2501.76267,
+      "text": "Yes. Like it's just put yourself in that headspace, do that first, and then you can go in with the super surgical detailed digital tools and pull out that one little resonant frequency, you know, but yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2501.76267,
+      "endSec": 2502.4126699999997,
+      "text": "exactly yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2502.4126699999997,
+      "endSec": 2505.21267,
+      "text": "start like a stupid guitarist and just go, all right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2505.21267,
+      "endSec": 2516.3726699999997,
+      "text": "bright i want more brightness cool i want more bass cool and like there's a foolproof way of doing it and and that you step away from the whole technical you know a granular way",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2516.3726699999997,
+      "endSec": 2516.8726699999997,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2516.8726699999997,
+      "endSec": 2525.22267,
+      "text": "of looking at things and it is the broader picture the musical thing like do i need more presence in this vocal or this guitar turn the highs up then i do",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2525.22267,
+      "endSec": 2525.47267,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2525.47267,
+      "endSec": 2528.77267,
+      "text": "sounding a bit muddy turn the mids down just yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2529.1226699999997,
+      "endSec": 2550.46467,
+      "text": "exactly. On that point, I wanted to talk about kind of the educational content that you're trying to put out there for artists, for mixed engineers, what inspired you to do that? And kind of like, what is your goal spreading that education so that, you know, next generation and people that are coming up don't have to go through the gear slots difficulties",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2550.46467,
+      "endSec": 2550.96467,
+      "text": "Yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2550.96467,
+      "endSec": 2553.11467,
+      "text": "on the message boards that we did?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2553.6066699999997,
+      "endSec": 2557.15667,
+      "text": "Yeah, definitely. So it kind of was born of necessity. Again,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2557.15667,
+      "endSec": 2557.45667,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2557.45667,
+      "endSec": 2572.2406699999997,
+      "text": "when I first started mixing professionally, I wanted to attract the right audience and the right people. And I saw a lot of mix engineers making mixing content, thinking that that would attract the right kind of clients. whilst it can help you're you're basically more likely attracting other",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2572.2406699999997,
+      "endSec": 2597.04067,
+      "text": "Other mixing engineers engineers. to the content and so i was like i don't want to be another one of these guys who's just giving out mixing advice because there's a million of them out there far better than me what was what i didn't see happening much in the music space is people providing kind of motivation education for indie artists who are you're trying to make a career um out of this thing um whilst there are youtube channels that do it and other things i felt there was a gap for somebody like myself",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2597.06267,
+      "endSec": 2608.26267,
+      "text": "myself who's I'm not a coach I'm not a you know a manager or anything like that I'm a mix engineer And if I can help the artists that I work with make better music,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2608.36267,
+      "endSec": 2608.81267,
+      "text": "it'll Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2608.81267,
+      "endSec": 2609.6626699999997,
+      "text": "make my job easier.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2609.6626699999997,
+      "endSec": 2610.01267,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2610.01267,
+      "endSec": 2617.1626699999997,
+      "text": "The music will do better and go further. So that's kind of the idea of where it came from. And I've just actually fallen in love with the process of doing it,",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2617.1626699999997,
+      "endSec": 2617.26267,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2617.26267,
+      "endSec": 2630.49867,
+      "text": "the kind of feedback I get from people saying like, God, I've never thought of that. That's really helped me out with this song I was struggling on or I've never tried that technique, but I'll do it. And that really spurred me on to think. Yeah, we have this thing of the curse of knowledge where we",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2630.49867,
+      "endSec": 2631.04867,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2631.04867,
+      "endSec": 2635.89867,
+      "text": "know what we know and we forget that other people don't know what we know. It seems obvious to us, but there",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2635.89867,
+      "endSec": 2636.14867,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2636.14867,
+      "endSec": 2654.49867,
+      "text": "is so many people who have no idea about any of this stuff and I'd like to impart the knowledge that I've shared or learned over these years with them. And so that's kind of what I do Monday to Friday. I'll post every day on Instagram, whether it's a little tip or motivation or a story, something like that to kind of help people make better music essentially.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2655.01467,
+      "endSec": 2660.11467,
+      "text": "I like it. I love that. And I also like that idea of the cursive knowledge.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2661.26467,
+      "endSec": 2661.71467,
+      "text": "Yeah.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2662.36467,
+      "endSec": 2669.33067,
+      "text": "I feel like people that are bilingual. uh that really helps you get it because you're like oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2669.33067,
+      "endSec": 2669.48067,
+      "text": "yeah",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2669.48067,
+      "endSec": 2676.23067,
+      "text": "yeah i know this is the language and then you speak it another turns like i got nothing it's like oh right yeah okay we've got different we've got different bags that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2676.23067,
+      "endSec": 2677.4306699999997,
+      "text": "yeah that makes",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2677.4306699999997,
+      "endSec": 2677.63067,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2677.63067,
+      "endSec": 2684.1806699999997,
+      "text": "so much sense i'm unfortunately not bilingual but i can totally appreciate how that you it was it called it's the dunning-kruger effect i",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2684.1806699999997,
+      "endSec": 2684.33067,
+      "text": "think yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2684.33067,
+      "endSec": 2692.08067,
+      "text": "isn't it yeah so you yeah people who don't know anything think they know everything and as soon as you start learning more you're like oh god there's so much stuff i don't know",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2692.39067,
+      "endSec": 2692.44067,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2692.44067,
+      "endSec": 2703.69067,
+      "text": "um and so you know passing that knowledge on whatever it is it might seem stupid i i made a reel yesterday um was it yesterday or the day before about um putting a guitar into nashville tuning um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2703.69067,
+      "endSec": 2704.34067,
+      "text": "Cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2704.34067,
+      "endSec": 2718.99067,
+      "text": "you know the high strung thing i'd never done it before i've always wanted to do it and so i thought let me make a little reel about it i had i don't know 20 comments from people being like i've never heard this technique before this is incredible thank you so much and then i had 20 other people going yeah yeah it's nashville tuning we know",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2718.9506699999997,
+      "endSec": 2731.90067,
+      "text": "no no it's been around for decades um so it kind of perfectly encapsulates that gap of of you know what i'm trying to fill there's obviously there's people who are like yeah i know that already it's like cool i'm not i'm not doing it for you i'm doing it for these others",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2733.67067,
+      "endSec": 2749.9706699999997,
+      "text": "Sorry to interrupt this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go onto the podcast screen, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2749.9706699999997,
+      "endSec": 2760.07067,
+      "text": "You click on the dot, dot, dot on Spotify under there. It says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms and all this stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2760.07067,
+      "endSec": 2777.89267,
+      "text": "stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots and then a five star would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2778.14267,
+      "endSec": 2790.54267,
+      "text": "Yeah, Yeah I like that. It's good to shake them off to where it's like, yeah, like I get that, you know, it doesn't mean that everybody knows it. Maybe you don't learn. to learn something different seeing somebody re-approach a technique that you already know and you think you",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2790.54267,
+      "endSec": 2795.19267,
+      "text": "yeah know perfectly but it's like maybe you don't maybe there's yeah a gap in your knowledge too exactly",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2795.19267,
+      "endSec": 2812.2426699999996,
+      "text": "exactly so yeah more power to everyone just share what you know and you'll you'll help people and you'll you know foster a community of like-minded people and that's kind of in this very separated social media age where again we're on the other side of the atlantic but we're able to talk to each other that's great and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2812.2946699999998,
+      "endSec": 2822.09467,
+      "text": "and the more that we can do this and connect i think that the better the outcome for music and society in general will be um so that's kind of my what i'm trying to do in my little corner of the internet",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2822.24467,
+      "endSec": 2846.63667,
+      "text": "I love it. Love it. In terms of just feeling like. Because I know that you're all about creating emotive mixes for people. How do you, with all of this that we've talked about, all the different techniques, the focus on the artist, trying to coach up artists, how do you get to that end goal? And when do you know that you're like done when you've hit that point where it's like.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2846.63667,
+      "endSec": 2857.17467,
+      "text": "this mix is speaking to me um is it just a is it an intuition thing is it the artist is there some sort of teamwork like how do you how do you get to that point where like we've completed the journey",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2857.83067,
+      "endSec": 2884.1806699999997,
+      "text": "yeah that's a really good question and i think obviously with all this stuff it differs song to song artist to artist but for me as a mix engineer kind of like how we said at the beginning when something stops jumping out at me i kind of know the mix is finished but what i used to neglect for years was like the final stage which i do a lot now a hell of a lot of it is the final automation riding with my my faders here so the mix might be technically perfect and done like you",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2883.9746699999996,
+      "endSec": 2897.77467,
+      "text": "like things sound balanced things sound great but then i'll go through kind of track by track things that need it and i'll just push the fader ride it at certain points and pull it back at certain points and and that's where i feel like i'm able to get the emotion back into things and",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2897.77467,
+      "endSec": 2910.2246699999996,
+      "text": "Oh, the way i try and think about like i'm i've stopped being a technician and i start being an artist again at that point where i'm i'm playing the board you know i'm playing the music and just pushing and pulling and it's something again that the guys have",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2910.3746699999997,
+      "endSec": 2919.02467,
+      "text": "you know engineers have been doing for decades and they used to do on the on the old consoles and again we've got the ease of doing it now on these these fader banks that we've got um",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2919.68667,
+      "endSec": 2941.48667,
+      "text": "yeah that's how i really feel like i'm able to put my emotion and and put those scene changes in and really push and pull things at the right point um and it's something i encourage everyone to try and do i know it seems like such a oh it's another step i've got to do in the whole process but i think you take your mix from being good to great by doing that so that's kind of yeah how i push push the emotion into things",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2941.63667,
+      "endSec": 2946.13667,
+      "text": "I love that. And I have one last question for you. This is the question I like to ask every guest.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2946.15067,
+      "endSec": 2964.0506699999996,
+      "text": "guest to kind of close this out it's a big one so this show is called love music more the segment's called love music why and that's my question to you why do you keep doing it why do you love it what is it about this thing just from that super zoomed out perspective that continues to excite you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2964.9506699999997,
+      "endSec": 2985.7566699999998,
+      "text": "That is a great question. it's hard to pinpoint one thing exactly but i'm i'm just so excited to wake up every day and come in and do it there's you know i think we all have days where we feel a bit down or we're a little bit ill or you know and and maybe we're not working on the project that we particularly resonate with so much and that can happen but",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 2986.43867,
+      "endSec": 3013.63867,
+      "text": "99% of the time I wake up super excited to come in here um yeah I wake up and I'll make my coffee and I'll come straight into work I used to kind of when I worked in a in a school before years ago I used to wake up and read and just try and start my day as slow as possible um because I didn't want to get to work whereas now I'm like I want to dive in and get with it but again it's also just been something that's been with me um since I was a kid my dad was extremely he doesn't play any instruments but he just listens",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3013.60667,
+      "endSec": 3038.7566699999998,
+      "text": "since to the widest array of artists and musicians i've ever heard you know he loves everything um and he was constantly showing me things and my older brother as well was the same and he he played music and and so just it's something i've always loved and i think anyone would have told you from the age of probably eight or ten that i would do something with music because i wasn't very good at much else but like this is where something for whatever reason things resonate with me",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3039.9746699999996,
+      "endSec": 3047.6246699999997,
+      "text": "And I'm able to actually earn a living doing it, which is, again, the biggest blessing in the world. So yeah, that's kind of, that's why I do it.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3047.8746699999997,
+      "endSec": 3049.52467,
+      "text": "Love it. So Eliott, where can people hire",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3049.6246699999997,
+      "endSec": 3051.77467,
+      "text": "you? Where can they get in touch? Where can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3051.82467,
+      "endSec": 3054.1246699999997,
+      "text": "they ask you questions?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3054.79067,
+      "endSec": 3083.74067,
+      "text": "yeah absolutely so the best place is probably my instagram so eliott glinn audio eliott is a funny spelling it's e-l-i-o-t-t glinn g-l-i-n-n audio and then that's the same as my website eliottglinnaudio.com you can check out my work there's a contact form on there but yeah just come say hey on instagram shoot me a dm i'd love to chat again i'm all about the community and and meeting like-minded people and whether we work together or not i'd love to hear um people's music and and if they need help with mixing tips things like that i'm",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3083.49467,
+      "endSec": 3096.0446699999998,
+      "text": "that i'm always always available to offer my time yeah Love it. And I'll definitely throw that in the show description as well so people can just easily click on that. But just in case you're driving to work or something like that, keep that in mind and go follow",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3096.0446699999998,
+      "endSec": 3105.5946699999995,
+      "text": "brilliant my guy on Instagram. thank you so much for having me on man i really appreciate it's been it's been an awesome conversation and um yeah i hope your listeners have got something something from this",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3105.74467,
+      "endSec": 3109.69467,
+      "text": "Totally agree. Really, really appreciate you taking the time and we'll stay in touch.",
+      "speaker": "Eliott Glinn"
+    },
+    {
+      "startSec": 3110.4386699999995,
+      "endSec": 3112.03867,
+      "text": "Brilliant. Thanks, buddy. Thank you.",
+      "speaker": "Eliott Glinn"
+    }
+  ],
+  "correctionsApplied": []
+}

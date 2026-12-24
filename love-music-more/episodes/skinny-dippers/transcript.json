@@ -1,0 +1,3083 @@
+{
+  "schemaVersion": "v1",
+  "slug": "skinny-dippers",
+  "title": "The Power of Collaboration (with Skinny Dippers)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/The-Power-of-Collaboration-with-Skinny-Dippers-e23bo1m",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T03:14:35.864Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0.436,
+      "endSec": 5.486,
+      "text": "Music Appreciation",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 11.988,
+      "endSec": 35.188,
+      "text": "Hey everybody, what's up? Welcome to Music Appreciation 101, which has now turned into Love Music More. I'm joined by a very special guest, Skinny Dippers, aka Ryan, who is going to be talking about his musical journey, kind of what it's like to be a musician on the other side of the United States and all that comes with that. So welcome, welcome to the pod, Ryan.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 36.724,
+      "endSec": 38.924,
+      "text": "Thanks, Scoob. Good to be here. Excited to be on the show.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 39.023999999999994,
+      "endSec": 57.524,
+      "text": "Yeah, it's great. Just a little bit of background. We have worked together. I actually did a remix of one of your tunes, Highs and Lows. I'd love to talk about that process, talk about all that goes into being a musician. But before we do that, why don't we just start with a little intro about yourself? What's your project like? How did you kind of come up in music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 57.524,
+      "endSec": 59.774,
+      "text": "Let's let the listeners know a little bit about you.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 61.076,
+      "endSec": 76.1436,
+      "text": "Sure. Yeah. So as you mentioned, my name is Ryan and I developed this kind of new indie music project, I guess, for lack of a better term during the pandemic called Skinny Dippers, where kind of right as the pandemic was about to hit, I was getting some friends together.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 76.1436,
+      "endSec": 94,
+      "text": "We were thinking about playing some gigs, maybe doing some recording, but it was very loose, free form, didn't really have much of an idea of what we wanted to do with it or how it was going to work. But then when the pandemic happened. I had all this free time in my hand and was kind of learning more about production and making music and decided, hey, I think I'm going to put out a single.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 94,
+      "endSec": 108.45,
+      "text": "That's like my kind of first goal here. And then from there, it's kind of picked up into a larger project with lots of different collaborators that I've brought in, but grew up my whole life playing music. I'm from Maine where I played keyboard when I was about four or five years old,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 108.5,
+      "endSec": 108.55000000000001,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 108.55000000000001,
+      "endSec": 130.39600000000002,
+      "text": "played trumpet through middle school, high school band and was in ska bands with friends and kind of picked up a guitar just from a friend. From there, I've played in lots of bands. I played banjo in a folk Americana band coming out of college and mostly now guitar, bass, vocals, but I do a little keys, still play a little trumpet every now and then. So that's kind of the background of how I got started.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 130.596,
+      "endSec": 137.64600000000002,
+      "text": "That's awesome. And then kind of in terms of you moved from Maine to Brooklyn, is it?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 138.64600000000002,
+      "endSec": 148.78799999999998,
+      "text": "Yeah, so I moved down to New York to go to school down here and then. lived kind of in like the village for a while and moved out to brooklyn where now i've been in brooklyn for the last 10 years or so yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 148.78799999999998,
+      "endSec": 163.88799999999998,
+      "text": "very very cool yeah i love the love the music scene out there um really really uh really really fun times in both brooklyn and and the village love um should we go to fat cat the um i guess called the cellar dog now love that spot all my nyu",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 163.88799999999998,
+      "endSec": 164.28799999999998,
+      "text": "fat cat's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 164.28799999999998,
+      "endSec": 164.488,
+      "text": "buddies",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 164.488,
+      "endSec": 171.484,
+      "text": "really cool great jazz music in there uh you can't go wrong anywhere you go in new york i feel like you're You're probably going to catch some good music on any given night.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 171.484,
+      "endSec": 173.084,
+      "text": "Absolutely. Even the park. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 174.234,
+      "endSec": 174.284,
+      "text": "Yeah,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 174.284,
+      "endSec": 174.684,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 174.684,
+      "endSec": 175.784,
+      "text": "especially the park.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 175.784,
+      "endSec": 196.484,
+      "text": "Heard some head turning jazz musicians in Central Park. So yeah, let's talk about multi instrumentalism. I feel like that's always really interesting about kind of the musical paths that people choose and maybe find them of going from instrument to instrument. So what from early on what attracted you you know, to trumpet, I guess?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 198.356,
+      "endSec": 205.856,
+      "text": "yeah so trumpet i think was different for me because i had played piano for a few years",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 205.856,
+      "endSec": 206.05599999999998,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 206.05599999999998,
+      "endSec": 212.256,
+      "text": "it was more like my parents you know were like hey you should get a hobby and you know learn piano yeah and i loved",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 212.98,
+      "endSec": 227.67999999999998,
+      "text": "making music and kind of I loved being a performer so there's there's a really funny video of me when I'm probably four or five years old kind of spinning around on these race car helmets and sombreros all these other kids playing Leroy Lazy Duck I still remember the song I could play it for you on piano right now",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 227.67999999999998,
+      "endSec": 227.73,
+      "text": "Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 227.73,
+      "endSec": 240.13,
+      "text": "but with trumpet I think I saw it as this great soloist instrument where to me it seems like oh if you're the trumpet player you're playing you know the melody and you get to play all the cool parts that stand out and brass instruments seem so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 240.5,
+      "endSec": 266,
+      "text": "big and bold and brash and so I think that was really attractive to me as like a 10 year old who was kind of sick of piano and keyboard and I wanted to play in a school band with my friends and learn more about how I could do more music I guess because to me it was always this is the thing that your parents told you to do that you practice and you kind of sign up and I liked figuring things out but to me trumpet was a way to do it with friends as part of school band which was really really cool",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 266.324,
+      "endSec": 284.874,
+      "text": "That's awesome. Yeah. Do you feel like some of that stuff like foundationally changed the way that you think of music now? Like when you are, you know, writing a tune or whatever, do you feel like that experience of doing it in ensemble settings and in different genres and stuff like that inform kind of the music that you're ultimately making now as a pro?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 286.524,
+      "endSec": 310.348,
+      "text": "I think somewhat. So I think. probably the way in which i think about arrangements probably came from playing in like orchestra jazz band where you have you know four or five trumpet parts and there's harmony and i used to love probably my band teacher would hate this but like making up little parts where when you're playing with like a hundred kids you know and it's this cacophony of sound i would sometimes try to play harmonies or make things up and i'd get a little bored and so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 310.996,
+      "endSec": 339.14599999999996,
+      "text": "I do the same thing now when I'm writing songs right where you kind of make a part and then rather than kind of writing out parts as some people might do if they're working on arrangements I'll kind of just play a bunch of loops and think about harmonies which I'm sure a lot of other bedroom songwriters will do and that was I think kind of instilled in those early days of just playing these trumpet parts with an orchestra and kind of seeing how it all fits together versus again you solo at a piano just kind of playing some parts as you know a kid when I wasn't really playing with other people yet.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 339.412,
+      "endSec": 356.36199999999997,
+      "text": "I like that. I like that. In terms of your process, let's just jump around a little bit going into like arranging and the way that you are doing that, like doing loops, what kind of do you use a DAW like is there a program of choice and what's your kind of workflow for that improvisational side of arranging?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 357.712,
+      "endSec": 359.36199999999997,
+      "text": "Yeah, so I use Logic,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 359.36199999999997,
+      "endSec": 359.412,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 359.412,
+      "endSec": 365.482,
+      "text": "got a Logic setup with Mac and For me, I usually start with a melody. So",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 365.482,
+      "endSec": 365.682,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 365.682,
+      "endSec": 380.08200000000005,
+      "text": "I've tried to play around with form and kind of songwriting styles to see what I can do that might be a little different or step outside of my comfort zone. So I've actually done some pretty cool classes through a program called School of Song, if you've ever heard of it.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 380.08200000000005,
+      "endSec": 380.182,
+      "text": "Not familiar,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 380.182,
+      "endSec": 380.28200000000004,
+      "text": "And",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 380.28200000000004,
+      "endSec": 380.38200000000006,
+      "text": "no.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 380.38200000000006,
+      "endSec": 392.524,
+      "text": "a lot of it is these songwriting exercises where they have really, really cool, sometimes well-known musicians and songwriters come in talking about their process and talking about different. and exercises or tools they'll use to write a new song",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 392.524,
+      "endSec": 392.67400000000004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 392.67400000000004,
+      "endSec": 416.824,
+      "text": "and so that's been pretty cool mixing it up but i also feel like getting back to my bread and butter it really is grab an acoustic guitar find a cool chord pattern then find a melody that works over that so i typically start with that i feel like you once you have that kind of foundation of or i have that foundation of melody and guitar chords it kind of starts to get a vibe and i know what the song might be about based on the kind of",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 417.3,
+      "endSec": 418.8,
+      "text": "chord character that you're using",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 418.8,
+      "endSec": 419.05,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 419.05,
+      "endSec": 419.3,
+      "text": "uh",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 419.3,
+      "endSec": 419.45,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 419.45,
+      "endSec": 435.26000000000005,
+      "text": "so you know if it has minor chords it might be a sad song or that kind of thing major chords might be happy and so from there i think that then feeds into where i might go arrangement wise where if it was a really you know melodramatic sad songs for a simple example",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 435.26000000000005,
+      "endSec": 435.41,
+      "text": "Sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 435.41,
+      "endSec": 459.56,
+      "text": "maybe I would have some soft piano or something behind it right or some sort of string pad I would use in logic whereas if it was maybe more upbeat and energetic maybe I would grab my trumpet right and start to layer on some of those where I want to have that bombastic energy that a brass instrument might bring and so I think sometimes the mood you're going for and the kind of dynamics of what you're recording can kind of inform the way I would think about arrangement and what songs would",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 459.412,
+      "endSec": 460.212,
+      "text": "ones would fit best in it",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 460.212,
+      "endSec": 473.162,
+      "text": "I like that. I like that. And then when you're when you're like part writing, when you say say you pick up that trumpet and you're looking for something bombastic and you're you're looping stuff, what are you what are you kind of trying to do? Are you are you trying to jump off of that melody? Are you trying to add new sections?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 473.162,
+      "endSec": 477.712,
+      "text": "Like kind of how do you end up building that nucleus and then fleshing that out into a full full tune?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 479.212,
+      "endSec": 488.404,
+      "text": "i think sometimes just finding the hooks or the earworms so i try to have that mantra that most things should be able to stand on their own right so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 488.404,
+      "endSec": 488.604,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 488.604,
+      "endSec": 505.154,
+      "text": "there's definitely the kind of parts that are just the glue parts i think i think of them as where they're kind of in there to make the other parts fit together but you want to have those earworms that people are going to be humming or what stands out even if it's not a vocal melody if i'm creating a trumpet part or if there's a lead guitar part i want people to be able to",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 506.068,
+      "endSec": 516.268,
+      "text": "whistle it or kind of hum it in their head and me and some old bandmates used to have a pretty funny joke where whenever somebody would write a song we'd bring it in for the band we would say it has to pass the kazoo test and the kazoo",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 516.268,
+      "endSec": 516.3679999999999,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 516.3679999999999,
+      "endSec": 517.1179999999999,
+      "text": "test would be the",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 517.1179999999999,
+      "endSec": 517.718,
+      "text": "I like it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 517.718,
+      "endSec": 532.6179999999999,
+      "text": "melody of the song and then like essentially the bass part or like the root chords right and if it was good if you just played it with two kazoos then it's probably a good song but if it's really more reliant on other things then it's probably maybe good because of lyrical content but it's not good because",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 532.404,
+      "endSec": 538.054,
+      "text": "good because of the hooks and so if you can start by getting really good hooks then my idea is you've got the great foundation of a great song",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 538.054,
+      "endSec": 544.454,
+      "text": "i like that that's a great little nugget that could go in what was the thing called song something uh the master class series that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 544.454,
+      "endSec": 544.504,
+      "text": "yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 544.504,
+      "endSec": 544.954,
+      "text": "you were talking about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 544.954,
+      "endSec": 545.704,
+      "text": "the school of song yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 545.704,
+      "endSec": 558.404,
+      "text": "school of song that's like that's like a school of song nugget right there the kazoo test i really like that i mean that's that's a cool way to think about it too like uh some people have told me about how if the song could be sped up or slowed down no problem",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 558.676,
+      "endSec": 579.1260000000001,
+      "text": "then it's a good song too and i i actually think it's really interesting like tiktok and and social media is like all about sped up and slowed down because that is like a classic test of a great melody is if it's flexible it can go to different keys different different tempos and i like the kazoo thing is like an extension of that that same kind of idea if it's good it can it can fit",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 579.1260000000001,
+      "endSec": 579.3760000000001,
+      "text": "Yeah.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 579.3760000000001,
+      "endSec": 581.728,
+      "text": "into a different space yeah or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 581.728,
+      "endSec": 581.778,
+      "text": "and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 581.778,
+      "endSec": 582.078,
+      "text": "like um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 582.078,
+      "endSec": 582.228,
+      "text": "that's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 582.228,
+      "endSec": 582.328,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 582.328,
+      "endSec": 582.528,
+      "text": "almost like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 582.528,
+      "endSec": 582.778,
+      "text": "go",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 582.778,
+      "endSec": 583.528,
+      "text": "i was",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 583.528,
+      "endSec": 584.028,
+      "text": "for it that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 584.028,
+      "endSec": 588.378,
+      "text": "gonna say it's almost like how you hear these totally different genre covers of songs and they",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 588.378,
+      "endSec": 588.478,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 588.478,
+      "endSec": 588.728,
+      "text": "still what sound",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 588.728,
+      "endSec": 589.028,
+      "text": "i'm saying yep",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 589.028,
+      "endSec": 601.728,
+      "text": "great because it's it's got that great hook it doesn't matter you could do it in any way you could arrange in any way so all the points i was maybe making earlier about like giving this close and careful thought to arrangement almost doesn't matter if you've got a great song to start with",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 601.728,
+      "endSec": 621.332,
+      "text": "right that's a good point but it also speaks to what you were saying about um about like starting with melody and having that kind of be the centerpiece of what you're doing doing because yeah if if you're failing on that then it doesn't really matter what other things you put around it um it's it's it's losing that center of gravity that nucleus that it needs i agree with you there yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 621.332,
+      "endSec": 622.0319999999999,
+      "text": "A hundred percent.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 622.0319999999999,
+      "endSec": 637.4319999999999,
+      "text": "that's a really good point um in terms of kind of the so you you have the bedroom side of kind of what you're doing which is that you know solo introspective you're looping you're kind of in your world um in terms of like collaboration and getting out of that i know that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 637.62,
+      "endSec": 658.07,
+      "text": "a lot of musicians kind of went through this where you kind of had pandemic mode and now we're like post-pandemic mode and trying to like come out come out of my shell and doing just fine kind of thing of like bringing people back in so how did you conceptualize that of doing these reworks these remixes involving other people and and kind of growing your your community",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 659.668,
+      "endSec": 669.368,
+      "text": "Sure. So I would say even prior to the remix project definitely wasn't doing it all alone. So I think the kind of support crew that I have is a huge part of what Skinny Dippers became,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 669.368,
+      "endSec": 669.568,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 669.568,
+      "endSec": 669.968,
+      "text": "right? Because",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 669.968,
+      "endSec": 670.018,
+      "text": "great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 670.018,
+      "endSec": 687.028,
+      "text": "again, the idea originally was doing some shows with some friends. I've got these songs I really want to put out into the world, but none of them were recorded. So when the pandemic started, it was all right, I'm going to make some demos. I'm going to up my production chops because I had always had logic, but never really knew what I was doing. It was kind of just playing around. but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 687.028,
+      "endSec": 687.128,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 687.128,
+      "endSec": 687.328,
+      "text": "i",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 687.328,
+      "endSec": 687.428,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 687.428,
+      "endSec": 713.078,
+      "text": "was just watching videos like crazy reading everything i could read and just playing around to actually get some decent recordings as i was doing that um i put out a single with my buddy harper james he's a brooklyn-based producer and he actually did one of the reimagined versions of one of my songs so uh i did a song called wedding ring that he recently kind of remixed and did his own middle youth version of that you can find uh everywhere my music is up online",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 713.492,
+      "endSec": 737.992,
+      "text": "but we did a song called panties that was kind of a joke that i made just for fun as this kind of quarantine bop and then i just put it out there to say hey i just want to have something out there that's just me as opposed to these other groups i'd played in where you know i might have played banjo in a band or bass in a band or that but i said i just want to do something that sounds exactly the way i want it so harp and i put out a song went well but i wanted to keep growing that musical community so so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 738.516,
+      "endSec": 746.8159999999999,
+      "text": "I had the idea of putting out this album called The Town and the City, which is the album that I have out now on Spotify that includes the original highs and low track.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 746.8159999999999,
+      "endSec": 747.3159999999999,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 747.4159999999999,
+      "endSec": 764.244,
+      "text": "And the whole idea was I'm going to take a bunch of the songs that I wrote in the years between kind of when I first left Maine and moved to New York, almost like a greatest hits just to get these songs out into the world that I've never actually recorded and published because I feel like if I don't do that, I just will never have a clean slate. Like I've got to finish these basically. and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 764.244,
+      "endSec": 790.544,
+      "text": "Yeah. uh after having put out my first single panties i kind of got to learn the landscape of how people kind of promote their songs and how to get on playlists and whatnot so i was using tools like submit hub or other people use some like groover or playlist push or some of these tools and while on submit hub i was seeing a lot of other artists uh on the genre charts so may have been how i first found some of your stuff i'm seeing like other artists that are you",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 790.324,
+      "endSec": 816.074,
+      "text": "that are doing well that blogs are picking up or they're getting on playlists i found another band that was a brooklyn band called verne mats and i was like this is a really cool track i'm loving this uh i'm gonna follow this artist on instagram uh and actually i think at the time i might not have even realized he was in brooklyn i just said this is cool music i'm gonna follow it right and i was like oh this guy's also a brooklyn guy i'm gonna have to go check out a show and i realized he was posting more and more like produced with toledo",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 816.244,
+      "endSec": 816.294,
+      "text": "So for",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 816.294,
+      "endSec": 817.1940000000001,
+      "text": "Ah, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 817.1940000000001,
+      "endSec": 823.794,
+      "text": "another Brooklyn group here, it's two guys, Dan and Jordan, they have this band Toledo. And so I noticed that.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 823.794,
+      "endSec": 850.226,
+      "text": "i love the verne matt stuff i love toledo stuff they have this sound that i think sounds a lot like what i'm trying to do it looks like they're in the same neighborhood as me i should shoot these guys a message so i literally just reached out on instagram said hey guys like looks like you're in bushwick i'm in bushwick we should get together for a coffee and talk about music like i'm working on an album and they were like yeah that sounds great and so we maybe even done a zoom first kind of like this but and this is maybe getting a bit long-winded but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 850.226,
+      "endSec": 851.1759999999999,
+      "text": "No, no, I like it. It's good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 852.308,
+      "endSec": 854.208,
+      "text": "Yeah, we can chop this as",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 854.208,
+      "endSec": 854.358,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 854.358,
+      "endSec": 854.658,
+      "text": "needed,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 854.658,
+      "endSec": 854.758,
+      "text": "no,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 854.758,
+      "endSec": 854.908,
+      "text": "but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 854.908,
+      "endSec": 855.058,
+      "text": "no, no.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 855.058,
+      "endSec": 856.858,
+      "text": "so I met",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 856.858,
+      "endSec": 857.358,
+      "text": "This is great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 857.358,
+      "endSec": 858.058,
+      "text": "Dan and Jordan from",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 858.058,
+      "endSec": 858.408,
+      "text": "Go for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 858.408,
+      "endSec": 858.508,
+      "text": "Toledo.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 858.508,
+      "endSec": 858.608,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 860.558,
+      "endSec": 866.858,
+      "text": "We had a couple conversations so I could really figure out like what their process was, how those guys work and kind of how they think about.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 866.858,
+      "endSec": 885.35,
+      "text": "creating music and they said yeah let's do a couple songs we can create a mood board for the vibe send us a playlist of some references of stuff you like uh we got together and they totally just spoke the same language like we were talking about all the same bands that we liked um they knew a bunch of the stuff that i'd sent them and they were like we're totally",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 885.35,
+      "endSec": 900.054,
+      "text": "on Nice. board this is really cool we were going to do something like three songs and we ended up turning it into a whole album and then uh so i played some guitar on that a little bit of bass but dan and jordan jordan they both play a bunch of instruments too so jordan played a bunch of lead guitar parts",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 900.054,
+      "endSec": 923.504,
+      "text": "Okay. because i wouldn't consider myself really much of a shredder and then dan played all the drums played a lot of the bass parts played some guitar stuff as well so between the three of us we did pretty much the whole album just in their basement at their studio they had and then i brought in my friend joanna schubert who plays as or pendula to do a bunch of harmonies as well throughout the entire album so basically between those two guys my friend joanna",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 923.412,
+      "endSec": 924.912,
+      "text": "joanna excuse me joanna we",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 924.912,
+      "endSec": 925.412,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 925.412,
+      "endSec": 950.5120000000001,
+      "text": "tracked and recorded the whole album to get it mixed uh i was considering doing it with my buddy harper who had been great done a track with him uh but when i showed the toledo guys dan and jordan one of the songs i had a mixed reference so i said yeah i want this song to sound kind of like this song meets this song and one of the the artists that was one of my mixed references was melina de torte from jason and they were like oh",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 951.06,
+      "endSec": 952.06,
+      "text": "we actually know melina",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 952.06,
+      "endSec": 952.31,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 952.31,
+      "endSec": 953.9599999999999,
+      "text": "like she might be a cool option to mix",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 953.9599999999999,
+      "endSec": 954.15285725,
+      "text": "Nice. Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 954.15285725,
+      "endSec": 954.5528572500001,
+      "text": "the album.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 954.5528572500001,
+      "endSec": 954.7028572500001,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 954.7028572500001,
+      "endSec": 958.0528572500001,
+      "text": "And he was one of my reference tracks. I was like, oh, that would be so cool.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 958.0528572500001,
+      "endSec": 958.50285725,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 958.5528572500001,
+      "endSec": 971.8648572500001,
+      "text": "So ended up getting the connection there, spoke with Melina. She was super on board and she ended up mixing the whole record too. So. So kind of just from these random occurrences of meeting people that led to someone else that led to someone else, I feel like I really built this great team who",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 971.8648572500001,
+      "endSec": 972.4148572500001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 972.4148572500001,
+      "endSec": 984.96485725,
+      "text": "knew exactly what I wanted and matched up perfectly with the kind of references I had going into it because I kind of saw it out a certain type of. you know, player, mixer, producer based on the sounds I like.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 984.96485725,
+      "endSec": 1006.81485725,
+      "text": "well i really like that and and don't feel like that was long-winded because i think there's a lot of really cool information in there about you know say somebody's coming up and they're like okay how do i actually do this like say they're say they're a musician they play in their bedroom they but they're like okay i have gaps in certain skills like i need a lead guitarist like you're saying or a mix engineer that i feel really strongly about that's a great way to do it like you can start just virtually",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1007.18685725,
+      "endSec": 1027.18485725,
+      "text": "And then you might find out, hey, there are people in my city, especially if you live in a major city, you know, there might be that synchronicity of following one person realizing that they're down the street and then you are suddenly creating together and making something you never would have expected. So that's that's really beautiful. That's really cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1027.43485725,
+      "endSec": 1032.0848572500001,
+      "text": "Yeah. And again, I think it's worked out whether they're down the street or whether it's somebody you meet online.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1032.28485725,
+      "endSec": 1032.48485725,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1032.5848572500001,
+      "endSec": 1036.3348572500001,
+      "text": "Some of the connections I've made for these remixes, which I can talk a little bit about,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1036.3348572500001,
+      "endSec": 1036.38485725,
+      "text": "Please.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1036.38485725,
+      "endSec": 1053.23485725,
+      "text": "or even, you know, how to find the guy that doesn't like mastering like that kind of thing was just, again, finding music that I liked, figuring out who made it and then, you know, making some connections sometimes saying, hey, is this somebody that actually speaks same language as me that I want to work with? And that's worked out really, really well for me where I feel like.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1053.23485725,
+      "endSec": 1060.51885725,
+      "text": "if before someone had told me like just go find all the people that you like and send the messages I think I would have been maybe a little intimidated by that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1060.51885725,
+      "endSec": 1060.56885725,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1060.56885725,
+      "endSec": 1076.51885725,
+      "text": "but because of the way it kind of laid out step by step it actually worked out being really easy and I think if you bring something to someone that is in the vein in which they like to work and they hear it they can you know make up their own mind whether they want to work with you and do something cool right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1076.51885725,
+      "endSec": 1080.4688572500002,
+      "text": "totally, totally. And I like the way that you were doing it too. And I think that's instructive of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1080.4988572500001,
+      "endSec": 1106.94885725,
+      "text": "of you were kind of finding what you needed at that moment you didn't just try to find the entire team all at once you you know like we need to produce this record you produce the record you identify the songs and then it's like okay now we got to mix it now you find the mix it now we got a master you find the mastering you didn't have to like lay out the entire team all at once which is something that you know i i i felt daunted by as well of like you need a lawyer and you need a manager and you need a mixer you need a mastering and all these",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1106.89885725,
+      "endSec": 1111.34885725,
+      "text": "all these things all at once it seems impossible because it kind of is you got to do it piece",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1111.34885725,
+      "endSec": 1111.89885725,
+      "text": "Totally.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1111.89885725,
+      "endSec": 1134.69885725,
+      "text": "by piece yeah yeah love that um in terms of just like music scene i'm just curious just uh switching gears a little bit uh brooklyn music scene indie music scene what what's it like what are the places that you like seeing shows how do you um how do you like network um what are what are some of the things that make you feel like you're you know involved in the community and a part of the scene",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1136.75485725,
+      "endSec": 1140.6048572500001,
+      "text": "Yeah, so I think we were talking about how you can see good music in so many places here in New York.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1140.6048572500001,
+      "endSec": 1152.0548572500002,
+      "text": "no way I'm pretty fortunate to live right down the road from a really cool venue. It's probably my favorite in New York, Baby's Alright, where they've just got amazing shows so I can walk five minutes and go see some of my favorite bands,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1152.0548572500002,
+      "endSec": 1155.3048572500002,
+      "text": "that's which is pretty awesome cool. that's so cool all right i'm book Yeah, marking book",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1155.3048572500002,
+      "endSec": 1159.45485725,
+      "text": "I've marking right now seen some bands like, yeah, one of your favorites too, have you been there?",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1159.45485725,
+      "endSec": 1165.53085725,
+      "text": "no i haven't been there i i i I don't know a ton of, I'm from San Diego, so I don't know a ton of venues",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1165.53085725,
+      "endSec": 1171.7668572500002,
+      "text": "Yeah. in Brooklyn, but I got it. I got to go. It's bookmarked. um yeah that's that one's great",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1171.7668572500002,
+      "endSec": 1191.41685725,
+      "text": "sick yeah bummer um unfortunately there have been a few that have shut down after the pandemic which is a bummer because uh i used to bartend when i first graduated from college when i was kind of figuring out how to make this music thing work you know kind of what i want to do with my career and so i actually went to a lot of the venues that i played at and said hey can i bar back or like run the ropes here and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1191.41685725,
+      "endSec": 1200.79085725,
+      "text": "that's so a good i idea worked at this place meeting factory in the bowery electric in manhattan and so So that was great because I already had some inns there because I knew the people that had basically booked me there",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1200.79085725,
+      "endSec": 1217.9408572500001,
+      "text": "Perfect. while I was in college playing. Love it. And that also, I think, allowed me to meet a lot of bands and meet other people that were in the music scene because a lot of people that work at those kind of music venues are other musicians. So that opened the door, met a lot of people through school. So just going to school here in New York at NYU,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1217.9408572500001,
+      "endSec": 1231.19885725,
+      "text": "Totally. doing a music program, there's a million amazing musicians, which is always a really great thing to have around. Other than that, I think just meeting people through open mics and shows like house shows, concerts,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1231.19885725,
+      "endSec": 1243.1169833761262,
+      "text": "House shows, I yeah. feel like. It seems like although Brooklyn's a huge place with millions of people, there's always kind of the same small crowd that goes to a lot of these smaller shows at these like, you know, 100, 200 person venues.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1243.1169833761262,
+      "endSec": 1254.35685725,
+      "text": "So I end up seeing a lot of the same people around and meeting folks through other friends who are other engineers, other artists, other mixers. And so that opens a lot of doors for really cool people you can work with, I feel like.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1254.35685725,
+      "endSec": 1265.54885725,
+      "text": "I like that a lot how have you um since you've been since you've been there a while have you felt like the scene has evolved have you have you noticed any kind of change or has it felt kind of the same the whole time",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1267.6488572500002,
+      "endSec": 1284.94885725,
+      "text": "one thing that I think's changed a lot which maybe isn't as much of a positive uh I don't know if this is unique to kind of what I've seen or maybe even just being a young person in college versus somebody that's been out for a little while but I feel like back in the day it seemed like a lot of the bands I knew that seemed like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1285.39485725,
+      "endSec": 1290.29485725,
+      "text": "quote-unquote serious bands Yeah. were just always gigging right so you had the weekly residency you're",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1290.29485725,
+      "endSec": 1311.44485725,
+      "text": "Yeah. playing three four or five gigs a month and now it seems like with such an emphasis on streaming and bedroom recording and everyone kind of taking production to their own hands I feel like most of the artists I know and the musicians I know are far more frequently working on recording and not playing that many shows which I think can be a little bit of a bummer because",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1311.44285725,
+      "endSec": 1336.89285725,
+      "text": "because i want to go out and see my friends play all the time but it seems like even my friends that have you know pretty successful projects with a lot of followers even if they do many tours they'll take long breaks where they're not really out playing once a week in new york and i don't know if that's because of the venue is and that it's just really hard to kind of pay musicians and get out there and do it so frequently or if it's more about just how easy it's gotten to record and people are focusing on that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1337.29885725,
+      "endSec": 1341.9988572500001,
+      "text": "but But that seems to have changed quite a lot from again when I was like 21 in the city to now.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1342.2488572500001,
+      "endSec": 1363.7488572500001,
+      "text": "Yeah, no, I think that's a big part of it. One of the hardest things I think for musicians that have to have, you know, side people is just the cost. And it's really, I'm curious how you perform live, but, you know, for me, that's always super daunting when you're looking at a bill and you're like, might make a few hundred dollars definitely spending a few hundred dollars. And it's like.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1363.7488572500001,
+      "endSec": 1386.69885725,
+      "text": "it's like the the math is always like guaranteed expenses and not guaranteed income it's always super hard so then you're like hey at least with streaming you know i'm making i'm making pennies but it's at least there's like income um curious what what your take is on kind of the expense of playing and also how what's your lineup how do you how do you usually look in um into live performance",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1388.24285725,
+      "endSec": 1392.19285725,
+      "text": "Yeah, that's been the hot topic for me, I feel like recently, Yeah, as I've still",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1392.19285725,
+      "endSec": 1411.44285725,
+      "text": "absolutely. been kind of figuring that out. So just like you said, for special shows, I want to have those, I want to book them. And I feel like there's something really, really cool about being able to play live and to help bring those songs to life. And that's why I originally got into music because I want to get in a room with people and make music like I have fun in my room recording and writing songs.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1411.44285725,
+      "endSec": 1428.50685725,
+      "text": "But to me, my favorite, favorite part is about the collaboration. Mm-hmm. which is why I think I was really happy that for this kind of quote-unquote solo album I was able to turn into something so collaborative with a lot of those people that I highlighted but when I play live uh I'll bring in my friends and essentially hire my friends to be the band right so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1428.50685725,
+      "endSec": 1440.65685725,
+      "text": "Right. as you said it it adds up quickly right so I'd love to play every week but I want to bring in people who I think are the absolute best that are going to make the songs really shine right and to do that most of those friends you",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1440.62685725,
+      "endSec": 1458.67685725,
+      "text": "are the people who are gigging like pretty much every night right they're doing music for a living and so you know while they certainly would give me the friend rates it's just it really adds up really quickly right and kind of like you said oftentimes when you go to these venues you might bring 30 people to a show but you might then get you know 100 bucks or something right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1458.67685725,
+      "endSec": 1472.68085725,
+      "text": "Right, right. and so you're losing money when you play those shows even when you have a lot of people coming out and you're filling a room and you're playing to some packed house because not only did you bring 30 people but the other three bands all brought 30 for you people people yet somehow you walk out losing money which is i",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1472.68085725,
+      "endSec": 1482.6648572499998,
+      "text": "Yeah. think difficult so Yep. i've tried doing more of the solo thing recently just so i can play some some shows where i'll go uh with an acoustic guitar and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1482.6648572499998,
+      "endSec": 1498.4148572499998,
+      "text": "Nice. just just play true songwriter style but Totally. more recently i played a show uh i guess it was a couple months ago now but i brought an electric and all my pedals and like a looping pedal and try to do a little bit of that but it's not quite as fun for me as playing with a band it's never quite the same experience",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1498.56485725,
+      "endSec": 1527.89685725,
+      "text": "No, well, it's. it feels way more like work when you're doing it alone because it's just like i don't know what it is there's just a certain energy to it and i'm trying to crack that too where it's like that's of course that's ideal because then you can do it anywhere anytime you don't need to handle schedules or whatever but um yeah music is collaborative especially when you write it i think in the way that you and i write it where we're not writing it for loops we're writing it for a band and like there's like personality on every",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1528.4988572500001,
+      "endSec": 1539.7488572500001,
+      "text": "instrument and every like part so when you flatten that personality and it's just kind of like tracks or looping or whatever it's a little bit more difficult but at the same time like we were saying in the very beginning of the conversation",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1541.01085725,
+      "endSec": 1555.76085725,
+      "text": "there's got to be a way especially because the tunes are good if it can pass the kazoo test certainly there is like a way to kill it as um you know somewhere between singer songwriter and and track track world um solo performance but it's hard and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1555.76085725,
+      "endSec": 1561.31085725,
+      "text": "i feel it's not easy like that's always one of the debates too is like should i just go all in on daft punk style computer music",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1561.31085725,
+      "endSec": 1579.4948572500002,
+      "text": "i know and i just know right exactly it's super tempting right i mean i i feel that too you know you know i don't know maybe maybe it is maybe that's just like the economics of at least this stage like i um for example i i saw um jw francis who's kind of in in this world as well and he's just touring",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1579.4948572500002,
+      "endSec": 1589.04485725,
+      "text": "As just did I. solo yeah yes i'm too nice nice I saw him play rough trade here in the city. So he's actually one of my favorites as well. So I've seen him play a few times now.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1589.04485725,
+      "endSec": 1591.9948572500002,
+      "text": "awesome yeah it was cool it was cool he did a good job It was great. yeah Great show.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1591.9948572500002,
+      "endSec": 1610.49085725,
+      "text": "yep yep so um There are ways to do it. There are ways to do it. But having a full band, there's a certain magic and there's a certain space between notes and conversation between players that is very, very hard to replicate. I think.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1610.49085725,
+      "endSec": 1631.89085725,
+      "text": "Absolutely. Yeah. In terms of just kind of like future plans, where is your head at in terms of the evolution of this project? I think it'd be really cool to let the listeners in on kind of the strategic thinking of like arc of project and growth and evolution stylistically, all that kind of stuff. Just curious where your head's at looking forward.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1633.90685725,
+      "endSec": 1640.60685725,
+      "text": "yeah Cool. so i think right now i'm kind of wrapping up what i'd maybe think of as phase two of the skinny dippers project",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1640.60685725,
+      "endSec": 1647.20685725,
+      "text": "Okay. right where it's this remix project Right. right so i've got a few out right now i think yours was the second one that came out",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1647.20685725,
+      "endSec": 1652.75685725,
+      "text": "Cool. i've got a third one coming out Nice. with another artist who i met through that school of song uh",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1652.75685725,
+      "endSec": 1662.65885725,
+      "text": "Oh, program great. you Awesome. know we met just doing these zoom song shares where it's like a big big class and uh she lives in iowa so it's another one of these very like remote remote remote kind of",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1662.65885725,
+      "endSec": 1689.55885725,
+      "text": "Yeah. friendship over instagram things but um for that one it was a little more collaborative where again we kind of like postal style service trade uh sent like tracks back and forth for a while and i'd be like hey i got this idea for kind of cool synth part and i'd send it over and then they'd be like yeah i've got that but now we we put some drums over that and so uh that was working with uh marissa and scott from a band called holding hour so they've just changed their name from what was previously",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1689.61885725,
+      "endSec": 1694.36885725,
+      "text": "Ellis In so this will be their first holding hour release and it'll be my song Icarus Emerge but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1694.36885725,
+      "endSec": 1700.71885725,
+      "text": "Oh, instead of a kind of pretty folk kind of acoustic version it's a like shoegaze rocker version",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1700.71885725,
+      "endSec": 1706.61885725,
+      "text": "Nice. Great. very Can't different wait to hear it. Awesome. and tentatively the idea has been to get",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1707.73085725,
+      "endSec": 1736.48085725,
+      "text": "10 versions of the original songs which as i've done it i'm like this might be really ambitious to do an entire like cover remix remake album so i've been kind of thinking about is that realistic or do i want to do some just totally alt versions of my own songs like an acoustic version of one of the like indie rocker songs um so i'm kind of figuring out the last stages of that for this kind of reimagined album of the town in the city which i first put out then from there",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1736.43485725,
+      "endSec": 1751.33485725,
+      "text": "there uh i've got a batch of songs for a second ep which Nice. is going to be a lot more kind of like acoustic songwriter folky because this one uh partially was inspired by a lot of the songs i wrote through that school of song class",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1751.33485725,
+      "endSec": 1761.98485725,
+      "text": "which Oh, were just cool. like me with Yeah. an acoustic guitar in a room um haven't fleshed them out with a band yet but i think it probably leans a little more towards the folkier side again and i would say i drop from a lot of influences like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1762.25885725,
+      "endSec": 1788.25885725,
+      "text": "sufjan stevens uh and that kind of thing where it's like very indie folk and i want to have like i would say some kind of synthesizers but not like your big brash buzzy saw synths like more of like uh ethereal it's kind of whimsical very folky still uh maybe some like affected string type stuff uh and that's going to be probably like a four or five song ep",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1789.3628572500002,
+      "endSec": 1800.51285725,
+      "text": "In addition to that, I have this other kind of simultaneous project. I think it'll be more singles that I'll be putting out like in between and around doing albums and EPs where I've just had a lot of fun doing covers.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1800.71285725,
+      "endSec": 1811.16285725,
+      "text": "Cool. So I think actually my most popular song right now is a cover of this 80s song, I Just Died in Your Arms, which was so much fun to make. And so I really enjoyed.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1812.05085725,
+      "endSec": 1816.35085725,
+      "text": "being able to just lean into production with friends and kind of putting my stamp or my spin",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1816.35085725,
+      "endSec": 1833.84685725,
+      "text": "on Mm-hmm. these kind of classic songs and Yes. kind of flipping them on their head because I feel like especially with an 80s song like that just died in your arm it has like such a a distinct you know 80s style because i feel like you can hear 10 seconds of a song like oh that's clearly an 80s song",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1833.84685725,
+      "endSec": 1839.9968572500002,
+      "text": "Yes, right so right, yeah right. the idea here is find incredible songs that pass the kazoo test but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1839.9968572500002,
+      "endSec": 1846.34685725,
+      "text": "Yes. that are stuck and kind of caged in their production so reproduce them in another way so they have new life",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1846.4968572500002,
+      "endSec": 1856.1369592908165,
+      "text": "Love it. I love that. And there's certainly a market for it because I mean, I've seen the same thing. I did a Dancing in the Moonlight cover and that was one of my most successful.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1856.1369592908165,
+      "endSec": 1887.2008572500001,
+      "text": "um for sure because yeah people love it because i also think that there's something to it where when you're introducing yourself as an artist and there's no real like big marketing budget or something behind you it's a lot to ask of a listener to be like okay first of all this is me as an artist this is a new voice that you've never heard here's a totally different arrangement and mixing style that you've never heard and a new song and if you can like isolate any of those variables it makes it so much easier so like a feature with the weekend or something like that it's all of a sudden that song is so much",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1887.2008572500001,
+      "endSec": 1907.19885725,
+      "text": "Yeah, more familiar I'd be great. right i'm just like okay yeah i get it um but but like say the cover is kind of does the same thing where it's like hey this is It's this familiar thing that you hear at the grocery store, and now the only thing that you're hearing is my rapping around it. And then I think that it's a nice bridge to the rest of your music to be like, okay,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1916.8417145,
+      "endSec": 1919.1417145,
+      "text": "yeah and that's the exact plan you couldn't",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1919.1417145,
+      "endSec": 1919.5417145000001,
+      "text": "cool nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1919.5417145000001,
+      "endSec": 1920.1917145000002,
+      "text": "have described it better it's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1920.1917145000002,
+      "endSec": 1920.2917145000001,
+      "text": "great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1920.2917145000001,
+      "endSec": 1934.7417145000002,
+      "text": "basically how do you get a foothold into new listeners right that otherwise wouldn't have heard your stuff that can get a sense of your sound and hopefully if they hear that and they like it they click on your page and they go listen to something else and they say okay like i get what this person is doing and i'm into this yes",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1934.7417145000002,
+      "endSec": 1945.7417145000002,
+      "text": "but i think the key to it is it's still being your sound like i've seen some people that do like a cover that's like totally different style and then it's kind of like hey",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1945.5457145,
+      "endSec": 1962.8457145000002,
+      "text": "like hey your project's that now like people know you as this and so like it's kind of not that that's a bad thing maybe that's what they should have done all along but um it is a slightly precarious but it's also like great great reward great risk reward sort of in in some ways um but since",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1962.8457145000002,
+      "endSec": 1962.9957145,
+      "text": "yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1962.9957145,
+      "endSec": 1963.0957145000002,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1963.0957145000002,
+      "endSec": 1963.2457145,
+      "text": "no",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1963.2457145,
+      "endSec": 1963.4457145000001,
+      "text": "know you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1963.4457145000001,
+      "endSec": 1963.6957145000001,
+      "text": "the idea",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1963.6957145000001,
+      "endSec": 1963.8457145000002,
+      "text": "know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1963.8457145000002,
+      "endSec": 1963.9457145000001,
+      "text": "literally",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1963.9457145000001,
+      "endSec": 1964.3457145000002,
+      "text": "yourself in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1964.3457145000002,
+      "endSec": 1964.4957145,
+      "text": "like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1964.4957145,
+      "endSec": 1964.6957145000001,
+      "text": "the works",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1964.6957145000001,
+      "endSec": 1975.6477145000001,
+      "text": "the most skinny dippers song you could ever hear right so it's like distilled into like what at its core is the essence of your songs and and for like a few things it's like oh well i i love harmonies",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1975.6477145000001,
+      "endSec": 1975.9477145,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1975.9477145,
+      "endSec": 1976.1477145000001,
+      "text": "i",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1976.1477145000001,
+      "endSec": 1976.2977145000002,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1976.2977145000002,
+      "endSec": 1980.2477145,
+      "text": "love mixing acoustic guitar with kind of jangly electric guitars",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1980.2477145,
+      "endSec": 1980.2977145000002,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1980.2977145000002,
+      "endSec": 1991.4877145,
+      "text": "i like kind of these like dry drums kind of like dead drum sounds and so like not only is it those production choices but again it's sort of like the arrangement again right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 1991.4877145,
+      "endSec": 1991.5877145000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1991.5877145000002,
+      "endSec": 2005.3877145000001,
+      "text": "so like i'm gonna probably have a melatron and i'm gonna have some harmonies and i'm gonna have maybe some sort of like slap back or like very specific vocal production and so i feel like if you stick within those boxes you make it totally your own right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2005.3877145000001,
+      "endSec": 2022.8157145,
+      "text": "Yep. And but the key is you figure out those boxes before you wade it into cover land. i think that's the i think that's like the lesson i'm trying to impart to some people is like if you could go dive right into cover land um without knowing yourself first then it's like who's covering who and you know you could get get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2022.8157145,
+      "endSec": 2022.9157145000001,
+      "text": "or",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2022.9157145000001,
+      "endSec": 2023.2157145,
+      "text": "turned around",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2023.2157145,
+      "endSec": 2026.3657145000002,
+      "text": "the people who just do the like dead on covers that just sounds",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2026.3657145000002,
+      "endSec": 2026.7657145,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2026.7657145,
+      "endSec": 2027.0657145,
+      "text": "like a slightly",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2027.0657145,
+      "endSec": 2027.2157145,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2027.2157145,
+      "endSec": 2029.9657145,
+      "text": "different version of a song like what's the point of that right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2030.1657145000001,
+      "endSec": 2038.7177145,
+      "text": "yeah no i yeah i don't really know what the point is of that unless you want to show like vocal facility like i can do it you know then but i i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2038.7177145,
+      "endSec": 2038.8677145000001,
+      "text": "for",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2038.8677145000001,
+      "endSec": 2039.1177145000001,
+      "text": "find that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.1177145000001,
+      "endSec": 2039.2677145000002,
+      "text": "production",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2039.2677145000002,
+      "endSec": 2039.5177145000002,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2039.5177145000002,
+      "endSec": 2040.6177145000001,
+      "text": "right like i i can",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2040.6177145000001,
+      "endSec": 2040.7677145000002,
+      "text": "can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2040.7677145000002,
+      "endSec": 2042.0677145000002,
+      "text": "produce nail this it it sounds just like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2042.0677145000002,
+      "endSec": 2042.2677145000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2042.2677145000002,
+      "endSec": 2044.7177145,
+      "text": "this cover right but then it's probably making like karaoke",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2044.7177145,
+      "endSec": 2044.9677145,
+      "text": "like right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2044.9677145,
+      "endSec": 2045.5177145000002,
+      "text": "backing tracks",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2045.5177145000002,
+      "endSec": 2062.3677145,
+      "text": "yeah exactly yeah maybe uh elevator music and karaoke backing tracks not that there's anything wrong with that that is a very that'd be legitimate that'd be kind of a kind of a sweet thing it's like yo i crush it i do 500 karaoke tracks a year and like one of the most prolific musicians alive",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2063.6257145,
+      "endSec": 2067.8257145000002,
+      "text": "and actually i have some friends of friends yeah that view something similar now to think about it where",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2067.8257145000002,
+      "endSec": 2067.8757145,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2067.8757145,
+      "endSec": 2069.1257145,
+      "text": "like commercial work",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2069.1257145,
+      "endSec": 2069.1757145,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2069.1757145,
+      "endSec": 2069.4757145000003,
+      "text": "right where",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2069.4757145000003,
+      "endSec": 2069.6257145,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2069.6257145,
+      "endSec": 2069.8257145000002,
+      "text": "you've got",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2069.8257145000002,
+      "endSec": 2069.8757145,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2069.8757145,
+      "endSec": 2076.5757145000002,
+      "text": "the like yeah we want this to sound kind of like a black keys song but like that's going to help us sell hummus you're like got it and it's like the",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2076.5757145000002,
+      "endSec": 2076.6257145,
+      "text": "so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2076.6257145,
+      "endSec": 2077.6757145,
+      "text": "exact like resources sound",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2077.6757145,
+      "endSec": 2078.1757145,
+      "text": "in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2078.1757145,
+      "endSec": 2078.4757145000003,
+      "text": "like you",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2078.4757145000003,
+      "endSec": 2078.5257145,
+      "text": "other",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2078.5257145,
+      "endSec": 2078.5757145000002,
+      "text": "just",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2078.5757145000002,
+      "endSec": 2080.9757145000003,
+      "text": "words a black keys song because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2080.9757145000003,
+      "endSec": 2081.3757145,
+      "text": "yeah exactly",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2081.3757145,
+      "endSec": 2083.3757145,
+      "text": "they just they make my truck commercial music now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2083.9257145,
+      "endSec": 2085.9257145,
+      "text": "right or like no lyrics",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2085.9257145,
+      "endSec": 2112.3517145,
+      "text": "yeah right no i get you and i actually that um i was i was i was thinking a lot about ai and commercial music is the easiest thing in my head of it being like disrupted because it basically feels like ai prompts whenever i i've done some of that work too and i'm trying to read this this creative brief and there's just a bunch of words it's almost like you're telling like dali like hey this is what i like paint me this song yeah Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2112.3517145,
+      "endSec": 2112.7517145,
+      "text": "yeah it's 100",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2112.7517145,
+      "endSec": 2112.9017145000003,
+      "text": "weird.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2112.9017145000003,
+      "endSec": 2129.9017145000003,
+      "text": "i love that stuff as well and uh when you're talking about the idea of features i think that's an interesting one where pretty sure this will all be blocked but there was maybe you talked to this on your podcast i know i'm a few behind but uh there was that song that recently came out that was uh basically like drake in the weekend right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2129.9017145000003,
+      "endSec": 2130.4017145000003,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2130.4017145000003,
+      "endSec": 2130.6017145,
+      "text": "i think",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2130.6017145,
+      "endSec": 2130.6517145000003,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2130.6517145000003,
+      "endSec": 2139.6517145000003,
+      "text": "it's called heart of my sleeve it blew up right and so if there was a way to use this sound of an artist to basically make it sound like you were featuring them",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2139.6897145000003,
+      "endSec": 2159.6397145,
+      "text": "um is that something that's good is it bad i know i personally wouldn't want to do that because i want to try to find my own voice but again if you're not saying hey this is drake in the weekend doing this and instead you just want to have hey i'd love to have a male vocal part that sounds like i'm singing with someone in the style of drake right that's still creative there's creativity",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2159.6397145,
+      "endSec": 2159.7397145,
+      "text": "oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2159.7397145,
+      "endSec": 2159.9897145,
+      "text": "there",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2159.9897145,
+      "endSec": 2160.0397145,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2160.0397145,
+      "endSec": 2160.2397145,
+      "text": "right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2160.2397145,
+      "endSec": 2175.5077145,
+      "text": "oh yeah well um one of my this is actually i haven't thought of this before so thank you for bringing this up because this this just like ringed a bell in my head In Japanese music, there's a Vocaloid genre, and Vocaloid, I'm not sure if you're familiar with the listeners might not be,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2175.5577145,
+      "endSec": 2187.0577145,
+      "text": "so it's like a software that you can program all of the words that you wanted to say, the pitches, and kind of the way that it's being delivered. It's kind of like Siri, and it's been out for a long time.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2187.8817145000003,
+      "endSec": 2214.2317145,
+      "text": "So you've most people have probably heard this or they've seen the like hologram pop performances in Japan where everyone's around this like computer. One of my favorite Japanese pop artists, Yonezu Kenshi, he started as a Vocaloid artist and so he was Hachi and so everybody found out that they loved his melodies because he was programming this familiar robot.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2214.2317145,
+      "endSec": 2237.5357145000003,
+      "text": "robot voice and it's like that's not that different than programming a ai drake and weekend song if you do that really well and then you just take that same thing and sing it like it's like you isolated that variable people got bought in but now little do they know they bought into your melodies they bought into your song form and now you can flip them over here just like he he's like a top 10",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2238.3457145,
+      "endSec": 2243.0957145,
+      "text": "musical artist in japan now and he started with robot music it's awesome it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2243.0957145,
+      "endSec": 2243.9457145,
+      "text": "That's pretty cool.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2243.9457145,
+      "endSec": 2250.6957145,
+      "text": "so cool and he's a great singer it's like like he chose to go into this vocaloid thing uh and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2250.6957145,
+      "endSec": 2250.7457145,
+      "text": "Well,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2250.7457145,
+      "endSec": 2251.0957145,
+      "text": "it's dope",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2251.0957145,
+      "endSec": 2254.5957145,
+      "text": "that's like you hear apparently like T-Pain is like a fantastic singer.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2254.5957145,
+      "endSec": 2256.4457145,
+      "text": "yes yeah yeah he yeah uh-huh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2256.4457145,
+      "endSec": 2259.8457145,
+      "text": "uses that like autotune as a choice, which is cool.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2259.8457145,
+      "endSec": 2275.7657145000003,
+      "text": "that's actually a good point autotune is kind of the same thing like it has a certain in timbre to auto-tune itself so when you slap a bunch of auto-tune it's like oh it kind of sounds like kanye and t-pain and boni ver in that era you know it's like kind of gives you that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2276.7777145,
+      "endSec": 2293.9277145,
+      "text": "that headspace so it's almost like wrapping your voice in a familiar thing i mean i guess one could say that this microphone is kind of the same thing like people are so familiar with the sound of this mic that it makes it sound more like the it makes it sound more like the genre that we're in i don't know the bedroom whatever",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2293.9277145,
+      "endSec": 2298.9277145,
+      "text": "I think I made that joke. I was like, let me get my podcast mic for today and take out the SM7B.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2298.9277145,
+      "endSec": 2302.5777145,
+      "text": "exactly exactly it's all um it's all",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2302.7617145,
+      "endSec": 2328.7617145,
+      "text": "different versions of the same thing some way less extreme than others like a microphone choice but um i mean like if i was going to try to make a beatles song that felt beatlesy i would use like a u-47 and i mean u-47 like a tube microphone and it would take you much more there or like i did a beach boys cover and i used a virtual version of capital reverb chambers because it's like that'll sound like the beach boys it's their it's their reverb you know",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2328.6497145000003,
+      "endSec": 2335.5497145,
+      "text": "You know, so those little choices, they're all they're all not that dissimilar to having AI Drake on your music.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2336.8417145000003,
+      "endSec": 2354.0417145,
+      "text": "true we're yeah gonna maybe be yeah one day you'll see someone like i guess i won't say any specific company names but you know one of those uh plug-in companies that will basically use ai to just essentially you would like choose the artist reference and then it would just apply the plugs to like match it so you know like let's use 2",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2354.0417145,
+      "endSec": 2365.0057145,
+      "text": "waves is 40 doing seconds that waves and no waves is doing that is doing that yeah it's a doom very much mixed effect um but they're they're trying did pull true it off um yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2365.0057145,
+      "endSec": 2373.2057145,
+      "text": "that's pretty cool because i yeah imagine totally just performing i mean obviously i guess there is you want to mic things a certain way or you want to use you know a certain model guitar it's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2373.2057145,
+      "endSec": 2375.6557145,
+      "text": "that's like it's important just not just a plug-in the plug right so -ins yeah like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2375.6557145,
+      "endSec": 2379.0057145,
+      "text": "yeah you're not going to get the results just by doing the plug-in then but again though",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2379.0057145,
+      "endSec": 2384.7057145,
+      "text": "if they've you have were to do a lot of the right i you seen the townsend sphere microphones they're so okay",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2384.7057145,
+      "endSec": 2411.7977145,
+      "text": "i'm familiar yeah yeah for listeners um the uh so there's a microphone that that is supposedly like perfectly neutral so that they can apply a bunch of different microphone types to it so it sounds like you have a big mic locker even though you only have one $600 microphone um so like theoretically and you've got IR reverbs for rooms so you could fake it like you're in different rooms um yeah it's getting eerie you can do a lot of stuff",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2413.5977145,
+      "endSec": 2428.3757145,
+      "text": "You know what I actually... read about the other Yeah. day is they released the the ir reverbs for uh the ps1 sounds so like on a playstation one that like all the reverbs from the old playstation games Oh",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2428.3757145,
+      "endSec": 2432.3757145,
+      "text": "Oh you my can actually god. get the reverbs like it's free on somebody's like Thanks.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2432.3757145,
+      "endSec": 2436.8257145000002,
+      "text": "patreon or whatever Thank you. That sounds great. check it out it's pretty cool i",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2436.8257145000002,
+      "endSec": 2442.7797145,
+      "text": "And it's just feel like you so you up my put alley. that in there's going to be this weird subconscious nostalgia and no one will know Why?",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2442.7797145,
+      "endSec": 2459.1297145,
+      "text": "oh yeah exactly i mean i've got i've got this um what's it called speakers i think um i don't remember the plugin company audio thing maybe um and it's it's like you can load ir stuff but they have a bunch of things in there and there's also like ambience uh sounds and um",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2459.7857145000003,
+      "endSec": 2471.0857145,
+      "text": "you can change what like the preamp and the speaker is and it has all sorts like crazy toy microphones and different like PA systems from throughout history and stuff and it's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2471.0857145,
+      "endSec": 2479.7357145,
+      "text": "i don't know if we oh sick yeah no i didn't mean to cut you off i was gonna say i don't know if we specified when we said ir we should probably clarify that's impulse responses for people who are listening right because",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2479.7357145,
+      "endSec": 2498.7697145,
+      "text": "that is a very the sounds and the reverbs yeah and I'm pretty sure that they get that by having some sort of impulse so like a pure sine wave or a starting gun or something like that and they measure the way that the room or the speaker or whatever responds to that pure impulse and then apply it to other stuff think",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2500.1057145,
+      "endSec": 2504.5557145000002,
+      "text": "Well, I think so. yeah Yeah, I've heard that as well about specifically, I think I heard that about like the gun sound somewhere.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2504.5557145000002,
+      "endSec": 2511.7557145,
+      "text": "gun sound yeah for like like if you it Was that on one of your podcasts might have been on one of my podcasts yeah exactly parroting myself yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2511.7557145,
+      "endSec": 2522.5057145,
+      "text": "Like that's quite specific. i know exactly because i know that they that's how they would do um different like taj mahal kind of like reverb there's a plug-in company",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2523.9457145,
+      "endSec": 2530.5957145,
+      "text": "they'll come to me but it's like one of the gold standard reverb ones i've never been able to afford it because it's like a thousand dollars um but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2530.5957145,
+      "endSec": 2535.3957145000004,
+      "text": "I think UAD has a bunch of those ones where you can place it in all these different rooms or like famous rooms.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2535.3957145000004,
+      "endSec": 2549.8457145,
+      "text": "yeah yeah i oh i use those like crazy because i i always wait for the the sales because they usually have like a sale around christmas and i just smash those i got hitsville reverb which is the motown um like impulse response kind of thing and it's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2549.8977145,
+      "endSec": 2569.6477145,
+      "text": "the original detroit attic that they would use as a reverb chamber that was like not properly treated and you could hear it from the street and they said they had to go in there with microphones at all random hours of the day because they had so much bleed from like trucks going by and stuff That's one of my",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2569.6477145,
+      "endSec": 2595.4477145,
+      "text": "favorite that's cool reverbs. i love It sounds so good. that stuff too though actually in my in my album talking a little bit backtracking about the process a bunch of the acoustic songs they just sounded really naked to me and so there's one like big city small apartment that you want to feel like you're in new york so literally i just have a mic just recording the street sounds and some alleys and then like me jangling my keys walking by and like things like that that i have mixed just very quietly in the background",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2595.2417145,
+      "endSec": 2609.6417145,
+      "text": "in the background whereas for some of the other songs that are more like early album more about Maine i have like some crashing waves or like the sound of just the forest in my backyard and i feel like that stuff is so subtle but it just there's something magic about just dropping that into a track behind",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2609.6417145,
+      "endSec": 2617.6917145,
+      "text": "well and i also like that you took it the step further where you didn't just like search forest you're like this is the forest in my backyard like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2617.6917145,
+      "endSec": 2643.8297145,
+      "text": "my house that's when i grew really up cool that's really cool no i like that that like it's i'll do the same thing where it's like it's not just i didn't just look up birds like these are the birds that i heard on my walk or these are the birds i heard when i was on that hike yeah exactly i think that's a really cool thing and also i think it like frees up your head if you're thinking musically about sound design and just walking around like always kind of listening i think all of that adds up to a more i don't creative soul",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2645.0797145,
+      "endSec": 2650.9317145,
+      "text": "Yeah, I'm a... thousands of voice memos deep on my iPhone to Good. capture all kinds of stuff",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2650.9317145,
+      "endSec": 2664.7497145,
+      "text": "It's in there. huge. And I think that the process of capturing is almost as important as the process of using because just. You have your antenna up and just by having your antenna up you're more engaged more of the time and you end up being better I think yeah",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2664.8497145,
+      "endSec": 2687.1717145000002,
+      "text": "totally or i think another fun trick for people that i don't think i'm unique and i think tons of people do this but sometimes that melody just strikes when you're in the middle of nowhere right so i've literally been on the subway on my way to work when i just think of a melody and so my song wedding ring which is uh like one of my top songs by streams literally the notes came to me while i was on the subway and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2687.1717145000002,
+      "endSec": 2696.5717145,
+      "text": "Cool. so i just hummed something into my phone went home later and like wrote some words to it figured out the chords and then wrote the song over basically what was a voice memo so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2696.5717145,
+      "endSec": 2701.3217145,
+      "text": "That's great. cool way to start you know tap into that inspiration when it strikes actually",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2701.3217145,
+      "endSec": 2706.3217145,
+      "text": "Well, and think about, i like, that's all of your time. was gonna say you can maybe hear it go",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2706.3217145,
+      "endSec": 2710.1717145000002,
+      "text": "Go for it. ahead i No, don't no, no, you were saying you could hear know if the you can",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2710.1717145000002,
+      "endSec": 2720.7597145,
+      "text": "subway. hear it because Uh-huh. Yeah, you can hear like cars going by. There was like a engine or like a muffler firing because I'm right here just I'm right on a pretty busy street in New York. So I don't know how much sound",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2720.7597145,
+      "endSec": 2726.3097145,
+      "text": "No, I've got translation. pretty good ears. Once I crank that compression, the listeners might be able to hear it, but I'm good right now.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2726.3097145,
+      "endSec": 2742.2257145000003,
+      "text": "Oh, yeah. But jumping off your point, I think that it's so... eye-opening when you're like always ready to write and always thinking of melodies and stuff or even little rhythms whatever because think about how much time you actually spend",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2742.8577145,
+      "endSec": 2768.1577145,
+      "text": "in the chair saying i'm writing a song versus how much time you spend just walking around or living your life or getting from point a to point b by opening that all of that time up to songwriting now all of a sudden you've you've exponentially increased the amount of time that you could be thinking of a melody or coming up with something great and your brain's different every day so record it i love it that's awesome subway subway is a perfect",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2768.1577145,
+      "endSec": 2771.5077145,
+      "text": "Yeah. place for it the transportation those liminal spaces those are those are huge",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2772.8417145000003,
+      "endSec": 2791.5917145000003,
+      "text": "I was going to say it's also no pressure, right? Yeah, I feel like I'm someone who's maybe not the best at this, but when I sit down and I'm like, oh, it's Sunday and I'm going to write a song today, I put a lot of pressure on myself and then I can't write anything because it's like, no, I'm just not naturally tapping into whatever I'm feeling. I'm telling myself I have to write a song and now I'm not going to write a good song,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2791.5917145000003,
+      "endSec": 2812.7197145,
+      "text": "yeah, yeah, yeah, right? yeah, yeah, uh-huh. like capturing that lightning in a bottle is always i feel like way more productive than trying to seek it out i wish i had that seal i think i know some friends that have developed enough of a process that they can kind of open that up and that's something that I'd like to work on more but I feel like for me I have to more just take advantage of those moments when I can other than trying to manufacture them",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2812.7197145,
+      "endSec": 2836.8157145,
+      "text": "totally yeah i don't know if anybody's fully manifested it so they could call it at any time except for maybe like john lennon paul mccartney but like yeah i mean i've i definitely have felt myself get better at that um and uh but it a lot of it is like vibe and be able to try to you force yourself into like a flow state i like consider myself flow state addicted um so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2836.8157145,
+      "endSec": 2842.8157145,
+      "text": "Yep. i try to Another get that myself thing I would share is yeah yes going back to that school of song ideas",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2842.8157145,
+      "endSec": 2848.4177145000003,
+      "text": "please and things I might have learned on that topic of kind of i won't call it forcing inspiration but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2848.4177145000003,
+      "endSec": 2872.0177145,
+      "text": "Huh? maybe channeling inspiration Channeling, uh yeah. the thing that's been maybe the biggest help to me it was even something i was doing without realizing it is this idea of presets so limiting yourself to focus on a very specific criteria so that all you have to do is stay within the bands of that criteria because i know for me when you just say i'm in write a fantastic song all of a sudden",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2871.1085717500005,
+      "endSec": 2871.15857175,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2871.15857175,
+      "endSec": 2886.0205717500003,
+      "text": "all of a sudden paralyzed by choice and all the different things you might do whereas Whereas if you say, I'm going to write a song that uses three chords that's in a minor key, that's about... pigeons like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2886.0205717500003,
+      "endSec": 2886.22057175,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2886.22057175,
+      "endSec": 2886.5205717500003,
+      "text": "then",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2886.5205717500003,
+      "endSec": 2886.72057175,
+      "text": "-hmm,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2886.72057175,
+      "endSec": 2910.7705717500003,
+      "text": "all of a sudden it's much easier right because there's only so many things you can do and so you've just got to work with that framework and so for me that's been hugely helpful is just realizing that you've got to start somewhere and it can always evolve later and so I've had a lot of fun working on some songs where I had a song where I sat down and I had just gotten this new little MIDI keyboard some new synth stuff and I was like I'm going to write a song about",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2910.9765717500004,
+      "endSec": 2911.92657175,
+      "text": "the matrix like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2911.92657175,
+      "endSec": 2912.4765717500004,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2912.4765717500004,
+      "endSec": 2928.3265717500003,
+      "text": "it was very specific i could just focus on a certain type of lyrical content i knew how i wanted to arrange it and it was really easy because i knew exactly what it had to be and it was also based off of a certain chord progression i already had where i kind of knew like i'm just going to sit down i know exactly what i'm going to write",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2928.77657175,
+      "endSec": 2938.1705717500004,
+      "text": "I like that. I like that. I like the creative parameters. And I also like that second part that you said it can always evolve later. I like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2938.1705717500004,
+      "endSec": 2938.37057175,
+      "text": "Yep.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2938.37057175,
+      "endSec": 2950.4205717500004,
+      "text": "that too, where it's like not like having parameters, fairly rigid, but knowing when it's time to blow out a wall, like like I actually second verses for me are the ultimate like.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2950.4205717500004,
+      "endSec": 2976.9325717500005,
+      "text": "that because the first verse is your parameters you're like this is what the song is about this is how i'm saying this is kind of the loose rhyme screen rhyme scheme and melody and now we're at the second verse we're at the repeat it's like how much do you want to repeat or do you want to just blow it up and do something completely different or do half and half or that's that's one of my favorite places to play and also to you know use those use those creative parameters that you built for yourself and then sometimes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2977.50457175,
+      "endSec": 2980.00457175,
+      "text": "knock down a wall yeah oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2980.00457175,
+      "endSec": 2982.00457175,
+      "text": "100%. It can be tricky though. I feel like that's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2982.00457175,
+      "endSec": 2982.10457175,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2982.10457175,
+      "endSec": 2984.35457175,
+      "text": "why sometimes the second verse can be tough because you've got to",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2984.35457175,
+      "endSec": 2984.4045717500003,
+      "text": "hardest",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2984.4045717500003,
+      "endSec": 2984.5545717500004,
+      "text": "beat",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2984.5545717500004,
+      "endSec": 2984.9545717500005,
+      "text": "part of the song",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2984.9545717500005,
+      "endSec": 2985.10457175,
+      "text": "it into",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2985.10457175,
+      "endSec": 2985.2045717500005,
+      "text": "hardest",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2985.2045717500005,
+      "endSec": 2985.5545717500004,
+      "text": "the prim.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 2985.5545717500004,
+      "endSec": 3005.8045717500004,
+      "text": "part of the song no problem like nothing is close because it like i used to think that the bridge was the hardest part of the song but the bridge is so optional at this point um just with how modern music has gone you can just do the chorus three times uh at the end and people are cool with that now so you don't really need it but the second verse losing that really",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3005.9205717500004,
+      "endSec": 3029.72057175,
+      "text": "really like gums up the whole perception of the the delayed gratification and then re-gratification of that chorus returning um it's yeah i i struggle the most with second second verses as well which is probably why i end up writing totally different melodies or pretty hardcore melodic variations because it's just like i don't want to do that again because it's boring or like i need to do something else to um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3030.4645717500002,
+      "endSec": 3044.56457175,
+      "text": "to not to continue to progress i don't know what do you what do you think was what what's what's the hardest part of songwriting for you is it second verses is it anything specific rhythms chords like what what is the thing that you end up like getting hung up on most",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3046.7845717500004,
+      "endSec": 3048.6845717500005,
+      "text": "I feel like it's a little bit of a cop out, but lyrics.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3048.6845717500005,
+      "endSec": 3048.8845717500003,
+      "text": "Lyrics?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3048.8845717500003,
+      "endSec": 3049.2845717500004,
+      "text": "So",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3049.2845717500004,
+      "endSec": 3049.33457175,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3049.33457175,
+      "endSec": 3049.48457175,
+      "text": "I",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3049.48457175,
+      "endSec": 3049.7845717500004,
+      "text": "no, no. It's not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3049.7845717500004,
+      "endSec": 3049.83457175,
+      "text": "feel",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3049.83457175,
+      "endSec": 3049.98457175,
+      "text": "a cop",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3049.98457175,
+      "endSec": 3050.6845717500005,
+      "text": "like out. I could write, I",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3050.6845717500005,
+      "endSec": 3051.4345717500005,
+      "text": "It's not a cop out.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3051.4345717500005,
+      "endSec": 3053.3845717500003,
+      "text": "could write melodies all",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3053.3845717500003,
+      "endSec": 3053.73457175,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3053.73457175,
+      "endSec": 3072.9345717500005,
+      "text": "day long and I love playing around and putting different arrangements on things. But to me, finding something that actually resonates with me is why I find it hard because like, I feel like rhymes come fairly easily and you can write things, but to write something that is cohesive and means something to me or that I want to sing about, I feel like is.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3072.9345717500005,
+      "endSec": 3075.96857175,
+      "text": "like it's just tricky because I could just spill words all day but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3075.96857175,
+      "endSec": 3076.46857175,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3076.46857175,
+      "endSec": 3081.2685717500003,
+      "text": "to actually feel like I'm connecting with something I feel like it's got to be a little special and so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3081.2685717500003,
+      "endSec": 3081.3185717500005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3081.3185717500005,
+      "endSec": 3085.6185717500002,
+      "text": "I put too much pressure sometimes on myself because I think that way like it's",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3085.6185717500002,
+      "endSec": 3085.6685717500004,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3085.6685717500004,
+      "endSec": 3087.5685717500005,
+      "text": "got to be special it's got to be the best thing I've ever written",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3087.5685717500005,
+      "endSec": 3087.6185717500002,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3087.6185717500002,
+      "endSec": 3087.9185717500004,
+      "text": "right and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3087.9185717500004,
+      "endSec": 3088.0185717500003,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3088.0185717500003,
+      "endSec": 3101.5185717500003,
+      "text": "I think sometimes you've got to forget that until you're actually a ways into it I also think you know something I've tried to do more is let's say you're trying to write that second verse write 10 verses right and then keep the two best or the two that connect",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3101.3765717500005,
+      "endSec": 3129.42657175,
+      "text": "connect the most or whatever it is that leads you to two right because i think i used to just be like i've written the first verse now i'm going to write the second verse and then i'm going to write a chorus and then i'm going to be done right but i think that idea of just like no you have this whole block you can mold and chisel as you see fit and so uh iterating on things playing with it coming up with like weird variations sometimes when you get to that seventh verse where you've like warped into something completely different is where you're like oh this is where it's actually getting juicy right so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3130.3685717500002,
+      "endSec": 3136.1185717500002,
+      "text": "I think lyrics would be toughest, but also in terms of something structurally like, oh, second verses are hard.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3136.1185717500002,
+      "endSec": 3136.2685717500003,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3136.2685717500003,
+      "endSec": 3136.46857175,
+      "text": "For",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3136.46857175,
+      "endSec": 3136.6185717500002,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3136.6185717500002,
+      "endSec": 3144.21857175,
+      "text": "me, I've tried to just throw song format out the window. And I write pretty, I would say standard pop songs,",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3144.21857175,
+      "endSec": 3144.3685717500002,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.3685717500002,
+      "endSec": 3144.6185717500002,
+      "text": "but",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3144.6185717500002,
+      "endSec": 3144.7685717500003,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3144.7685717500003,
+      "endSec": 3157.1105717500004,
+      "text": "a lot of my songs will be like ABC, ABC, where it's like a verse, a pre-chorus and a chorus, or like playing around with this idea of like a post-chorus, you know, something that happens after the chorus, but it doesn't yet go back. Back to the verse and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3157.1105717500004,
+      "endSec": 3157.26057175,
+      "text": "so Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3157.26057175,
+      "endSec": 3157.51057175,
+      "text": "I",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3157.51057175,
+      "endSec": 3157.66057175,
+      "text": "hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3157.66057175,
+      "endSec": 3160.66057175,
+      "text": "love just messing with simple form things like that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3160.66057175,
+      "endSec": 3169.0605717500002,
+      "text": "Totally agree. I love that. Yeah, that helps break up so much. And also, I think it allows you to have stream of consciousness moments like when they do strike,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3169.1105717500004,
+      "endSec": 3183.0605717500002,
+      "text": "you know, because they don't always strike. But every once in a while, you're like, Oh, no, I got way more to say or I've got this whole different left turn. It's like, let's throw a pre chorus in even though there was no pre chorus before the chorus that time the second chorus, let's throw a pre chorus in or whatever.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3183.0605717500002,
+      "endSec": 3194.3405717500004,
+      "text": "whatever i agree with you playing the song form is one of the most potent tools in the toolkit to to keep it fun yeah for everybody not just the writer but for the listener i'm excited",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3194.3405717500004,
+      "endSec": 3194.4405717500003,
+      "text": "Absolutely.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3194.4405717500003,
+      "endSec": 3202.5405717500003,
+      "text": "for like your like american pie someday like where you write the 10 verses but you're like i'm keeping all 10 you know that's that's that's what i'm i'm here for",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3204.4805717500003,
+      "endSec": 3210.68057175,
+      "text": "yeah we'll see uh i feel like i've never written a song that's more than like four minutes my songs tend to be pretty",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3210.68057175,
+      "endSec": 3210.7305717500003,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3210.7305717500003,
+      "endSec": 3213.83057175,
+      "text": "short but i'd be curious to do the like eight minute song",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3213.83057175,
+      "endSec": 3214.0305717500005,
+      "text": "oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3214.0305717500005,
+      "endSec": 3227.2805717500005,
+      "text": "but i don't know i think you'd have to have a lot of you know interesting chord changes like i'm all about the interesting chord changes too so i feel like maybe i glazed over one of the most interesting parts but when i said i've got to find some chords and put a melody over it",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3227.87257175,
+      "endSec": 3255.5725717500004,
+      "text": "usually it's like some sort of weird chord pattern that might have like borrowed one particular transition from a song where it's like okay going from that minor and then going down a half step and staying on the major like that's pretty cool where it has this one kind of tonic note like that's a cool transition and then i'll build a whole song around that so it's like one of those little ideas is usually what sparks a new song or it's like literally i just learned a new chord like i'm gonna write a song around that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3255.48857175,
+      "endSec": 3255.5885717500005,
+      "text": "that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3255.5885717500005,
+      "endSec": 3255.63857175,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3255.63857175,
+      "endSec": 3257.63857175,
+      "text": "so those are the things that get me really excited",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3257.63857175,
+      "endSec": 3270.0885717500005,
+      "text": "to make sure that i'm following you're saying you have like one tune and there's something harmonically interesting in tune a and that spawns tune b because you're taking that harmonic nugget and you're developing it into another tune is that what you're saying or",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3271.6485717500004,
+      "endSec": 3272.2485717500003,
+      "text": "no i was",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3272.2485717500003,
+      "endSec": 3272.3485717500002,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3272.3485717500002,
+      "endSec": 3274.8485717500002,
+      "text": "even saying like if you hear something that inspires you right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3274.8485717500002,
+      "endSec": 3274.94857175,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3274.94857175,
+      "endSec": 3275.19857175,
+      "text": "uh",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3275.19857175,
+      "endSec": 3275.44857175,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3275.44857175,
+      "endSec": 3275.4985717500003,
+      "text": "i",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3275.4985717500003,
+      "endSec": 3275.8485717500002,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3275.8485717500002,
+      "endSec": 3278.54857175,
+      "text": "go grab a guitar and i figure out what was that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3278.54857175,
+      "endSec": 3278.5985717500002,
+      "text": "Gotcha.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3278.5985717500002,
+      "endSec": 3290.0985717500002,
+      "text": "weird change or what is that interesting chord that i haven't heard right you figure it out and then i'm inspired to want to write a song using that chord that i haven't written into a song before",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3290.0985717500002,
+      "endSec": 3294.5985717500002,
+      "text": "I like it. Yeah, yeah. And then you have that harmonic development. And one of my one of my",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3295.10457175,
+      "endSec": 3323.60457175,
+      "text": "previous songwriting people it would basically said like you can't that is having strong chords the strong melodies just can like fall from them which is what makes three chord songs like the most difficult thing in the world especially nowadays because it sounds sometimes it can sound really old for something like just because that's what songs used to be so it's hard to make like modern three chord songs but i challenge myself to that too because i like your your creative parameters and i have i have a few um but they're they're the hardest ones to write",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3323.58457175,
+      "endSec": 3344.98457175,
+      "text": "right for me too um yeah but anyway i like the idea of like developing a harmonic nugget into an entire entire finished piece that kind of is the the keystone of the whole thing i think that's that's really uh really cool way to do it i like that a lot yeah that's actually my uh my song feels so good i did that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3345.7285717500004,
+      "endSec": 3352.0785717500003,
+      "text": "Pretty much because I wanted to use an augmented chord going into a post-chorusy thing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3353.0785717500003,
+      "endSec": 3369.77857175,
+      "text": "And so that's like the linchpin between the feel so good hook and the other stuff. And then everything was kind of built around that because I just thought it sounded so sick and like nobody's using augmented chords anymore. And, you know, I was like, I gotta, gotta help, gotta help the cause.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3371.50457175,
+      "endSec": 3389.2045717500005,
+      "text": "that's awesome i love that i think kind of the same thing as like in my song big city small apartment i just learned this chord it's pretty easy one but it's just a sorry a minor over f sharp and it just has this really interesting sound to it i think where it's like you've got the kind of",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3389.69657175,
+      "endSec": 3408.69657175,
+      "text": "sadness of the the minor chord but then it's just got that f sharp that gives it this interesting change to it and so uh it just goes from sort of a c down to that note and so that is the entire song basically is written around that just because i was playing around and stumbled across that chord and then that inspired me to write the whole song",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3408.69657175,
+      "endSec": 3429.6185717500002,
+      "text": "Yeah, that's really nice. And I like that point too about You can take those simple chord shapes, but throwing something else in the bass can completely recontextualize it. That's what Sting has said that in some interviews about how he loves being the bass player because he can determine whether or not a chord's major or minor. And it's just like nobody can do anything about it. He can just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3429.6185717500002,
+      "endSec": 3429.8685717500002,
+      "text": "Yeah.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3429.8685717500002,
+      "endSec": 3440.56857175,
+      "text": "be like, I'm playing down here now and now everything sounds sadder. I'm going to play an F sharp over that A minor and now everything sounds jazzy or more interesting. And the power of those bass notes is. This is immense.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3441.9185717500004,
+      "endSec": 3444.0185717500003,
+      "text": "I feel like that's a fun bridge trick, too.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3444.0185717500003,
+      "endSec": 3444.1185717500002,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3444.1185717500002,
+      "endSec": 3444.46857175,
+      "text": "If you",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3444.46857175,
+      "endSec": 3444.56857175,
+      "text": "it is.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3444.56857175,
+      "endSec": 3450.46857175,
+      "text": "need a bridge, it's keep the chords similar, but start throwing in the funky root notes. That way you can get some interesting changes.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3450.46857175,
+      "endSec": 3465.3425717500004,
+      "text": "Really, really good trick. I love that. That's a really good one. Any other songwriting tips or tricks? I like you've even rattled off some really good ones. I'm hoping that this will lead to some inspiration out there. How about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3465.3425717500004,
+      "endSec": 3465.4425717500003,
+      "text": "Wow",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3465.4425717500003,
+      "endSec": 3472.9425717500003,
+      "text": "like techniques or exercises that you had to do? Like you were saying you had the creative parameter limiting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3473.64257175,
+      "endSec": 3480.99257175,
+      "text": "Did you have to do any like time limited stuff like maybe like, you know, write a tune in 90 minutes or whatever like any of that kind of stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3482.7525717500002,
+      "endSec": 3509.45257175,
+      "text": "yeah a lot of them were like that um sometimes unintentionally so i'm that person that always you know wrote the essay with two hours to go before class or rest like i feel like i thrive under that pressure and so i need to have those deadlines so doing something like this school of song course or doing some sort of weekly meetup with your friends whatever it might be something that holds you accountable is an amazing motivator so that was the biggest part i think of of the class was just knowing that",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3509.31257175,
+      "endSec": 3513.81257175,
+      "text": "knowing that i was going to have to share something over zoom with a small group of people that were expecting to hear a song and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3513.81257175,
+      "endSec": 3514.2625717500005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3514.2625717500005,
+      "endSec": 3516.0125717500005,
+      "text": "not wanting to completely embarrass myself right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3516.0125717500005,
+      "endSec": 3516.2125717500003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3516.2125717500003,
+      "endSec": 3529.6505717500004,
+      "text": "um there were some cool ones in there so one of them a lot of them sound so obvious but it was just about trying to get as specific as possible so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3529.6505717500004,
+      "endSec": 3529.9005717500004,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3529.9005717500004,
+      "endSec": 3542.6505717500004,
+      "text": "one of the ones that's going to be on my next EP I literally wrote everything in the room that was around me the sounds that I was hearing like you know what I'm smelling and just and really really trying to put yourself in a physical space and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3542.6505717500004,
+      "endSec": 3543.20057175,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3543.20057175,
+      "endSec": 3555.16057175,
+      "text": "then trying to write a song from that and so that I think that's always a great tip is just to try to think about it that way because a lot of people I think have trouble doing the the show don't tell right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3555.16057175,
+      "endSec": 3555.26057175,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3555.26057175,
+      "endSec": 3560.01057175,
+      "text": "when you write words you want to kind of make an experience rather than just saying this happened then this happened",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3560.01057175,
+      "endSec": 3560.16057175,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3560.16057175,
+      "endSec": 3561.3105717500002,
+      "text": "and then another thing happened right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3561.3105717500002,
+      "endSec": 3561.3605717500004,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3561.3605717500004,
+      "endSec": 3561.7105717500003,
+      "text": "and",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3561.7105717500003,
+      "endSec": 3561.8605717500004,
+      "text": "I feel",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3561.8605717500004,
+      "endSec": 3562.1105717500004,
+      "text": "so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3562.1105717500004,
+      "endSec": 3563.9605717500003,
+      "text": "this way. I want this. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3564.51057175,
+      "endSec": 3575.89257175,
+      "text": "exactly yeah and so I think trying to just describe something in the most ridiculous level of specificity is maybe i would say like one of the skinny dippers tricks like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3575.89257175,
+      "endSec": 3576.1925717500003,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3576.1925717500003,
+      "endSec": 3590.29257175,
+      "text": "most of my songs have these crazy specific lyrics uh where it's like you tell me i'm the speck of pulp on the orange peel rind and a lot of these things are like from just conversations i was having with friends or like",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3590.9765717500004,
+      "endSec": 3596.2265717500004,
+      "text": "true life things that would never ever have thought of except for the fact that they happened right",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3596.2265717500004,
+      "endSec": 3596.27657175,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3596.27657175,
+      "endSec": 3597.02657175,
+      "text": "and so then you",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3597.02657175,
+      "endSec": 3597.42657175,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3597.42657175,
+      "endSec": 3618.02657175,
+      "text": "twist that on its head and you figure out well what does this song become about but ultimately there's there's a theme there right and so okay you you said this and then i said that you were the brooklyn bridge right and so you're comparing this speck of pulp on an orange peel to a brooklyn bridge all lit up and so that can be powerful you don't have to say what that means but when you look at that comparison and so",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3618.8165717500005,
+      "endSec": 3627.9165717500005,
+      "text": "I think that, or again, just getting hyper, hyper specific into like silly little obscurities is something I really take a lot of enjoyment out of.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3627.9165717500005,
+      "endSec": 3628.2665717500004,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3628.3165717500005,
+      "endSec": 3637.0525717500004,
+      "text": "And so I love throwing in almost like inside jokes, but they're almost. just relatable enough that someone can actually pick up on what you're talking about they",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3637.0525717500004,
+      "endSec": 3637.3025717500004,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3637.3025717500004,
+      "endSec": 3649.2525717500002,
+      "text": "might not know exactly what you're getting at but i feel like people are smart and like brains work in a way where even if you say something that someone wouldn't know the exact scenario they can almost tell okay like this is a little secret that i'm in on now",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3649.3525717500006,
+      "endSec": 3659.5525717500004,
+      "text": "Yes. Yeah. I like that. And I like you're kind of talking about smell and sense words. I feel like that's something I want to work on. I want to do more of that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3659.5525717500004,
+      "endSec": 3687.0185717500003,
+      "text": "uh because it's it's very it's very palpable and like i don't know i was thinking about like university universality of lyrics and also specificity and how they're like they can be at odds but also together and that's part of the fun of songwriting is you know you have those verses where you can zoom in and the choruses where you can zoom out or vice versa um and yeah talking about that that's that's something i want to work on i want to use more evocative sense related lyrics because i think that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3688.1925717500003,
+      "endSec": 3690.54257175,
+      "text": "That'd be good. I think people would enjoy that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3690.6425717500006,
+      "endSec": 3692.49257175,
+      "text": "absolutely absolutely",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3692.49257175,
+      "endSec": 3705.1925717500003,
+      "text": "Awesome. Well, I've really enjoyed this conversation. I feel like really fired up to go write some tunes. So I hope you feel the same way, Ryan. Anything else you want to add here before we start to wrap up?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3706.79257175,
+      "endSec": 3713.04257175,
+      "text": "i think we should just say check out the Scoobert Doobert remix by pies and lows if you called it out but uh",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3714.2405717500005,
+      "endSec": 3722.162700190367,
+      "text": "I think it was really fun when getting to work with somebody that was a little bit different where. I kind of mentioned I've got my way of doing things.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3722.162700190367,
+      "endSec": 3741.3025717500004,
+      "text": "And so to have a song where I kind of told you about the project, sent you some stems and then to allow you to go put your complete spin on it was something that was so fun because it came back as something so completely different than what I would ever make, but so right up my alley that I think I really enjoyed it. And I think it's gotten a great reception from other people that have been checking it out. So",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3741.3025717500004,
+      "endSec": 3741.35257175,
+      "text": "So",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3741.35257175,
+      "endSec": 3741.5025717500002,
+      "text": "encourage",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3741.5025717500002,
+      "endSec": 3741.70257175,
+      "text": "glad.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3741.70257175,
+      "endSec": 3742.45257175,
+      "text": "everybody give it a spin.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3742.45257175,
+      "endSec": 3771.56857175,
+      "text": "I'm so glad. Yeah, definitely. Definitely check that out. that that was a fun one because i didn't i didn't expect to make what i ended up making either so it was it was just it was quite an adventure you gave me the stuff i synced it up and then it just turned into its own thing and i really like it too it's a it's quite a ride of highs and lows um a lot of emotion so um yeah definitely check that out and where else where else can they find uh your music uh any like maybe throw your instagram handle out or something like that we can link that in the bio too so people",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3771.3285717500003,
+      "endSec": 3772.6285717500004,
+      "text": "At least people can hit you up.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3773.7285717500004,
+      "endSec": 3783.7005717500006,
+      "text": "Yes, Skinny Dippers band on most of the socials. I'm on band camp. You can check me out there or anywhere else you stream music. Check it out.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3783.7005717500006,
+      "endSec": 3804.9005717500004,
+      "text": "Awesome. Awesome. Thank you so much, everybody. This is Love Music More. I hope after this episode you love music more. Be sure to subscribe and throw a five-star rating if you can. It really helps people to find this podcast and share it with your friends and all that good stuff. I am Scoobert Doobert. My music is at scoobertdoobert.pizza. That's my website, scoobertdoobert.pizza.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3804.9005717500004,
+      "endSec": 3808.8005717500005,
+      "text": "And I will talk to you guys next week. Thanks again for coming on, Ryan.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3810.1945717500003,
+      "endSec": 3810.79457175,
+      "text": "Thanks again.",
+      "speaker": "Skinny Dippers"
+    },
+    {
+      "startSec": 3811.04457175,
+      "endSec": 3811.4945717500004,
+      "text": "See ya.",
+      "speaker": "Luke F. Walton"
+    }
+  ],
+  "correctionsApplied": []
+}

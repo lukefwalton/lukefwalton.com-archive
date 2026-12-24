@@ -1,0 +1,3989 @@
+{
+  "schemaVersion": "v1",
+  "slug": "david-gnozzi",
+  "title": "The Peak Of The Euphonic with David Gnozzi (MixbusTv)",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/The-Peak-Of-The-Euphonic-with-David-Gnozzi-MixbusTv-e31f028",
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-09T19:55:00.294Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 0,
+      "endSec": 3.75,
+      "text": "I can give you a fork, you can eat your meal with it or stab me in the back,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3.75,
+      "endSec": 5.1499999999999995,
+      "text": "yeah that's right totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 5.1499999999999995,
+      "endSec": 15.650000000000002,
+      "text": "you know, it's always the user and how, what do you decide to do with it and, you know, yeah, that's human nature though.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 15.650000000000002,
+      "endSec": 40.676,
+      "text": "what's good everybody Scoobert Doobert here for love music more so excited about this conversation with david from mix bus tv he's a platinum mix and mastering engineer and producer, and he's the host and CEO of the popular YouTube channel, Mixbus TV. Mixbus TV has trained like literally hundreds of thousands of people on how to be better mix engineers, interviewed some of my all-time heroes all over the industry.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 40.676,
+      "endSec": 52.676,
+      "text": "It's amazing. He's an educator. He works tutoring, level up their skills in mixing and mastering. He is also working with a bunch of really great industry partners. We talked about one of which that he's helping develop.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 52.676,
+      "endSec": 79.19,
+      "text": "of the software for and give feedback and he's just such a kind of industry nexus point for all that is gear and mixing and mastering and telling the story and the importance of details and caring about your actual art and your craft so it's a wonderful conversation and i'm so excited to share it with you before we do i'd like to thank our title sponsor district DistroKid.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 79.19,
+      "endSec": 104.53999999999999,
+      "text": "DistroKid makes music distribution fun and easy with unlimited uploads and artists get to keep 100% of royalties and earnings. I love that because I like keeping 100% of my royalties and earnings. And you can get in on this too because you've got a 30% off discount. Let's go. DistroKid.com slash VIP slash love music more. You'll get 30% off if you sign up for DistroKid today and you'll...",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 104.53999999999999,
+      "endSec": 128.918,
+      "text": "you'll support the pod a million plus artists rely on district it to get their music onto spotify apple music youtube tiktok title instagram and all of the major streaming services and one of my favorite things about it is i don't have to handle the accounting i'm able to send out song splits um for whoever's working on your stuff if you've got a really great mix master engineer or producer and you want to cut them in on some of those royalties so they feel really bought in it's a good thing to do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 129.588,
+      "endSec": 163.42,
+      "text": "I say that not just as a mixing and not mastering, mixing slash producer guy, but I actually do believe in that. Creating community and District 8 helps you do that through the back end splits. Pretty cool. So go to distrkid.com slash VIP slash love music more to get started and I hope you enjoy this conversation with David. What's good, everybody? Welcome back to Love Music More.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 163.42,
+      "endSec": 169.01999999999998,
+      "text": "I am Scoobert Doobert, and I am joined with David from MixBusTV. What's good,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 169.01999999999998,
+      "endSec": 169.07,
+      "text": "Hello.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 169.07,
+      "endSec": 169.32,
+      "text": "David?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 169.67,
+      "endSec": 171.42,
+      "text": "Hello, everybody. Thank you for having me.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 171.62,
+      "endSec": 189.14800000000002,
+      "text": "So excited to be talking with you. I'm just, there's so much that you do, and I'm so excited to unpack just the varied career that you've created. And I think it's so illustrative for kind of like what it looks like to be a modern mix engineer, master engineer. You can't just kind of do one thing anymore.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 189.14800000000002,
+      "endSec": 199.098,
+      "text": "How did you end up taking on so much and kind of expanding your scope? Did it start from one place and move to the next or did you always kind of see yourself as somebody that was so multifaceted?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 199.298,
+      "endSec": 214.196,
+      "text": "no definitely definitely not it was a kind of a natural evolution that's how i like to see it and uh as for how i ended up doing this much is the main reason is because i can't stay still right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 214.196,
+      "endSec": 214.596,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 214.596,
+      "endSec": 220.046,
+      "text": "and you know the the achieving a goal it just opened the doors for the next one for me right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 220.046,
+      "endSec": 220.296,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 220.296,
+      "endSec": 244.096,
+      "text": "I this is this is on all aspects of my life you know whether it's literally everything like whether it's my training whether it's work whether it's anything like bettering yourself like I see it that way I can't you know hold still in one place so when I think at least I achieved Phase one, I'm already thinking about, you know, phase two and three and four and five.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 244.096,
+      "endSec": 244.24599999999998,
+      "text": "Cool, cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 244.24599999999998,
+      "endSec": 272.44599999999997,
+      "text": "And yeah, and I think the other reason is because I have a genuine passion for music, all aspects of it. And I'm beyond blessed and I remind this to myself every day that I am beyond blessed to be able to do this for a living. You know, like working with music for a living is a dream that many, many people have. It's not easy and I really feel blessed. So that...",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 272.44599999999997,
+      "endSec": 281.644,
+      "text": "only makes me want to work harder you know which is maybe counterproductive because a lot of people think like oh when i am at this level i can relax no",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 281.644,
+      "endSec": 281.894,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 281.894,
+      "endSec": 303.57,
+      "text": "actually at least if you are like me that's like let's go let's see what we can you know where we can get and uh but yeah passion is the driving element for sure some sort of uh work ethic that i built that you know i just have to keep going and moving and like a body in motion stays in motion if you stop stuff it's you know that's the end of it plus",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 303.57,
+      "endSec": 304.12,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 304.12,
+      "endSec": 328.07,
+      "text": "this is a very very competitive field beyond because this is a shark tank how i call it so that's also that aspect i don't really think about it that much this is more a subject that comes into falls into conversation with other engineers and other people in the industry we talk about it how hard and competitive the field is it's not something that i actively think about it but here and there you know you gather together you're like there",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 328.724,
+      "endSec": 338.62399999999997,
+      "text": "you know like we really have to stay on our toes because it's like you know it's very competitive so that's how and I actually started my career",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 339.348,
+      "endSec": 358.298,
+      "text": "as a musician and i was a musician i was a professional musician assigned with a record label big like big major record label and then uh i didn't i didn't really like that lifestyle it's not the only reason that where i i really was the you know the horror stories that you hear with labels fucking",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 358.298,
+      "endSec": 358.94800000000004,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 358.94800000000004,
+      "endSec": 367.748,
+      "text": "up you know artists that's what happened to me it happened to many you know i was a special or something but that definitely killed the passion for making music",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 367.732,
+      "endSec": 395.182,
+      "text": "music as an artist right first person being on stage doing all that big issues with the labels you know it was it was such a mess like all the horror stories that you heard the corridors rumors that happened to me and uh it kind of opened my eyes when i was playing one time in this big festival in helsinki in finland and uh a band that was playing it was like mortis you know they've been doing it for forever",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 395.54,
+      "endSec": 403.94,
+      "text": "and i talked to them about this like the level didn't pay anything we were like kind of like signed for three albums i'm like i don't want to give them the other two they",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 403.94,
+      "endSec": 404.29,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 404.29,
+      "endSec": 405.69,
+      "text": "don't even answer the phone anymore",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 405.69,
+      "endSec": 405.99,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 405.99,
+      "endSec": 421.552,
+      "text": "you know what happened and and i you know i thought that was happening to me only i was young and naive so to speak and they told me oh yeah you see those guys they you know that label doing it with that see those guys that label doing it with them too i was like what the fuck",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 421.552,
+      "endSec": 421.702,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 421.702,
+      "endSec": 438.052,
+      "text": "is going on like and they were they kind of yeah it was a it was a very candid conversation and in retrospect really opened my eyes and i was like damn and they were like yeah that's what they do that you know back then we're talking about like almost 20 years ago right so there",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 438.052,
+      "endSec": 438.302,
+      "text": "yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 438.302,
+      "endSec": 439.002,
+      "text": "wasn't different the",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 439.002,
+      "endSec": 439.252,
+      "text": "industry,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 439.252,
+      "endSec": 441.252,
+      "text": "information that is that is available right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 441.252,
+      "endSec": 441.552,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 441.552,
+      "endSec": 459.104,
+      "text": "now right now there's many people kind of you know exposing so to speak the bad deals and what labels do that now everybody does okay you gotta watch your back but when i signed we didn't know better you know and we side so not that we had any pulling power i call it Uh that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 459.104,
+      "endSec": 459.20399999999995,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 459.20399999999995,
+      "endSec": 471.104,
+      "text": "was the contract if you want it this is it otherwise you walk there's another 10 people right so you have no pulling power because you're nobody probably if i knew i wouldn't have because the second album for example",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 471.668,
+      "endSec": 487.218,
+      "text": "I managed to escape that contract even though I sacrificed my first album not that was anything special but still he signed with an independent after and I released my second album with the independent label so probably if I knew I would have gone that route first you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 487.218,
+      "endSec": 488.068,
+      "text": "right away well and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 488.068,
+      "endSec": 488.168,
+      "text": "know",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 488.168,
+      "endSec": 508.224,
+      "text": "that's an interesting point about like the passion is like this candle and you want to protect it to like obviously you have to take risks you have to put yourself out there but at the same time if you do the wrong deal or the wrong partner those one-way partnerships that can sink a career it can kill a band break you up there there's there's cliffs on either side you know",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 508.788,
+      "endSec": 511.838,
+      "text": "Yeah, and we've seen it happening many, many times,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 511.838,
+      "endSec": 511.88800000000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 511.88800000000003,
+      "endSec": 519.588,
+      "text": "you know, and artists being, you know, buried or just losing, you know, the drive because",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 519.588,
+      "endSec": 519.838,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 519.838,
+      "endSec": 531.688,
+      "text": "they really make it hard for you, you know, I mean, if you're a professional musician, now it doesn't happen anymore, but 20 years ago, if you're a professional musician, that's your livelihood. If they don't pay you, what are you going to do?",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 531.688,
+      "endSec": 551.94,
+      "text": "yeah you can't you cannot do it you're like like unless you are you know you already have money to begin with but you know yeah and so from there i was kind of i already kind of had a plan b without realizing it because i already i was already producing and mixing for my band for other bands um",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 551.94,
+      "endSec": 556.69,
+      "text": "cool and those records that you were putting out with the label were you producing and mixing those as well",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 557.108,
+      "endSec": 560.958,
+      "text": "unfortunately yes and that's why i tell people don't do it yeah",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 560.958,
+      "endSec": 562.858,
+      "text": "Really? Really? Tell me more about that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 562.958,
+      "endSec": 568.4079999999999,
+      "text": "i i tell people don't do it don't do it don't do your music all on your own like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 568.4079999999999,
+      "endSec": 568.458,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 568.458,
+      "endSec": 585.7040000000001,
+      "text": "do it everything yourself because i've done it and if i was to go back i wouldn't do it and the main reason is because besides the fact that is a massive amount of work which is really hard for anybody i don't care who you are it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 585.7040000000001,
+      "endSec": 585.754,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 585.754,
+      "endSec": 599.0540000000001,
+      "text": "is a massive even if you succeed there's a massive amount of work that takes so much out of you especially the second album was absolutely brutal for me just yeah throw me in a spiral it just you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 599.0540000000001,
+      "endSec": 599.254,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 599.254,
+      "endSec": 601.0540000000001,
+      "text": "know burn me out really",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 601.0540000000001,
+      "endSec": 606.604,
+      "text": "yeah well the second album trope of like you have your whole life to make your first album and then you have a year to make We're going to make the second.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 606.9540000000001,
+      "endSec": 610.354,
+      "text": "yeah exactly so that was absolutely brutal right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 610.354,
+      "endSec": 610.4540000000001,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 610.4540000000001,
+      "endSec": 610.754,
+      "text": "and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 610.754,
+      "endSec": 611.004,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 611.004,
+      "endSec": 615.404,
+      "text": "then you learn from the mistake from the first one so you don't want to make them again and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 615.404,
+      "endSec": 615.4540000000001,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 615.4540000000001,
+      "endSec": 626.804,
+      "text": "so there's a whole different you know layer of difficulties for the second and besides that just the amount the sheer amount of work it's the main reason that i",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 627.86,
+      "endSec": 641.26,
+      "text": "later on realize is because you are so emotionally attacked besides even let's assume you have the skills which back then i really didn't have the skills because i was you know primarily a musician you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 641.26,
+      "endSec": 641.46,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.46,
+      "endSec": 653.8100000000001,
+      "text": "know i wasn't bad otherwise i wouldn't end up being an engineer professionally but you know this is a a craft that takes years to learn like decades so the main reason you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 654.132,
+      "endSec": 672.5319999999999,
+      "text": "is because you are so emotionally attached to your creation to your song is your baby it comes from if you are a real artist you put your heart and soul in it right and so you are so emotionally attached you're so worried about",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 673.236,
+      "endSec": 698.996,
+      "text": "fucking it up and you want it to be sounding the best you can and you question every single move that if you were to work on somebody else's music you wouldn't you will be confident yeah that's that's what we're doing here and if it's your baby you question everything and so it takes longer most likely you make you know bad choices because you're questioning yourself all the time time",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 698.996,
+      "endSec": 699.096,
+      "text": "True.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 699.096,
+      "endSec": 725.0459999999999,
+      "text": "things don't flow that well together and it just it's a grueling grueling process and people think are like oh you don't want people to mix their own music because it takes business away from me I'm good like you know I don't need that this is a really a heartfelt advice because I made the same mistakes and so when I see people doing that it just don't do it because I've been there I was you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 725.812,
+      "endSec": 743.446,
+      "text": "right in that spot and if I could go back I wouldn't do it and so yeah Anyway, I was already mixing and mastering and producing back then when I was in a band, but I wasn't really advertising myself for those services. I was doing it like either for friends or for collaboration with the bands,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 743.446,
+      "endSec": 743.746,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 743.746,
+      "endSec": 744.0459999999999,
+      "text": "right? I",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 744.0459999999999,
+      "endSec": 744.096,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 744.096,
+      "endSec": 750.196,
+      "text": "did big remixes for Lady Tron, for Felix the Outscad and right off the bat.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 750.196,
+      "endSec": 750.2959999999999,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 750.2959999999999,
+      "endSec": 750.7959999999999,
+      "text": "So I was lucky",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 750.7959999999999,
+      "endSec": 751.0459999999999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 751.0459999999999,
+      "endSec": 751.5459999999999,
+      "text": "in that regard.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 751.5459999999999,
+      "endSec": 752.096,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 752.2959999999999,
+      "endSec": 761.97,
+      "text": "But I wasn't really advertising because back in the years. it wasn't cool if you were also doing that and being a musician right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 761.97,
+      "endSec": 762.22,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 762.22,
+      "endSec": 762.6700000000001,
+      "text": "it wasn't",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 762.6700000000001,
+      "endSec": 762.87,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 762.87,
+      "endSec": 763.2700000000001,
+      "text": "today is",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 763.2700000000001,
+      "endSec": 763.4200000000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 763.4200000000001,
+      "endSec": 784.82,
+      "text": "cool like every everybody does it with a laptop and it's considered cool back then the other musicians would look at you and ask you are you broke you can't afford somebody to do it for you like a you know it wasn't really it really wasn't cool at all so i was kind of keeping it you know down low and then when the whole thing with the label went down",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 784.916,
+      "endSec": 794.966,
+      "text": "down and we yes we released a second album and it was a lot better but at that point the passion was like gone I was just going through the motion as a musician and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 794.966,
+      "endSec": 795.466,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 795.466,
+      "endSec": 800.4699999999999,
+      "text": "so I was like you know what at the end of the day kind of they kill the passion for that I",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 800.4699999999999,
+      "endSec": 801.02,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 801.02,
+      "endSec": 803.0699999999999,
+      "text": "never really like the life on the road I'm",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 803.0699999999999,
+      "endSec": 803.87,
+      "text": "Mm hmm. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 803.87,
+      "endSec": 824.8199999999999,
+      "text": "not a party person so even all the the side activities of a rock metal band I wasn't interested I don't drink I don't do drugs I don't do nothing I want to go to sleep when I'm tired yeah you know I was like I'm kind of feel like a fish out of the water while I'm really enjoying the studio life",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 825.076,
+      "endSec": 825.376,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 825.376,
+      "endSec": 831.876,
+      "text": "It's a funny bit when I was nine years old, I was given my first guitar as a gift for my birthday and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 831.876,
+      "endSec": 832.176,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 832.176,
+      "endSec": 845.7660000000001,
+      "text": "I always kind of sucked at playing guitar. but i was i was spending much time much of the time letting a chord ring and then playing with the pedals so that should have told me already i was more",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 845.7660000000001,
+      "endSec": 845.866,
+      "text": "This",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 845.866,
+      "endSec": 845.966,
+      "text": "inclined",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 845.966,
+      "endSec": 846.216,
+      "text": "is your path.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 846.216,
+      "endSec": 861.616,
+      "text": "to tweak knobs than actually play and that's what happened that was the natural evolution at the beginning i was recording a lot i was recording and mixing for the first probably 10 years to give people a perspective how long does it take to even touch mastering right after",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 861.616,
+      "endSec": 862.316,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 862.316,
+      "endSec": 873.698,
+      "text": "that I could be in a lucky and blessed position again not to have to record more I still do it for like selected project I literally just recorded yesterday I'm",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 873.698,
+      "endSec": 874.198,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 874.198,
+      "endSec": 896.7579999999999,
+      "text": "working on Monty Pitman Madonna's guitarist and now in Ministry guitarist for his album and we just tracked guitar yesterday but it's only for projects that are like selected otherwise I don't do it anymore I stopped recording and I could just do mixing and mastering and that was it. And then the channel happened at some point in",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 896.7579999999999,
+      "endSec": 897.308,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 897.308,
+      "endSec": 898.6579999999999,
+      "text": "this timeline and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 898.6579999999999,
+      "endSec": 898.858,
+      "text": "Sweet.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 898.858,
+      "endSec": 900.4079999999999,
+      "text": "it was almost an accident.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 900.9079999999999,
+      "endSec": 915.06,
+      "text": "Love that. I love that. And I love the like, yeah, I'm going to I'm going to learn this and I'm going to find the next thing. Just like you're saying, you're going to hit each of those levels and keep setting goals and keep meeting goals and just keep putting in the work day after day after day.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 915.71,
+      "endSec": 924.71,
+      "text": "One thing that I'm really interested in is like rituals or structure or routines. Like, how do you how do you approach your day?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 924.96,
+      "endSec": 927.76,
+      "text": "I am 100% a routine guy.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 927.76,
+      "endSec": 928.11,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 928.852,
+      "endSec": 938.702,
+      "text": "I am a Virgo all my things needs to be in the same spot if you put him like five inches on the left I won't find it you know it's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 938.702,
+      "endSec": 938.952,
+      "text": "That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 938.952,
+      "endSec": 939.102,
+      "text": "like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 939.102,
+      "endSec": 939.1519999999999,
+      "text": "so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 939.1519999999999,
+      "endSec": 939.252,
+      "text": "it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 939.252,
+      "endSec": 939.302,
+      "text": "good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 939.302,
+      "endSec": 950.57,
+      "text": "can be like yeah it can be a palm away but if it's not where I know that it's supposed to be I don't see it That's how my brain operates, right? I'm very scheduled, very disciplined. I",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 950.57,
+      "endSec": 951.02,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 951.02,
+      "endSec": 954.12,
+      "text": "have my routine. It's also a matter of time management, right?",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 954.12,
+      "endSec": 954.97,
+      "text": "Mm-hmm. Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 954.97,
+      "endSec": 959.57,
+      "text": "Because between the mixes, the channel and the networking,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 959.67,
+      "endSec": 959.82,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 959.82,
+      "endSec": 966.12,
+      "text": "the talking to the companies, talking to the clients, talking like having somewhat a social life.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 966.12,
+      "endSec": 966.32,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 966.32,
+      "endSec": 970.62,
+      "text": "And that's just because of my fiance, otherwise I wouldn't have any.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 971.668,
+      "endSec": 973.168,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 973.168,
+      "endSec": 977.868,
+      "text": "just as a matter of time management you cannot not be organized otherwise",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 977.868,
+      "endSec": 978.368,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 978.368,
+      "endSec": 1000.168,
+      "text": "you know you're you're falling behind with deadlines and so for me it's pretty simple you know just wake up 6 a.m go to the gym get that out of the way no matter what happens like snow rain bone breaking pain no matter what happened that is gonna happen and then after that is just a work day you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1000.372,
+      "endSec": 1020.4340000000001,
+      "text": "which can be anything depending you know that's a good thing that's that's one thing that is um on one hand hard but on the other hand it it's kind of um very interesting because maybe today or this week I'm working on just mixing and mastering only or",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1020.4340000000001,
+      "endSec": 1020.9340000000001,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1020.9340000000001,
+      "endSec": 1024.034,
+      "text": "maybe like one day is going to be videos we",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1024.034,
+      "endSec": 1024.134,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1024.134,
+      "endSec": 1033.484,
+      "text": "are whether we are shooting or whether we are editing or whether we are you know setting up the stage for the next unit that comes in the studio we need to film it so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1030.9318005,
+      "endSec": 1033.4318005,
+      "text": "unit that comes in the studio we need to film it so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1033.4318005,
+      "endSec": 1033.8818005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1033.8818005,
+      "endSec": 1059.0958005,
+      "text": "that's kind of my my work day is almost never the same that's what keeps it very you know interesting and fresh even if let's say it never happened but even if let's say i'm getting a little comfortable and stale just mixing and then because maybe i did the same genre for like a month and a half never get bored because i have two days in which i have to film videos and then when i go When I go back to the mixing,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1059.1958005000001,
+      "endSec": 1066.3898005,
+      "text": "I'm still like. you know fresh and passionate about it because i did something else for a couple of days so that that's that makes it a lot easier yes",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1066.3898005,
+      "endSec": 1080.3398005,
+      "text": "That's a great point. So you've got like this routine that you color within, but the routine is kind of that set box that you don't even have to make decisions about that. You're going to go from here to here so you can focus your decisions on the actual creative stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1080.9398005,
+      "endSec": 1093.5918005,
+      "text": "yes and everything is uh it's kind of like every setup that i have whether it's the mixing or anything else it's kind of a race car you know you can even see everything is an arm reach you know so i",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1093.5918005,
+      "endSec": 1093.6418005,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1093.6418005,
+      "endSec": 1118.2378005,
+      "text": "don't have to move that much you know so everything is there whatever i need to do can be done in one second i always say like measure twice and cut once right so i spent so much time setting everything up so the work the actual work it's easy you don't you don't have to think about the technical aspects of it and it's just pure inspiration or art what it what it flows and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1118.2378005,
+      "endSec": 1118.6878005,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1118.6878005,
+      "endSec": 1139.4878005,
+      "text": "that that really helps and i think this is something that a lot of people especially who does this at home not professionally or not yet professionally they kind of overlook you know the preparation like preparing your your environment so that you can function 100 potential you know and express that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1139.4878005,
+      "endSec": 1164.2678005,
+      "text": "Yes. That's a great point. i i actually would love to ask you about how you have things patched because i'm i'm seeing you know you got the poltec back there you got like how how are you um sending audio in and out of the analog to the digital world and vice versa in a way that you don't have to like take a whole bunch of time and sort all your ins and your outs and your buses you just like have it have it really good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1164.2678005,
+      "endSec": 1166.5178005,
+      "text": "First of all, I can give you a panorama.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1166.5178005,
+      "endSec": 1166.6178005000002,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1166.6178005000002,
+      "endSec": 1170.4418005,
+      "text": "I just put this rack now because I have some. so much stuff i don't fit anymore there's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1170.4418005,
+      "endSec": 1171.0418005000001,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1171.0418005000001,
+      "endSec": 1184.0418005000001,
+      "text": "the desk that there and then there's the other side rack here so there's a lot of stuff here i have about right now 75 channels of analog which is more than most of us",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1184.0418005000001,
+      "endSec": 1184.1918005,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1184.1918005,
+      "endSec": 1185.3418005,
+      "text": "at this point so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1185.3418005,
+      "endSec": 1185.8918005,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1185.8918005,
+      "endSec": 1197.5758005,
+      "text": "um It's on one hand very easy and on one hand very complicated, meaning I have two rigs, one for mixing and one for mastering. What",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1197.5758005,
+      "endSec": 1197.9758005,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1197.9758005,
+      "endSec": 1217.5138005000001,
+      "text": "changes is the converters, right? So the mastering converters are dangerous, the mixing rig, so all the routing of the mixing rig on the other insert is more to ADB. And thanks to that... Plus, one of the latest acquisitions is the Wolf Pro Patch.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1218.2598005,
+      "endSec": 1218.4098005,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1218.4098005,
+      "endSec": 1218.5598005000002,
+      "text": "it's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1218.5598005000002,
+      "endSec": 1219.9098005,
+      "text": "don't. like i'm familiar with the wolf from",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1219.9098005,
+      "endSec": 1222.3598005000001,
+      "text": "no because it's it's that orange thing right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1222.3598005000001,
+      "endSec": 1222.5598005000002,
+      "text": "okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1222.5598005000002,
+      "endSec": 1223.0098005,
+      "text": "there because",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1223.0098005,
+      "endSec": 1223.3098005000002,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1223.3098005000002,
+      "endSec": 1247.7598005,
+      "text": "it is out but officially it's not out uh this is i think the first one that is literally the jar has just brought it to me because i am also helping them out developing the software and putting the the word out on the channel for the patch fully analog actually this is why this patch is the best there is in the world you because it's got over 2,000 relays in there.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1247.7598005,
+      "endSec": 1265.5518005000001,
+      "text": "So the connections are the equivalent of a straight wire. There's no degradation, no color, no headroom, meaning the headroom is endless and no crosstalk, no fans, nothing. It's just a crazy project that... they didn't even know if they could do",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1265.5518005000001,
+      "endSec": 1265.7018005,
+      "text": "Totally!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1265.7018005,
+      "endSec": 1267.0018005,
+      "text": "it they kind of",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1267.0018005,
+      "endSec": 1267.0518005000001,
+      "text": "Sounds",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1267.0518005000001,
+      "endSec": 1267.3018005000001,
+      "text": "yeah",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1267.3018005000001,
+      "endSec": 1267.5518005000001,
+      "text": "like magic.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1267.5518005000001,
+      "endSec": 1277.2018005,
+      "text": "they kind of did like jared told me the story was like well that you know to do a relay-based patch bay oh by the way he's on 192 channels in one unit rack right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1277.2018005,
+      "endSec": 1277.5018005000002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1277.5018005000002,
+      "endSec": 1292.2518005000002,
+      "text": "so he yeah he told me like oh that's the crazy thought right and then they go like okay it's crazy but could we do it and so they tried and they succeeded and so it became a product with wall volume and everything",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1292.7238005,
+      "endSec": 1308.1738005,
+      "text": "so that allows me as you can see there's no cables at all so the old patch bay when you patch with the cables that's gone so everything all the converters and all the hardware is patched to the patch bay with",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1308.1738005,
+      "endSec": 1308.8738005,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1308.8738005,
+      "endSec": 1318.0738005,
+      "text": "d25 cables and what allows you to do because it's digitally controlled is whatever i want to patch here i just click on it and drag it on the",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1318.5798005000001,
+      "endSec": 1319.3798005,
+      "text": "Cool. That's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1319.3798005,
+      "endSec": 1319.7298005,
+      "text": "Yeah.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1319.7298005,
+      "endSec": 1320.0298005,
+      "text": "great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1320.5798005000001,
+      "endSec": 1333.0298005,
+      "text": "I can tell you one thing. I would never mix in any other setup right now. Once you have it, you go like, oh, dude, there's no way I will sell everything before selling that.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1333.0298005,
+      "endSec": 1333.3298005000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1333.3298005000001,
+      "endSec": 1349.9848689931507,
+      "text": "You know, it's crazy. On top of that, you can save the session as just a preset and you can recall it. So I don't have to write down anything. I don't have to nothing. I don't have to remember what I use on that.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1349.9848689931507,
+      "endSec": 1364.0198005,
+      "text": "If I, on a vocal I use, I don't know, the dictator, the AIGS and the pool tech, I don't need to remember it. I will just recall it and just you hear the relays go and just patch it on its own.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1364.8198005,
+      "endSec": 1365.2198005,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1365.2198005,
+      "endSec": 1390.5278005,
+      "text": "So that's amazing and it really changed my workflow for the better. I cannot praise it enough. and i'm not paid so it's really like and on top of that of course in order to do this you need to have enough physical ios and that's what the mode to abb comes into play which is also amazing because all the there i have four interfaces right they",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1390.5278005,
+      "endSec": 1391.0278005,
+      "text": "Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1391.0278005,
+      "endSec": 1402.4138005,
+      "text": "are all connected with one single cable cat5 via ethernet so they can communicate with each other and then the dangerous ad and ea are Switch to another.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1403.1878005,
+      "endSec": 1409.6378005000001,
+      "text": "a preset of a patch so all the machines that i use for mastering switch with one click to that rig and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1409.6378005000001,
+      "endSec": 1410.2878005,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1410.2878005,
+      "endSec": 1416.0378005,
+      "text": "you're good to go you change the clock and you're ready so yeah i mean of course it's it's not a cheap setup",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1416.0378005,
+      "endSec": 1416.2878005,
+      "text": "No,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1416.2878005,
+      "endSec": 1416.6378005000001,
+      "text": "right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1416.6378005000001,
+      "endSec": 1418.2878005,
+      "text": "yeah, for sure. This is spaceship.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1418.2878005,
+      "endSec": 1436.3918005,
+      "text": "that's for sure because just just you know getting a 96 channels of high quality converters is expensive to begin with the wolf batch is uh i think it's around 89k just that one which of course is not something that a home studio would buy or need but",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1436.3918005,
+      "endSec": 1436.9418005,
+      "text": "Mm for-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1436.9418005,
+      "endSec": 1446.7418005,
+      "text": "a professional setup like this it's absolutely priceless what it gives you it gives you time which is the most precious thing that we have you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1446.7418005,
+      "endSec": 1447.2418005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1447.2418005,
+      "endSec": 1447.3918005,
+      "text": "know",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1447.9878005,
+      "endSec": 1448.0878005,
+      "text": "And",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1448.0878005,
+      "endSec": 1448.2878005,
+      "text": "So,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1448.2878005,
+      "endSec": 1448.6878005,
+      "text": "I feel like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1448.6878005,
+      "endSec": 1448.8378005,
+      "text": "yes,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1448.8378005,
+      "endSec": 1465.4378005,
+      "text": "it also would unlock using the gear more. You know, like I talk to a lot of pros that it's just such a hassle to patch in or they just end up doing more in the box when they would have gotten an extra 10% if they would have just spent the time and done it. This kind of gives you best of both.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1466.4378005,
+      "endSec": 1475.7231162894736,
+      "text": "not only that, but that combined that with digital recall gear now. And of course, West Audio was the pioneer, the one that...",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1475.7231162894736,
+      "endSec": 1499.9678005,
+      "text": "I want to say they weren't the first one in the history of doing digitally controlled analog because, you know, I think Neve had it in the 80s, but what perfected it and how they implemented it and how they then released it to the masses for a... relatively affordable price it's mind-blowing and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1499.9678005,
+      "endSec": 1500.4678005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1500.4678005,
+      "endSec": 1513.7178005,
+      "text": "after after west audio did it all you know many other companies followed because we all saw that that was the future well i have everything west audio makes the new car nabby i just got",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1513.7178005,
+      "endSec": 1514.0178005,
+      "text": "Very",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1514.0178005,
+      "endSec": 1514.1178005000002,
+      "text": "it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1514.1178005000002,
+      "endSec": 1514.2178005,
+      "text": "cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1514.2178005,
+      "endSec": 1525.6578005000001,
+      "text": "weeks ago it's also digitally controlled there's many companies that i cannot name but they are working on it because now everybody's gonna jump at some point because of course you know that's the future and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1525.6578005000001,
+      "endSec": 1526.2578005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1526.2578005,
+      "endSec": 1549.8898005,
+      "text": "besides very few units like for example my distressors and my fat cells i have like a lot of those because i love you know empirical lab everything else it's a switch in my studio i don't like pots because of right so everything is up everything is an elmo switch everything is recallable and uh so yeah that makes life a lot easier and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1549.8898005,
+      "endSec": 1550.0398005000002,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1550.0398005000002,
+      "endSec": 1555.0898005,
+      "text": "it's funny because when people say oh my god how long does it take to recall a session two seconds like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1555.0898005,
+      "endSec": 1555.4398005,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1555.4398005,
+      "endSec": 1557.4898005,
+      "text": "highly you know",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1557.4898005,
+      "endSec": 1557.5398005000002,
+      "text": "Amazing.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1557.5398005000002,
+      "endSec": 1577.5558005,
+      "text": "press the patch and you know and that's the other thing i have so much hardware right now that many times i don't i will sound like a spoiled brat right now but many times i don't even I have to change the settings that much. So if one of my distressor doesn't work, I go to the next one.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1578.0038005000001,
+      "endSec": 1578.0038005000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1578.0038005000001,
+      "endSec": 1581.2038005,
+      "text": "which is set up like slightly different and i usually use it that way",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1581.2038005,
+      "endSec": 1581.3538005,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1581.3538005,
+      "endSec": 1581.7038005,
+      "text": "right if",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1581.7038005,
+      "endSec": 1582.0038005000001,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1582.0038005000001,
+      "endSec": 1588.7538005000001,
+      "text": "that doesn't work i would just jump on an 1176 or i have four of them so one is you know what i mean",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1588.7538005000001,
+      "endSec": 1588.9538005,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1588.9538005,
+      "endSec": 1589.2538005000001,
+      "text": "it's like when",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1589.2538005000001,
+      "endSec": 1590.2038005,
+      "text": "I totally know what you mean.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1590.2038005,
+      "endSec": 1595.3038004999999,
+      "text": "you when you do this for a while you you have certain machine set to a sweet spot For and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1595.3038004999999,
+      "endSec": 1595.5038005000001,
+      "text": "sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1595.5038005000001,
+      "endSec": 1600.2538005000001,
+      "text": "you know where they work on what they work and you just don't even touch the settings that much",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1600.2538005000001,
+      "endSec": 1612.6838005,
+      "text": "Exactly. And that makes total sense where, yeah, if you just know I'm going to put. Input. Input into this thing and output is going to be affected this kind of delta. It makes total sense. It's like as long as you know that gear, every gear is a little bit different, especially in this analog world.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1612.6838005,
+      "endSec": 1618.7838005,
+      "text": "The other thing that I find really interesting is people online are starting to catch on that music sounds better now. And",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1618.7838005,
+      "endSec": 1619.1338005,
+      "text": "Yeah.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1619.1338005,
+      "endSec": 1639.8178005,
+      "text": "I swear this is a big reason why. It's the synthesis of the digital and the analog at the same time rather than one or the other that gives you the best of those both worlds. It puts more power in your decision making. as an engineer and you're able to follow your ear more fluidly without getting caught up in the problems of each world just kind of individually.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1640.4178004999999,
+      "endSec": 1645.8578005,
+      "text": "Yes, because let's face it. full analog studios were an absolute nightmare i",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1645.8578005,
+      "endSec": 1647.4078005000001,
+      "text": "Yeah, right. People forget",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1647.4078005000001,
+      "endSec": 1648.1078005,
+      "text": "hated that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1648.1078005,
+      "endSec": 1649.0578005000002,
+      "text": "about that. Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1649.0578005000002,
+      "endSec": 1669.2958005,
+      "text": "i hate i absolutely hated patch bays although first of all i can't i i don't like messy so all the cables were just putting me in a bad mood the second i walked in a studio which sounds stupid but it's not because we live in studio so what we see affects how we feel you know if you're entering a pretty any studio is already",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1669.2958005,
+      "endSec": 1669.4958004999999,
+      "text": "Uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1669.4958004999999,
+      "endSec": 1669.7958005,
+      "text": "oh wow",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1669.7958005,
+      "endSec": 1669.8958005,
+      "text": "-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1669.8958005,
+      "endSec": 1670.6458005,
+      "text": "i'm excited you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1670.6458005,
+      "endSec": 1671.0958005,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1671.0958005,
+      "endSec": 1671.5458005,
+      "text": "know and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1671.5458005,
+      "endSec": 1671.7958005,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1671.7958005,
+      "endSec": 1695.9958004999999,
+      "text": "if you see and if i personally see like a mess of a spaghetti cable things it's oh my god i can't stand that you know so analog studios were really hard to operate not even considering tape i didn't see tape that much i see i saw tape the first two years that i was started doing this because the first studio that i worked at also had tape and it was you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1696.2438005,
+      "endSec": 1701.3938005,
+      "text": "It was right around the time in which we were switching from tape to use the computer as a tape,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1701.3938005,
+      "endSec": 1701.5438005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1701.5438005,
+      "endSec": 1706.5938005,
+      "text": "leaving the tape behind, right? But there were still a couple of projects doing on tape and I'm like, fuck that.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1711.0598005000002,
+      "endSec": 1730.4098005,
+      "text": "I've got some big news, everybody. My vinyl record is out. We didn't make a ton of these, so these guys are going to sell out, and I would love for you to get your hands on one of them because they're so dope. They're so dope. And it comes with a whole bunch of liner notes and pictures and special stuff, the things that really went into making this record.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1730.4098005,
+      "endSec": 1752.1018005,
+      "text": "And I want you to get your hands on it. Click the link in the show notes or the bio or wherever you're watching this to pick up your copy. you know they're gonna sell out we really did not make very many of these and i want you to have it it's it's like a collector's item so thank you thank you for supporting my music and i can't wait for you to hear it actually on physical vinyl enjoy the rest of the episode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1752.6278005,
+      "endSec": 1753.8278005000002,
+      "text": "So definitely, yeah,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1753.8278005000002,
+      "endSec": 1753.9278005,
+      "text": "Oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1753.9278005,
+      "endSec": 1772.0038005000001,
+      "text": "it was hard. You need like a couple of people to run the whole place. Otherwise, it was like so much time was wasted. You know, there were many problems that we don't have today. Conversion, 80 ADA conversion 30 years ago, which. was the 90s",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1772.0038005000001,
+      "endSec": 1772.0538005,
+      "text": "Could",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1772.0538005,
+      "endSec": 1772.4538005,
+      "text": "it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1772.4538005,
+      "endSec": 1772.5538005,
+      "text": "Oz",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1772.5538005,
+      "endSec": 1772.7538005000001,
+      "text": "was",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1772.7538005000001,
+      "endSec": 1772.9538005,
+      "text": "there describe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1772.9538005,
+      "endSec": 1773.4038005000002,
+      "text": "so expensive",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1773.4038005000002,
+      "endSec": 1779.6538005000002,
+      "text": "that for people that might not understand? We're talking moving in between, in and out of analog and digital.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1780.0038005000001,
+      "endSec": 1803.4578005,
+      "text": "yeah it was so expensive it wasn't sounding that great unless you had the top of the top of the top while today the middle of the road converters sound 10 times better than what we had 20 years ago for a third a fifth of the price right so we live in an amazing time to make music And of course, it's always the difference between the top of the line, you know, and but",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1803.4578005,
+      "endSec": 1803.9078005000001,
+      "text": "For sure.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1803.9078005000001,
+      "endSec": 1810.8078005,
+      "text": "you don't need that unless you are a professional and you're fighting for, you know, the last 10 percent or",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1810.8078005,
+      "endSec": 1811.1078005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1811.1078005,
+      "endSec": 1812.2578005,
+      "text": "you do this for a living,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1812.2578005,
+      "endSec": 1812.4078005000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1812.4078005000001,
+      "endSec": 1823.5578005,
+      "text": "which, of course, you want the best you can. Plus, we had noise floor. We had so many things. And even today we have, you know, companies that kind of revisit.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1823.5578005,
+      "endSec": 1852.0898005,
+      "text": "the the old circuits whether it's a fair child with a 1176 and we have amazing stuff let alone the digital control but we lower the noise floor so much we improved so many things so even even if i still believe that the 60s probably 70s were the the peak of the euphonic of the analog world because we still use LA2A, 67s,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1852.0898005,
+      "endSec": 1852.2398005,
+      "text": "Sort",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1852.2398005,
+      "endSec": 1852.4898005,
+      "text": "you know,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1852.4898005,
+      "endSec": 1852.5398005000002,
+      "text": "of.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1852.5398005000002,
+      "endSec": 1865.1298004999999,
+      "text": "Fairchilds. We still use the units that were like built back then or the design that were built. We definitely improved in everything around them and so today we really have amazing amazing gear.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1865.4798005,
+      "endSec": 1884.4518005,
+      "text": "Yes. Well, those those types of circuits are just so iconic. They're like instruments unto themselves, a fair child or 1176 like that they have just made such a stamp on pretty much every genre of popular music that it. It sounds weird without him, you know, if you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1884.4518005,
+      "endSec": 1884.7018005,
+      "text": "yeah",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1884.7018005,
+      "endSec": 1884.9018005,
+      "text": "don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1884.9018005,
+      "endSec": 1909.8018005,
+      "text": "they they really they shaped the sound of music like like ssl consoles you know when ssl consoles came to the market they changed everything they changed the way we mix they changed how we became so much more precise of what we could do we could do so much more because of the routing that we have we had for the first time dynamics on every channel you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1909.8018005,
+      "endSec": 1910.5018005,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1910.5018005,
+      "endSec": 1938.1458005,
+      "text": "know it was it was computers and ditch and recall so we could do things that you know gear definitely shaped the music 100% not just instrument like the MPC or the electric guitar versus you know the other whatever else but yeah the tools definitely shaped the the music and I think those years we reached a peak that has never been surpassed",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1938.6118005,
+      "endSec": 1950.8618005,
+      "text": "that's proof that we still use pool text we still use the those design today because they were you know the more euphoric it's not just a matter of familiarity I always say that right we",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1950.8618005,
+      "endSec": 1951.3118005000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1951.3118005000001,
+      "endSec": 1966.6638005,
+      "text": "all grew up with the with the music from the past because that's what happens to every generation right there's a component that is familiarity we love that song we love those artists we tend to like like things that sounds like it right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1966.6638005,
+      "endSec": 1967.0138005000001,
+      "text": "Right,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1967.0138005000001,
+      "endSec": 1967.2638005000001,
+      "text": "to",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1967.2638005000001,
+      "endSec": 1967.6638005,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1967.6638005,
+      "endSec": 1989.9338005,
+      "text": "certain extent and that's what they were using back then and so they it transferred generation and generation with the obviously with the differences of the genres changing and the technology changing but we never surpassed you know we improved on it but the core studio horses are still the same once",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1989.9338005,
+      "endSec": 1990.4338005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1990.4338005,
+      "endSec": 1990.8338005,
+      "text": "in",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1990.8338005,
+      "endSec": 1991.2338005000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1991.2338005000001,
+      "endSec": 1995.8338005,
+      "text": "a while something comes out to the market that is like this is an instant new classic right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 1995.8338005,
+      "endSec": 2011.2338005000001,
+      "text": "I want to talk about those. I want to talk about those. How do you feel about some of the modern instances of like a like a soothe or a goal fosters, like the things that are trying to pull out resonances? What do you do you use them? What do you think about them? Where do you place them in terms of kind of new innovations?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2011.5838005,
+      "endSec": 2020.0958005000002,
+      "text": "so I think that's where the plugins really shine I think I've always said this, plugins for me are great for effects, there's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2020.0958005000002,
+      "endSec": 2020.4958005,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2020.4958005,
+      "endSec": 2024.5958005000002,
+      "text": "some crazy effects that simply do not exist in the analog world,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2024.5958005000002,
+      "endSec": 2024.8458005000002,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2024.8458005000002,
+      "endSec": 2047.0578005,
+      "text": "even in the digital hardware world, and things that analog cannot do, you know, like soothe and spiff and separation and some kind of like... special processing those are the fields in which plugins are just like for example another silly thing right now they're they're starting to make analog brick wall limiters brick",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2047.0578005,
+      "endSec": 2047.5578005,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2047.5578005,
+      "endSec": 2053.6078005,
+      "text": "wall limiters were started with in digital they started as a digital product for a reason and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2053.6078005,
+      "endSec": 2054.0078005,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2053.965601,
+      "endSec": 2071.665601,
+      "text": "i have to still hear an analog brick wall limiter that beats plugins it's just you know if there there are some things where analog is trying to catch up to plugins and probably they never will and it goes the same you know the other way around",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2054.0078005,
+      "endSec": 2061.4578005000003,
+      "text": "i have to still hear an analog brick wall limiter that beats plugins it's just you know if",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2071.723601,
+      "endSec": 2073.573601,
+      "text": "Our own plugins try to catch up with our own all the time,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2073.573601,
+      "endSec": 2073.823601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2073.823601,
+      "endSec": 2074.173601,
+      "text": "but there's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2074.173601,
+      "endSec": 2074.423601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2074.423601,
+      "endSec": 2088.073601,
+      "text": "still something missing. So those special processing that you mentioned, I think they are absolutely great. I mean, I love Spiff. I literally just made a short video not long ago about it and I use them often,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2088.073601,
+      "endSec": 2088.173601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2088.173601,
+      "endSec": 2089.923601,
+      "text": "not all the time. And",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2089.923601,
+      "endSec": 2090.073601,
+      "text": "Nice.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2090.073601,
+      "endSec": 2092.073601,
+      "text": "that's where the problem for me is.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2092.073601,
+      "endSec": 2092.923601,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2092.923601,
+      "endSec": 2102.633601,
+      "text": "So when a new technology or a new plugin comes out. And it's great like they are, people tend to overuse them.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2102.633601,
+      "endSec": 2102.8336010000003,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2102.8336010000003,
+      "endSec": 2119.503601,
+      "text": "People tend to, because there's a core issue, if you ask me, which is unfortunately the past couple of generations seem to have lost a little bit of the idea that you have to work hard for things",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2119.503601,
+      "endSec": 2119.6036010000003,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2119.6036010000003,
+      "endSec": 2120.003601,
+      "text": "right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2120.003601,
+      "endSec": 2120.653601,
+      "text": "totally totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2120.653601,
+      "endSec": 2121.253601,
+      "text": "and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2121.253601,
+      "endSec": 2121.703601,
+      "text": "i'm so i'm guilty",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2121.703601,
+      "endSec": 2122.1036010000003,
+      "text": "there's always",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2122.1036010000003,
+      "endSec": 2124.153601,
+      "text": "to be fair i'm guilty of some of this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2124.403601,
+      "endSec": 2131.953601,
+      "text": "i mean all hard because we all are to some extent but i think people at least in my generation or little older they",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2131.953601,
+      "endSec": 2132.3536010000003,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2132.3536010000003,
+      "endSec": 2145.201601,
+      "text": "kind of we kind of catch ourselves like hold on a second you know because we learned from experience that usually nothing the comes easy is that you know crazy like or",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2145.201601,
+      "endSec": 2145.651601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2145.651601,
+      "endSec": 2161.401601,
+      "text": "there's a better way so the point is a lot of people it seems to want to find a shortcut find the golden key the golden plug in the one thing that from that moment on you don't have to worry about anything else because you're always going to use that one music is not like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2161.401601,
+      "endSec": 2161.501601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2161.501601,
+      "endSec": 2178.669601,
+      "text": "that there's not a secret formula there's not a secret chain there's not a secret settings or a secret plug-in that will you know solve all your problems right and people really wants to believe this so they go in with a bias oh this sounds amazing and Yeah, maybe it does but",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2178.669601,
+      "endSec": 2179.419601,
+      "text": "yeah, right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2179.419601,
+      "endSec": 2193.319601,
+      "text": "it doesn't work for everything it doesn't it's not meant to be used as a default for everything and i say this because a lot of uh especially the spectral processor what happens is if you really listen to it and you have",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2193.675601,
+      "endSec": 2221.055601,
+      "text": "the trained ears enough training you can hear some artifacts right and it depends of course on the context on the material on how you use it oversampling definitely helps reducing those artifacts but they are there i mean it's and there's no doubt So if you use them on a couple of tracks out of a 60 tracks mix, it's not a big deal. But if you're stacking 40 of them,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2221.055601,
+      "endSec": 2221.105601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2221.105601,
+      "endSec": 2223.105601,
+      "text": "it's going to be a problem.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2223.105601,
+      "endSec": 2223.155601,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2223.155601,
+      "endSec": 2225.305601,
+      "text": "It's going to be a chirping concert, right?",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2225.305601,
+      "endSec": 2225.705601,
+      "text": "Huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2225.705601,
+      "endSec": 2237.849601,
+      "text": "And so I always say like as a general rule. And that's just my opinion. The most simple processing that you can use, if that works, stick with it.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2237.849601,
+      "endSec": 2238.099601,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2238.099601,
+      "endSec": 2241.149601,
+      "text": "Don't open weird shit just because it's trendy,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2241.149601,
+      "endSec": 2241.249601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2241.249601,
+      "endSec": 2241.9496010000003,
+      "text": "right?",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2241.9496010000003,
+      "endSec": 2242.049601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2242.049601,
+      "endSec": 2258.185601,
+      "text": "If you can't get away with turning down the fader for that moment, do that. Don't try to open a plug-in that does it for you by introducing some weird freaking thing and then that is going to cause two other problems on another level. Don't",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2258.185601,
+      "endSec": 2258.735601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2258.735601,
+      "endSec": 2281.523601,
+      "text": "do it. So try to keep things as simple as possible and only break out those crazy tools if you don't have any other choice. Because the more complicated things and the more processing you apply to things, the more unnatural they will sound. sound when we had you know songs made with 12 tracks that wasn't a problem but one of my latest mixes was 241",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2281.523601,
+      "endSec": 2282.1236010000002,
+      "text": "Whoa!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2282.1236010000002,
+      "endSec": 2282.523601,
+      "text": "so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2282.523601,
+      "endSec": 2283.573601,
+      "text": "Oh man!",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2284.555601,
+      "endSec": 2288.605601,
+      "text": "you know you have you have a lot of uh chances to",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2288.605601,
+      "endSec": 2288.755601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2288.755601,
+      "endSec": 2289.305601,
+      "text": "fuck up",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2289.305601,
+      "endSec": 2290.455601,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2290.455601,
+      "endSec": 2291.405601,
+      "text": "you know so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2291.405601,
+      "endSec": 2291.855601,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2291.855601,
+      "endSec": 2304.405601,
+      "text": "if you add if you start and that's the other it takes me to another you know common internet thing oh it doesn't matter it's a detail nobody's gonna hear it well try to hear try to skip details for 200 tracks guess",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2304.405601,
+      "endSec": 2304.605601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2304.605601,
+      "endSec": 2322.109601,
+      "text": "what happens sounds the mix is gonna sound like shit because all the little things that you think are not important when you start multiplying them for For tens of tracks, yeah, they will add up and make the difference, you know, and then you guess why your mix doesn't sound like a commercial release.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2322.109601,
+      "endSec": 2322.509601,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2322.509601,
+      "endSec": 2324.109601,
+      "text": "Well, details is one.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2324.109601,
+      "endSec": 2324.259601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2324.259601,
+      "endSec": 2329.759601,
+      "text": "Those details that you think don't matter, those are the things that at the end add up and make the difference.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2331.179601,
+      "endSec": 2353.129601,
+      "text": "That's really well said. And it also, it brings me back to what you were talking about with noise floor, because that's one of the ultimate when you're way deep in the mix, and maybe you've used too much process and you're like, where is that noise coming from? Or why is the stereo picture so bizarre? It's because there's just a weird thing going on on sub track 350. Yeah, yeah, it's a good",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2353.129601,
+      "endSec": 2353.279601,
+      "text": "it's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2353.279601,
+      "endSec": 2353.379601,
+      "text": "point.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2353.379601,
+      "endSec": 2375.831601,
+      "text": "very common like you know especially big track count mixes You really, in fact, that's something that I talked about it before, how training, like my strength training in the gym helps me so much with the mixing because it's such a completely different type of stress and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2375.831601,
+      "endSec": 2376.731601,
+      "text": "Okay. Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2376.731601,
+      "endSec": 2386.651601,
+      "text": "concentration, right? The studio work, especially with high track count mixes, but anything, because at the end of the day, our job is. is detail i don't",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2386.651601,
+      "endSec": 2387.151601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2387.151601,
+      "endSec": 2399.101601,
+      "text": "understand how anybody can go into audio and say details don't matter or like people don't hear the difference like why the fuck are you even in the field at all because that's what we do you know we use a scalpel we don't use an axe so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2399.101601,
+      "endSec": 2399.801601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2399.801601,
+      "endSec": 2413.0076010000002,
+      "text": "details is all we have requires a level of concentration just for listening those details and hours on end that at the end of a big session i'm drained like and i sat on the chair all day and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2413.0076010000002,
+      "endSec": 2413.157601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2413.157601,
+      "endSec": 2441.2576010000002,
+      "text": "i feel tired as hell and so the the physical stress on the weight training is somehow and i will never understand this because if i was to i would have after 30 years it's for some reason it tires my body and recharges my mind because it's it's more like at the point brute force that although in the gym you do need some kind of concentration because you don't want to crash",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2441.291601,
+      "endSec": 2469.1236010000002,
+      "text": "yourself with like 350 pound when you squat it's a different kind of focus it's more like letting it out and you know uh it's it's a stress relief that somehow tires my body my recharges my mind in fact it's not uncommon that after a long session usually late night you go to bed wake up go to the gym come back listen actually while i'm in the gym I think the mix yesterday,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2469.273601,
+      "endSec": 2472.973601,
+      "text": "there was something off and I was like, huh, I know how to do that now.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2472.973601,
+      "endSec": 2473.073601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2473.073601,
+      "endSec": 2474.423601,
+      "text": "I know how to fix the problem.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2474.423601,
+      "endSec": 2474.773601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2474.773601,
+      "endSec": 2482.8736010000002,
+      "text": "So just changing environment and changing scenario helps a lot. And it doesn't have to be training. It could be like, you know, going for a ride or whatever.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2483.223601,
+      "endSec": 2493.923601,
+      "text": "Yes. And those are some of the things that I think about a lot when people bring up the whole AI conversation, AI mixing engineers or AI tools, they're missing the point of the embodied truth.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2493.923601,
+      "endSec": 2510.855601,
+      "text": "of you're you're changing your physical location you're molding out a problem for a long time it's not a linear reasoning model it is something way more human of just different things that you never would have expected are revealed to you in unexpected places unexpected ways yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2510.855601,
+      "endSec": 2524.0656010000002,
+      "text": "Yeah, and on the AI thing, I think the easiest and the more disarming argument we can have against AI, which... Which I still have to hear a good AI song, to be honest,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2524.0656010000002,
+      "endSec": 2524.365601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2524.365601,
+      "endSec": 2525.215601,
+      "text": "that maybe just me",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2525.215601,
+      "endSec": 2525.365601,
+      "text": "I've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2525.365601,
+      "endSec": 2525.8156010000002,
+      "text": "because I heard don't",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2525.8156010000002,
+      "endSec": 2526.365601,
+      "text": "funny ones.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2526.365601,
+      "endSec": 2526.515601,
+      "text": "Yeah.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2526.515601,
+      "endSec": 2527.8156010000002,
+      "text": "I've heard funny AI songs.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2528.265601,
+      "endSec": 2551.913601,
+      "text": "Oh, I yeah, I can also I yeah, I hear cats playing metal. It's not, you know, it's not really a threat. But the point is, the point is. I don't remember. I think I was having a lesson with a client, with a student, and it was asking me, I don't remember the specifics, the details.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2551.913601,
+      "endSec": 2556.613601,
+      "text": "It was asking me specific technical details. How do you do this or why you do this, right?",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2556.613601,
+      "endSec": 2556.813601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2556.813601,
+      "endSec": 2564.713601,
+      "text": "Like, how did you come up with that? And at that moment, I remember realizing this, all that we do in music.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2565.451601,
+      "endSec": 2579.201601,
+      "text": "is a consequence of how we feel and i was hired this was recent like two weeks ago i was hired by this dubai music production team right to mix one of their songs i didn't understand a word of",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2579.201601,
+      "endSec": 2579.701601,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2579.701601,
+      "endSec": 2591.301601,
+      "text": "the song to be honest like i didn't i don't speak you know that language but as soon as i put the song up i immediately knew what the mood of the song was",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2592.011601,
+      "endSec": 2592.161601,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2592.161601,
+      "endSec": 2606.461601,
+      "text": "And so when I mix a song, I don't listen to the song and go, oh, I'm going to use that machine on the bass and I'm going to add the 60 hertz and I'm going to use that one on the two bass. No, what happens is the song makes me feel a certain way.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2606.461601,
+      "endSec": 2635.655601,
+      "text": "that's the key that's what's missing and will always be missing everything else is a consequence of how I feel and the technical moves that we do the skills are there are second nature you don't think about it you just move based on how you feel and if I select this EQ versus this EQ is not because I'm listening to a detail it's because you makes me feel a certain way it just enhances what the song message is",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2635.655601,
+      "endSec": 2636.055601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2636.055601,
+      "endSec": 2639.655601,
+      "text": "telling me has given me and i don't even understand the lyrics so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2639.655601,
+      "endSec": 2640.055601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2640.055601,
+      "endSec": 2652.263601,
+      "text": "that can never ever be swap for an ai the feeling is not just here in the room the feeling is shared and is what connects me to the artists because",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2652.263601,
+      "endSec": 2652.863601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2652.863601,
+      "endSec": 2672.183601,
+      "text": "if i send a mix that doesn't match what they feel and what they want to feel when listening to the music they're going to balance my mix they're going to say i and they say like that's the other thing right oh nobody knows what you use of course they don't they're not supposed to do you know what ingredients are in your chef meal no",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2672.183601,
+      "endSec": 2672.483601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2672.483601,
+      "endSec": 2673.133601,
+      "text": "you don't you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2673.133601,
+      "endSec": 2673.183601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2673.183601,
+      "endSec": 2675.033601,
+      "text": "know if you like it or not though right you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2675.033601,
+      "endSec": 2675.0836010000003,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2675.0836010000003,
+      "endSec": 2696.233601,
+      "text": "can tell the difference between mcdonald and a chef meal so they don't need to know and they don't just like the listeners but they're gonna bounce my mix and it never happens of course but when it happens they are not telling me oh can you please use i don't know the me must compressor instead of the",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2696.939601,
+      "endSec": 2705.299601,
+      "text": "I don't the distressor on that vocal they're not going to tell me that they're going to say that there's something that just I don't like where i don't know well",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2705.299601,
+      "endSec": 2705.599601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2705.599601,
+      "endSec": 2729.739601,
+      "text": "that's it it means there's something in the connection between how they want to feel about their song and how i feel about their song there's a miscommunication there right and so you as an engineer you need to understand what they want because again not only they don't know what you used and what you did they're not supposed to it's your job to interpret what they want to feel when they hear the song Right.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2729.739601,
+      "endSec": 2730.589601,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2730.589601,
+      "endSec": 2756.625601,
+      "text": "That part, half of the job of an engineer is understanding what the artist want. And the artist, most of the time, they don't have even have the vocabulary or the technical knowledge to tell you some they don't even know at one more bass. They don't even know that. And they are not supposed to. Right. That's your job. It's your job to understand that. So it's so there are so many. trendy discussions nowadays that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2756.625601,
+      "endSec": 2757.0256010000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2757.0256010000003,
+      "endSec": 2758.575601,
+      "text": "are like to be honest",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2758.575601,
+      "endSec": 2758.725601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2758.725601,
+      "endSec": 2759.2756010000003,
+      "text": "like oh the",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2759.2756010000003,
+      "endSec": 2759.625601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2759.625601,
+      "endSec": 2776.125601,
+      "text": "audience doesn't need what you use no they are not supposed to that's that's not do you think i really sometimes like i laugh because do you really think that i'm using i don't know an api eq because i expect people to know that i use an api eq no",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2776.125601,
+      "endSec": 2776.625601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2776.625601,
+      "endSec": 2796.8696010000003,
+      "text": "of course not it's you know that's not how it works but for sure there are songs that resonate more and it's obviously it's not just the mixing it's the song in the first place right that's the other i think moot point oh if you don't have a good song well then for nothing that that's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2796.8696010000003,
+      "endSec": 2797.3696010000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2797.3696010000003,
+      "endSec": 2798.1196010000003,
+      "text": "assumed without",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2798.1196010000003,
+      "endSec": 2798.669601,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2798.669601,
+      "endSec": 2798.769601,
+      "text": "having",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2798.769601,
+      "endSec": 2799.069601,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2799.069601,
+      "endSec": 2825.943601,
+      "text": "songs we don't have anything in the first place that there's no need to repeat something that everybody knows right but then it's like you build the best car in the world and you don't paint it who's gonna buy it well but it's got a great engine yeah but it's rusty you know it's it's just it's such a crazy thought because uh everything that is successful is it's not one thing it's a complex network",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2825.943601,
+      "endSec": 2826.593601,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2826.593601,
+      "endSec": 2835.693601,
+      "text": "of things that work all together and that's when you know things become they they never die",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2836.395601,
+      "endSec": 2836.395601,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2836.395601,
+      "endSec": 2838.195601,
+      "text": "because today we hear songs you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2838.195601,
+      "endSec": 2838.545601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2838.545601,
+      "endSec": 2858.607601,
+      "text": "hear i was at a good party one time and look this is not even one of my favorite bands i like them but i'm not like it's not my one of my top tens but um i recognize when that synergy happens right so i was at this party here in la a bunch of people big giant room and they only had a tiny little bluetooth speakers like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2858.607601,
+      "endSec": 2858.807601,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2858.807601,
+      "endSec": 2859.057601,
+      "text": "it wasn't",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2859.057601,
+      "endSec": 2859.207601,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2859.207601,
+      "endSec": 2871.281601,
+      "text": "a party it wasn't like a car dark thing and so people were talking there was this bluetooth speakers on a corner and was playing music i don't know what the old music was going to play but at some point killing in the name of by",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2871.281601,
+      "endSec": 2871.781601,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2871.781601,
+      "endSec": 2885.281601,
+      "text": "rage against the machine started playing and sandy wallace is my favorite mixed engineers of all time he will always be everybody goes that uh i try to steal as much as i can i'm kidding but that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2885.281601,
+      "endSec": 2886.1816010000002,
+      "text": "Yeah, I get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2886.1816010000002,
+      "endSec": 2886.381601,
+      "text": "that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2886.381601,
+      "endSec": 2886.531601,
+      "text": "it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2886.531601,
+      "endSec": 2901.4856010000003,
+      "text": "song started playing and i was just chatting and immediately i was drawn to it i looked at the speaker because like holy shit this mix is 17 years old and it literally kicks kicks everything that has been playing so far still",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2901.4856010000003,
+      "endSec": 2901.9856010000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2901.9856010000003,
+      "endSec": 2916.947601,
+      "text": "and you will always do that because that was a synergy between the songwriting the musicianship the production the mix the masters everything was just a perfect storm and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2916.947601,
+      "endSec": 2917.397601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2917.397601,
+      "endSec": 2941.297601,
+      "text": "you can hear the difference you can totally hear the difference because 20 years after still kicks ass i don't know what's not what was number one six months ago i don't think anybody knows and that is also you know the label system how we went from you know disposable artists to actually a and r building artists over time right before we were",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2941.291601,
+      "endSec": 2945.691601,
+      "text": "You were, you know, labeled where they expected an artist to pick up at the third album.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2945.791601,
+      "endSec": 2946.241601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2946.791601,
+      "endSec": 2950.509601,
+      "text": "Right now they expected to pick up. at the first single",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2950.509601,
+      "endSec": 2950.959601,
+      "text": "First single,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2950.959601,
+      "endSec": 2951.509601,
+      "text": "and if that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2951.509601,
+      "endSec": 2951.559601,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2951.559601,
+      "endSec": 2953.059601,
+      "text": "doesn't happen you're out the door right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2953.059601,
+      "endSec": 2953.459601,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2953.459601,
+      "endSec": 2973.291601,
+      "text": "and so the disposable artists a lot of it has to do with big label the practices and the absolutely abuse and with the music and artists but yeah i mean that's all the details that don't matter that's what happens that they do matter and that's how you create things that outlive you You",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2973.291601,
+      "endSec": 2973.491601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2973.491601,
+      "endSec": 2974.341601,
+      "text": "know, that's your legacy,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2974.341601,
+      "endSec": 2974.491601,
+      "text": "I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2974.491601,
+      "endSec": 2974.741601,
+      "text": "you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2974.741601,
+      "endSec": 2974.791601,
+      "text": "also",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2974.791601,
+      "endSec": 2975.041601,
+      "text": "know, as",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2975.041601,
+      "endSec": 2975.1416010000003,
+      "text": "really",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2975.1416010000003,
+      "endSec": 2975.341601,
+      "text": "an artist.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 2975.341601,
+      "endSec": 2989.041601,
+      "text": "I like the context of what you led with and what you're saying here of like the details matter. So don't do it yourself. And I really like that because like if you if you believe this too much, you'll probably be frozen when you're doing it for yourself.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2989.041601,
+      "endSec": 2999.241601,
+      "text": "So believe both at the same time. And I like that like that is a very logically consistent and easy to digest philosophy that you're bringing that I find really compelling.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2999.241601,
+      "endSec": 3027.771601,
+      "text": "compelling and refreshing sorry to interrupt this very important broadcast but it's time for one more advertisement for myself for this podcast um what i what i'm asking for is for you to rate it five stars share it with your friends this is like the most important thing for this podcast to grow so if you want to do this you go into the podcast screen right you click on the dot dot dot on spotify under there it says rate show and you go and you click it five stars if you could do that for me that's the best way for the algorithms all this stuff",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3027.6596010000003,
+      "endSec": 3046.259601,
+      "text": "stuff to share it out with the world i know that it's a lot to ask but if you could please please please just please just hit those three dots on a five star would really help us out and helps us you know get the get the word out and spread the love of music so thank you if you're listening on youtube you know what to do like subscribe all that good stuff thank you so much and here's the rest of the episode",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3046.759601,
+      "endSec": 3052.353601,
+      "text": "Yeah, thank you. I think, though, that there has to be. ideally one person that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3052.353601,
+      "endSec": 3052.903601,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3052.903601,
+      "endSec": 3054.053601,
+      "text": "is in charge of",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3054.053601,
+      "endSec": 3054.603601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3054.603601,
+      "endSec": 3056.453601,
+      "text": "and have the final word",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3056.453601,
+      "endSec": 3056.703601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3056.703601,
+      "endSec": 3057.453601,
+      "text": "right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3057.453601,
+      "endSec": 3057.503601,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3057.503601,
+      "endSec": 3065.653601,
+      "text": "and look i'm not saying that it cannot work if there's multiple people because we've seen that happen like a band it's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3065.653601,
+      "endSec": 3065.853601,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3065.853601,
+      "endSec": 3070.353601,
+      "text": "a classic scenario in which everybody has a say and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3070.403601,
+      "endSec": 3083.103601,
+      "text": "But bands break up like they pretty much always break up because and that's part of the magic of it though is like the Beatles It's like that wasn't a very long thing It was incredible because it but it was it was an organism that's pulling and tearing at the seams",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3083.403601,
+      "endSec": 3093.7314015,
+      "text": "Yeah, but if you look at bands, there's always golden moments. right because maybe they change the lineup or the original lineup changes and that magic goes away but",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3093.7314015,
+      "endSec": 3094.4314015,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3094.4314015,
+      "endSec": 3116.6874015000003,
+      "text": "the singer is the same all of them are the same it's just one person missing but the magic breaks or they change producer and that's it right and it's not because maybe i mean sometimes it's because the producer is amazing and we've seen that before like a producer has a record of making bands amazing that means a producer is a is amazing",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3116.6874015000003,
+      "endSec": 3116.7374015,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3116.7374015,
+      "endSec": 3117.3374015,
+      "text": "but sometimes",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3117.3374015,
+      "endSec": 3117.6374015,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3117.6374015,
+      "endSec": 3144.1734015,
+      "text": "what happens is the producer is perfect for that project and if that's missing the project has something that yeah this album is okay it's not like the one before you know ideally there's one person that make the decision or at least has the final word and that ideally would be a skilled producer right and we've seen things working also when multiple people in the band has a say But that's usually a rhyme.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3144.1734015,
+      "endSec": 3145.9734015,
+      "text": "Look at Metallica, right?",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3145.9734015,
+      "endSec": 3146.4234015,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3146.4234015,
+      "endSec": 3156.5234015,
+      "text": "They stay together, but there's literally documentaries about how much they fought and, you know, how hard it was to make a record. And I have friends.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3156.5234015,
+      "endSec": 3180.9574015000003,
+      "text": "and big names that i can't name but i knew and i've seen how hard it was to go or get along and being able to make the next album and it happened because it happened but was was about not to happen because of those frictions right and uh so yeah ideally you know and those frictions sometimes bring something and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3180.9574015000003,
+      "endSec": 3181.4074015,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3181.4074015,
+      "endSec": 3198.5254015,
+      "text": "they are necessary for you know the brother brother but they're usually they usually don't last when there is a so much friction between you know people in a team eventually shit is gonna break like something is gonna give right and so yeah so that's why i strongly believe that if there's a",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3199.2034015,
+      "endSec": 3211.6534015,
+      "text": "are ideally a person that external and it's not so emotionally attached that is skilled and understand the musicians that you know you can trust like rick rubin is one great",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3211.6534015,
+      "endSec": 3211.9034015,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3211.9034015,
+      "endSec": 3212.4034015,
+      "text": "example and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3212.4034015,
+      "endSec": 3213.0034015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3213.0034015,
+      "endSec": 3230.4694015,
+      "text": "i know people have different opinion about him i think it's it's a great one of the greatest that we had and it doesn't matter if it oh he sits on the couch all day well you know what that one time that he stands up and do something does something that's the glue that puts everything together you know I say him but there's many others so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3230.4694015,
+      "endSec": 3230.7194015,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3230.7194015,
+      "endSec": 3250.9694015,
+      "text": "yeah there's definitely you know I I think of course there are exceptions but exceptions shouldn't be taken as a rule if you ask me if you've seen the best albums songs runs it's always a team of people that you know work together",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3251.9394015000003,
+      "endSec": 3262.3394015,
+      "text": "Yes. And I feel like even the people that are the solitary individual that does it all, I think a lot of that is smoke and mirrors and show business and the story.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3262.4894015,
+      "endSec": 3267.0634015,
+      "text": "It is. It is, it is, it is definitely.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3267.7634015000003,
+      "endSec": 3273.7134015,
+      "text": "And that's a good thing. Like it's a good thing to have a team. It's a good thing to be a community. We're humans. Like that's what we do, right? Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3273.7134015,
+      "endSec": 3289.7634015000003,
+      "text": "Yeah, for some reason, I think really technology and not just technology in the studio or in the music, just technology in general, our phones, social media, it really pushed people to be solitary and to be secluded.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3290.7874015,
+      "endSec": 3302.1234015,
+      "text": "to somehow live this virtual life i understand why because it's somehow it's easier right because you can't fake so many things you can",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3302.1234015,
+      "endSec": 3302.3734015,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3302.3734015,
+      "endSec": 3302.5234015,
+      "text": "fake",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3302.5234015,
+      "endSec": 3302.8234015000003,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3302.8234015000003,
+      "endSec": 3305.2234015,
+      "text": "an amazing life on instagram and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3305.2234015,
+      "endSec": 3305.6234015,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3305.6234015,
+      "endSec": 3305.8234015000003,
+      "text": "you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3305.8234015000003,
+      "endSec": 3305.9734015,
+      "text": "you can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3305.9734015,
+      "endSec": 3306.0734015000003,
+      "text": "know",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3306.0734015000003,
+      "endSec": 3311.1734015,
+      "text": "convince yourself you can convince yourself that that story that you're telling other people is actually your life and actually true yeah but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3311.1734015,
+      "endSec": 3323.7734015,
+      "text": "yeah and there's a lot of people that you know they lie so much and i'm not saying this is in a malicious way like i understand like they put this mask on so often that they end up believing it right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3324.1734015,
+      "endSec": 3336.0494015,
+      "text": "some of it might be coming from a good place like you know like the secret grit or like you manifest it for yourself um but anything that's good can also be bad like i swear things can cut both ways yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3336.0494015,
+      "endSec": 3358.1074015,
+      "text": "it is because it's all matter of how far you take it and you know i can give you a fork you can eat your meal with it or stab me in the neck so it you know it's always the user and how what do you decide to do with it and you know yeah that that's human nature though You know, you give human",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3359.1394015,
+      "endSec": 3386.3394015,
+      "text": "something there are gonna be a group of people that abuse it misuse it and use it for what it's not meant to and it turned out in a mess like history you know taught us this unfortunately but yeah i think a big part of it is that social media and the the miniaturization of uh of technology so before you needed a giant computer that was as big as this room to do anything now we have more power",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3386.5954015,
+      "endSec": 3391.4954015000003,
+      "text": "in our hands and our phone that we had it with a computer that was as big as my room.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3391.9714015,
+      "endSec": 3392.2714015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3392.2714015,
+      "endSec": 3410.8214015000003,
+      "text": "So the miniaturization of the technology is really a big part of it. People don't necessarily think about that, but it's somehow made it so, well, now I don't need to collaborate so I can do it here. You don't need to, but it would be better if you did.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3411.2214015,
+      "endSec": 3411.6214015,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3411.6214015,
+      "endSec": 3411.8214015000003,
+      "text": "And",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3411.8214015000003,
+      "endSec": 3412.3214015000003,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3412.3214015000003,
+      "endSec": 3418.1474015000003,
+      "text": "so, like I said earlier, you start cutting corners in all the things that you do. because",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3418.1474015000003,
+      "endSec": 3418.2974015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3418.2974015,
+      "endSec": 3431.4474015,
+      "text": "well it doesn't matter it's not that much different i'm just well that's that's how you go from a lamborghini to a prius just starting taking off things and then at the end of the day it's a whole different car",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3431.4474015,
+      "endSec": 3456.8774015,
+      "text": "Yeah. Yeah. Right. oh it's a good point and it's such an interesting give and take push and pull of you lean harder into a technology or i noticed i went on a i did an international flight and on that international flight i just let myself you know have as much screen time i was like i'm gonna take it easy usually i do some work or something i'm just gonna play video games and whatever i got off that flight and i got home and i'm like oh i'm addicted now like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3456.8774015,
+      "endSec": 3457.0774015,
+      "text": "Yeah.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3457.0774015,
+      "endSec": 3466.3294015,
+      "text": "i need to go cold turkey for a second and just put all of this away because i hey i developed an unhealthy relationship to technology and one international flight it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3466.3294015,
+      "endSec": 3466.9294015,
+      "text": "Yeah, it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3466.9294015,
+      "endSec": 3469.7294015,
+      "text": "like man it is so dangerous it's crazy yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3469.7294015,
+      "endSec": 3473.7294015,
+      "text": "is. It is. And I think partially it is on purpose that",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3473.7294015,
+      "endSec": 3473.8294015,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3473.8294015,
+      "endSec": 3474.1294015000003,
+      "text": "you believe",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3474.1294015000003,
+      "endSec": 3474.2794015,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3474.2794015,
+      "endSec": 3476.9794015,
+      "text": "in conspiracy theories because, you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3476.9794015,
+      "endSec": 3477.0294015,
+      "text": "don't",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3477.0294015,
+      "endSec": 3477.1794015,
+      "text": "know, even think",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3477.1794015,
+      "endSec": 3481.7794015,
+      "text": "know that's a conspiracy there it's like their stated business objective right it's like get you on the phone as long as you can",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3481.7794015,
+      "endSec": 3500.3674015,
+      "text": "about every business has some sort of department that study. How to either keep buying the product or keep you here longer. right so like the the the old mcdonald to combine fat with salt salt",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3500.3674015,
+      "endSec": 3500.9174015,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3500.9174015,
+      "endSec": 3501.1174015,
+      "text": "gives",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3501.1174015,
+      "endSec": 3501.3174015,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3501.3174015,
+      "endSec": 3504.6174015,
+      "text": "you good. the flavor and fat makes it last longer it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3504.6174015,
+      "endSec": 3505.1174015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3505.1174015,
+      "endSec": 3506.4674015,
+      "text": "gets you addicted to",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3506.4674015,
+      "endSec": 3506.7674015000002,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3506.7674015000002,
+      "endSec": 3518.5674015,
+      "text": "it the colors the red and yellow makes you hungry this is studies there's a science to study these things to get you more addicted to things every platform",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3519.2354015,
+      "endSec": 3525.7854015000003,
+      "text": "Instagram Facebook TikTok YouTube is constantly studying how to keep you there longer why",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3525.7854015000003,
+      "endSec": 3526.7354015,
+      "text": "Yeah, right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3526.7354015,
+      "endSec": 3538.9354015,
+      "text": "if you post something on Facebook they don't like if you put the link to Instagram or the other platform they don't want you to click off the platform they want to keep you there right and so this is kind of like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3539.3634015000002,
+      "endSec": 3554.9634015,
+      "text": "it's if you again if you believe in conspiracies like just to keep the population numb you know the less productive we are the easier we can be controlled and have a job instead of a career and you know that's not what they want",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3555.2634015,
+      "endSec": 3572.3474015,
+      "text": "Right. Well, but I understand and the beauty and that's the beauty of the revolutionary power of music is that it is like one of the ultimate FUs to that kind of thinking, that kind of living. Because even if you have a day job, you know, even if you're doing the corporate stuff, if you have music, you're never fully under control. You",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3572.3474015,
+      "endSec": 3572.5474015,
+      "text": "Yeah,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3572.5474015,
+      "endSec": 3573.9974015000003,
+      "text": "know what you're doing it for.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3573.9974015000003,
+      "endSec": 3574.2474015000003,
+      "text": "and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3574.2474015000003,
+      "endSec": 3574.7474015000003,
+      "text": "You're in theirs.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3574.7474015000003,
+      "endSec": 3578.5974015,
+      "text": "that's what boggles my mind with the AI thing.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3578.5974015,
+      "endSec": 3579.0974015,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3580.5154015000003,
+      "endSec": 3607.8034015000003,
+      "text": "there's it seems to be this kind of debate as to like oh i don't like ai because talentless people now can make music well first of all it's if you if a talentless person can make music then everybody can so when something is this available as zero value zero the value of things in our world is based on how rare it is that's",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3607.8034015000003,
+      "endSec": 3608.2534015,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3608.2534015,
+      "endSec": 3609.6034015,
+      "text": "why gold is worth money",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3609.6034015,
+      "endSec": 3610.0034015,
+      "text": "Scarcity.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3610.0034015,
+      "endSec": 3610.5034015,
+      "text": "you",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3610.5034015,
+      "endSec": 3610.7034015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3610.7034015,
+      "endSec": 3622.7034015,
+      "text": "know and rocks are not because you can find rocks everywhere but not gold so if something becomes if everybody can push a button and write a prompt that thing is completely valueless right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3623.4274015,
+      "endSec": 3630.2274015000003,
+      "text": "talent will always be value because it's rare but what they don't understand is it's not that we don't nobody cares about that like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3630.2274015000003,
+      "endSec": 3630.4274015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3630.4274015,
+      "endSec": 3655.1374015,
+      "text": "if you want to play video games pretending to make music do it it's literally not as different as playing video games it's the same fucking thing it's less fun because you're typing prompts but hey you know there's people have fun with weird stuff problem is that what they don't understand is you are the first that's going to be taken ow is the people that use ai because you are the most replaceable",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3655.1374015,
+      "endSec": 3657.1874015000003,
+      "text": "Okay. Yeah, right. position Because you're not making",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3657.1874015000003,
+      "endSec": 3657.2874015,
+      "text": "in",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3657.2874015,
+      "endSec": 3657.5374015,
+      "text": "your own",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3657.5374015,
+      "endSec": 3657.6374015,
+      "text": "the world",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3657.6374015,
+      "endSec": 3657.9374015000003,
+      "text": "fingerprint.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3657.9374015000003,
+      "endSec": 3658.2874015,
+      "text": "yeah so",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3658.2874015,
+      "endSec": 3659.0874015,
+      "text": "Yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3659.0874015,
+      "endSec": 3679.8874015,
+      "text": "it's like oh you're you're talking like you don't like me because you're gonna take my job my job no i'm fine like you're before it gets to me gets to you like way before so you should be probably worrying about not me I don't care. Like, this is like what we do here and here. I mean, me and all my colleagues, engineers, it's handmade stuff.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3680.2874015,
+      "endSec": 3680.7374015,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3681.1374015,
+      "endSec": 3690.1534015,
+      "text": "And going back to the car, you know, stupid comparison, people don't stop buying Ferraris because the Prius is on the market. They don't.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3690.1534015,
+      "endSec": 3690.3034015000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3690.3034015000003,
+      "endSec": 3692.7034015,
+      "text": "The people that still want a Ferrari,",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3692.7034015,
+      "endSec": 3692.9534015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3692.9534015,
+      "endSec": 3693.6034015,
+      "text": "that's what we do.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3693.6034015,
+      "endSec": 3693.8534015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3693.8534015,
+      "endSec": 3706.7034015,
+      "text": "We build hypercars. It's a completely different market, completely. What I don't understand is this. Music, I think people, the real artists have a call.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3707.5234015,
+      "endSec": 3719.3734015,
+      "text": "right they don't make music because they like making music that's the people who has passion and does it as a hobby even if it's like they put a lot of effort in it the real true artists have a call",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3720.0354015000003,
+      "endSec": 3720.0354015000003,
+      "text": "Mm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3720.0354015000003,
+      "endSec": 3722.4854015,
+      "text": "they have to make music",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3722.4854015,
+      "endSec": 3722.7354015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3722.7354015,
+      "endSec": 3724.2354015,
+      "text": "or they die inside they",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3724.2354015,
+      "endSec": 3724.7354015,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3724.7354015,
+      "endSec": 3746.9354015,
+      "text": "have to get it out i've seen real artists enough of them in my life that they have to do it and they wouldn't care about the money the fame the glory nothing because there's many artists that they are not famous and don't make money but i promise they're real artists and i think everybody who's been in the music industry for a while will agree with me you can recognize a real artist",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3748.1634015,
+      "endSec": 3761.3134015,
+      "text": "they don't have anything else in mind other than getting what they have inside out through music right the the of course it's called music business so there's a business side of it right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3761.3134015,
+      "endSec": 3761.4634015,
+      "text": "which Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3761.4634015,
+      "endSec": 3776.3834015,
+      "text": "needs to be taken care if you want to do this for a living but not everybody wants to do this for a living a lot of people do it because they like it that's why i did a video so a few days ago in which i there was a bit about the suno ceo that said like oh humans",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3776.3834015,
+      "endSec": 3776.7334015,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3776.7334015,
+      "endSec": 3776.8334015,
+      "text": "don't",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3776.8334015,
+      "endSec": 3776.9834015,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3776.9834015,
+      "endSec": 3778.1334015,
+      "text": "like to make music and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3778.1334015,
+      "endSec": 3778.3834015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3778.3834015,
+      "endSec": 3797.3834015,
+      "text": "i'm like tell me you've never been around anybody any musician in your life without telling me telling me you never wrote a single line or a riff or played a note in your life because you just gave it away because the reason 90 of the people that makes music makes music because they like it not",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3797.3834015,
+      "endSec": 3797.5834015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3797.5834015,
+      "endSec": 3798.7334015,
+      "text": "because they make money out of it",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3798.7334015,
+      "endSec": 3799.4334015,
+      "text": "Yeah. Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3800.0034015,
+      "endSec": 3800.0034015,
+      "text": "because",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3800.0034015,
+      "endSec": 3800.5534015000003,
+      "text": "Or totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3800.5534015000003,
+      "endSec": 3802.8034015000003,
+      "text": "it's literally the 10 of the",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3802.8034015000003,
+      "endSec": 3803.4534015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3803.4534015,
+      "endSec": 3829.1034015,
+      "text": "artists in the world that can make money out of it you know so like you're so off and you're so out of touch it's not even funny like you really believe that humans don't like to make music like it's ridiculous because of that i was talking to with andrew shapps he was on my channel he said something very true no matter what happens you play music and i listen to music dynamic will never stop",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3829.6354015,
+      "endSec": 3832.6854015,
+      "text": "Because that literally started in the Stone Age.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3832.6854015,
+      "endSec": 3833.9854015,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3833.9854015,
+      "endSec": 3849.0354015000003,
+      "text": "And no technology has taken that away because that's what human wants. They want to connect with other humans. They don't want to connect with an AI. They don't want to connect with a laptop. Sure shit, they don't want to pay a ticket to go see a laptop on",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3849.0354015000003,
+      "endSec": 3849.2354015,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3849.2354015,
+      "endSec": 3849.6354015,
+      "text": "the stage.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3849.6354015,
+      "endSec": 3850.0354015000003,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3850.0354015000003,
+      "endSec": 3858.8407746343287,
+      "text": "So that dynamic will never change, you know, because that's how I believe, I want to believe that music started.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3858.8407746343287,
+      "endSec": 3884.7854015000003,
+      "text": "started it's it's a form of communication that is not spoken words is a way to transfer my feelings to you and to a crowd and the crowd responds to it that stupid example i did before you know the man it happens to me many times i don't know the lyrics because many of my clients are not from the states i don't understand the words but you can immediately tell what the mood of the song is immediately",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3884.7854015000003,
+      "endSec": 3885.3854015,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3885.3854015,
+      "endSec": 3887.4354015,
+      "text": "yeah that dynamic will never change",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3887.4354015,
+      "endSec": 3899.7054015000003,
+      "text": "Yeah. That leads me to my last question. I always ask guests this. So the show is called Love Music More. The segment's called Love Music Why. You're already touching on it. But it's a simple but difficult question. Why do you love music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3899.8554015,
+      "endSec": 3916.9454015,
+      "text": "For two reasons, I think. One, it's because you can always find a song that matches your state of mind at a certain moment. right and either kills it or",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3916.9454015,
+      "endSec": 3917.4954015000003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3917.4954015000003,
+      "endSec": 3918.8954015,
+      "text": "enhances it right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3918.8954015,
+      "endSec": 3919.3454015,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3919.3454015,
+      "endSec": 3930.0954015,
+      "text": "if you're broken you can always find a song that somehow even if it makes you feel even more broken it heals you by doing that right or",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3930.0954015,
+      "endSec": 3930.5454015,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3930.5454015,
+      "endSec": 3946.0634015,
+      "text": "it gives you hope something like that and if you are about to if you're pumped and you're going to the gym or about like deadlift whatever you want to be even more pumped so it's kind of you know a natural drug i want to say right",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3946.0634015,
+      "endSec": 3946.5134015000003,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3946.5134015000003,
+      "endSec": 3962.4134015,
+      "text": "so you can if it does so many things for us for human beings it heals us it makes us laugh it makes us want to dance with it makes us want to love more it reminds you it reminds us of things like how many memories we have attached to a song and",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3962.4134015,
+      "endSec": 3962.7634015000003,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3962.7634015000003,
+      "endSec": 3993.0694015,
+      "text": "hear a song we immediately go back to where we were in high school or something like that or a specific summer right there's so many of these things happen and the second thing it's because it i can't express and this is very personal and you know limited to this but i can't express my own creativity even as a mix engineer so that's also my my out for my own creativity and uh yeah but the first one i think is the most important like",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 3993.5714015000003,
+      "endSec": 4016.6754015,
+      "text": "music really does if you if we think about it that's so many things there was this inspirational quote running around at the time of the covid and uh that was kind of a again one of those things that you know but you don't think about it and it was like imagine if we were locked down for a year and a half without music movies and books we would be all dead From Suzanne.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 4016.6754015,
+      "endSec": 4039.8254015,
+      "text": "Yes, we will be all just jumping off the window, right? So we kind of tend to believe that these things are not necessary, like it's a frivolous thing, movies and books and music. That's survival level kind of need. It's just right below air and water, those things.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 4039.8254015,
+      "endSec": 4056.7834015,
+      "text": "So that I really believe it. I think music saved so many lives one way or the other and so books and so everything that is art. That's what art does. You know, it really is what art, any form of art does.",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 4057.1334015,
+      "endSec": 4065.6174015,
+      "text": "Beautifully said. So where can people get in touch with you? Where can they? Get more and hear that awesome Andrew Scheff's interview too.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4065.9674015,
+      "endSec": 4089.3174015,
+      "text": "yeah everything so of course the the youtube channel is MixbusTV and all the social medias are on MixbusTV so it's super easy whatever platform you are that's on MixbusTV and if you want to know more get in touch with me whether for uh booking mixes masters or lessons or anything there's a website that's called MixbusTV.com so we made it super easy and that's where you can get all the information",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 4089.2194015,
+      "endSec": 4092.4694015,
+      "text": "information and get in touch and all that thank",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 4092.4694015,
+      "endSec": 4094.8194015,
+      "text": "Thank you so much for taking the time, David. I really enjoyed this.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 4094.8194015,
+      "endSec": 4096.7194015000005,
+      "text": "you for having me thank you for having me",
+      "speaker": "David Gnozzi"
+    },
+    {
+      "startSec": 4097.1194015,
+      "endSec": 4097.5694015,
+      "text": "My pleasure.",
+      "speaker": "Luke F. Walton"
+    }
+  ],
+  "correctionsApplied": []
+}

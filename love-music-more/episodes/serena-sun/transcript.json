@@ -1,0 +1,4860 @@
+{
+  "schemaVersion": "v1",
+  "slug": "serena-sun",
+  "title": "Taking the Leap with the Rising Serena Sun",
+  "kind": "interview",
+  "listenUrl": "https://podcasters.spotify.com/pod/show/lovemusicmore/episodes/Taking-the-Leap-with-the-Rising-Serena-Sun-e2uou95",
+  "contentStartSec": 49.908,
+  "publishedAt": "2026-10-14",
+  "source": {
+    "provider": "openai",
+    "model": "gpt-4o-transcribe-diarize",
+    "normalizedSchema": "v1",
+    "transcribedAt": "2026-06-10T03:01:36.767Z"
+  },
+  "paragraphs": [
+    {
+      "startSec": 49.908,
+      "endSec": 59.24921621621622,
+      "text": "Good everybody, this is Scoobert Doobert here for Love Music More. I'm about to have a great conversation with Serena Sun, a Chinese-Canadian artist, songwriter, and producer.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 59.24921621621622,
+      "endSec": 79.51426276994698,
+      "text": "One of the things I loved about that conversation was I always love what it's like for emerging artists, what they're going through, how they're confronting the challenges of this modern moment, as well as the opportunities. But I also like just that energy of I'm producing myself. I'm going to figure out my own core sound. I'm going to cultivate that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 79.51426276994698,
+      "endSec": 91.928,
+      "text": "And she also just did a really interesting move from Vancouver, one town that I love, to London, another town that I love. But talking about the differences in that music scene and how it's influencing her sound, her perspective.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 94.388,
+      "endSec": 113.08800000000001,
+      "text": "I just thought that she had a really unique kind of sense of where she wants to go and how she wants to get there. And she happens to be on one of my favorite record labels in the entire world, Indie Shake. So really excited for Serena Sun. She's got some amazing music. I got to hear a bunch of it before this episode, and I can't wait for you to hear this conversation and her music as well.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 113.08800000000001,
+      "endSec": 133.262,
+      "text": "Before we get into that, though, DistroKid is our title sponsor. DistroKid makes music distribution fun and easy with... With unlimited uploads and artists get to keep 100% of royalties and earnings. I use it because again, 100% of your earnings and unlimited music. So if you want to get your stuff out there, it's a great way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 133.262,
+      "endSec": 158.44054501216547,
+      "text": "And we've got a great deal for you for 30% off at distrokid.com slash VIP slash love music more. All one word. A million plus artists rely on DistroKid to get their music onto Spotify. by Apple Music, YouTube, TikTok, Tidal, Instagram, and all of the other major streaming services. One of the things that I love about DistroKid is I've got my app so I can go, oh cool, I got some earnings right to my bank.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 158.44054501216547,
+      "endSec": 169.18800000000002,
+      "text": "Oh, I need to check my UPC or my ISRC, you know, some industry stuff. I can do that just right on my app and that's just kind of a game changer because these",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 169.94,
+      "endSec": 176.86641221374046,
+      "text": "This career is full of flexibility and responding to a current moment and you might be sitting on a subway.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 176.86641221374046,
+      "endSec": 198.42000000000002,
+      "text": "When you get that call, hey, we need this and this and this for that song, or this person just sold their catalog and, you know, all these kind of crazy things, District Kid is there to help you make it happen. So check out District Kid at districtkid.com slash VIP slash love music more for 30% off and enjoy this conversation with Serena.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 198.42000000000002,
+      "endSec": 205.08,
+      "text": "What's good, everybody? Welcome back to Love Music More. I am Scoobert Doobert joined with Serena Sun. And what's up, Serena?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 205.38,
+      "endSec": 206.48000000000002,
+      "text": "Hey, how's it going?",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 206.48000000000002,
+      "endSec": 227.68,
+      "text": "It's going great. It's going great. Thank you so much for joining the program. I'm so excited to talk about your artist career, your move from Canada to the UK, and just kind of navigating what it's like to be an emerging artist with a bunch of attention, getting on Spotify playlists and Amazon playlists, which I don't know how you even get on Amazon playlists. So I'm excited. Maybe you'll teach me.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 228.18,
+      "endSec": 230.58,
+      "text": "I was like, I don't know. I'll get into it.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 230.58,
+      "endSec": 246.50400000000002,
+      "text": "It's awesome. Awesome. It's awesome. But I'm so excited to talk about kind of the career arc, the artist journey, what it looks like, you know, post pandemic and also taking risks for your career. And I think that's a really cool kind of theme and nugget that I've talked to a lot of different people about taking that leap.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 246.50400000000002,
+      "endSec": 259.97999999999996,
+      "text": "And I feel like moving to the UK is kind of that leap or signing with a label like Indie Shake is kind of that leap. And people know the overnight success, but let's talk about the backstory and the things that happened before. or the quote-unquote overnight",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 259.97999999999996,
+      "endSec": 260.18,
+      "text": "super",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 260.18,
+      "endSec": 260.53,
+      "text": "success exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 260.53,
+      "endSec": 264.33,
+      "text": "we are we are in the backstory we are in the thick of the backstory right now",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 264.33,
+      "endSec": 264.43,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 264.43,
+      "endSec": 265.22999999999996,
+      "text": "so yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 265.22999999999996,
+      "endSec": 265.33,
+      "text": "i've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 265.33,
+      "endSec": 267.63,
+      "text": "i'm super down thank you for having me by the way",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 267.93,
+      "endSec": 281.118,
+      "text": "really been enjoying your music i've been listening to it and i am i don't know i'm just I like the idea of maybe maybe we'll get a little glimpse in your biopic someday of being on the love music more podcast.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 281.118,
+      "endSec": 284.66799999999995,
+      "text": "Oh my gosh, let's definitely put her in there. I'll be like, this is one of my first podcasts.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 284.818,
+      "endSec": 302.42199999999997,
+      "text": "To start off, I want to zoom in on these last like you're making your EP and signing with Indie Shake and making your move. How did all of that start to happen? How did you be like, okay, this is the time to double down and really just go for it. or it in the career.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 303.444,
+      "endSec": 312.194,
+      "text": "To be honest moving here was kind of it was like a wild card for me because I was living in Vancouver for I want to say around four years",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 312.194,
+      "endSec": 312.444,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 312.444,
+      "endSec": 331.694,
+      "text": "prior to my move. I'm originally from Vancouver but I also spent some time in the U.S. for boarding school and then my undergrad was also in the U.S. I had been traveling to L.A. a bit and New York a bit like for songwriting sessions and stuff prior to moving here. So nobody really including me like had it in their minds that I'd be moving to the UK.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 331.694,
+      "endSec": 332.148,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 332.148,
+      "endSec": 341.358,
+      "text": "But as a Canadian, there is this thing called the youth mobility scheme. That it was like there was just an easy process to get this visa. And so. And it sounds like an adventure.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 341.358,
+      "endSec": 341.858,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 341.858,
+      "endSec": 350.608,
+      "text": "So long story short, me and my partner and our dog decided to make the leap around Christmas time 2023,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 350.608,
+      "endSec": 350.70799999999997,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 350.70799999999997,
+      "endSec": 362.058,
+      "text": "which was last year. We like filled in the paperwork, got the visa and moved over in May. So it was just like maybe a three months, four months difference between when we decided to go and we landed here.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 362.058,
+      "endSec": 362.45799999999997,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 362.45799999999997,
+      "endSec": 368.094,
+      "text": "Yeah, so it kind of came out of nowhere, but I was craving a move and like you said for the risk for route for the career",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 368.094,
+      "endSec": 368.29400000000004,
+      "text": "Mm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 368.29400000000004,
+      "endSec": 368.54400000000004,
+      "text": "like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 368.54400000000004,
+      "endSec": 368.644,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 368.644,
+      "endSec": 393.29400000000004,
+      "text": "there was in the back of my head that I always did want to go somewhere like a city that had a bigger music industry and like an infrastructure where you can meet other artists more easily and play like shows in front of industry like leaders and stuff and you know maybe create more opportunities for yourself yeah that's why I moved to London the EP itself like you said like you know it's self-produced self-written it's the only",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 393.684,
+      "endSec": 394.884,
+      "text": "time I've ever taken the time to",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 394.884,
+      "endSec": 394.934,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 394.934,
+      "endSec": 399.334,
+      "text": "do that and genuinely it's in existence only because I was lonely and bored",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 399.634,
+      "endSec": 400.434,
+      "text": "Cool. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 400.434,
+      "endSec": 414.934,
+      "text": "for my first several months in London it was always like a goal of mine to create something from start to finish well not finish I guess I have amazing mixing and mastering engineers on it that actually really brought it to life but with the productions that I really wanted to create the world myself",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 415.86,
+      "endSec": 420.46000000000004,
+      "text": "yeah when i moved here didn't have any contacts and i was kind of like well this is now or never let's give",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 420.46000000000004,
+      "endSec": 420.56,
+      "text": "There",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 420.56,
+      "endSec": 420.86,
+      "text": "this a try",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 420.86,
+      "endSec": 426.11,
+      "text": "is magic in making music in those transition periods, I swear.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 426.11,
+      "endSec": 429.81,
+      "text": "totally i me too i'm kind of like should i uproot my life",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 429.81,
+      "endSec": 429.91,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 429.91,
+      "endSec": 430.11,
+      "text": "like every",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 430.11,
+      "endSec": 430.26,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 430.26,
+      "endSec": 430.76,
+      "text": "two weeks maybe",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 430.76,
+      "endSec": 431.11,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 431.11,
+      "endSec": 431.41,
+      "text": "not",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 431.41,
+      "endSec": 443.21,
+      "text": "Totally. Exactly. Cheat code. There's something about that. I don't know what it is, what it does to the brain or the new environments or something like that, but it totally unlocks a different sort of sound, a different sort of energy. I moved into. to displace my first",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 443.21,
+      "endSec": 443.36,
+      "text": "are",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 443.36,
+      "endSec": 443.61,
+      "text": "actual",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 443.61,
+      "endSec": 443.81,
+      "text": "you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 443.81,
+      "endSec": 443.86,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 443.86,
+      "endSec": 444.26,
+      "text": "in san diego",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 444.26,
+      "endSec": 444.61,
+      "text": "i'm in san",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 444.61,
+      "endSec": 444.65999999999997,
+      "text": "beautiful",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 444.65999999999997,
+      "endSec": 452.40999999999997,
+      "text": "diego i thank you thank you this is my first time actually not i mean it's technically is a bedroom but i've converted the bedroom into a recording studio it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 452.40999999999997,
+      "endSec": 452.96,
+      "text": "it's a magical",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 452.96,
+      "endSec": 453.26,
+      "text": "crazy thanks",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 453.26,
+      "endSec": 459.15999999999997,
+      "text": "spot yeah it doesn't matter like what it is like i think that's awesome also like those panels are so sick did you make them oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 459.15999999999997,
+      "endSec": 460.61,
+      "text": "no no i bought them i bought them online",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 460.61,
+      "endSec": 462.15999999999997,
+      "text": "they're gorgeous yeah oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 462.15999999999997,
+      "endSec": 486.744,
+      "text": "um and i finally paid them off um but but it the i i made like an entire record the second i got the space because it was just like it was inspiring and it felt like i needed to you know plaque the champagne on the ship so to speak it's like you're in a new spot you're in london like i move into this this room and it's just like okay i gotta like christen this thing i gotta make make music to make like it real",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 486.744,
+      "endSec": 491.144,
+      "text": "what energy is it bringing you know and like i think that's so sick is",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 491.144,
+      "endSec": 491.794,
+      "text": "totally totally so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 491.794,
+      "endSec": 493.244,
+      "text": "the record out that you made or is",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 493.244,
+      "endSec": 493.344,
+      "text": "the record",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 493.344,
+      "endSec": 493.444,
+      "text": "it still",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 493.444,
+      "endSec": 493.544,
+      "text": "is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 493.544,
+      "endSec": 493.594,
+      "text": "oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 493.594,
+      "endSec": 495.644,
+      "text": "out the record is out it is called i like the",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 495.644,
+      "endSec": 495.844,
+      "text": "letter oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 495.844,
+      "endSec": 496.094,
+      "text": "i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 496.094,
+      "endSec": 496.922,
+      "text": "yeah yeah Yeah, I've actually",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 496.922,
+      "endSec": 497.022,
+      "text": "Okay,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 497.022,
+      "endSec": 497.522,
+      "text": "I've seen the",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 497.522,
+      "endSec": 498.47200000000004,
+      "text": "hey, sweet. Awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 498.572,
+      "endSec": 498.622,
+      "text": "Cool.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 498.622,
+      "endSec": 514.1220000000001,
+      "text": "Thank you. So yeah, that's the sound of the space. I've got some big news, everybody. My vinyl record is out. We didn't make a ton of these, so these guys are going to sell out, and I would love for you to get your hands on one of them because they're so dope.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 514.1220000000001,
+      "endSec": 541.8539999999999,
+      "text": "They're so dope and it comes with a whole bunch of like liner notes and pictures and you know special stuff the things that really went into making this record and I want you to get your hands on it so go to scoobertdoobert.pizza or check out my Instagram for a link or click the link in the show notes or the bio or wherever you're watching this to pick up your copy you know they're gonna sell out we really did not make very many of these and I want you to have it it's it's like a collector's item so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 542.2,
+      "endSec": 562.586,
+      "text": "Thank you. Thank you for supporting my music and I can't wait for you to hear it actually on physical vinyl. Enjoy the rest of the episode. I'm excited to talk about the different music scenes, the different energies. First, I want to talk about indie shake. So you get signed to one of my absolute favorite record labels in the world and it's based in Sweden. So now you're in Europe, you have a European label.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 562.586,
+      "endSec": 580.5740000000001,
+      "text": "What has that been like? How did you sign that deal and how has that been like helping and impacting your career being on a, you know, a label that's obviously it's not like universal or something like that, but it's a label that believes in their artists work super hard. And I think it's like a good modern blueprint for what artists want labels to be,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 580.5740000000001,
+      "endSec": 580.8240000000001,
+      "text": "10",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 580.8240000000001,
+      "endSec": 581.024,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 581.024,
+      "endSec": 581.524,
+      "text": "out of 10.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 581.524,
+      "endSec": 582.024,
+      "text": "know?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 582.74,
+      "endSec": 583.04,
+      "text": "all",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 583.04,
+      "endSec": 583.14,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 583.14,
+      "endSec": 585.44,
+      "text": "of the above i agree like it's been a dream",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 585.44,
+      "endSec": 585.59,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 585.59,
+      "endSec": 593.94,
+      "text": "so far to be honest i think before i signed it i had this light level of anxiety because i was this is the first time i've signed some like signed",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 593.94,
+      "endSec": 594.19,
+      "text": "Every",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 594.19,
+      "endSec": 594.49,
+      "text": "a deal like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 594.49,
+      "endSec": 594.64,
+      "text": "artist.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 594.64,
+      "endSec": 594.99,
+      "text": "um",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 594.99,
+      "endSec": 595.44,
+      "text": "Absolutely.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 595.44,
+      "endSec": 595.59,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 595.59,
+      "endSec": 595.99,
+      "text": "100%.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 595.99,
+      "endSec": 611.59,
+      "text": "i've been very diy up until this point working with amazing people who've helped me get certain things but i think giving it that level of control and also entering into a partnership that is like still technically unknown before you enter into it you don't really know fully",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 611.444,
+      "endSec": 635.444,
+      "text": "fully what you're signing up for was a little scary but Indie Shake's been incredible hot kind of amazing yeah I mean they're artists themselves so like I think having that background of knowing what it's like and knowing that you want to have a creative voice and like they're helping you and what you want to be helped with and letting you take the reins with the other parts that you feel confident in or like you like want to have more control over so how I got in contact",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 635.444,
+      "endSec": 635.694,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 635.694,
+      "endSec": 635.794,
+      "text": "with",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 635.794,
+      "endSec": 636.0939999999999,
+      "text": "yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 636.0939999999999,
+      "endSec": 639.172,
+      "text": "them was through an artist here to your friend last year um",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 639.172,
+      "endSec": 639.5219999999999,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 639.5219999999999,
+      "endSec": 640.622,
+      "text": "yeah i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 640.622,
+      "endSec": 640.872,
+      "text": "What's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 640.872,
+      "endSec": 641.072,
+      "text": "she's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 641.072,
+      "endSec": 641.822,
+      "text": "your friend? Fran's awesome.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 641.822,
+      "endSec": 642.0219999999999,
+      "text": "amazing",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 642.0219999999999,
+      "endSec": 642.122,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 642.122,
+      "endSec": 643.372,
+      "text": "yeah right of the stairs",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 643.372,
+      "endSec": 643.472,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 643.472,
+      "endSec": 645.222,
+      "text": "we met at a songwriting circle",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 645.222,
+      "endSec": 645.472,
+      "text": "No",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 645.472,
+      "endSec": 645.5219999999999,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 645.5219999999999,
+      "endSec": 645.7719999999999,
+      "text": "way.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 645.7719999999999,
+      "endSec": 650.172,
+      "text": "and we got along really well she came over and like we did a session together",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 650.172,
+      "endSec": 650.422,
+      "text": "Actually,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 650.422,
+      "endSec": 650.672,
+      "text": "and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 650.672,
+      "endSec": 653.622,
+      "text": "could you explain what songwriting circles are? I'm sure that there are people in the audience",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 653.622,
+      "endSec": 654.422,
+      "text": "happy to yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 654.422,
+      "endSec": 656.622,
+      "text": "that are like, why are they excited about that? Like, what does that mean?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 656.622,
+      "endSec": 659.722,
+      "text": "we're like what is this circle it sounds like i don't know like culty",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 659.722,
+      "endSec": 659.822,
+      "text": "Right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 659.822,
+      "endSec": 660.0219999999999,
+      "text": "um",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 660.0219999999999,
+      "endSec": 660.2719999999999,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 660.2719999999999,
+      "endSec": 691.22,
+      "text": "maybe perhaps yeah a little bit basically there's this other amazing artist named juniper and their partner is another another amazing artist fair hazel the two of them were in london for a short period of time and they have their own community out here in london but they were moving to nashville and before leaving they wanted to host a song circle which was inviting either some of their new artist friends or like long-term collaborators into their space their living room it was kind of like very uh play what you feel comfy with and if you even want to",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 691.444,
+      "endSec": 691.4939999999999,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 691.4939999999999,
+      "endSec": 697.944,
+      "text": "um and get feedback if you're looking for it and it was just such a wholesome sweet and like also a little nerve",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 697.944,
+      "endSec": 697.9939999999999,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 697.9939999999999,
+      "endSec": 699.8439999999999,
+      "text": "-wracking because some of these artists also like but",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 699.8439999999999,
+      "endSec": 700.144,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 700.144,
+      "endSec": 711.194,
+      "text": "yeah no everybody was super nice and it felt like a a good way to like just shed some walls from the get-go of meeting people and like be introduced to their art and like yeah so that's how I met Fran",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 711.194,
+      "endSec": 715.962,
+      "text": "I agree. And it's a cool thing because I want to do that again. It's been a long time,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 715.962,
+      "endSec": 716.112,
+      "text": "Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 716.112,
+      "endSec": 716.712,
+      "text": "and I really,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 716.712,
+      "endSec": 717.0120000000001,
+      "text": "Do you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 717.0120000000001,
+      "endSec": 717.062,
+      "text": "I've",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 717.062,
+      "endSec": 717.812,
+      "text": "host them?",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 717.812,
+      "endSec": 721.312,
+      "text": "not, I know I haven't hosted one. I probably couldn't. I probably could now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 721.312,
+      "endSec": 721.362,
+      "text": "You",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 721.362,
+      "endSec": 721.662,
+      "text": "that I've got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 721.662,
+      "endSec": 721.7620000000001,
+      "text": "a probably",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 721.7620000000001,
+      "endSec": 721.912,
+      "text": "bigger space.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 721.912,
+      "endSec": 722.212,
+      "text": "could.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 722.212,
+      "endSec": 722.612,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 722.7620000000001,
+      "endSec": 723.962,
+      "text": "You can even do it in a park.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 723.962,
+      "endSec": 724.2620000000001,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 724.2620000000001,
+      "endSec": 724.662,
+      "text": "You know, if that's you want",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 724.662,
+      "endSec": 724.712,
+      "text": "true.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 724.712,
+      "endSec": 725.0120000000001,
+      "text": "like physical",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 725.0120000000001,
+      "endSec": 725.862,
+      "text": "That's true. There's no, you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 725.862,
+      "endSec": 725.962,
+      "text": "space,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 725.962,
+      "endSec": 726.712,
+      "text": "don't have to be in a, exactly,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 726.712,
+      "endSec": 727.5120000000001,
+      "text": "right?",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 727.5120000000001,
+      "endSec": 728.112,
+      "text": "exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 728.112,
+      "endSec": 729.212,
+      "text": "And you're in San",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 729.212,
+      "endSec": 729.312,
+      "text": "I'm",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 729.312,
+      "endSec": 729.612,
+      "text": "Diego,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 729.612,
+      "endSec": 730.0120000000001,
+      "text": "in San Diego,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 730.0120000000001,
+      "endSec": 730.212,
+      "text": "yeah,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 730.212,
+      "endSec": 730.912,
+      "text": "so we got some, we got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 730.912,
+      "endSec": 731.112,
+      "text": "it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 731.112,
+      "endSec": 731.162,
+      "text": "some",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 731.162,
+      "endSec": 731.2620000000001,
+      "text": "always sunny",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 731.2620000000001,
+      "endSec": 731.562,
+      "text": "parks",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 731.562,
+      "endSec": 731.662,
+      "text": "and over",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 731.662,
+      "endSec": 731.7620000000001,
+      "text": "stuff.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 731.7620000000001,
+      "endSec": 731.912,
+      "text": "there.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 731.912,
+      "endSec": 739.1120000000001,
+      "text": "I got, songwriting circles are cool because they're kind of equivalent to my brother-in-law writing fiction, and he does these.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 739.892,
+      "endSec": 754.142,
+      "text": "kind of equivalent things where everybody kind of passes around the latest passages that they were working on and gets critiques so they have like plot points or an outline for a book and other artists kind of that are more experienced or less experienced look at it and give feedback.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 754.142,
+      "endSec": 761.892,
+      "text": "I mean it really changed his his writing and it's funny because songwriting circles is like the closest thing that we have of like your peers it's a safe",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 761.892,
+      "endSec": 762.542,
+      "text": "Yeah, space yep,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 762.542,
+      "endSec": 764.3420000000001,
+      "text": "in a supportive environment where",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 764.3420000000001,
+      "endSec": 764.542,
+      "text": "definitely.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 764.542,
+      "endSec": 788.1279999999999,
+      "text": "you're able to try stuff out. out and the audience is really tuned in because they're all songwriters so you can like do something weird with song form and be like does this land does this work am i over complicating it those kind of deeper questions that are harder to get like feedback on i don't know submit hub or whatever like that's just kind of a little bit more like i liked it i didn't like it it's like no i like i want to know why like why what about what",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 788.1279999999999,
+      "endSec": 788.2779999999999,
+      "text": "i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 788.2779999999999,
+      "endSec": 788.928,
+      "text": "about this resonated",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 788.928,
+      "endSec": 798.944,
+      "text": "also having a person or even like online with people's faces i think it's just like like it's just a totally different energy because like submit hub it feels like i almost feel like i'm about to be judged um whereas",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 798.944,
+      "endSec": 799.244,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 799.244,
+      "endSec": 799.3439999999999,
+      "text": "it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 799.3439999999999,
+      "endSec": 799.6190885,
+      "text": "yeah yeah for yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 799.6190885,
+      "endSec": 799.6690885,
+      "text": "not",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 799.6690885,
+      "endSec": 800.0190885000001,
+      "text": "for sure",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 800.0190885000001,
+      "endSec": 800.3190885,
+      "text": "necessarily",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 800.3190885,
+      "endSec": 800.4690885,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 800.4690885,
+      "endSec": 801.9690885,
+      "text": "that that is what happens, but",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 801.9690885,
+      "endSec": 802.0190885000001,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 802.0190885000001,
+      "endSec": 805.3190885,
+      "text": "it's, I feel like, I don't know, like with songwriting circles, it feels more personal.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 805.8690885,
+      "endSec": 824.6910885,
+      "text": "there's different incentives different audience um you know submit hub like they're they're for what that is for people that don't know that's that's like one of the key parts of the indie music ecosystem of kind of getting your music heard by independent playlisters blogs and things like that and there are options to get feedback So my sister that can be really harsh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 824.6910885,
+      "endSec": 829.0410885,
+      "text": "I know when I was growing as a mixing engineer. Oh my god, did they hate my mixes?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 829.5410885,
+      "endSec": 835.4370885000001,
+      "text": "oh my gosh my first production was like you know what they to be fair they were nice but they were just kind of like this is very slow there's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 835.4370885000001,
+      "endSec": 836.2870885,
+      "text": "yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 836.2870885,
+      "endSec": 836.6370885,
+      "text": "no beat",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 836.6370885,
+      "endSec": 836.7870885,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 836.7870885,
+      "endSec": 837.4370885000001,
+      "text": "and i was like fair",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 837.4370885000001,
+      "endSec": 837.6870885000001,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 837.6870885000001,
+      "endSec": 838.9370885000001,
+      "text": "enough in hindsight they were correct",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 838.9370885000001,
+      "endSec": 839.0870885,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 839.0870885,
+      "endSec": 839.5870885,
+      "text": "so you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 839.5870885,
+      "endSec": 839.7370885,
+      "text": "right",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 839.7370885,
+      "endSec": 843.4370885000001,
+      "text": "know what if you're open to more people exactly like and they have also been nice sorry",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 843.4370885000001,
+      "endSec": 843.5870885,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 843.5870885,
+      "endSec": 844.4370885000001,
+      "text": "i don't mean to be like sometimes",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 844.4370885000001,
+      "endSec": 844.7370885,
+      "text": "no no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 844.7370885,
+      "endSec": 844.8370885,
+      "text": "this",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 844.8370885,
+      "endSec": 845.0370885,
+      "text": "no not",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 845.0370885,
+      "endSec": 845.5870885,
+      "text": "is a scary place",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 845.5870885,
+      "endSec": 846.0870885,
+      "text": "haters because yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 846.0870885,
+      "endSec": 847.0870885,
+      "text": "it's not but",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 847.0870885,
+      "endSec": 860.1870885000001,
+      "text": "not haters that's the main is been like an integral because i released all the time and getting my music out there getting it on independent playlists and you get one independent playlist a user finds it they put it on their playlist and it's like kind of helped",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 860.2850885,
+      "endSec": 873.9350885,
+      "text": "to get the whole like flywheel in motion because how else do i get you know over a hundred songs out into the universe and have people like starting to listen to it that's the best way is to get you know a little bit of creator action to kind",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 873.9350885,
+      "endSec": 874.0350885,
+      "text": "Right.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 874.0350885,
+      "endSec": 880.2350885000001,
+      "text": "of like keep the keep the thing flowing and it's cheap you know i don't spend more than like a couple hundred bucks and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 880.2350885000001,
+      "endSec": 880.4350885,
+      "text": "Yeah,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 880.4350885,
+      "endSec": 880.5350885,
+      "text": "uh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 880.5350885,
+      "endSec": 887.1510885,
+      "text": "I think this has like re-inspired me to like submit through SubmitHub for my next release. Because it's been a while since I've actually thought about doing it that way. Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 887.1510885,
+      "endSec": 899.4010885,
+      "text": "It's another one of those like artist things that's just hard to do. And in the same way, like we should talk more about the label thing because there's an inertia. There's like a decision paralysis, especially when you're bringing a new member.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 899.4010885,
+      "endSec": 920.8750885,
+      "text": "into your creative circle into your team like that songwriting circle where that feels so safe but then when you start adding in like business people or like lawyers and contracts and making that really real then the alarm bells start to go off because you're like oh artists always tell me be scared of record labels or be scared of agents or whatever but the reality is is be scared of the wrong ones",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 921.0250885,
+      "endSec": 926.8610885,
+      "text": "exactly i agree with that fully because i think this has already shifted my view i'm like the right",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 926.8610885,
+      "endSec": 927.0110885,
+      "text": "Okay.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 927.0110885,
+      "endSec": 939.2830885000001,
+      "text": "partnerships like working with Indie Shake because so far like especially at my level where I feel like I want the support to grow to, you know, reach more people and like maybe find people who like would really connect with the music like I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 939.2830885000001,
+      "endSec": 939.3330885,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 939.3330885,
+      "endSec": 944.7330885,
+      "text": "think not like a scary move as much as I thought it was in my head when I was signing the deal you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 944.7330885,
+      "endSec": 945.1830884999999,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 945.1830884999999,
+      "endSec": 946.8830885,
+      "text": "know so yeah thanks",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 946.8830885,
+      "endSec": 959.7830885000001,
+      "text": "Totally. Totally. And it is so much a people business. I think I can understand the big conglomerate type, like signing with the big major where you really are fighting to survive and be seen.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 959.7830885000001,
+      "endSec": 983.4790885,
+      "text": "and because you're one of a million emails and they'll ignore you the second they get what they want and all that kind of stuff versus small independent individuals like you know their names and like they run the company themselves that is built on belief and community whereas the other I think is just built on profits and goals nothing wrong with that but those are like dangerous seas hard to navigate",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 983.4790885,
+      "endSec": 987.0470885,
+      "text": "it's hard when you're entering the music industry early on and you get approached approach by a major I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 987.0470885,
+      "endSec": 987.1970885000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 987.1970885000001,
+      "endSec": 987.5970885,
+      "text": "think like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 987.5970885,
+      "endSec": 987.9470885000001,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 987.9470885000001,
+      "endSec": 1008.1970885000001,
+      "text": "when you don't have like close friends who can like tell you horror stories or you haven't like dove into these podcasts like this where they're talking about like reasons why majors are a bit scarier to sign up so it's like when you go in blind you're like this is exciting my whole life is going to change and then maybe you're getting shelved for several years and you're like what the hell like I thought we were signing this like a release music you know yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1008.1970885000001,
+      "endSec": 1016.1250885,
+      "text": "Exactly. Especially in the current environment where if you don't. don't release you're not on people's minds",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1016.1250885,
+      "endSec": 1016.2750885,
+      "text": "Right.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1016.2750885,
+      "endSec": 1022.6250885,
+      "text": "because there's just so much music and the way the algorithms and stuff musicians have to make music in order to be out there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1022.6250885,
+      "endSec": 1024.9750885,
+      "text": "If you old bar then it just like stops their creativity.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1025.1250885,
+      "endSec": 1033.8250885,
+      "text": "totally and that's that's a crazy thing that labels can do of just oh this isn't ready oh this isn't time the idea of you know just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1034.6210885,
+      "endSec": 1038.8210885,
+      "text": "holding off on a record for two years and now all of a sudden it sounds two years old it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1038.8210885,
+      "endSec": 1041.0210885000001,
+      "text": "Oh my goodness that would drive me insane",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1041.0210885000001,
+      "endSec": 1042.0710885,
+      "text": "it drive me crazy it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1042.0710885,
+      "endSec": 1042.5710885,
+      "text": "yeah because",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1042.5710885,
+      "endSec": 1042.6710885,
+      "text": "drive me",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1042.6710885,
+      "endSec": 1042.7710885000001,
+      "text": "also",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1042.7710885000001,
+      "endSec": 1042.9210885,
+      "text": "crazy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1042.9210885,
+      "endSec": 1043.0210885000001,
+      "text": "like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1043.0210885000001,
+      "endSec": 1043.1210885,
+      "text": "yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1043.1210885,
+      "endSec": 1049.0710885,
+      "text": "the story that you're trying to tell like you want to explain in a point where you're also feeling a bit more connected to it right so yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1049.0710885,
+      "endSec": 1070.1090884999999,
+      "text": "totally totally and i also think like with music that goes viral or whatever music that feels like right now is so important and hopefully like there's universality in the music that you make and that it can last forever but like even i don't know even like fleetwood mac or whatever still sounds like the time it was recorded you know it's like it sounds",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1070.1090884999999,
+      "endSec": 1070.6090884999999,
+      "text": "but it",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1070.6090884999999,
+      "endSec": 1070.7090885,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1070.7090885,
+      "endSec": 1070.8590884999999,
+      "text": "feels nostalgic",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1070.8590884999999,
+      "endSec": 1071.3590884999999,
+      "text": "that yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1071.3590884999999,
+      "endSec": 1072.8590884999999,
+      "text": "in that way too at least exactly right",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1072.8590884999999,
+      "endSec": 1077.9810885,
+      "text": "exactly but like how weird would it have been if it came if like rumors came out in like 85 or something it'd be like like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1077.9810885,
+      "endSec": 1079.7810885,
+      "text": "yeah I'd be different different",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1079.7810885,
+      "endSec": 1081.0310885,
+      "text": "yeah indeed yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1081.0310885,
+      "endSec": 1081.2810885,
+      "text": "response",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1081.2810885,
+      "endSec": 1098.1810885,
+      "text": "yeah exactly exactly you just feel wrong and then you lose that nostalgia so yeah having a label that's open to actually putting music out might be my number one of like yeah are they cool people do you do you vibe does it feel like community will they put music out yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1098.1810885,
+      "endSec": 1111.2570885,
+      "text": "yeah that's funny you say that because that was one of the things I asked them on our first initial call I was kind of like so would there ever be a case where The music that we sign with you. isn't allowed to come out and he",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1111.2570885,
+      "endSec": 1111.3570885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1111.3570885,
+      "endSec": 1117.8570885,
+      "text": "was like absolutely not what the heck you know it's like okay good good that was my main fear yeah definitely recommend calls and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1117.8570885,
+      "endSec": 1118.2570885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1118.2570885,
+      "endSec": 1128.0570885,
+      "text": "five checks because i think it's like i don't know if you've ever um heard this from any other artist but it's like even with managers and stuff it's like almost like you're entering not a romantic relationship but a close-knit",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1128.0570885,
+      "endSec": 1128.2570885,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1128.2570885,
+      "endSec": 1128.9070885,
+      "text": "relationship yeah. where",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1128.9070885,
+      "endSec": 1129.5070885,
+      "text": "Totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1129.5070885,
+      "endSec": 1135.3070885,
+      "text": "you're constantly communicating and like if you don't feel comfortable talking to that person like you're kind of just shooting yourself in the foot",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1135.3070885,
+      "endSec": 1138.3690885,
+      "text": "It's like hiring a CEO for your life or something. or something like and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1138.3690885,
+      "endSec": 1138.4190885,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1138.4190885,
+      "endSec": 1140.8690885,
+      "text": "you're both incentivized to make it work yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1140.8690885,
+      "endSec": 1145.1190885,
+      "text": "yeah but i think that's the case with like all collaborators too like i think",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1145.1190885,
+      "endSec": 1145.2690885,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1145.2690885,
+      "endSec": 1145.3690885,
+      "text": "it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1145.3690885,
+      "endSec": 1145.5690885,
+      "text": "true taking",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1145.5690885,
+      "endSec": 1150.4190885,
+      "text": "important especially in writing rooms that you feel comfy or like you make the other person you know feel comfortable",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1150.9190885,
+      "endSec": 1164.2750885,
+      "text": "that leap of faith and then also i love the idea too about those calls because i feel like it's so easy or like the way that people textbook think about it is i'll hire some big shot entertainment attorney and they're gonna just like Get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1164.2750885,
+      "endSec": 1164.3750885,
+      "text": "Be",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1164.3750885,
+      "endSec": 1164.8750885,
+      "text": "the best more possible",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1164.8750885,
+      "endSec": 1165.1250885,
+      "text": "official.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1165.1250885,
+      "endSec": 1165.4750885,
+      "text": "deal.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1165.4750885,
+      "endSec": 1165.5250885,
+      "text": "Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1165.5250885,
+      "endSec": 1175.5330885,
+      "text": "Yeah, exactly that it's it's a people business and like you need to talk about it and figure out like yeah what is what's your biggest fear like lay that on on the table and then let's work around that you know yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1175.5330885,
+      "endSec": 1178.6330885,
+      "text": "i'm definitely open with that so that's my biggest fear are you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1178.6330885,
+      "endSec": 1178.6830885,
+      "text": "exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1178.6830885,
+      "endSec": 1178.9830885000001,
+      "text": "good actually",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1178.9830885000001,
+      "endSec": 1193.9830885000001,
+      "text": "exactly right yeah but like when you're about to sign a contract it's like what's preventing me what's scaring me the most and just like being upfront about that because that's like you're those are your red lines whether or not you know it and you need people i know that there's like this idea of just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1193.8850885,
+      "endSec": 1207.0850885,
+      "text": "of just independent everything and i i agree like on the production side i think that's really cool to be able to diy and then yeah choose choose what you want to do you know and you can that can change over time but in terms of like release partners and getting the music out there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1208.1570885,
+      "endSec": 1208.1570885,
+      "text": "it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1208.1570885,
+      "endSec": 1208.6570885,
+      "text": "It still takes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1208.6570885,
+      "endSec": 1208.9570885,
+      "text": "a whole hobby",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1208.9570885,
+      "endSec": 1209.1070885,
+      "text": "a",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1209.1070885,
+      "endSec": 1209.1570885,
+      "text": "really",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1209.1570885,
+      "endSec": 1209.4070885,
+      "text": "community.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1209.4070885,
+      "endSec": 1209.8570885,
+      "text": "i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1209.8570885,
+      "endSec": 1210.1070885,
+      "text": "Yes,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1210.1070885,
+      "endSec": 1210.5070885,
+      "text": "think",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1210.5070885,
+      "endSec": 1210.8070885,
+      "text": "right.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1210.8070885,
+      "endSec": 1215.3070885,
+      "text": "also like to what you were alluding to earlier with like the playlists and stuff",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1215.3070885,
+      "endSec": 1215.5570885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1215.5570885,
+      "endSec": 1243.4530885,
+      "text": "i think there is a level of like industry know-how where a lot of the editorial playlisters do hear directly from like managers labels distribution partners and that's almost like a more normal way of like being able to be pitched rather than like directly from the artist and If people are like negotiating like business side things, I think actually sometimes artists aren't taken as seriously in these negotiations.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1243.4530885,
+      "endSec": 1243.8030885,
+      "text": "So",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1243.8030885,
+      "endSec": 1244.2530885,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1244.2530885,
+      "endSec": 1257.7530885,
+      "text": "it is really helpful to have team members to be able to like bolster like your side when those situations come up because my background is in business, but since I am an artist now, I think nobody views me as the business person.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1258.1530885,
+      "endSec": 1263.2530885,
+      "text": "Everybody's got their role that they are supposed to play and leaning into that a little bit is a good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1263.2530885,
+      "endSec": 1288.3150885,
+      "text": "a good thing because that's what people see and expect and want from you and you can always be on the side texting your business manager being like hey don't go for that percentage like hey really you know like you can be the business person just like a little bit more quiet about it that's kind of a sweet spot because then you can just be like vibing as an artist as playing that role as you should but still protecting yourself and still sticking up for yourself but having a team that can kind of play the good cop bad cop a little bit and then",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1288.3150885,
+      "endSec": 1288.5650885,
+      "text": "that's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1288.5650885,
+      "endSec": 1288.6650885,
+      "text": "you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1288.6650885,
+      "endSec": 1288.9150885,
+      "text": "exactly get that",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1288.9150885,
+      "endSec": 1289.3150885,
+      "text": "more power",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1289.3150885,
+      "endSec": 1290.3010884999999,
+      "text": "is exactly what I was trying to say Nailed",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1290.3010884999999,
+      "endSec": 1291.2510885,
+      "text": "cool good awesome",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1291.2510885,
+      "endSec": 1291.8010884999999,
+      "text": "it exactly",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1291.8010884999999,
+      "endSec": 1313.2010885,
+      "text": "awesome and i hope that any artists that are listening to this like really think about that because we are advocating not to do everything yourself to get a team that you trust and these are the reasons why you're going to get a higher percentage you know you're going to get more favorable terms people are not going to take advantage of you so much and you get to be more homey it's like all of the above that's worth it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1313.6610885,
+      "endSec": 1313.6610885,
+      "text": "Oh,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1313.6610885,
+      "endSec": 1341.0110885,
+      "text": "it's like you're protecting your peace so you can create the art that you want to and not get bogged down by all this like stress and like this because I get a little tense when it comes to negotiations you know I feel like sometimes it's harder to advocate for yourself than it is to advocate for someone you care about you know it's kind of like that's what your team is there for I feel like a lot of people always ask like how do you get a team like I'm so tired of doing it by myself and I feel like in different there's different situations like maybe you get introduced to a team member through a friend or like something like that",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1340.9570885,
+      "endSec": 1355.4570885,
+      "text": "that or you know you could like I've heard a lot of manager stories where they work with their friends you know like a manager is a friend who has a certain skill set that like aligns with what a manager would want to have you know and you can start there kind of thing that's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1355.4570885,
+      "endSec": 1356.4570885,
+      "text": "For sure. Come",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1356.4570885,
+      "endSec": 1356.6070885,
+      "text": "cool",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1356.6070885,
+      "endSec": 1358.4070885,
+      "text": "up with the people you're around. It's like,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1358.4070885,
+      "endSec": 1362.8570885,
+      "text": "do you do you have management or like yeah how did you meet yours",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1363.3570885,
+      "endSec": 1366.6070885,
+      "text": "During the pandemic, I released some really weird music and they liked it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1367.1010885,
+      "endSec": 1372.8010885,
+      "text": "we love the weirdness I feel like yes I don't know what this is but I love it it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1372.8010885,
+      "endSec": 1374.4510885,
+      "text": "there's some some kernel of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1374.4510885,
+      "endSec": 1374.6510885,
+      "text": "perfect",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1374.6510885,
+      "endSec": 1387.1010885,
+      "text": "something in there yeah we grew together you know it's a good energy to to feel like there's no cavalry coming make your own momentum and then people are going to want on that ship and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1387.1010885,
+      "endSec": 1394.1410885,
+      "text": "yeah I feel like This is the first time I've wanted to be visible, which I think is an interesting thing as an",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1394.1410885,
+      "endSec": 1394.1910885000002,
+      "text": "Interesting.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1394.1910885000002,
+      "endSec": 1395.1410885,
+      "text": "artist. Because",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1395.1410885,
+      "endSec": 1395.4910885,
+      "text": "Tell me more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1395.4910885,
+      "endSec": 1395.5410885000001,
+      "text": "I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1395.5410885000001,
+      "endSec": 1395.6910885000002,
+      "text": "about that.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1395.6910885000002,
+      "endSec": 1397.0410885000001,
+      "text": "think, yeah, I've",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1397.0410885000001,
+      "endSec": 1397.7410885,
+      "text": "What do you mean by that?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1397.7410885,
+      "endSec": 1402.6410885,
+      "text": "been thinking about this recently because in the past I started making music because...",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1402.6410885,
+      "endSec": 1428.2570885,
+      "text": "to be honest I just had too many emotions that were really bubbling up at a time that was really chaotic in my life I use it as a form of like desperation almost to let those emotions out in doing that it was a very like solo like solitary action like I was writing and recording on my own at that time and I never even intended on putting it out into the world but like one thing led to another and I did and then I started working with a lot of people which is amazing I learned so much about the like craft itself but",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1428.8290885000001,
+      "endSec": 1448.0290885,
+      "text": "since I wasn't someone who started out as like a performer who's like craves being on stage or like craves being visible online that's something only recently that I'm like okay well if I want my art to reach more people I need to be comfortable with sharing it I was always very shy about sharing my stuff and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1448.0290885,
+      "endSec": 1448.5290885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1448.5290885,
+      "endSec": 1460.9150885,
+      "text": "I think this year is like the year that I actually want to claim more ownership of no I feel proud of this music and I do want to share it if people like fuck with it great and if not then like they just won't listen and that's fine you know so",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1460.9150885,
+      "endSec": 1461.3150885,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1461.3150885,
+      "endSec": 1462.1150885,
+      "text": "more",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1462.1150885,
+      "endSec": 1471.1650885,
+      "text": "Yeah. And I don't know that that's a good point, too, about making music that feels honest and putting more of yourself into it.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1471.9650885,
+      "endSec": 1478.0650885,
+      "text": "It's almost like opposite of what you might expect that might allow you to share it more broadly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1478.2650884999998,
+      "endSec": 1478.4650885,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1478.4650885,
+      "endSec": 1479.0650885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1479.0650885,
+      "endSec": 1484.0750885,
+      "text": "when you're like oh yeah because I think I guess initially you'd be like oh my gosh this is too personal like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1484.0750885,
+      "endSec": 1484.2750885,
+      "text": "Exactly.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1484.2750885,
+      "endSec": 1493.4250885000001,
+      "text": "I'm like yeah yeah yeah yeah no I know it's it's an interesting shift for me because I noticed I was giving some previews of these songs to some of my artist friends who I really admire and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1493.4250885000001,
+      "endSec": 1494.0250885,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1494.0250885,
+      "endSec": 1503.4530885,
+      "text": "at first I was like oh gosh am I gonna be nervous if they like it and kind of as they were listening and I was like thinking I was kind of like You know what I actually I often say I want them to like it,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1503.4530885,
+      "endSec": 1503.9530885,
+      "text": "Mm hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1503.9530885,
+      "endSec": 1505.2530885,
+      "text": "but I like it so",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1505.2530885,
+      "endSec": 1505.3530885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1505.3530885,
+      "endSec": 1506.7530885,
+      "text": "much that I don't actually care",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1506.9530885,
+      "endSec": 1508.1530885000002,
+      "text": "Yeah. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1508.1530885000002,
+      "endSec": 1510.6530885000002,
+      "text": "So that was fun. That was a fun little",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1510.6530885000002,
+      "endSec": 1519.3030885,
+      "text": "It's good that in that confidence, that's that's infectious. You know, those are sometimes those are the things that I think artists need before the team.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1519.3030885,
+      "endSec": 1539.6610885,
+      "text": "finds them or they find the team is like going through part of that journey which is very hard but you kind of got to do some of that alone and once you start to develop that confidence and you're like you know what i don't care i don't care how many people are listening to it i don't care if my friends like it or whatever you know i don't care if my hometown likes it i'm going i'm going for somebody in the world you know exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1539.6610885,
+      "endSec": 1546.8110885,
+      "text": "yeah if you love it then somebody else they'll understand like what you're going for and yeah purpose behind it",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1547.4110885,
+      "endSec": 1552.0650885,
+      "text": "and and we have that have that privilege of i don't know global listenership there's like a bunch",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1552.0650885,
+      "endSec": 1552.3650885000002,
+      "text": "True.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1552.3650885000002,
+      "endSec": 1560.3150885,
+      "text": "of people you'll find your place just believe in the music double down on it create it release it and with that confidence good things comes yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1560.3150885,
+      "endSec": 1561.1150885000002,
+      "text": "Amen.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1561.1150885000002,
+      "endSec": 1565.7650885,
+      "text": "so i'm curious how it felt getting your first spotify like official playlist",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1567.6450885,
+      "endSec": 1572.2950885,
+      "text": "oh my gosh that was really exciting i think i would i obviously wasn't expecting it Mm so",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1572.2950885,
+      "endSec": 1572.4450885,
+      "text": "-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1572.4450885,
+      "endSec": 1583.6450885,
+      "text": "i was kind of just like oh what does this mean like yay somebody else likes my music yay i don't know i mean i also i'd written that with my partner actually um and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1583.6450885,
+      "endSec": 1584.1450885,
+      "text": "Cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1584.1450885,
+      "endSec": 1594.1450885,
+      "text": "my friend who's an amazing producer nathan chu he brought to life in the production and so i was really excited that it almost felt like a win for all of us too",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1594.1450885,
+      "endSec": 1594.2450885,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1594.2450885,
+      "endSec": 1594.8950885,
+      "text": "so like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1594.8950885,
+      "endSec": 1595.5170885,
+      "text": "Yeah. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1595.5170885,
+      "endSec": 1598.7170885,
+      "text": "look what you guys helped me do make me like create and like hopefully",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1598.7170885,
+      "endSec": 1599.1670884999999,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1599.1921770000001,
+      "endSec": 1613.678177,
+      "text": "other people are listening to it too now and like editorials are funny because I think it sounds like this mystical thing that you like wanted for the validation almost and then it shares your song to like such a wide audience that they wouldn't have been exposed to your music and music otherwise like all of these people are real listeners right",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1613.678177,
+      "endSec": 1614.678177,
+      "text": "I know. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1614.678177,
+      "endSec": 1614.878177,
+      "text": "so",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1614.878177,
+      "endSec": 1615.5281770000001,
+      "text": "they're not just numbers.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1615.5281770000001,
+      "endSec": 1615.728177,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1615.728177,
+      "endSec": 1616.2781770000001,
+      "text": "Yeah, totally.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1616.2781770000001,
+      "endSec": 1637.418177,
+      "text": "exactly so I think that's what I think about I'm like you know what like after getting out a few of them I'm like I'm so grateful for everyone it's never guaranteed I would love to keep getting on these editorial playlists but I also like don't want to hold the worth of my song on whether or not it gets on one you know so yeah those are my thoughts That's and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1637.418177,
+      "endSec": 1638.218177,
+      "text": "good. Those are good thoughts.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1638.218177,
+      "endSec": 1640.468177,
+      "text": "also there's always people pitching behind the scenes you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1640.468177,
+      "endSec": 1640.918177,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1640.918177,
+      "endSec": 1652.068177,
+      "text": "know as much as I'd love it to be like an editorial playlist or like I mean who knows maybe they do stumble upon a song and they're like this is great let me just add it but like more often than not they're sent an email with it you know",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1652.518177,
+      "endSec": 1663.462177,
+      "text": "Totally. I think you hit on something really interesting because before you get editorial playlists, they are viewed as the panacea, as the elevator, as the This is the thing that's going to take me over",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1663.462177,
+      "endSec": 1663.512177,
+      "text": "Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1663.512177,
+      "endSec": 1663.812177,
+      "text": "the top.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1663.812177,
+      "endSec": 1663.9121770000002,
+      "text": "Yeah,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1663.9121770000002,
+      "endSec": 1670.6621770000002,
+      "text": "But after you get them, you realize they're an important piece of the puzzle. They're a great broadcast. It's very similar to getting on the radio or something.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1670.6621770000002,
+      "endSec": 1671.812177,
+      "text": "exactly. Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1671.812177,
+      "endSec": 1677.4121770000002,
+      "text": "You know, it doesn't necessarily change everything. It helps. I've had two songs on New Music Friday Global.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1677.812177,
+      "endSec": 1678.712177,
+      "text": "Amazing. Congrats.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1678.712177,
+      "endSec": 1681.3741770000001,
+      "text": "Those are not in my top 10. now",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1681.3741770000001,
+      "endSec": 1681.774177,
+      "text": "Hmm.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1681.774177,
+      "endSec": 1684.974177,
+      "text": "after time you know like they're they get listens but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1684.974177,
+      "endSec": 1685.3741770000001,
+      "text": "Right.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1685.3741770000001,
+      "endSec": 1709.1621770000002,
+      "text": "the sparks that those songs and that those playlists provided did not materially change the you know trajectory of those songs forever it wasn't like okay now that's your big song forever it's like i love those songs but what people gravitate to especially over time that like they want to listen to for years or put on their own personal playlist or like they're like this is my summer driving song it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1709.1621770000002,
+      "endSec": 1709.562177,
+      "text": "Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1709.562177,
+      "endSec": 1718.212177,
+      "text": "like it might not be the one that spotify picked is like hey this is his hit it's like no like the actual quote-unquote hit is that weird b-side quasi",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.212177,
+      "endSec": 1718.362177,
+      "text": "With",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1718.362177,
+      "endSec": 1718.762177,
+      "text": "instrumental he",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1718.762177,
+      "endSec": 1719.212177,
+      "text": "one of a",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1719.212177,
+      "endSec": 1719.512177,
+      "text": "did you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1719.512177,
+      "endSec": 1719.562177,
+      "text": "weird,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1719.562177,
+      "endSec": 1720.4121770000002,
+      "text": "know exactly",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1720.4121770000002,
+      "endSec": 1721.512177,
+      "text": "beside. It's unique.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1721.512177,
+      "endSec": 1721.712177,
+      "text": "i got",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1721.712177,
+      "endSec": 1721.862177,
+      "text": "You're",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1721.862177,
+      "endSec": 1722.012177,
+      "text": "plenty",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1722.012177,
+      "endSec": 1722.062177,
+      "text": "like,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1722.062177,
+      "endSec": 1722.312177,
+      "text": "of those",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1722.312177,
+      "endSec": 1725.3741770000001,
+      "text": "yeah. I think it's a song itself right it's like when",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1725.3741770000001,
+      "endSec": 1725.474177,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1725.474177,
+      "endSec": 1731.524177,
+      "text": "people find something that they're really attached to they'll add it to their playlist or they'll interact with it and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1731.524177,
+      "endSec": 1731.774177,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1731.774177,
+      "endSec": 1747.474177,
+      "text": "so more important than like getting on these editorials is like making something you're so proud of that really feels like you and then if you get added to an editorial that's when like maybe other people will be like well what is this weird like thing like that I'm listening to that I love you know",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1747.474177,
+      "endSec": 1760.090177,
+      "text": "It's that conversation. It's like you're bringing in new people because you're getting a broadcast. best but it doesn't necessarily mean that that song that brought them in is going to be the song that they're always going to love or live with um sometimes i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1760.090177,
+      "endSec": 1760.140177,
+      "text": "helpful",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1760.140177,
+      "endSec": 1760.390177,
+      "text": "wish it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1760.390177,
+      "endSec": 1760.440177,
+      "text": "and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1760.440177,
+      "endSec": 1760.690177,
+      "text": "was that easy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1760.690177,
+      "endSec": 1762.940177,
+      "text": "that it is it would be nice right it's like you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1762.940177,
+      "endSec": 1763.290177,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1763.290177,
+      "endSec": 1776.340177,
+      "text": "think there's like one thing that's gonna like do the whoop and then like no it's just it's all things it's over time and i think that's like being patient is something i've learned in this industry and being more flexible i think too i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1776.340177,
+      "endSec": 1777.540177,
+      "text": "totally totally and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1777.540177,
+      "endSec": 1777.640177,
+      "text": "i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1777.640177,
+      "endSec": 1777.690177,
+      "text": "it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1777.690177,
+      "endSec": 1777.790177,
+      "text": "mean",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1777.790177,
+      "endSec": 1777.840177,
+      "text": "cool",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1777.840177,
+      "endSec": 1779.940177,
+      "text": "being an artist saved my life in that way i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1779.940177,
+      "endSec": 1781.588177,
+      "text": "yeah tell me more about that What's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1781.588177,
+      "endSec": 1781.838177,
+      "text": "I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1781.838177,
+      "endSec": 1781.988177,
+      "text": "that mean?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1781.988177,
+      "endSec": 1792.788177,
+      "text": "think for me I don't know I feel I like to joke I'm like I'm not very chill I would love to be more chill as a human but I think I was like raised pretty type A and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1792.788177,
+      "endSec": 1793.338177,
+      "text": "Uh-huh.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1793.338177,
+      "endSec": 1795.588177,
+      "text": "like pretty overachiever first daughter you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1795.588177,
+      "endSec": 1795.988177,
+      "text": "Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1795.988177,
+      "endSec": 1816.2993534705884,
+      "text": "know family vibes loving family so lucky very lucky but um yeah like I put a lot of pressure on myself and going the route of like you know school business and not artistry for a long time in my life like and then switching to artistry. It was kind of like first an identity crisis, but then also learning to be more flexible. I think it's made me a happier person.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1816.2993534705884,
+      "endSec": 1823.992177,
+      "text": "Actually, that's okay, double-edged sword, because sometimes I'm like, what the hell am I doing? And then I have like life crises all the time.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1823.992177,
+      "endSec": 1825.4421770000001,
+      "text": "same yeah i understand yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1825.4421770000001,
+      "endSec": 1829.742177,
+      "text": "But in general, I think it's made me more of like a jokey person.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1829.792177,
+      "endSec": 1835.1921770000001,
+      "text": "it puts you in touch with different sides of yourself too because you're constantly having to like examine your own psyche and write songs about it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1835.3921770000002,
+      "endSec": 1838.592177,
+      "text": "Amen. Yeah, exactly. But yeah, what brought you into music?",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1839.070177,
+      "endSec": 1848.120177,
+      "text": "I guess I got obsessed with it when a neighbor won a guitar in an auction. She left the guitar over at our house and I just like went crazy on the internet and just",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1848.120177,
+      "endSec": 1848.620177,
+      "text": "That's amazing.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1848.620177,
+      "endSec": 1864.620177,
+      "text": "never really looked back. I started making music with like the goal of being a professional like high school or whatever. And that was I think when I got the bug though was really when I started recording. That's why I still hang my hat more on like production and stuff than.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1864.7981770000001,
+      "endSec": 1877.448177,
+      "text": "than than playing live a lot i'm i am playing live and i'm excited too but like my my thing is i love creating i love cooking in the studio i love having my own studio playing the sound making things that nobody's ever heard before um",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1877.448177,
+      "endSec": 1895.646177,
+      "text": "I love it's that yeah oh my gosh I was like like yeah I'm gonna have to like pick your brain later on all your favorite techniques and stuff like that or now if you want to expose some of them but I don't know I just I also really love share that love for the like the music creation process and like I don't know, I consider myself quite a baby producer. I'm always up and learning.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1895.796177,
+      "endSec": 1897.796177,
+      "text": "Yeah, I mean, great stuff comes out of that phase.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1901.5661770000002,
+      "endSec": 1915.916177,
+      "text": "We're up for this very important broadcast, but it's time for one more advertisement for myself for this podcast. What I'm asking for is for you to rate it five stars, share it with your friends. This is like the most important thing for this podcast to grow. So if you want to do this, you go onto the podcast screen, right?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1915.916177,
+      "endSec": 1927.216177,
+      "text": "You click on the dot, dot, dot on Spotify under there. It says rate show and you go and you click it five stars. If you could do that for me, that's the best way for the algorithms and all this stuff to share it out with the world.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1927.358177,
+      "endSec": 1944.208177,
+      "text": "I know that it's a lot to ask, but if you could please, please, please, just please just hit those three dots on a five star. It would really help us out and helps us, you know, get the word out and spread the love of music. So thank you. If you're listening on YouTube, you know what to do. Like, subscribe, all that good stuff. Thank you so much. And here's the rest of the episode. You're",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 1944.208177,
+      "endSec": 1947.2581770000002,
+      "text": "you trying to don't work know what you're out. doing yeah so you're just kind of like well let's see if this is good",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1947.358177,
+      "endSec": 1956.108177,
+      "text": "Totally. I try to keep that alive inside myself too. Because, yeah, no, like I don't want to become the person that gets stuck in the same process.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1956.108177,
+      "endSec": 1965.4845162857143,
+      "text": "says always using the same plugins i like intentionally every couple records or sometimes every record will add in something new to my toolkit or Yes.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1965.4845162857143,
+      "endSec": 1987.722177,
+      "text": "i'll abandon something that i was leaning on too much as a crutch beforehand so like one of my big techniques and things that i've thought about and has like really changed the quality of my recording has been setting like master fader or like the final fader settings earlier on in the production So I'm like pushing all of the sound into kind",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 1987.722177,
+      "endSec": 2010.672177,
+      "text": "oh interesting yeah of like what I've got going on over there. So a lot of times it's like an Ampex virtual tape, SSL style bus compressor, maybe Golfoss, which is like a EQ resonance thing that makes things sound better. But I've been tweaking what those settings are and what those plugins are for every single record. So every single record's got a little bit more tape or a little bit less tape or a little bit more distortion",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2010.672177,
+      "endSec": 2014.0841770000002,
+      "text": "and or then you'll less have distortion. it on like the mastered channel like just from the get-go",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2014.0841770000002,
+      "endSec": 2017.884177,
+      "text": "from before the you get-go start anything so that's every it through sound that i do runs through that so and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2017.884177,
+      "endSec": 2024.134177,
+      "text": "that yeah okay the reason why i did that is i i didn't do that earlier on and i would like make a whole drum part and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2024.134177,
+      "endSec": 2038.684177,
+      "text": "oh then i and then would have the it sound after would be like yeah completely different i'd be like well i wrote the whole song for this drum part and now that everything's being compressed and distorted and saturated and whatever together the drums sound completely different and so it was that feeling of",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2038.7501770000001,
+      "endSec": 2051.700177,
+      "text": "of like i don't want to be surprised in the mix like doing a little bit of it like i still do like a full-on proper mix session of every song but like setting myself up so i at least kind of know the general direction that i'm charting towards then",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2051.700177,
+      "endSec": 2053.800177,
+      "text": "that's at the very a good end start i'm not like this is like a total the surprise",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2053.800177,
+      "endSec": 2066.192177,
+      "text": "different picture you're like well this is like a tunnel yeah exactly yeah yeah i don't want to be like that i want to like have a nice progression towards like the goal rather than a series of like late stage surprises early stage surprises rise is totally cool with the",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2066.192177,
+      "endSec": 2071.342177,
+      "text": "Welcome. like the you Yeah, exactly. know like i already tracked the vocal to this thing and now it's different it's like crap",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2072.638177,
+      "endSec": 2086.788177,
+      "text": "that's a good tip I'm definitely gonna play around with that I do work with a mastering chain on it too but I think I could be a bit more specific with it because I truly don't know what I'm doing with that so I'm just slapping something I'm like that sounds right that sounds good sure um",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2086.788177,
+      "endSec": 2100.838177,
+      "text": "no one knows what they're doing there are people with more confidence because they make more money but nobody nobody has the answer everyone's just doing stuff trying to make stuff sound good and if you set the mastering chain or like whatever the the master bus",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2101.054177,
+      "endSec": 2106.104177,
+      "text": "settings in one place that doesn't mean everything's going to sound like that it just means that",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2106.942177,
+      "endSec": 2126.592177,
+      "text": "the ways you are routing the audio through that river to get to the goal is just going to be slightly different in order to maintain that. So for example, I've done mixes with a bunch of tape saturation and virtual tapes throughout and a bunch of sessions without any of that. They don't sound that different. They should, but it's because I'm adjusting.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2126.592177,
+      "endSec": 2129.842177,
+      "text": "Right. I'm like, oh no, I want it to sound a little warmer. Yeah, So I'm adding yeah,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2129.842177,
+      "endSec": 2132.866177,
+      "text": "in yeah. some more warmth over here because I don't have it later in the stage. Age.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2133.116177,
+      "endSec": 2159.616177,
+      "text": "okay one thing that I think is important with this EP is like that it really was born out of experimentation and really not knowing what I was doing but being okay with that which historically is not my personality sometimes I'm like I really want to be good at something maybe I'll give up certain things prior to like diving into it but I think like being good at something especially with production it's like you just really have to be patient and like grow a taste for what you like and I think",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2159.518177,
+      "endSec": 2175.364177,
+      "text": "I Yes. think that's pretty important especially in the early stages of it and like not really caring what it fully sounds like until you get further along in the process what do you think for like early stage producers because I feel like especially like with the skew of like male to female producers",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2175.364177,
+      "endSec": 2188.464177,
+      "text": "Yeah. and like non-binary you know like I think I would love to wake up in a world in the future where there are a lot more female producers who felt like it was okay to like take that leap even though they didn't see as many people doing it you know yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2188.464177,
+      "endSec": 2199.464177,
+      "text": "Yep. Totally agree. And I think there needs to be more resources and some of these things need to be demystified. I think part of what it is, is that, yeah, like some of these mix engineers.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2199.998177,
+      "endSec": 2225.848177,
+      "text": "Right. like i'll go to i'll go to the nam show right and there will be all these mix panels some of them are so arrogant and so prickly that i think it turns people off to even getting started because they go i'll just hire somebody or like oh they they know what they're doing i don't know what i'm doing so like i trust their confidence and i understand like that's job security for them so they're trying to like pump up their stock so that people come and give them their music because they are the oracle and no one else can be",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2225.726177,
+      "endSec": 2230.076177,
+      "text": "can become the oracle. It's just not the case. That's not the way it is. And Right.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2230.076177,
+      "endSec": 2234.826177,
+      "text": "so I think part of it is just the confidence, that leap of faith and having resources.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2235.934177,
+      "endSec": 2244.834177,
+      "text": "to do so and then you can always produce and then hire a mix and master engineer there's nothing wrong with that yeah that's what like almost everyone does and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2244.834177,
+      "endSec": 2264.604177,
+      "text": "and I actually like that that it the best it's like the best you give other people something that you worked on you give them with fresh ears and they get to add like their taste and like their things to it and like you can work with them closely to be like actually what you brought out there I don't love like can we bring that a bit more down like this was the vision and like yeah I there's nothing wrong with that that's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2264.604177,
+      "endSec": 2284.754177,
+      "text": "Those are the ways that I think you can create an environment in which you can grow, but grow in stages rather than trying to digest the whole thing all at once. I still use a mastering engineer because I don't know. It's like that's I don't need to do that final frontier. It's nice to have somebody else give me that gut check and be like, hey, this sounds like crap. Go back.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2285.104177,
+      "endSec": 2289.004177,
+      "text": "I don't think they're saying that They used to. They used to. They're all right.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2290.622177,
+      "endSec": 2296.972177,
+      "text": "we all have that moment mine makes me do very nicely was like how about we do this and I'm like yes I'm down",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2296.972177,
+      "endSec": 2316.672177,
+      "text": "yes yeah yes but i think finding those communities finding those workflows unlock things that you wouldn't have expected or allow you to produce or do something that you thought was out of your wheelhouse but if you have people that you trust somewhere in the chain to give you that gut check and point you in a different direction sometimes when you need to or hype you up",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2316.574177,
+      "endSec": 2316.924177,
+      "text": "up when",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2316.924177,
+      "endSec": 2317.174177,
+      "text": "Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2317.174177,
+      "endSec": 2323.0241770000002,
+      "text": "you need to be hyped up, I think that will help unlock more diversity in the audio industry.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2323.742177,
+      "endSec": 2328.642177,
+      "text": "I think my favorite way to like get like a an easy entryway into the production side",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2328.642177,
+      "endSec": 2342.142177,
+      "text": "Yes. is working with producers who are willing to like just let you like peer over their shoulder ask questions while you're recording you know like some of my favorite producers that I work with were so willing to teach you know they're just friends who are",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2342.142177,
+      "endSec": 2351.7921770000003,
+      "text": "Yeah. like oh yeah like this is what I'm doing and Yeah. like and I'm like oh great like why did you choose this plug-in or why did you what did you do there to make that sound so sparkly or whatever and like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2351.678177,
+      "endSec": 2359.428177,
+      "text": "yeah like they were just so happy to share and I think if you surround yourself with people like that to work with in the first place first of all you're gonna have a better time because they're more fun and they're nicer second",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2359.428177,
+      "endSec": 2364.778177,
+      "text": "agreed totally of all you'll come out with like some little tidbits that you can try at home you know so yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2364.778177,
+      "endSec": 2383.254177,
+      "text": "totally and none of this should be gatekept like the goal is music no I was like why I don't know part of me I have like a funny perception I'm kind of like are you insecure like about your workflow is are you scared that someone's gonna just like it's like steal it and then like you're i don't know it's just what's the point no",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2383.254177,
+      "endSec": 2405.354177,
+      "text": "it's not the tools it's like do yeah carpenters get still get hired if people can like own table saws like i don't know like everybody has access to the same tools that i do they just don't have my ears and some of some people have got better tastes than i do and i've got better taste than other people and i can be plugged into a lot of different stages in the process so i'm not scared that i'm gonna lose my job",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2408.0132654999998,
+      "endSec": 2418.8572655,
+      "text": "yeah and it's like taste is so like subjective too you know it's like a culmination of like all the things that you like to listen to so it's like if people have similar tastes they'll want your work and if they don't they'll probably want someone else yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2418.8572655,
+      "endSec": 2428.1872654999997,
+      "text": "That's fine. Yeah. And also like I celebrate people taking more ownership of their music. even if that means that i'm not getting a gig or something like that it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2428.1872654999997,
+      "endSec": 2429.4372654999997,
+      "text": "that would make me happy too",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2429.4372654999997,
+      "endSec": 2430.0872655,
+      "text": "does it makes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2430.0872655,
+      "endSec": 2430.1872654999997,
+      "text": "because",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2430.1872654999997,
+      "endSec": 2430.3372655,
+      "text": "me happy",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2430.3372655,
+      "endSec": 2433.1872654999997,
+      "text": "i'm like you've unlocked something that's awesome you know good vibes",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2433.3372655,
+      "endSec": 2453.8372655,
+      "text": "good vibes good vibes i think sometimes the people that gatekeep too much might not actually completely know what they're doing because i think a lot of the stuff you cannot you cannot completely know what you're doing like there there there should be humility in audio because audio is weird everything affects everything else you make one change in one area now all of a sudden the bass is too loud",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2453.7912655,
+      "endSec": 2454.9912655,
+      "text": "you don't know why but",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2454.9912655,
+      "endSec": 2456.1412655,
+      "text": "yeah you're",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2456.1412655,
+      "endSec": 2458.2912655,
+      "text": "it's just like it is and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2458.2912655,
+      "endSec": 2460.7912655,
+      "text": "then it's too loud and you're kind of like is this nice",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2460.7912655,
+      "endSec": 2473.2912655,
+      "text": "right yeah exactly exactly but then you have to make a million gut check micro decisions all the way through and that's why it is nice to have somebody else because then like you don't have to make all of the million in every single stage you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2473.2912655,
+      "endSec": 2473.3412654999997,
+      "text": "also",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2473.3412654999997,
+      "endSec": 2473.5412655,
+      "text": "can have somebody",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2473.5412655,
+      "endSec": 2473.6912655,
+      "text": "your",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2473.6912655,
+      "endSec": 2474.0912654999997,
+      "text": "else ears make get them",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2474.0912654999997,
+      "endSec": 2474.1912655,
+      "text": "tired",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2474.1912655,
+      "endSec": 2474.4912655,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2474.4912655,
+      "endSec": 2474.9412655,
+      "text": "you know",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2474.9412655,
+      "endSec": 2474.9912655,
+      "text": "get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2474.9912655,
+      "endSec": 2475.3412654999997,
+      "text": "like tired you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2475.3412654999997,
+      "endSec": 2475.4412655,
+      "text": "100",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2475.4412655,
+      "endSec": 2478.5412655,
+      "text": "so you're just kind of like i no longer know if this is what i want",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2478.9412655,
+      "endSec": 2479.4912655,
+      "text": "yes yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2479.4912655,
+      "endSec": 2479.8412654999997,
+      "text": "take breaks",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2479.8412654999997,
+      "endSec": 2483.2392655,
+      "text": "take breaks Walk. Go for walks.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2483.2392655,
+      "endSec": 2483.6392655,
+      "text": "Yes.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2483.6392655,
+      "endSec": 2484.6392655,
+      "text": "Nature is good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2485.3112655,
+      "endSec": 2487.6112654999997,
+      "text": "amen i miss real nature not",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2487.6112654999997,
+      "endSec": 2488.3612654999997,
+      "text": "yeah yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2488.3612654999997,
+      "endSec": 2488.5112655,
+      "text": "that like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2488.5112655,
+      "endSec": 2488.8112655,
+      "text": "let's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2488.8112655,
+      "endSec": 2488.9112655,
+      "text": "there's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2488.9112655,
+      "endSec": 2489.1612655,
+      "text": "talk about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2489.1612655,
+      "endSec": 2489.2112655,
+      "text": "no",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2489.2112655,
+      "endSec": 2499.5612655,
+      "text": "your roof let's talk about yeah talking about nature like i did a camping trip in squamish with my homies i think we were like 19 or 20 so we could drink we were so excited yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2499.5612655,
+      "endSec": 2501.5612655,
+      "text": "you're like this is the country i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2501.5612655,
+      "endSec": 2503.5112655,
+      "text": "exactly exactly hey",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2503.5112655,
+      "endSec": 2514.0612655,
+      "text": "mean we do have bears over there i went back for the summer and luckily landed on a long weekend when my friends were going camping and i was like oh perfect like i crave being out in nature there's like a bear in our campsite i was like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2514.0152655,
+      "endSec": 2532.6652655,
+      "text": "I'm like oh my goodness I am so far from being like the Canadian I was prior to moving to London I'm a city girl I'm a city girl don't eat me no Canada is an amazing place their bear safety is a thing so if you're going camping in places that have wildlife just know what you're doing don't leave your food out that's silly um yeah yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2532.6652655,
+      "endSec": 2534.9152655,
+      "text": "don't bring food in your tent don't need to do",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2534.9152655,
+      "endSec": 2539.9672655,
+      "text": "that perhaps not yeah I mean some people I feel like that's not nobody knows if you're not told right so you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2539.9672655,
+      "endSec": 2540.1672654999998,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2540.1672654999998,
+      "endSec": 2544.6672654999998,
+      "text": "ever seen to this and you plan to camp in bear country don't bring bear food they",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2544.6672654999998,
+      "endSec": 2545.5172655,
+      "text": "They're strong.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2545.5172655,
+      "endSec": 2551.7672655,
+      "text": "are fast dude have you ever yeah if you've ever watched a video of a bear running and sprinting up a tree that is scary",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2552.9672655,
+      "endSec": 2555.3672655,
+      "text": "I am more scared of moose, though.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2555.8712655,
+      "endSec": 2559.3712655,
+      "text": "all right oh you know what fair enough because if they charge you you're you're",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2559.3712655,
+      "endSec": 2559.9712655,
+      "text": "you're done oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2559.9712655,
+      "endSec": 2563.4712655,
+      "text": "it's not good oh gosh can you imagine that's the way you go moose moose",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2563.4712655,
+      "endSec": 2563.9212655,
+      "text": "yeah i",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2563.9212655,
+      "endSec": 2564.8212654999998,
+      "text": "moose bash oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2564.8212654999998,
+      "endSec": 2566.8212654999998,
+      "text": "actually can't i actually can't imagine that that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2566.8212654999998,
+      "endSec": 2568.8712655,
+      "text": "no don't",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2568.8712655,
+      "endSec": 2568.9712655,
+      "text": "that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2568.9712655,
+      "endSec": 2569.2712655,
+      "text": "mess what",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2569.2712655,
+      "endSec": 2574.2212655,
+      "text": "a scary yeah moose final destination version not was the moose",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2574.2212655,
+      "endSec": 2574.3712655,
+      "text": "moose",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2574.3712655,
+      "endSec": 2591.9252655,
+      "text": "the move um going to the uk getting into that scene i know you've been playing shows out there the contrast because i know you've done new york you've done some shows in la you've done obviously hometown shows and open for some great artists in vancouver compare and contrast those industries a little bit or at least the vibe around like live music okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2591.9252655,
+      "endSec": 2594.6752655,
+      "text": "there's definitely more going on here in",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2594.6752655,
+      "endSec": 2594.8752655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2594.8752655,
+      "endSec": 2601.3252655,
+      "text": "London obviously I mean it's a bigger city like geographically it's also this like population density is much you know",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2601.3252655,
+      "endSec": 2601.3752655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2601.3752655,
+      "endSec": 2614.5792655,
+      "text": "it's more dense here so there's a lot more going on I think culture culture is also quite different that drives that Vancouver everyone is quite outdoorsy not everyone but like a large majority and if you're not outdoorsy you'll probably eventually get into it just by peer pressure no I'm",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2614.5792655,
+      "endSec": 2614.6292654999997,
+      "text": "Yep.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2614.6292654999997,
+      "endSec": 2622.4292655,
+      "text": "just kidding um but it's just a different culture and I think more people are willing to go to shows on a like moment's notice here in London like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2622.4292655,
+      "endSec": 2622.8792654999997,
+      "text": "Okay. Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2622.8792654999997,
+      "endSec": 2630.3292655,
+      "text": "it's just people you know like to be out and about drinking more like I um I've definitely drank a lot more this last year than I had",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2630.5912654999997,
+      "endSec": 2632.4912655,
+      "text": "they would be doing the same if i was in london",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2632.4912655,
+      "endSec": 2632.6912655,
+      "text": "yes",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2632.6912655,
+      "endSec": 2634.3412654999997,
+      "text": "at least their beers are light nice",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2634.3412654999997,
+      "endSec": 2637.3412654999997,
+      "text": "oh yeah I know I've gotten a Guinness which is like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2637.3412654999997,
+      "endSec": 2639.2912655,
+      "text": "yeah you have the real guinness out there",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2639.2912655,
+      "endSec": 2639.3912655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2639.3912655,
+      "endSec": 2639.7912655,
+      "text": "too yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2639.7912655,
+      "endSec": 2655.0412655,
+      "text": "exactly split the G it's like a fun game that I'm kind of competitive so I'm like I love playing a game and if you give me a game with alcohol I'm like hell yeah let's get it with the music scene here it's been really easy to like meet artist friends so I like I feel like I've created a group of like-minded artists",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2655.9032655,
+      "endSec": 2659.7532655,
+      "text": "gal friends that like I hang out with and like that's a new experience for me because",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2659.7532655,
+      "endSec": 2660.0032655,
+      "text": "OK.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2660.0032655,
+      "endSec": 2664.2532655,
+      "text": "in Vancouver I had great artist friends that I love but we just didn't see each other as often",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2664.2532655,
+      "endSec": 2664.3032654999997,
+      "text": "Hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2664.3032654999997,
+      "endSec": 2675.5032655,
+      "text": "I wouldn't say they were like my primary friend group and I mean there's benefits to both cities for sure I feel like I had a lot more downtime in Vancouver and more headspace to like breathe I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2675.5032655,
+      "endSec": 2675.5532654999997,
+      "text": "Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2675.5532654999997,
+      "endSec": 2675.9532655,
+      "text": "guess London",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2675.9532655,
+      "endSec": 2676.3032654999997,
+      "text": "yeah, yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2676.3032654999997,
+      "endSec": 2679.3532655,
+      "text": "sometimes I get overwhelmed very different cities I'd say of",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2679.3532655,
+      "endSec": 2682.4532655,
+      "text": "Yeah. Yeah. It's interesting to think about how that impacts music.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2682.4532655,
+      "endSec": 2682.7032655,
+      "text": "music",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2682.9432655,
+      "endSec": 2691.4432655,
+      "text": "culture and live culture and yeah having people that are more yeah excited to be out every night and public transportation and stuff so you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2691.4432655,
+      "endSec": 2691.4932655,
+      "text": "it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2691.4932655,
+      "endSec": 2691.5932654999997,
+      "text": "can get",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2691.5932654999997,
+      "endSec": 2693.4432655,
+      "text": "so easy yeah exactly true",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2693.4432655,
+      "endSec": 2698.4932655,
+      "text": "i was surprised though by how deep the tube is like you know i was walking down",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2698.4932655,
+      "endSec": 2698.6932655,
+      "text": "like how",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2698.6932655,
+      "endSec": 2698.7432655,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2698.7432655,
+      "endSec": 2698.8432654999997,
+      "text": "underground",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2698.8432654999997,
+      "endSec": 2699.2932655,
+      "text": "for the first time",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2699.2932655,
+      "endSec": 2699.3932655,
+      "text": "it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2699.3932655,
+      "endSec": 2700.0932654999997,
+      "text": "i'm like it's so underground",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2700.0932654999997,
+      "endSec": 2701.5932654999997,
+      "text": "it is so underground",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2702.6872654999997,
+      "endSec": 2703.0872655,
+      "text": "it's like no",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2703.0872655,
+      "endSec": 2703.1872654999997,
+      "text": "did",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2703.1872654999997,
+      "endSec": 2703.5372655,
+      "text": "wonder you this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2703.5372655,
+      "endSec": 2703.6872654999997,
+      "text": "ever take",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2703.6872654999997,
+      "endSec": 2703.7372655,
+      "text": "is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2703.7372655,
+      "endSec": 2703.7872655,
+      "text": "quite",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2703.7872655,
+      "endSec": 2703.9872655,
+      "text": "a bomb",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2703.9872655,
+      "endSec": 2704.1872654999997,
+      "text": "a bit",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2704.1872654999997,
+      "endSec": 2706.3372655,
+      "text": "shelter like i'm in the center of the earth",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2706.3372655,
+      "endSec": 2713.9872655,
+      "text": "yeah fair enough I've actually never thought of it that way which almost scares me for an earthquake now but that's fine",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2713.9872655,
+      "endSec": 2716.2372655,
+      "text": "i don't know do they get earthquakes they like barely have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2716.2372655,
+      "endSec": 2719.3872655,
+      "text": "oh yeah that's a good point that's a good point I unclear whether",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2719.3872655,
+      "endSec": 2719.5372655,
+      "text": "spoken",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2719.5372655,
+      "endSec": 2719.7872655,
+      "text": "or not they",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2719.7872655,
+      "endSec": 2719.9372654999997,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2719.9372654999997,
+      "endSec": 2720.1372655,
+      "text": "get a clear",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2720.1372655,
+      "endSec": 2721.4872655,
+      "text": "true pacific rim person",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2721.4872655,
+      "endSec": 2721.7872655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2721.7872655,
+      "endSec": 2722.1872654999997,
+      "text": "yeah same",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2722.1872654999997,
+      "endSec": 2724.9872655,
+      "text": "I'm like thinking about like the ones in Vancouver like there's one coming",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2725.1872654999997,
+      "endSec": 2726.6872654999997,
+      "text": "exactly exactly yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2726.6872654999997,
+      "endSec": 2728.7372655,
+      "text": "have you been out here like quite a few times or just like once",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2728.7372655,
+      "endSec": 2728.8372655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2728.8372655,
+      "endSec": 2729.1872654999997,
+      "text": "or twice",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2729.1872654999997,
+      "endSec": 2732.0332655,
+      "text": "a few times i i've done some small tours and stuff and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2732.0332655,
+      "endSec": 2732.0832655,
+      "text": "Oh,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2732.0832655,
+      "endSec": 2732.5332655,
+      "text": "then there's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2732.5332655,
+      "endSec": 2732.6832655,
+      "text": "amazing.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2732.6832655,
+      "endSec": 2734.2832655,
+      "text": "the best thing ever",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2734.2832655,
+      "endSec": 2734.5832655,
+      "text": "Yeah.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2734.5832655,
+      "endSec": 2747.8832655,
+      "text": "was i got stranded in london for like three weeks because the artist i was with had to renew her visa to come back to the united states so she's just like just just stay just stay maybe we'll find some shows i'm like okay",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2749.3112655,
+      "endSec": 2749.3112655,
+      "text": "did",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2749.3112655,
+      "endSec": 2749.7112655,
+      "text": "so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2749.7112655,
+      "endSec": 2749.8112655,
+      "text": "you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2749.8112655,
+      "endSec": 2750.2112655,
+      "text": "you actually had to have like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2750.2112655,
+      "endSec": 2750.8612654999997,
+      "text": "a it good time oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2750.8612654999997,
+      "endSec": 2752.1612655,
+      "text": "was awesome it was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2752.1612655,
+      "endSec": 2752.3112655,
+      "text": "good",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2752.3112655,
+      "endSec": 2752.8612654999997,
+      "text": "amazing yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2752.8612654999997,
+      "endSec": 2754.3112655,
+      "text": "maybe it's meant to be yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2754.3112655,
+      "endSec": 2762.8112655,
+      "text": "it was great it was it was it was like it was my moment to be like okay what would it be like to live in London I'm like I like it I could do this yeah it was",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2762.8112655,
+      "endSec": 2762.9612655,
+      "text": "I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2762.9612655,
+      "endSec": 2763.3112655,
+      "text": "awesome I",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2763.3112655,
+      "endSec": 2764.9112655,
+      "text": "like San Diego a lot honestly like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2764.9112655,
+      "endSec": 2765.6612655,
+      "text": "love San Diego yeah this",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2765.6612655,
+      "endSec": 2768.8612654999997,
+      "text": "I used to go down there quite a bit when I was in university yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2768.8612654999997,
+      "endSec": 2776.5432655,
+      "text": "is my favorite like home base in the world because like you're saying it has that space that chill kind of thing but there is energy and there's access and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2776.5432655,
+      "endSec": 2776.8432655,
+      "text": "wow",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2776.8432655,
+      "endSec": 2779.6932655,
+      "text": "the airport is like super tiny but it flies everywhere and",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2779.6932655,
+      "endSec": 2779.9932655,
+      "text": "oh nice",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2779.9932655,
+      "endSec": 2780.9432655,
+      "text": "um and it's just like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2780.9432655,
+      "endSec": 2780.9932655,
+      "text": "also",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2780.9932655,
+      "endSec": 2781.1432655,
+      "text": "a sweet",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2781.1432655,
+      "endSec": 2781.6432655,
+      "text": "LA is drivable",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2781.6432655,
+      "endSec": 2782.0932655,
+      "text": "oh",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2782.0932655,
+      "endSec": 2782.3432655,
+      "text": "like you",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2782.3432655,
+      "endSec": 2782.5932655,
+      "text": "like super",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2782.5932655,
+      "endSec": 2782.7432655,
+      "text": "can drive",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2782.7432655,
+      "endSec": 2783.2932655,
+      "text": "drivable like hour",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2783.2932655,
+      "endSec": 2783.4432655,
+      "text": "your",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2783.4432655,
+      "endSec": 2784.0932655,
+      "text": "and a own half driving from",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2784.0932655,
+      "endSec": 2784.1432655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2784.1432655,
+      "endSec": 2784.8932655,
+      "text": "where i'm at basically",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2784.8932655,
+      "endSec": 2784.9932655,
+      "text": "oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2784.9932655,
+      "endSec": 2785.1932655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2785.1932655,
+      "endSec": 2785.2932655,
+      "text": "crazy",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2785.2932655,
+      "endSec": 2785.5932655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2785.5932655,
+      "endSec": 2785.9432655,
+      "text": "like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2785.9432655,
+      "endSec": 2786.0432655,
+      "text": "without",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2786.0432655,
+      "endSec": 2786.1432655,
+      "text": "you're",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2786.1432655,
+      "endSec": 2786.1932655,
+      "text": "traffic",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2786.1932655,
+      "endSec": 2786.4432655,
+      "text": "in New York",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2786.4432655,
+      "endSec": 2786.4932655,
+      "text": "of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2786.4932655,
+      "endSec": 2786.6432655,
+      "text": "nice",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2786.6432655,
+      "endSec": 2787.2932655,
+      "text": "course yeah it could",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2787.2932655,
+      "endSec": 2787.5932655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2787.5932655,
+      "endSec": 2787.8432655,
+      "text": "be 12",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2787.8432655,
+      "endSec": 2788.5932655,
+      "text": "I was gonna say hours traffic",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2788.5932655,
+      "endSec": 2788.6432655,
+      "text": "in",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2788.6432655,
+      "endSec": 2788.6932655,
+      "text": "even",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2788.6932655,
+      "endSec": 2789.0432655,
+      "text": "traffic yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2789.0432655,
+      "endSec": 2790.3932655,
+      "text": "within LA is like an hour I",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2790.3932655,
+      "endSec": 2793.8932655,
+      "text": "but we gotta we actually have a train like i'm proud of the fact that we have",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2793.8932655,
+      "endSec": 2793.9932655,
+      "text": "didn't",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2793.9932655,
+      "endSec": 2794.1432655,
+      "text": "this you",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2794.1432655,
+      "endSec": 2794.7932655,
+      "text": "know you had a train oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2794.7932655,
+      "endSec": 2805.2472655,
+      "text": "do and it's beautiful it's absolutely gorgeous like i love that train so much um i will sometimes watch the video from like yeah yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2805.2472655,
+      "endSec": 2805.2972655,
+      "text": "that's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2805.2972655,
+      "endSec": 2805.6972655,
+      "text": "exactly seriously",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2805.6972655,
+      "endSec": 2805.9472655,
+      "text": "nice",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2805.9472655,
+      "endSec": 2813.6472655,
+      "text": "like you yeah i would um but i'll put it up on my side monitor um like when i'm making music i'm just like the nice vibes and views of going on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2813.6472655,
+      "endSec": 2813.7472655,
+      "text": "oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2813.7472655,
+      "endSec": 2813.9972655,
+      "text": "that train",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2813.9972655,
+      "endSec": 2814.0972655,
+      "text": "i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2814.0972655,
+      "endSec": 2814.1972655,
+      "text": "at sunset",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2814.1972655,
+      "endSec": 2814.5972655,
+      "text": "love that",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2814.5972655,
+      "endSec": 2818.1472655,
+      "text": "because it's just so it's so good because it's a coastal it's a coastal route yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2818.1472655,
+      "endSec": 2820.3972655,
+      "text": "oh that is the ride pretty or is the train itself pretty",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2820.3972655,
+      "endSec": 2830.5472655,
+      "text": "the ride the train is fine but like the ride itself is just gorgeous because it goes through like rolling california hills into uh right up against the coast that thing's gonna fall into the coast 100",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2831.0072655,
+      "endSec": 2831.0072655,
+      "text": "oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2831.0072655,
+      "endSec": 2831.3572655,
+      "text": "that is",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2831.3572655,
+      "endSec": 2831.5072655,
+      "text": "got",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2831.5072655,
+      "endSec": 2831.7572655,
+      "text": "what i'm saying",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2831.7572655,
+      "endSec": 2831.9572655,
+      "text": "it got",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2831.9572655,
+      "endSec": 2832.0072655,
+      "text": "stretches",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2832.0072655,
+      "endSec": 2832.5072655,
+      "text": "it got it oh",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2832.5072655,
+      "endSec": 2840.4072655,
+      "text": "in del mar and that's that's like what i'm thinking of that beautiful basically hugs the coast it's absolutely gorgeous and then it goes out through oceanside camp pendleton and then into la um",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2840.4072655,
+      "endSec": 2840.4572655,
+      "text": "i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2840.4572655,
+      "endSec": 2840.9072655,
+      "text": "but think yeah it's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2840.9072655,
+      "endSec": 2841.1572655,
+      "text": "issue is",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2841.1572655,
+      "endSec": 2841.2572655,
+      "text": "great",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2841.2572655,
+      "endSec": 2844.1072655,
+      "text": "in la though you need a car so it's like somebody else",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2844.1072655,
+      "endSec": 2844.3072655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2844.3072655,
+      "endSec": 2845.3072655,
+      "text": "drive i'll take the train totally",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2845.3072655,
+      "endSec": 2855.6072655,
+      "text": "doing la without a car and if you can figure out the logistics but yeah yeah i mean it's interesting like san diego versus la la's got that music scene like where there is always stuff going on but it's a little bit of selfish",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2855.6072655,
+      "endSec": 2856.9072655,
+      "text": "la is quite different from london",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2856.9072655,
+      "endSec": 2857.0572655,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2857.0572655,
+      "endSec": 2857.3572655,
+      "text": "though because",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2857.3572655,
+      "endSec": 2862.1732655,
+      "text": "is because la everybody's got he's got something to do and everybody everybody's looking for the cooler thing to do so",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2862.1732655,
+      "endSec": 2863.4232655,
+      "text": "Yeah,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2863.4232655,
+      "endSec": 2872.0952655,
+      "text": "like they will drop whatever you've got going on even if they said yes if something else comes up that's cooler and so it's just this constant competitive match",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2872.0952655,
+      "endSec": 2888.6452655,
+      "text": "how do you feel about the like the songwriting scene itself I mean obviously I was in like very small circles whenever I was going down there also I haven't gotten to live in LA as a songwriter before versus like I obviously do in London I just feel like the songwriting here is weirder and I love a weird choice you know",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2888.6452655,
+      "endSec": 2894.2952655,
+      "text": "songwriting in uh in LA yeah is it's very different like Nashville Nashville's got the true",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2895.5192655,
+      "endSec": 2896.3192655,
+      "text": "storytelling kind",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2896.3192655,
+      "endSec": 2896.5692655,
+      "text": "storytelling",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2896.5692655,
+      "endSec": 2897.6192655,
+      "text": "of thing and like well",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2897.6192655,
+      "endSec": 2901.2692655,
+      "text": "you can go in anywhere everybody's a songwriter this is there's like a different",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2901.2692655,
+      "endSec": 2901.3192655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2901.3192655,
+      "endSec": 2912.4692655,
+      "text": "edge la you kind of find these sub niches and communities and a lot of it is centered around like who's actually in town because everybody's touring everybody's like a side",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2912.4692655,
+      "endSec": 2912.5192655,
+      "text": "that",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2912.5192655,
+      "endSec": 2912.9192654999997,
+      "text": "musician that's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2912.9192654999997,
+      "endSec": 2913.6192655,
+      "text": "makes sense yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2913.6192655,
+      "endSec": 2928.1752655,
+      "text": "the biggest difficulty of la is you can have like a community you can have a lot of friends and then everyone just like disappears for a while because they go out on the road it's like like cool acts but then it almost feels like everybody like half or like 30 percent lives in LA because",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2928.1752655,
+      "endSec": 2928.4252655,
+      "text": "that's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2928.4252655,
+      "endSec": 2928.6252655,
+      "text": "everyone's",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2928.6252655,
+      "endSec": 2928.8752655,
+      "text": "very low",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2928.8752655,
+      "endSec": 2929.0752655,
+      "text": "always on",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2929.0752655,
+      "endSec": 2929.1252655,
+      "text": "wow",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2929.1252655,
+      "endSec": 2937.7252655,
+      "text": "the road yeah I know I know a lot of people that like basically are homeless because they're on the road so much and it just makes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2937.7252655,
+      "endSec": 2938.1752655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2938.1752655,
+      "endSec": 2938.3252655,
+      "text": "way more",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2938.3252655,
+      "endSec": 2938.4752655,
+      "text": "why would",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2938.4752655,
+      "endSec": 2938.5752655,
+      "text": "sense",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2938.5752655,
+      "endSec": 2938.7252655,
+      "text": "you pay",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2938.7252655,
+      "endSec": 2938.7752655,
+      "text": "totally",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2938.7752655,
+      "endSec": 2944.4132655,
+      "text": "for rent if you're gonna yeah huh that's interesting yeah i've never been to nashville i would really love to go i",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2944.4132655,
+      "endSec": 2944.6632655,
+      "text": "Nashville",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2944.6632655,
+      "endSec": 2944.9632655,
+      "text": "go a lot",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2944.9632655,
+      "endSec": 2945.2132655,
+      "text": "is cool.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2945.2132655,
+      "endSec": 2945.3632655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2945.3632655,
+      "endSec": 2946.1632655,
+      "text": "Nashville is cool. Yeah,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2946.1632655,
+      "endSec": 2946.4632655,
+      "text": "yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2946.4632655,
+      "endSec": 2955.1132655,
+      "text": "I did a couple weeks out there. I can see how somebody who really, really wants to feel that songwriting community and group kind of",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2955.1132655,
+      "endSec": 2955.2132655,
+      "text": "that's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2955.2132655,
+      "endSec": 2955.3632655,
+      "text": "thing,",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2955.3632655,
+      "endSec": 2955.4132655,
+      "text": "definitely",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2955.4132655,
+      "endSec": 2955.8632655,
+      "text": "Nashville is probably",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2955.8632655,
+      "endSec": 2956.0132654999998,
+      "text": "more",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2956.0132654999998,
+      "endSec": 2956.1632655,
+      "text": "the spot.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2956.1632655,
+      "endSec": 2957.6132655,
+      "text": "my bread and butter",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2957.6132655,
+      "endSec": 2963.4132655,
+      "text": "Yeah, exactly. It's beautiful. Well, that's fun. That's fun. Thanks for comparing and contrasting those cities.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2963.4132655,
+      "endSec": 2964.1632655,
+      "text": "oh yeah of course",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2964.1632655,
+      "endSec": 2973.1332655,
+      "text": "I'm curious what you think is kind of your next. next step like so you're going to be promoting this this new ep would love to hear a little bit about that just kind of like yeah where do you where do you see yourself going yes",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 2973.1332655,
+      "endSec": 2995.6332655,
+      "text": "yeah um well we have a date set for the first single off of this EP um the track is called sunny blue and I'd say it's like an indie rock a little brooding track for me I'm like okay well I'm getting a little nervous because I'm like well this is the first time I'll be telling the world that I'm like I made this on my own please don't hate it but no",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 2995.4872655,
+      "endSec": 3010.4372654999997,
+      "text": "but no i'm really i'm really excited just because i really like the song i think it's like a nice entry way into the rest of the ep it's giving people a taste of like a bit more of an indie side to like my writing rather than i think a lot of the stuff that i've released is a little bit more indie pop leaning and",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3010.4372654999997,
+      "endSec": 3010.7872655,
+      "text": "Yeah. Mm-hmm.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3010.7872655,
+      "endSec": 3017.2872655,
+      "text": "i'd say this is like a little bit more indie singer songwriter so i mean not that that's a big distinction but like it's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3017.2872655,
+      "endSec": 3017.8372655,
+      "text": "It's real.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3017.8372655,
+      "endSec": 3028.2592655,
+      "text": "a bit of a shift yeah i was like i chose a lot of lyrics that just i don't know if if in a writing room he'll be like yeah I fully understand that I'm like that's okay because you know I've got to make the choices by myself this time so",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3028.2592655,
+      "endSec": 3032.5092655,
+      "text": "i think it's fun for listeners to think about the you know strategy and like the ways that we yeah think about",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3032.5092655,
+      "endSec": 3032.7592655,
+      "text": "fair",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3032.7592655,
+      "endSec": 3032.8592655,
+      "text": "like",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3032.8592655,
+      "endSec": 3033.1092655,
+      "text": "enough yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3033.1092655,
+      "endSec": 3036.9092655,
+      "text": "how do you put music out there nowadays and like how do you get people to actually listen to it and that single",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3036.9092655,
+      "endSec": 3040.4092655,
+      "text": "I strategy mean I think the goal is just like to give each song some space to breathe",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3040.4092655,
+      "endSec": 3040.6092655,
+      "text": "yeah",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3040.6092655,
+      "endSec": 3054.6112654999997,
+      "text": "right and like get it give it its time to live and like have people really fall in love with it and or even hear it hype up the next one and then and that like all of them together into the world that it lives in i think the whole project does definitely live in its own very like washy world that",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3054.6112654999997,
+      "endSec": 3054.7112655,
+      "text": "Good.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3054.7112655,
+      "endSec": 3056.1612655,
+      "text": "is my brain sometimes so",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3056.1612655,
+      "endSec": 3056.7612655,
+      "text": "Yes. Yes.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3056.7612655,
+      "endSec": 3057.0112655,
+      "text": "totally",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3057.0112655,
+      "endSec": 3067.7612655,
+      "text": "And I like the idea too of like letting a song be as its own thing and then also showcasing it as part of a collection and like seeing how that changes and how that the perception of that song shifts.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3067.7612655,
+      "endSec": 3075.1352655,
+      "text": "yeah yeah i love like hearing singles and then getting to see where it existed in like the you know i think that's really cool Oh,",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3075.1352655,
+      "endSec": 3086.1852655,
+      "text": "I agree. So I've got one last question for you. The same question I ask every guest. The show is called Love Music More and this segment is called Love Music Why. I would love to hear why do you love",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3086.1852655,
+      "endSec": 3086.2352655,
+      "text": "there's",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3086.2352655,
+      "endSec": 3086.4852655,
+      "text": "music?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3086.4852655,
+      "endSec": 3103.4292655,
+      "text": "so many things that excite me about music on the creation side it's definitely getting to have something special it's almost like came out of thin air you're just like well that didn't exist 24 hours ago and this new like just I don't know it's just like it's like oh you could build a world in",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3103.4292655,
+      "endSec": 3103.9792655,
+      "text": "Yeah.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3103.9792655,
+      "endSec": 3127.8292655,
+      "text": "a you know it's like building a world in a day like Rome wasn't built in a day but a song could have been who's to say right I think on that side that's the magic that really excites me the choices of sounds and like the choices of energy throughout a song and then as a listener I think being able to be brought into somebody else's world for like three to four to ten minutes you know like that's really special and it's like you you get to hear them",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3127.9672655,
+      "endSec": 3136.3672655,
+      "text": "like some of these songs that i'm putting out i'm like you get to hear a snapshot of me and i think that's really cool so that's what makes me love music like",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3136.3672655,
+      "endSec": 3136.7172655,
+      "text": "Great.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3136.7172655,
+      "endSec": 3139.4172655,
+      "text": "connection i guess is the main thing yeah",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3139.4172655,
+      "endSec": 3140.4172655,
+      "text": "Connection and world building.",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3141.2672654999997,
+      "endSec": 3141.5672655,
+      "text": "exactly",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3141.5672655,
+      "endSec": 3145.3672655,
+      "text": "So where can people get in touch? Where can they follow you and listen to you?",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3145.4672655,
+      "endSec": 3153.9552654999998,
+      "text": "instagram it's serena l like lisa that's my middle name Sun serena Sun was taken don't know who that girl is but hey if you're listening we",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3153.9552654999998,
+      "endSec": 3154.1552655,
+      "text": "Give",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3154.1552655,
+      "endSec": 3154.5052655,
+      "text": "got no",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3154.5052655,
+      "endSec": 3154.6052655,
+      "text": "it",
+      "speaker": "Luke F. Walton"
+    },
+    {
+      "startSec": 3154.6052655,
+      "endSec": 3176.0552655,
+      "text": "i'm just kidding we got these no i'm just kidding um you can give me the username if you want but yes serena elson on instagram uh at serena elson i believe on tiktok as well serena sun music on youtube serena sun on all streaming platforms and that's my name in case you were wondering in case you didn't know",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3177.0872655,
+      "endSec": 3180.4372654999997,
+      "text": "Well, awesome. Thank you so much for joining us and sharing your story. for having me this",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3180.4372654999997,
+      "endSec": 3184.8372655,
+      "text": "My pleasure. is great hit I'm so glad. me up if you're ever in London I will. I'll be there.",
+      "speaker": "Serena Sun"
+    },
+    {
+      "startSec": 3184.8372655,
+      "endSec": 3185.7372655,
+      "text": "please do yeah",
+      "speaker": "Serena Sun"
+    }
+  ],
+  "correctionsApplied": []
+}

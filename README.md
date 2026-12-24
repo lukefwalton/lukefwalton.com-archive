@@ -16,12 +16,13 @@ the data modules under `src/lib/` in the source repo.
 - `<collection>/<slug>.md` — raw markdown, copied verbatim (record kind `collection`; the true source of truth).
 - `<collection>/<slug>.html` — plain semantic HTML with embedded JSON-LD, no CSS/JS.
 - `interviews/<slug>.md|html` with record kind `publisher-stub` — citation stubs for publisher-hosted interviews indexed on /interviews/; their canonical is the publisher's URL.
+- `love-music-more/episodes/<slug>/transcript.json` — published Love Music More transcripts, copied byte-for-byte from `src/content/lmm-transcripts/`. `lmm-episodes/<slug>.transcript.html` is the reading copy. `love-music-more/transcripts.json` is the index.
 - `pages/<path>.html|md` — record kind `surface`: archival copies of the site's identity pages (static prose extracted from the page source plus the structured fact-list record).
 - `entity-network.json|jsonld|html` — the public entity registry and its JSON-LD graph.
 - `writing/<slug>.pdf` — mirrored PDFs for the academic papers.
 - `a-new-word-every-day/`, `audio/`, `brand/`, `evidence/`, `photos/`, `private-workout-logger/`, `recipe-to-grocery-list/`, `stop-political-spam-texts/`, `video/` — media copied byte-identical at the same paths they have on https://lukefwalton.com.
 - `assets.json` / `assets.html` — one row per public media file: rights status, archive policy and its reason, size, SHA-256, media type, canonical URL, and the records that reference it.
-- `catalog.json` / `catalog.jsonl` — machine-legible index of every record (`recordKind`: collection / publisher-stub / surface).
+- `catalog.json` / `catalog.jsonl` — machine-legible index of every record (`recordKind`: collection / publisher-stub / surface / transcript).
 - `manifest.json` — provenance (canonical site, source commit, record and asset counts, link policy).
 - `index.html` — a flat directory of everything.
 - `llms.txt` — a machine-readable pointer for answer engines.
@@ -66,6 +67,7 @@ The GitHub mirror is a frequently refreshed copy, regenerated on every change to
 - **lmm-episodes**: 234
 - **lmm-essays**: 4
 - **pages** (identity surfaces): 223
+- **lmm-transcripts**: 231
 - **media assets**: 404 included, 326 evidence captures, 57 metadata-only, 0 excluded (292,641,071 bytes copied)
 
 ## Citation
