@@ -3423,6 +3423,31 @@
   },
   {
     "collection": "blog",
+    "slug": "keeping-up",
+    "title": "Keeping Up",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/keeping-up/",
+    "canonicalUrl": "https://lukefwalton.com/blog/keeping-up/",
+    "archive": {
+      "markdown": "blog/keeping-up.md",
+      "html": "blog/keeping-up.html"
+    },
+    "source": "src/content/blog/keeping-up.md",
+    "metadata": {
+      "title": "Keeping Up",
+      "description": "Eight million gods, two married philosophers and a woman in the carpool lane on the 15.",
+      "date": "2026-12-23",
+      "keywords": [
+        "When Gods Meet",
+        "Japan",
+        "Philosophy",
+        "Religion and heaven"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "maximus-a-naked-tension",
     "title": "Maximus the Confessor: A Naked Tension",
     "type": "BlogPosting",
