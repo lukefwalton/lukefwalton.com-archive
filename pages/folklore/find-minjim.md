@@ -59,7 +59,7 @@ Tier
 </section>
 <section>
 <h4>The threads</h4>
-<p>Four threads. Each runs the records, then my readings of them, then what would settle it. The tier on a record says how close this page got: an image I read, an index entry, a typed transcript, or someone’s compilation. The family page keeps the <a href="https://lukefwalton.com/about/walton-lineage/#sources">sources for the proved line</a>.</p>
+<p>Four threads. Each runs the records, then my readings of them, then what would settle it. The tier on a record says how close this page got: an image I read, an index entry, a typed transcript, or someone’s compilation. The family page keeps the <a href="../about/walton-lineage.html#sources">sources for the proved line</a>.</p>
 </section>
 <section>
 <h4>Dead ends</h4>
@@ -70,7 +70,7 @@ Tier
 </section>
 <section>
 <h4>The name</h4>
-<p>The <a href="https://lukefwalton.com/about/walton-lineage/">family page</a> is the names and the lives. This page is the attempt to find out whether the story above John T. is true.</p>
+<p>The <a href="../about/walton-lineage.html">family page</a> is the names and the lives. This page is the attempt to find out whether the story above John T. is true.</p>
 </section>
 
 ## Record

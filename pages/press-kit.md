@@ -41,7 +41,7 @@ Source archive·Durable mirror·DOI ·Dependency-free markdown + HTML mirror of 
 <p><strong>Founder</strong>
 <a href="https://www.surmado.com/">Surmado</a>·<a href="https://www.linkedin.com/in/lukefwalton">LinkedIn</a>·Instagram (@lukefwalton)·<a href="https://www.crunchbase.com/person/luke-walton-b943">Crunchbase</a>·<a href="https://github.com/lukefwalton">GitHub</a></p>
 <p><strong>Research</strong>
-<a href="https://philpeople.org/profiles/luke-f-walton">PhilPeople</a>·<a href="https://orcid.org/0009-0005-9263-1954">ORCID</a>·<a href="https://openalex.org/authors/A5138275112">OpenAlex</a>·Google Scholar·<a href="https://lukefwalton.com/writing/">Writing</a></p>
+<a href="https://philpeople.org/profiles/luke-f-walton">PhilPeople</a>·<a href="https://orcid.org/0009-0005-9263-1954">ORCID</a>·<a href="https://openalex.org/authors/A5138275112">OpenAlex</a>·Google Scholar·<a href="writing.html">Writing</a></p>
 <p><strong>Music (Scoobert Doobert)</strong>
 <a href="https://www.scoobertdoobert.pizza/">Site</a>·<a href="https://open.spotify.com/artist/5zKkCi9E4L8p6aRiCSJVTn">Spotify</a>·<a href="https://scoobertdoobert.bandcamp.com/">Bandcamp</a>·X (@lukewaltonmusic)·Instagram (@scoobertdoobert.pizza)·<a href="https://musicbrainz.org/artist/014129ba-f616-4754-a2a5-22933c639ab0">MusicBrainz</a>·<a href="https://www.discogs.com/artist/8593593-Scoobert-Doobert">Discogs</a></p>
 <p><strong>Credits</strong>
@@ -49,13 +49,13 @@ Source archive·Durable mirror·DOI ·Dependency-free markdown + HTML mirror of 
 <p><strong>Love Music More</strong>
 <a href="love-music-more.html">lukefwalton.com/love-music-more</a>·<a href="https://lovemusicmorepodcast.com/">Show site</a>·<a href="https://lovemusicmorepodcast.com/sponsor/">Sponsor</a>·<a href="https://lovemusicmore.substack.com/">Substack</a></p>
 <p><strong>Writing</strong>
-<a href="https://lukefwalton.com/writing/">lukefwalton.com/writing</a>·<a href="https://www.prosoundweb.com/author/lukewalton1/">ProSoundWeb (byline archive)</a></p>
+<a href="writing.html">lukefwalton.com/writing</a>·<a href="https://www.prosoundweb.com/author/lukewalton1/">ProSoundWeb (byline archive)</a></p>
 <p><strong>Music industry</strong>
 <a href="music/namm.html">NAMM career (2018–2024)</a>·<a href="https://www.advizehub.com/interviews/luke-marketing-director-namm">Advize interview</a>·<a href="https://killphonicrights.com/">Killphonic Rights (publishing admin, Oct 2024)</a></p>
 <h4>Selected work</h4>
 <p>Each credit links to where it is on record. Fuller credits and press are on the <a href="press.html">Press</a> page; transcriptions are in the <a href="press-kit/evidence.html">sources</a>.</p>
 <h4>Press</h4>
-<p>Coverage, interviews, placements and credits are on the <a href="press.html">Press</a> page, by domain: <a href="press/technology.html">Technology</a>·<a href="press/writing.html">Writing and research</a>·<a href="press/music.html">Music</a>. Pieces he wrote for trade publications are under <a href="https://lukefwalton.com/writing/#trade">Writing</a>.</p>
+<p>Coverage, interviews, placements and credits are on the <a href="press.html">Press</a> page, by domain: <a href="press/technology.html">Technology</a>·<a href="press/writing.html">Writing and research</a>·<a href="press/music.html">Music</a>. Pieces he wrote for trade publications are under <a href="writing.html#trade">Writing</a>.</p>
 <h4>Who he isn't</h4>
 <p>Not to be confused with Luke Walton, the basketball coach and former NBA player: he is the son of Hall of Fame player <a href="https://en.wikipedia.org/wiki/Bill_Walton">Bill Walton</a>. Luke F. Walton is the son of <a href="about/mark-francis-walton.html">Mark Francis Walton</a>, a former KFMB-TV host and PM Magazine producer in San Diego (<a href="https://www.cbs8.com/article/news/local/throwback/news-8-throwback-behind-the-scenes-at-news-8-in-the-1960s-70s-ted-leitner-ray-wilson/509-c48d323a-8562-4d00-8c9c-2522bc6469ed">CBS 8</a>, <a href="https://digital.sandiego.edu/cgi/viewcontent.cgi?article=5489&amp;context=newsreleases">USD</a>); the shared &ldquo;Francis&rdquo; is a family name, and the source of the &ldquo;F.&rdquo;</p>
 <p>The full detail is below: <a href="#one-person">one person, one primary music project</a>, <a href="#identifiers">authority identifiers</a>, <a href="#namesakes">other people named Luke Walton</a>, <a href="#not-me-places">unrelated place names</a>, <a href="#misattributed-releases">misattributed catalog listings</a>, and <a href="#appointments">appointments</a>.</p>
@@ -76,7 +76,7 @@ Authority identifiers
 </ul>
 Other people named Luke Walton
 <p>Bare &ldquo;Luke Walton&rdquo; collides with several unrelated public records. These are not Luke F. Walton:</p>
-<p>Luke F. Walton&rsquo;s own Walton line is on the <a href="https://lukefwalton.com/about/walton-lineage/">Walton paternal line</a> page: a father-to-son family record, not one proved chain.</p>
+<p>Luke F. Walton&rsquo;s own Walton line is on the <a href="about/walton-lineage.html">Walton paternal line</a> page: a father-to-son family record, not one proved chain.</p>
 Unrelated Walton place names
 <p>Bare &ldquo;Walton&rdquo; can surface counties and other geography. These are not Luke F. Walton:</p>
 Misattributed catalog listings

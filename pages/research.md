@@ -46,7 +46,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 </article>
 <article>
 <p>A historical archive of the Walton surname. Models open records and file claims inside a written standard; the standard and the overrides are Luke's. It asks whether agents can build a large historical evidence graph while identity, uncertainty, editorial judgment, and correction stay answerable. Answer Engine answers from a fixed corpus; here the models are building the record itself.</p>
-<p>Archive ·Methodology ·<a href="https://lukefwalton.com/about/walton-lineage/">The family record</a></p>
+<p>Archive ·Methodology ·<a href="about/walton-lineage.html">The family record</a></p>
 </article>
 </section>
 <section>

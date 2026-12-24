@@ -17,11 +17,11 @@ recordIds:
 _Static prose extracted from the page source; dynamic parts omitted. See the record below._
 
 <h3>Luke F. Walton</h3>
-<p><a href="https://lukefwalton.com/writing/">Author</a>. <a href="technology.html">Entrepreneur</a>. <a href="music.html">Musician</a><a href="https://www.scoobertdoobert.pizza/">.</a></p>
+<p><a href="writing.html">Author</a>. <a href="technology.html">Entrepreneur</a>. <a href="music.html">Musician</a><a href="https://www.scoobertdoobert.pizza/">.</a></p>
 <p>San Diego</p>
 <p><a href="book.html">Book Luke</a> luke@lukefwalton.com</p>
 <section>
-<h4><a href="https://lukefwalton.com/publications/">Recent publications</a></h4>
+<h4><a href="publications.html">Recent publications</a></h4>
 <p>,</p>
 </section>
 <section>

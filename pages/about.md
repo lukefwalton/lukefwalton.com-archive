@@ -38,7 +38,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 </section>
 <section>
 <h4>Writing</h4>
-<p><a href="https://signatoriesnovel.com/"><em>The Signatories</em></a>, a novel by Luke F. Walton and <a href="with/jonathan-gillie.html">Jonathan Gillie</a>, is a <a href="https://pageturnerawards.com/users/lukefwalton">2026 Page Turner Writing Award Finalist</a>. Essays are on <a href="https://lukefwalton.com/writing/">Writing</a>.</p>
+<p><a href="https://signatoriesnovel.com/"><em>The Signatories</em></a>, a novel by Luke F. Walton and <a href="with/jonathan-gillie.html">Jonathan Gillie</a>, is a <a href="https://pageturnerawards.com/users/lukefwalton">2026 Page Turner Writing Award Finalist</a>. Essays are on <a href="writing.html">Writing</a>.</p>
 </section>
 <section>
 <h4>Love Music More</h4>
@@ -48,7 +48,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <h4>Education</h4>
 <p>Walton graduated from the <a href="music/usc-thornton.html">Thornton School of Music</a> in 2013 (B.M., Popular Music, inaugural class) and holds an MBA from San Diego State University (2021). He has professional working proficiency in Japanese.</p>
 </section>
-<p>Family record: <a href="https://lukefwalton.com/about/walton-lineage/">Walton paternal line</a></p>
+<p>Family record: <a href="about/walton-lineage.html">Walton paternal line</a></p>
 
 ## Record
 

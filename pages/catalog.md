@@ -38,7 +38,7 @@ On this page
 By year
 <a href="music.html">Music</a>
 <h3>Catalog</h3>
-<p>Every Scoobert Doobert release and every credit, in one place, organized by relationship or by year. The write-ups live one click down: album essays on <a href="https://lukefwalton.com/albums/">albums</a>, song-by-song notes on <a href="https://lukefwalton.com/songs/">songs</a>, and collaborator credits on <a href="with.html">collaborators</a>.</p>
+<p>Every Scoobert Doobert release and every credit, in one place, organized by relationship or by year. The write-ups live one click down: album essays on <a href="albums.html">albums</a>, song-by-song notes on <a href="songs.html">songs</a>, and collaborator credits on <a href="with.html">collaborators</a>.</p>
 Jump to section
 <ol>
 <li><a href="#moebius-cycle">Möbius cycle</a></li>
@@ -75,7 +75,7 @@ Jump to section
 </section>
 <section>
 <h4>Covers</h4>
-<p>Cover recordings, pages for streaming links and context; no original lyrics. LP covers also appear on <a href="https://lukefwalton.com/albums/">album</a> tracklists.</p>
+<p>Cover recordings, pages for streaming links and context; no original lyrics. LP covers also appear on <a href="albums.html">album</a> tracklists.</p>
 </section>
 <section>
 <p>Song notes: <a href="../songs/angeleyes.html"><em>angeleyes</em></a> · <a href="../songs/gonna-go-to-japan.html"><em>Gonna Go to Japan</em></a> · <a href="../albums/moonlight-beach.html"><em>Moonlight Beach</em></a>. FIP plays for <em>Walk Don't Run</em> and <em>Dancing in the Moonlight (Beach)</em> are on the album note.</p>
@@ -122,7 +122,7 @@ Jump to section
 </section>
 <section>
 <h4>Collaborations &amp; features</h4>
-<p>Standalone collabs and guest spots. Relationship hubs with citations: <a href="with.html">Collaborators</a>. Tracks that only appear on LPs stay on <a href="https://lukefwalton.com/albums/">album</a> pages. MB = standalone release group on MusicBrainz.</p>
+<p>Standalone collabs and guest spots. Relationship hubs with citations: <a href="with.html">Collaborators</a>. Tracks that only appear on LPs stay on <a href="albums.html">album</a> pages. MB = standalone release group on MusicBrainz.</p>
 </section>
 <section>
 <h4>Remixes</h4>
@@ -134,7 +134,7 @@ Jump to section
 </section>
 <section>
 <h4>FEiN</h4>
-<p><strong>FEiN, the Los Angeles indie duo of Luke Walton and Brandon Woodward</strong>, every FEiN song credited to both, 50/50, whoever wrote it (the duo's convention; legal names on MusicBrainz). Founded 2014. <a href="music/fein.html">FEiN hub</a> · <a href="faq.html">FAQ</a>. Album notes for <a href="../albums/little-homes-fein.html"><em>Little Homes</em></a>. <a href="https://lukefwalton.com/interviews/">Interviews</a> · <a href="../interviews/fein-qa-little-homes-era.html">Archive Q&amp;A</a>. Song-meaning notes link where they exist.</p>
+<p><strong>FEiN, the Los Angeles indie duo of Luke Walton and Brandon Woodward</strong>, every FEiN song credited to both, 50/50, whoever wrote it (the duo's convention; legal names on MusicBrainz). Founded 2014. <a href="music/fein.html">FEiN hub</a> · <a href="faq.html">FAQ</a>. Album notes for <a href="../albums/little-homes-fein.html"><em>Little Homes</em></a>. <a href="interviews.html">Interviews</a> · <a href="../interviews/fein-qa-little-homes-era.html">Archive Q&amp;A</a>. Song-meaning notes link where they exist.</p>
 </section>
 <section>
 <h4>Live &amp; compilations</h4>

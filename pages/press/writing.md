@@ -24,7 +24,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 </section>
 <section>
 <h4>By Luke</h4>
-<p><em>The Captured Oracle</em>·<a href="../research.html">Research</a>·<a href="https://lukefwalton.com/writing/">Writing</a>·<a href="https://lukefwalton.com/writing/#trade">Music trade writing</a></p>
+<p><em>The Captured Oracle</em>·<a href="../research.html">Research</a>·<a href="../writing.html">Writing</a>·<a href="../writing.html#trade">Music trade writing</a></p>
 </section>
 <p><a href="../press.html">Press</a></p>
 

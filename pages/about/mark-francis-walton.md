@@ -17,11 +17,11 @@ recordIds:
 
 _Static prose extracted from the page source; dynamic parts omitted. See the record below._
 
-<a href="https://lukefwalton.com/about/walton-lineage/">Walton paternal line</a>
+<a href="walton-lineage.html">Walton paternal line</a>
 <section>
 <h4>Sources</h4>
 </section>
-<p><a href="https://lukefwalton.com/about/walton-lineage/">Walton paternal line (family record)</a> · <a href="frank-j-walton.html">Frank J. Walton</a> · <a href="../about.html">About</a></p>
+<p><a href="walton-lineage.html">Walton paternal line (family record)</a> · <a href="frank-j-walton.html">Frank J. Walton</a> · <a href="../about.html">About</a></p>
 
 ## Record
 

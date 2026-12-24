@@ -32,7 +32,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 </ul>
 <section>
 <h4>Interviews</h4>
-<p>These are interviews and features with Luke F. Walton, Scoobert Doobert, and FEiN. <a href="https://lukefwalton.com/interviews/">Interviews</a> keeps a transcript when the original page is gone. Academic work is under <a href="../research.html">Research</a>. The 2021 book chapter is under <a href="writing.html">Writing and research</a>.</p>
+<p>These are interviews and features with Luke F. Walton, Scoobert Doobert, and FEiN. <a href="../interviews.html">Interviews</a> keeps a transcript when the original page is gone. Academic work is under <a href="../research.html">Research</a>. The 2021 book chapter is under <a href="writing.html">Writing and research</a>.</p>
 </section>
 <section>
 <h4>Commercials and TV</h4>
@@ -64,7 +64,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 </section>
 <section>
 <h4>Selected press</h4>
-<p>Coverage written by others, sorted by the kind of outlet. Pieces he wrote are under <a href="https://lukefwalton.com/writing/#trade">Writing</a>. The 2021 <em>Critical Meme Reader</em> chapter and its citations are under <a href="writing.html">Writing and research</a>.</p>
+<p>Coverage written by others, sorted by the kind of outlet. Pieces he wrote are under <a href="../writing.html#trade">Writing</a>. The 2021 <em>Critical Meme Reader</em> chapter and its citations are under <a href="writing.html">Writing and research</a>.</p>
 </section>
 <section>
 <h4>Selected credits</h4>

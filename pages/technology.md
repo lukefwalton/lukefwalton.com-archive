@@ -24,7 +24,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <section>
 <h4>Answer Engine</h4>
 <p>A small, open reference implementation of citation-grounded AI answers, built for engineers who want the design contract running in code. It asks whether an automated system can produce source-grounded answers inside a retrieval and refusal policy a person wrote. Ask the Archive is the live deployment of Answer Engine on this site.</p>
-<p><a href="../writing/answer-engine.html">Answer Engine</a>·<a href="https://lukefwalton.com/ask/about/">Ask the Archive</a>·<a href="https://lukefwalton.com/ask/api/">API</a>·GitHub·<a href="research.html#in-practice">Research in practice</a></p>
+<p><a href="../writing/answer-engine.html">Answer Engine</a>·<a href="ask/about.html">Ask the Archive</a>·<a href="ask/api.html">API</a>·GitHub·<a href="research.html#in-practice">Research in practice</a></p>
 </section>
 <section>
 <h4>Apps</h4>
@@ -34,7 +34,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <section>
 <h4>Founder letters</h4>
 <p>Essays on building Surmado: product thinking, AI systems, and accountability for what you ship.</p>
-<p><a href="https://lukefwalton.com/letters/">Founder letters</a>·<a href="https://lukefwalton.com/writing/#founder">On the Surmado blog</a></p>
+<p><a href="letters.html">Founder letters</a>·<a href="writing.html#founder">On the Surmado blog</a></p>
 </section>
 <p><a href="press/technology.html">Technology press</a>·<a href="book.html">Book Luke</a></p>
 

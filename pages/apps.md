@@ -19,7 +19,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <h3>Apps</h3>
 <p>Luke F. Walton designed these. Surmado Scout is on the App Store and Google Play. Stop Political Spam Texts and A New Word Every Day are free on the App Store. Nothing Fishy in the Reef is free on Roku. The independent apps run entirely on the device. Scout is the flagship agent for his company, <a href="https://www.surmado.com/">Surmado</a>.</p>
 <section>
-<p>More on the maker: <a href="about.html">about</a> · <a href="https://lukefwalton.com/ethic/">ethic</a>.</p>
+<p>More on the maker: <a href="about.html">about</a> · <a href="ethic.html">ethic</a>.</p>
 <p>Questions or feedback: luke@lukefwalton.com</p>
 </section>
 

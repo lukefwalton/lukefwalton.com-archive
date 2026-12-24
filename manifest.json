@@ -8,9 +8,9 @@
   "generatedAt": "2026-12-24",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "0709feef047514c68d193a3b3034cef8d2a9a6f5"
+    "commit": "592a04ad4a1bbb509aa5da2e9b4ac4cf7c103b92"
   },
-  "total": 863,
+  "total": 961,
   "counts": {
     "songs": 404,
     "albums": 36,
@@ -25,17 +25,17 @@
   "records": {
     "collections": 710,
     "publisherStubs": 28,
-    "surfaces": 125
+    "surfaces": 223
   },
   "assets": {
     "manifest": "assets.json",
     "html": "assets.html",
     "included": 404,
-    "evidence": 273,
+    "evidence": 326,
     "metadataOnly": 57,
     "excluded": 0,
     "missing": 0,
-    "bytes": 214950970
+    "bytes": 292641071
   },
   "linkPolicy": "Links to archived records and copied assets are relative; links to anything not in this archive point at the canonical site.",
   "catalog": "catalog.json",

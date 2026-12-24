@@ -20,7 +20,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <p><strong>Luke F. Walton is a multi-instrumentalist, producer, mixer, and recording engineer.</strong> <a href="music/scoobert-doobert.html">Scoobert Doobert</a> is his primary music project. He is not the NBA coach.</p>
 <section>
 <h4>Listen</h4>
-<p><a href="https://open.spotify.com/artist/5zKkCi9E4L8p6aRiCSJVTn">Spotify</a>·<a href="https://music.apple.com/us/artist/scoobert-doobert/1240946356">Apple Music</a>·Bandcamp·<a href="catalog.html">Catalog</a>·<a href="https://lukefwalton.com/songs/">Song meanings</a></p>
+<p><a href="https://open.spotify.com/artist/5zKkCi9E4L8p6aRiCSJVTn">Spotify</a>·<a href="https://music.apple.com/us/artist/scoobert-doobert/1240946356">Apple Music</a>·Bandcamp·<a href="catalog.html">Catalog</a>·<a href="songs.html">Song meanings</a></p>
 </section>
 <p>Listen on Spotify: <a href="https://open.spotify.com/artist/5zKkCi9E4L8p6aRiCSJVTn">Scoobert Doobert</a>·FEiN·<a href="https://open.spotify.com/show/60DA9vSxpalAojp3Zp2T8h"><em>Love Music More</em></a></p>
 <h4>Music Biography</h4>
@@ -36,7 +36,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <h4>Scoobert Doobert</h4>
 <p>Scoobert Doobert is Walton's primary music project, a project he founded and owns, with the name on his records since <a href="../songs/my-friend-scoobert.html">My Friend, Scoobert</a> (2017). The music is indie and chill pop, self-produced at his private home studio in San Diego, <a href="https://micasarecording.com/">Micasa Studios</a>, and released through <a href="https://beformer.co/">Beformer</a>, the independent label founded by Sam Friend. Scoobert Doobert is signed to it. Luke does not own it. Some releases are <a href="music/indiemono.html">Beformer × indiemono</a> co-releases: indiemono is a playlist and distribution partner. Nine studio albums are out, along with the live album <a href="../albums/live-from-the-void.html"><em>Live from the Void</em></a>. The current cycle is <a href="../albums/mobius-cycle.html">the <em>MÖBIUS</em> cycle</a>, four albums: <a href="../albums/mob.html"><em>MÖB</em></a> and <a href="../albums/i.html"><em>I</em></a> are already out, <a href="../albums/us.html"><em>US</em></a> comes out in January 2027, and the last album, <a href="../albums/mobius.html"><em>MÖBIUS</em></a>, is planned, with no date announced.</p>
 <p>Fun fact: <a href="with/max-horwich.html">Max Horwich</a> published a chapter in the Institute of Network Cultures' <a href="../publications/masks-monsters-and-memes.html"><em>Critical Meme Reader</em></a>, looking at the project from the outside, as memetic production rather than a character.</p>
-<p><a href="music/scoobert-doobert.html">Hub</a>·Site·<a href="catalog.html">Catalog</a>·<a href="https://lukefwalton.com/albums/">Albums</a>·<a href="https://lukefwalton.com/songs/">Songs</a></p>
+<p><a href="music/scoobert-doobert.html">Hub</a>·Site·<a href="catalog.html">Catalog</a>·<a href="albums.html">Albums</a>·<a href="songs.html">Songs</a></p>
 <h4>Love Music More</h4>
 <p>Love Music More is a weekly podcast and occasional newsletter on the craft, philosophy, and history of music. New episodes come out on Tuesdays, with guests that have included the mix engineers <a href="../lmm-episodes/andrew-scheps.html">Andrew Scheps</a> and <a href="../lmm-episodes/craig-bauer.html">Craig Bauer</a>. The show's home is <a href="https://lovemusicmorepodcast.com/">lovemusicmorepodcast.com</a>; the full archive and guest index are at <a href="love-music-more.html">Love Music More</a>, and the newsletter is on <a href="https://lovemusicmore.substack.com/">Substack</a>. Sponsorship is on the <a href="https://lovemusicmorepodcast.com/sponsor/">show site</a>.</p>
 <p><a href="love-music-more.html">Hub</a>·<a href="love-music-more/guests.html">Guests</a>·<a href="https://open.spotify.com/show/60DA9vSxpalAojp3Zp2T8h">Spotify</a>·<a href="https://podcasts.apple.com/us/podcast/love-music-more-with-scoobert-doobert/id1567355195">Apple Podcasts</a>·<a href="https://lovemusicmorepodcast.com/sponsor/">Sponsor</a></p>
@@ -52,13 +52,13 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <h4>egoFM</h4>
 <p>egoFM is the Munich radio station. <a href="../songs/dont-worry.html"><em>Don't Worry</em></a> hit #1 on its ego 42 chart on . In September 2022 Scoobert Doobert hosted a guest hour on the station.</p>
 <h4>Interviews</h4>
-<p>Walton has talked about the music in interviews across podcasts and outlets. A selection is linked below, with the full index at <a href="https://lukefwalton.com/interviews/">All interviews</a>.</p>
-<p>·<a href="https://lukefwalton.com/interviews/">all interviews</a></p>
+<p>Walton has talked about the music in interviews across podcasts and outlets. A selection is linked below, with the full index at <a href="interviews.html">All interviews</a>.</p>
+<p>·<a href="interviews.html">all interviews</a></p>
 <h4>Photos</h4>
 <p>These photos are here for press use, since a plain search for "Luke Walton" mostly turns up the NBA coach. They cover the 91X studio, <a href="#egofm">egoFM</a>, <a href="with/okame.html">OKAME</a>, <a href="with/chai.html">CHAI</a>, and more from the catalog. The full set, newest first, is the <a href="gallery.html">photo archive</a>. FEiN has its own <a href="music/fein.html#photos">sample</a>.</p>
 <p>More photos are on Instagram at @scoobertdoobert.pizza, including one with the Heart Attack opening theme single.</p>
 <h4>NAMM</h4>
-<p>. The first day, the job, and the coverage are on that page. The columns are on <a href="https://lukefwalton.com/writing/#trade">Writing</a>.</p>
+<p>. The first day, the job, and the coverage are on that page. The columns are on <a href="writing.html#trade">Writing</a>.</p>
 <h4>Thornton School of Music</h4>
 <p>Luke F. Walton graduated from the Thornton School of Music in 2013, with a B.M. in Popular Music. He was in the inaugural class. The school’s coverage of those years is on that page. Checkpoint Six was a 2011 band with <a href="with/rob-nagelhout.html">Rob Nagelhout</a> and <a href="with/aj-novak.html">A.J. Novak</a>: one show, four songs, nothing released. The note is in the <a href="catalog.html">catalog</a>.</p>
 <h4>FEiN</h4>

@@ -50,7 +50,7 @@ Photos
 </section>
 <section>
 Explore
-<p>Lyrics·<a href="https://lukefwalton.com/albums/">Albums</a>·<a href="../catalog.html">Catalog</a>·<a href="https://lukefwalton.com/songs/">Song meanings</a>·<a href="../press.html">Press</a>·<a href="../with.html">Collaborators</a>·<a href="../faq.html">FAQ</a></p>
+<p>Lyrics·<a href="../albums.html">Albums</a>·<a href="../catalog.html">Catalog</a>·<a href="../songs.html">Song meanings</a>·<a href="../press.html">Press</a>·<a href="../with.html">Collaborators</a>·<a href="../faq.html">FAQ</a></p>
 </section>
 <p>Not to be confused with</p>
 <p>Scoobert Doobert is the primary music project of Luke F. Walton (credited on songwriting and production as Luke Francis Walton): a project he founded and owns, not a separate person and not a band with other members. Not Scooby-Doo (Scoobert Doo), and not the NBA coach Luke Walton, who played at the University of Arizona. <a href="../faq.html">FAQ</a> · <a href="../press-kit.html#namesakes">Press kit</a></p>

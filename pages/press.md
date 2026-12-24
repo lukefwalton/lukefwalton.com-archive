@@ -35,7 +35,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <dt>About Luke</dt>
 <dd><em>Critical Meme Reader</em> (2021): the chapter, its citations and reviews</dd>
 <dt>By Luke</dt>
-<dd><a href="research.html">Research</a>·<a href="https://lukefwalton.com/writing/">Writing</a></dd>
+<dd><a href="research.html">Research</a>·<a href="writing.html">Writing</a></dd>
 </dl>
 </section>
 <section>
@@ -46,7 +46,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <dt>Appearances</dt>
 <dd>Interviews</dd>
 <dt>By Luke</dt>
-<dd><a href="https://lukefwalton.com/writing/#trade">Music trade writing</a></dd>
+<dd><a href="writing.html#trade">Music trade writing</a></dd>
 <dt>Logs and credits</dt>
 </dl>
 </section>

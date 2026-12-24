@@ -1,0 +1,26 @@
+---
+title: Religion and heaven — topic page
+url: https://lukefwalton.com/topics/religion/
+recordKind: surface
+source: src/pages/topics/[slug].astro
+derivedFrom:
+  - ask-the-archive/src/lib/legibility-records.ts
+  - src/lib/topics.ts
+recordIds:
+  - page:topics/religion
+---
+
+# Religion and heaven — topic page
+
+## Record
+
+### Religion and heaven — topic page
+
+**Summary.** Religion shows up as punchline and devotion at once: Aliens pictures heaven as an alien convention where every religion turns out right, and Ally to Good, Nightmare to You / Goku or Jesus stages a choice between Dragon Ball's savior and Jesus. singing for u treats loving someone as its own prayer, and A Big Hug ends on no one here gets out alive, and that's okay.
+
+Religion shows up as punchline and devotion at once: Aliens pictures heaven as an alien convention where every religion turns out right, and Ally to Good, Nightmare to You / Goku or Jesus stages a choice between Dragon Ball's savior and Jesus. singing for u treats loving someone as its own prayer, and A Big Hug ends on no one here gets out alive, and that's okay. Religion and heaven across Luke F. Walton's work: 42 works tagged or matched by keyword (religion, religious, heaven, prayer, the afterlife). Writing: All Dogs Go to Heaven; Maximus the Confessor: A Naked Tension; The Catalpa Bow; The Other Piano; The Spell of the Sensuous; The Spell of the Sensuous, II; Wash Your Bowl; What a Fool Believes; Keeping Up; The Consolation of Philosophy; The Spell of the Sensuous, III; The Spell of the Sensuous, IV; Aesthetic Trance; The Seduction of the ‘Grand Theory’. Songs: Aliens; Damned; Gud Gud Medicine; My Meddling Kids (Hallelujah Sexy); No Worries, Yes Worries; singing for u; 800,000; A Big Hug; A Little Hug; Ally to Good, Nightmare to You / Goku or Jesus; American Man; Can't Fall; Can't Imagine Feeling Better; Crawl; that's known only to the god; Think About It; Why, How, Yeah, Yeah, Yeah; Y K M; 無門関; I Am a Slave to the Yeast; Let's Move to the Top of a Mountain; Michael Bublé, My Santa Buddy; P.A.R.T.S.; When It's Over. Albums: $WAMI$; Little Homes. Love Music More episodes: 2024 In Review: A Recap of My Guest Pods (Pt. 2). Interviews: Apple Music: In the Artist's Words. Topic page: https://lukefwalton.com/topics/religion/
+
+- Themes: Religion and heaven
+- Record id: page:topics/religion
+
+Archived from https://lukefwalton.com/topics/religion/. Canonical: https://lukefwalton.com/topics/religion/. This is a surface record: a normalized public-canon summary built from the same data modules as the live page, not a copy of the rendered page.
