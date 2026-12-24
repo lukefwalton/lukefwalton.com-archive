@@ -3513,7 +3513,8 @@
         "Authorship",
         "Philosophy",
         "Perception",
-        "Creativity"
+        "Creativity",
+        "The Signatories"
       ]
     }
   },
@@ -3684,6 +3685,7 @@
         "Authorship",
         "Answerability",
         "Archives and metadata",
+        "The Signatories",
         "Scoobert Doobert",
         "masks",
         "memes",
@@ -34082,6 +34084,33 @@
         "page:blog"
       ],
       "themes": []
+    }
+  },
+  {
+    "collection": "pages",
+    "slug": "blog/tag/the-signatories",
+    "title": "The Signatories — related essays",
+    "type": "WebPage",
+    "recordKind": "surface",
+    "liveUrl": "https://lukefwalton.com/blog/tag/the-signatories/",
+    "canonicalUrl": "https://lukefwalton.com/blog/tag/the-signatories/",
+    "archive": {
+      "markdown": "pages/blog/tag/the-signatories.md",
+      "html": "pages/blog/tag/the-signatories.html"
+    },
+    "source": "src/pages/blog/tag/[slug].astro",
+    "derivedFrom": [
+      "ask-the-archive/src/lib/legibility-records.ts",
+      "src/lib/blog.mjs",
+      "src/lib/the-signatories.ts"
+    ],
+    "metadata": {
+      "recordIds": [
+        "page:blog/tag/the-signatories"
+      ],
+      "themes": [
+        "The Signatories"
+      ]
     }
   },
   {

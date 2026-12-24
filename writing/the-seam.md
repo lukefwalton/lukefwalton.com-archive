@@ -7,6 +7,7 @@ keywords:
   - Authorship
   - Answerability
   - Archives and metadata
+  - The Signatories
   - Scoobert Doobert
   - masks
   - memes

@@ -8,6 +8,7 @@ keywords:
   - Philosophy
   - Perception
   - Creativity
+  - The Signatories
 ---
 
 This week, [ChatGPT Work](https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Composer%20predictions%20for%20ChatGPT%20Pro) started doing something on my phone that’s really messed with my head. I’ll ask it a question, read its response and, before I’ve typed a word, there’s my next question. Often exactly the way I’d have asked it, weird capitalization and all.
