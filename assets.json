@@ -4135,6 +4135,7 @@
     "reason": "Conservative floor: media not reached by a registry, frontmatter rule, or override stays metadata-only.",
     "registry": "page-reference",
     "referencedBy": [
+      "blog/the-seduction-of-the-grand-theory",
       "blog/what-a-fool-believes",
       "registry:page-reference",
       "source:src/pages/blog/[slug].astro"

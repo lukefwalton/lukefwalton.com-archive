@@ -3695,6 +3695,32 @@
   },
   {
     "collection": "blog",
+    "slug": "the-seduction-of-the-grand-theory",
+    "title": "The Seduction of the ‘Grand Theory’",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-seduction-of-the-grand-theory/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-seduction-of-the-grand-theory/",
+    "archive": {
+      "markdown": "blog/the-seduction-of-the-grand-theory.md",
+      "html": "blog/the-seduction-of-the-grand-theory.html"
+    },
+    "source": "src/content/blog/the-seduction-of-the-grand-theory.md",
+    "metadata": {
+      "title": "The Seduction of the ‘Grand Theory’",
+      "description": "How much of what happened between us can I leave out and still be right about what I owe you?",
+      "date": "2026-12-24",
+      "keywords": [
+        "Philosophy",
+        "Answerability",
+        "Perception",
+        "Authorship",
+        "AI"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-spell-of-the-sensuous",
     "title": "The Spell of the Sensuous",
     "type": "BlogPosting",
