@@ -380,7 +380,9 @@ I have no trouble imagining how I could be wrong about a river. I’m less certa
 
 Bobson can walk into the control room. He’s perfectly capable of letting me know he’d like to leave. How much of what I owe him depends upon his being able to put the question to me? I’d like to resist the temptation to settle the corresponding question about the river by giving it a speaking part in a novel.
 
-## XII. Asymptotic normativity
+<div id="xii-asymptotic-normativity"></div>
+
+## XII. The Asymptotic Good
 
 Yesterday I walked up Double Peak. From up there I could make out a sliver of Batiquitos Lagoon, down by the coast, where I’d taken [a picture of Bobson and me](https://lukefwalton.com/photos/bobson-and-luke-batiquitos-lagoon.jpg). Today I think I’ll go for a walk on the beach and see if I can make out the spot on the mountain where I was standing.
 
@@ -390,7 +392,7 @@ In the [*Critique of Practical Reason*](https://www.gutenberg.org/files/5683/568
 
 I’d like to grant him my immortality, partly out of self-interest. Where, a billion years from now, do I put the camera?
 
-I doubt we can fully apprehend the Good from within the limits of our biology, our evolutionary history and the very logic we’d employ to investigate those limits. I *believe* we can improve our abstractions of what we owe one another and, acting on them, come very close to doing what’s right. I’ve been calling this *asymptotic normativity*. I’m making no prediction about my own moral development.
+I doubt we can fully apprehend the Good from within the limits of our biology, our evolutionary history and the very logic we’d employ to investigate those limits. I *believe* we can improve our abstractions of what we owe one another and, acting on them, come very close to doing what’s right. I’ve been calling this *The Asymptotic Good*. I’m making no prediction about my own moral development.
 
 How much closer did my colleague come to understanding the Good in the second it took him to kill the signal? How much closer could he have come to doing right by the singer?
 

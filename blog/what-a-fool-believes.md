@@ -200,7 +200,7 @@ In [The Bent Stick](/blog/the-bent-stick/), I borrowed an image from [Plato's *R
 
 I cannot stare directly into the sun for any considerable length of time. But there's sufficient light for me to see what's around me. I can even turn my back to the sun and see your face.
 
-I've been toying with the idea of *asymptotic normativity*. I believe there's something toward which our moral judgment can improve, even if we can never fully apprehend it.
+I've been toying with the idea of *The Asymptotic Good*. I believe there's something toward which our moral judgment can improve, even if we can never fully apprehend it.
 
 There's no guarantee that we'll get any closer, either. We can get considerably worse.
 
