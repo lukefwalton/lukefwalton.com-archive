@@ -3423,6 +3423,30 @@
   },
   {
     "collection": "blog",
+    "slug": "did-jesus-believe-in-hell",
+    "title": "Did Jesus Believe in Hell?",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/did-jesus-believe-in-hell/",
+    "canonicalUrl": "https://lukefwalton.com/blog/did-jesus-believe-in-hell/",
+    "archive": {
+      "markdown": "blog/did-jesus-believe-in-hell.md",
+      "html": "blog/did-jesus-believe-in-hell.html"
+    },
+    "source": "src/content/blog/did-jesus-believe-in-hell.md",
+    "metadata": {
+      "title": "Did Jesus Believe in Hell?",
+      "description": "Meri asked me where the Catholic conception of hell came from. I thought I’d begin by asking Jesus.",
+      "date": "2026-12-25",
+      "keywords": [
+        "Religion and heaven",
+        "Philosophy",
+        "Death"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "keeping-up",
     "title": "Keeping Up",
     "type": "BlogPosting",
