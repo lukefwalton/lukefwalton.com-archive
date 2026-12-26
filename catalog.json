@@ -61862,6 +61862,65 @@
   },
   {
     "collection": "writing",
+    "slug": "the-asymptotic-good",
+    "title": "The Asymptotic Good",
+    "type": "Article",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/writing/the-asymptotic-good/",
+    "canonicalUrl": "https://lukefwalton.com/writing/the-asymptotic-good/",
+    "archive": {
+      "markdown": "writing/the-asymptotic-good.md",
+      "html": "writing/the-asymptotic-good.html",
+      "pdf": "writing/the-asymptotic-good.pdf"
+    },
+    "source": "src/content/writing/the-asymptotic-good.md",
+    "metadata": {
+      "type": "paper",
+      "title": "The Asymptotic Good",
+      "description": "I believe we can come closer to the truth about the Good, yet we can never finish understanding it.",
+      "authorName": "Luke F. Walton",
+      "authorAffiliation": "Independent Researcher",
+      "orcid": "0009-0005-9263-1954",
+      "date": "2026-12-26",
+      "version": "1.38",
+      "status": "Working paper. Not yet peer-reviewed.",
+      "canonical": "https://lukefwalton.com/writing/the-asymptotic-good/",
+      "pdf": "https://lukefwalton.com/writing/the-asymptotic-good.pdf",
+      "record": "https://philarchive.org/rec/WALTAG-2",
+      "recordPdf": "https://philpapers.org/archive/WALTAG-2.pdf",
+      "venue": "PhilArchive",
+      "sameAs": [
+        "https://philarchive.org/rec/WALTAG-2",
+        "https://philpapers.org/rec/WALTAG-2",
+        "https://philpapers.org/archive/WALTAG-2.pdf",
+        "https://lukefwalton.com/writing/the-asymptotic-good/"
+      ],
+      "keywords": [
+        "Philosophy",
+        "Religion and heaven",
+        "Aliens",
+        "the Good",
+        "recognition",
+        "moral progress",
+        "moral epistemology",
+        "second-personal ethics",
+        "directed obligations",
+        "animal ethics"
+      ],
+      "abstract": "I believe we can come closer to the truth about the Good, yet we can never finish understanding it. I call this conjecture the Asymptotic Good. I think you can have a claim on me that nobody could recognize. I can sometimes owe it to you to pass up my best opportunity to learn what else I owe you. The whole point of this exercise is a Good that humans, hominids, aliens, and even God could contend with. Perhaps even animals.\n",
+      "summary": "I believe we can come closer to the truth about the Good, yet we can never finish understanding it. I call this conjecture the Asymptotic Good.\n",
+      "coreClaim": "I believe we can come closer to the truth about the Good, yet we can never finish understanding it.\n",
+      "citeWhen": [
+        "You need the conjecture that we can come closer to the truth about the Good and never finish understanding it.",
+        "You are asking whether a claim can stand if nobody could recognize it.",
+        "You want the PhilArchive record for this working paper (Draft 1.38, 26 December 2026)."
+      ],
+      "contactEmail": "luke@lukefwalton.com",
+      "bibtex": "@misc{walton2026asymptotic,\n  author       = {Walton, Luke F.},\n  title        = {The Asymptotic Good},\n  year         = {2026},\n  month        = dec,\n  howpublished = {PhilArchive},\n  note         = {Working paper, Draft 1.38},\n  url          = {https://philarchive.org/rec/WALTAG-2}\n}\n"
+    }
+  },
+  {
+    "collection": "writing",
     "slug": "the-captured-oracle",
     "title": "The Captured Oracle",
     "type": "Article",

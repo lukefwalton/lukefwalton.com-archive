@@ -24,7 +24,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <p>(2026): article . Published online 18 November 2026.</p>
 <p>doi: · · (view only) ·</p>
 </article>
-<p>Current preprints and the research program are under <a href="research.html">Research</a>. Manuscripts at journals are on the <a href="cv.html">CV</a>.</p>
+<p>Current working papers, preprints, and the research program are under <a href="research.html">Research</a>. Manuscripts at journals are on the <a href="cv.html">CV</a>.</p>
 
 ## Record
 

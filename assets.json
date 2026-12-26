@@ -16685,6 +16685,22 @@
     ]
   },
   {
+    "path": "/writing/the-asymptotic-good.pdf",
+    "archive": "writing/the-asymptotic-good.pdf",
+    "canonicalUrl": "https://lukefwalton.com/writing/the-asymptotic-good.pdf",
+    "sourcePath": "public/writing/the-asymptotic-good.pdf",
+    "bytes": 93196,
+    "sha256": "f94f8114342f7a13d8802d2c660ec94929c87459bf69b3e295a8dade320c3040",
+    "mediaType": "application/pdf",
+    "rights": "owned",
+    "archivePolicy": "include",
+    "basis": "path",
+    "reason": "Luke F. Walton paper (CC BY-NC-ND 4.0).",
+    "referencedBy": [
+      "writing/the-asymptotic-good"
+    ]
+  },
+  {
     "path": "/writing/the-decision-no-one-authored.pdf",
     "archive": "writing/the-decision-no-one-authored.pdf",
     "canonicalUrl": "https://lukefwalton.com/writing/the-decision-no-one-authored.pdf",
