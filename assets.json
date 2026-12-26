@@ -7840,6 +7840,25 @@
     ]
   },
   {
+    "path": "/photos/double-peak-olive-tree.webp",
+    "archive": "photos/double-peak-olive-tree.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/double-peak-olive-tree.webp",
+    "sourcePath": "public/photos/double-peak-olive-tree.webp",
+    "bytes": 410512,
+    "sha256": "15c72a7fa3c9c9519ad0ba06d06a8540d59ff68ea272e06ebe83d565d2d468da",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for The Feast of Stephen. Photographer unrecorded, no copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-feast-of-stephen",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/double-peak-sunset-batiquitos-lagoon.jpg",
     "archive": null,
     "canonicalUrl": "https://lukefwalton.com/photos/double-peak-sunset-batiquitos-lagoon.jpg",

@@ -3636,6 +3636,32 @@
   },
   {
     "collection": "blog",
+    "slug": "the-feast-of-stephen",
+    "title": "The Feast of Stephen",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-feast-of-stephen/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-feast-of-stephen/",
+    "archive": {
+      "markdown": "blog/the-feast-of-stephen.md",
+      "html": "blog/the-feast-of-stephen.html"
+    },
+    "source": "src/content/blog/the-feast-of-stephen.md",
+    "metadata": {
+      "title": "The Feast of Stephen",
+      "description": "I can turn my other cheek. But what would it mean to turn yours?",
+      "date": "2026-12-26",
+      "keywords": [
+        "Religion and heaven",
+        "Philosophy",
+        "Answerability",
+        "Authorship",
+        "Death"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-other-piano",
     "title": "The Other Piano",
     "type": "BlogPosting",
