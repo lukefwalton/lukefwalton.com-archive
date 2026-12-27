@@ -7840,6 +7840,25 @@
     ]
   },
   {
+    "path": "/photos/double-peak-mahnita-boyden-wofford.webp",
+    "archive": "photos/double-peak-mahnita-boyden-wofford.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/double-peak-mahnita-boyden-wofford.webp",
+    "sourcePath": "public/photos/double-peak-mahnita-boyden-wofford.webp",
+    "bytes": 442032,
+    "sha256": "02efa0b39ce07b6917b595c285fe0a6c7ad9530b11bf8e8f3fb9e082c32fa17d",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for The Full Faith and Credit. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-full-faith-and-credit",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/double-peak-olive-tree.webp",
     "archive": "photos/double-peak-olive-tree.webp",
     "canonicalUrl": "https://lukefwalton.com/photos/double-peak-olive-tree.webp",

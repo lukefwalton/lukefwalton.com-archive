@@ -3662,6 +3662,31 @@
   },
   {
     "collection": "blog",
+    "slug": "the-full-faith-and-credit",
+    "title": "The Full Faith and Credit",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-full-faith-and-credit/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-full-faith-and-credit/",
+    "archive": {
+      "markdown": "blog/the-full-faith-and-credit.md",
+      "html": "blog/the-full-faith-and-credit.html"
+    },
+    "source": "src/content/blog/the-full-faith-and-credit.md",
+    "metadata": {
+      "title": "The Full Faith and Credit",
+      "description": "What if we put the full faith and credit of the United States behind Matthew 25?",
+      "date": "2026-12-27",
+      "keywords": [
+        "Religion and heaven",
+        "Capitalism and work",
+        "Answerability",
+        "Philosophy"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-other-piano",
     "title": "The Other Piano",
     "type": "BlogPosting",

@@ -5,17 +5,17 @@
   "canonicalSite": "https://lukefwalton.com",
   "servedAt": "https://lukefwalton.github.io/lukefwalton.com-archive",
   "doi": "10.5281/zenodo.20683155",
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "bd0ae70cb81134d1c60cf04ba985e3ad324a2040"
+    "commit": "637eae44e67077e40d21265762624fea2b0d5904"
   },
-  "total": 1195,
+  "total": 1196,
   "counts": {
     "songs": 404,
     "albums": 36,
     "writing": 6,
-    "blog": 22,
+    "blog": 23,
     "letters": 4,
     "publications": 1,
     "interviews": 30,
@@ -23,7 +23,7 @@
     "lmm-essays": 4
   },
   "records": {
-    "collections": 713,
+    "collections": 714,
     "publisherStubs": 28,
     "surfaces": 223,
     "transcripts": 231
@@ -31,12 +31,12 @@
   "assets": {
     "manifest": "assets.json",
     "html": "assets.html",
-    "included": 406,
+    "included": 407,
     "evidence": 326,
     "metadataOnly": 57,
     "excluded": 0,
     "missing": 0,
-    "bytes": 293144779
+    "bytes": 293586811
   },
   "linkPolicy": "Links to archived records and copied assets are relative; links to anything not in this archive point at the canonical site.",
   "catalog": "catalog.json",
