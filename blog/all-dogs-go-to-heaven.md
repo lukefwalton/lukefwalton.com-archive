@@ -26,3 +26,11 @@ They're the best among us, let's be real.
 ![Bobson resting on the blue couch.](/photos/bobson-on-the-couch.jpg)
 
 If I have a soul, then [Bobson](https://www.instagram.com/mr.bobsondugnutt/) must.
+
+---
+
+*December 27, 2026*
+
+Dad, [the Pope got a puppy](https://www.tgcom24.mediaset.it/2026/video/ecco-max-papa-leone-ha-un-nuovo-amico-a-quattro-zampe_120588570-02k.shtml).
+
+His name is Max.
