@@ -1,7 +1,7 @@
 ---
 title: "Aliens"
 
-meaning: "Heaven as alien convention: everyone's religion was right, they might be sexy, you might be the alien: and if dogs go, why can't Alf?"
+meaning: "They’re all aliens! It’s Men in Black in heaven."
 
 year: 2023
 release: "MÖB"
@@ -38,8 +38,8 @@ draft: false
 
 ---
 
-Track five on [*MÖB*](/albums/mob/), a theology bit under two minutes, spoken-sung like a shower thought that won't leave. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. What if heaven is full of aliens all arguing their religion was the correct one, and they're *kinda sexy*, and *wait, might I be an alien to them?* The chorus raises the stakes without settling them (*if we all go to heaven, what then?*) before the [Alf](https://en.wikipedia.org/wiki/ALF_(TV_series)) punchline turns 80s sitcom into eschatology: *if dogs go to heaven, then why can't Alf?*
+Track five on [*MÖB*](/albums/mob/), right after [*DMV*](/songs/dmv/).
 
-It sits after [*DMV*](/songs/dmv/) on an album that keeps cycling anxiety, memory, and silly observation. Not a koan with an answer, a question with a joke attached.
+*If [dogs go to heaven](/blog/all-dogs-go-to-heaven/), then why can't [Alf](https://en.wikipedia.org/wiki/ALF_(TV_series))?*
 
 ---
