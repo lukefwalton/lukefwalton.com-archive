@@ -23,6 +23,10 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 <p><a href="folklore.html#nothing-fishy-in-the-reef">Folklore (spoiler)</a></p>
 </section>
 <section>
+<h4>Why did I make this?</h4>
+<p>My grandpa said his Roku used to be a cool aquarium, but now it’s a boring dolphin slideshow, so I made it for him. He has a great sense of humor, so we stuck in every Easter egg he, Merissa, and I could think of.</p>
+</section>
+<section>
 <h4>Support</h4>
 <p>Questions, bug reports, or feedback: luke@lukefwalton.com.</p>
 <p>Independent personal project by Luke F. Walton.</p>
