@@ -78,7 +78,7 @@ There are things that can happen to me that are good or bad *for me*. There are 
 
 I've enjoyed Stephen Darwall's work on the [second-person standpoint](https://www.jstor.org/stable/j.ctv1bzfp0f). I think there's something important about the distinction between doing something wrong and doing something wrong *to you*.
 
-Suppose I'm listening to music on the 5 and inadvertently cut you off. You were in my blind spot. You're pissed. Nobody gets hurt.
+Suppose I'm [listening to music on the 5](https://www.youtube.com/watch?v=qKYQNtF11eg) and inadvertently cut you off. You were in my blind spot. You're pissed. Nobody gets hurt.
 
 Have I done something wrong? I think so. Would it have been worse had I run you off the road? Certainly. But the absence of injury doesn't absolve me of having endangered you.
 
