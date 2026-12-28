@@ -3447,6 +3447,33 @@
   },
   {
     "collection": "blog",
+    "slug": "keeping-my-appointment-matthew",
+    "title": "Keeping My Appointment: Matthew",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/keeping-my-appointment-matthew/",
+    "canonicalUrl": "https://lukefwalton.com/blog/keeping-my-appointment-matthew/",
+    "archive": {
+      "markdown": "blog/keeping-my-appointment-matthew.md",
+      "html": "blog/keeping-my-appointment-matthew.html"
+    },
+    "source": "src/content/blog/keeping-my-appointment-matthew.md",
+    "metadata": {
+      "title": "Keeping My Appointment: Matthew",
+      "description": "Johnny Cash is reading me the Bible. This time I have some questions.",
+      "date": "2026-12-28",
+      "encounterDate": "2026-12-19",
+      "keywords": [
+        "Religion and heaven",
+        "Philosophy",
+        "Authorship",
+        "Death",
+        "Dreams"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "keeping-up",
     "title": "Keeping Up",
     "type": "BlogPosting",

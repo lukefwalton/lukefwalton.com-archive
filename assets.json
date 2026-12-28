@@ -14421,6 +14421,44 @@
     ]
   },
   {
+    "path": "/photos/san-elijo-christmas-brass.webp",
+    "archive": "photos/san-elijo-christmas-brass.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/san-elijo-christmas-brass.webp",
+    "sourcePath": "public/photos/san-elijo-christmas-brass.webp",
+    "bytes": 106324,
+    "sha256": "e2886b0a83c77a62fcb9463c7d1ac6a1fefcc6aeb211d386940fee8fd7faf342",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Matthew. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/keeping-my-appointment-matthew",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
+    "path": "/photos/san-elijo-sourdough.webp",
+    "archive": "photos/san-elijo-sourdough.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/san-elijo-sourdough.webp",
+    "sourcePath": "public/photos/san-elijo-sourdough.webp",
+    "bytes": 206368,
+    "sha256": "51dc7019212b9533650ff6496954fb850b661561242739720409caf4fd401e4b",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Matthew. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/keeping-my-appointment-matthew",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/scoobert-91x-planet-nu-nu-chasing-the-sunset-2024-09-01.jpg",
     "archive": "photos/scoobert-91x-planet-nu-nu-chasing-the-sunset-2024-09-01.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/scoobert-91x-planet-nu-nu-chasing-the-sunset-2024-09-01.jpg",
