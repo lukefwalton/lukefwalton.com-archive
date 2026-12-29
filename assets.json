@@ -9646,6 +9646,27 @@
     ]
   },
   {
+    "path": "/photos/izumo-cashews.jpg",
+    "archive": "photos/izumo-cashews.jpg",
+    "canonicalUrl": "https://lukefwalton.com/photos/izumo-cashews.jpg",
+    "sourcePath": "public/photos/izumo-cashews.jpg",
+    "bytes": 87266,
+    "sha256": "4e75992036a78de32611d982007bb92530a203ae3658465c05727fde6f953518",
+    "mediaType": "image/jpeg",
+    "width": 864,
+    "height": 1152,
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal photograph supplied by Luke for On Impermanence. Photographer uncredited.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/on-impermanence",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/jamie-drake-new-girl-scoobert-remix-announce-2023-04-10.jpg",
     "archive": "photos/jamie-drake-new-girl-scoobert-remix-announce-2023-04-10.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/jamie-drake-new-girl-scoobert-remix-announce-2023-04-10.jpg",

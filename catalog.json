@@ -3544,6 +3544,29 @@
   },
   {
     "collection": "blog",
+    "slug": "on-impermanence",
+    "title": "On Impermanence",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/on-impermanence/",
+    "canonicalUrl": "https://lukefwalton.com/blog/on-impermanence/",
+    "archive": {
+      "markdown": "blog/on-impermanence.md",
+      "html": "blog/on-impermanence.html"
+    },
+    "source": "src/content/blog/on-impermanence.md",
+    "metadata": {
+      "title": "On Impermanence",
+      "description": "My last bag of cashews from Izumo.",
+      "date": "2026-12-29",
+      "keywords": [
+        "Japan",
+        "Philosophy"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "text-me",
     "title": "Text Me",
     "type": "BlogPosting",
