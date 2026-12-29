@@ -61933,18 +61933,15 @@
       "authorName": "Luke F. Walton",
       "authorAffiliation": "Independent Researcher",
       "orcid": "0009-0005-9263-1954",
-      "date": "2026-12-26",
-      "version": "1.38",
+      "date": "2026-12-28",
+      "version": "1.40",
       "status": "Working paper. Not yet peer-reviewed.",
       "canonical": "https://lukefwalton.com/writing/the-asymptotic-good/",
       "pdf": "https://lukefwalton.com/writing/the-asymptotic-good.pdf",
       "record": "https://philarchive.org/rec/WALTAG-2",
-      "recordPdf": "https://philpapers.org/archive/WALTAG-2.pdf",
-      "venue": "PhilArchive",
       "sameAs": [
         "https://philarchive.org/rec/WALTAG-2",
         "https://philpapers.org/rec/WALTAG-2",
-        "https://philpapers.org/archive/WALTAG-2.pdf",
         "https://lukefwalton.com/writing/the-asymptotic-good/"
       ],
       "keywords": [
@@ -61965,10 +61962,10 @@
       "citeWhen": [
         "You need the conjecture that we can come closer to the truth about the Good and never finish understanding it.",
         "You are asking whether a claim can stand if nobody could recognize it.",
-        "You want the PhilArchive record for this working paper (Draft 1.38, 26 December 2026)."
+        "You want the PhilArchive record for this working paper."
       ],
       "contactEmail": "luke@lukefwalton.com",
-      "bibtex": "@misc{walton2026asymptotic,\n  author       = {Walton, Luke F.},\n  title        = {The Asymptotic Good},\n  year         = {2026},\n  month        = dec,\n  howpublished = {PhilArchive},\n  note         = {Working paper, Draft 1.38},\n  url          = {https://philarchive.org/rec/WALTAG-2}\n}\n"
+      "bibtex": "@misc{walton2026asymptotic,\n  author       = {Walton, Luke F.},\n  title        = {The Asymptotic Good},\n  year         = {2026},\n  month        = dec,\n  note         = {Working paper, Draft 1.40},\n  url          = {https://lukefwalton.com/writing/the-asymptotic-good/}\n}\n"
     }
   },
   {

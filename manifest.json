@@ -5,10 +5,10 @@
   "canonicalSite": "https://lukefwalton.com",
   "servedAt": "https://lukefwalton.github.io/lukefwalton.com-archive",
   "doi": "10.5281/zenodo.20683155",
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "f92d3f67f95fe56594478f9e3af45d6d25fbe2de"
+    "commit": "2d16a311c2427f64d0b0537a3c1d9d9618a1c06f"
   },
   "total": 1197,
   "counts": {
@@ -36,7 +36,7 @@
     "metadataOnly": 57,
     "excluded": 0,
     "missing": 0,
-    "bytes": 293899503
+    "bytes": 293901944
   },
   "linkPolicy": "Links to archived records and copied assets are relative; links to anything not in this archive point at the canonical site.",
   "catalog": "catalog.json",
