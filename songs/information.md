@@ -1,7 +1,7 @@
 ---
 title: "Information"
 
-meaning: "KŌAN instrumental interlude: information as texture between happiness-pop and atomic dread."
+meaning: "A short instrumental on KŌAN, between SHIAWASE NO IMI and Keep Calm Atomic Bomb. It also came out as its own single."
 
 year: 2022
 release: "KŌAN"
@@ -25,7 +25,7 @@ draft: false
 
 Track five on [*KŌAN*](/albums/koan/), instrumental interlude between [*SHIAWASE NO IMI*](/songs/shiawase-no-imi/) and [*Keep Calm Atomic Bomb*](/songs/keep-calm-atomic-bomb/). Also issued as a standalone single on streaming.
 
-*KŌAN* (2022) threads game-console nostalgia, J-pop features, and spatial/binaural experiments, instrumentals are deliberate palette cleansers in the LP sequence. Luke Francis Walton wrote, produced, and mixed the record.
+Luke Francis Walton wrote, produced, and mixed *KŌAN* (2022).
 
 No lyrics on instrumental pages. See [KŌAN](/albums/koan/) · [Catalog](/catalog/)
 

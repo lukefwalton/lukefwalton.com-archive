@@ -1,7 +1,7 @@
 ---
 title: "Let's Move to the Top of a Mountain"
 
-meaning: "KŌAN A escape fantasy: me and you on the mountain: bear protection pact, ditch TV for the view, sick of oxygen, flower-named kids, roof naps and herbal tea."
+meaning: "A love song about running off to live on a mountain, sung by someone who has only ever seen a bear in a zoo."
 
 year: 2022
 release: "KŌAN"
@@ -93,11 +93,7 @@ lyrics: |
 draft: false
 ---
 
-Track two on [*KŌAN*](/albums/koan/), **KŌAN A** (March 18, 2022), after [*Think About It*](/songs/think-about-it/). Luke solo. Where track one spirals on NFTs and Schrödinger, this answers with a mountain utopia: a scat hook (*do do do*) and domestic fantasy as pop celebration. The grammar wobbles between *on top of a mountain* and *to the top of a mountain*, as if the plan isn't quite real yet.
-
-The fantasy is built from things the narrator has never had. *Will you protect me? And I'll protect you* turns love into mutual guard duty against a nature he's only met in a zoo, and *I never ever ever ever seen* a constellation is a quiet light-pollution confession. In between: ditch the television, name the kids after flowers, let them pick their own religion, sip herbal tea. Same wellness register as [*Don't Worry*](/songs/dont-worry/) and [*High Society*](/songs/high-society/), but sincere here rather than satirical.
-
-The koan never resolves. You just sing yourself uphill. Pairs with [*Boardwalk*](/songs/boardwalk/) as KŌAN A's movement against wandering: one wants altitude, the other can't leave the sand.
+Track two on [*KŌAN*](/albums/koan/), **KŌAN A** (March 18, 2022), after [*Think About It*](/songs/think-about-it/) and before [*Boardwalk*](/songs/boardwalk/). Luke solo.
 
 [Nagamag](https://www.nagamag.com/the-latest/scoobert-doobert-lets-move-to-the-top-of-a-mountain-spotify) (February 5, 2022) heard indie pop and calm vocals, and printed his note that the song is about wanting to live in the Sierra Nevadas, where the air is thinner and the cell service is scant, and watching a sunrise on a rooftop with someone you love.
 

@@ -1,7 +1,7 @@
 ---
 title: "Wouldn’t It Be Nice"
 
-meaning: "Beach Boys teenage paradise reframed inside KŌAN: longing cover amid Zen paradox and post-pandemic happiness questions."
+meaning: "Scoobert Doobert covers The Beach Boys on KŌAN, with a 360° video and spatial audio made with Max Horwich."
 
 year: 2022
 release: "KŌAN"
@@ -33,7 +33,7 @@ draft: false
 
 ---
 
-On [*KŌAN*](/albums/koan/), cover of **The Beach Boys’** **“Wouldn't It Be Nice.”** Placed after [*Information*](/songs/information/) and [*Keep Calm Atomic Bomb*](/songs/keep-calm-atomic-bomb/), before the job-quit anthem [*a song to quit your job to*](/songs/a-song-to-quit-your-job-to/). The cover adds California pop nostalgia to an LP already wrestling with happiness, paradox, and *what makes you you*.
+On [*KŌAN*](/albums/koan/), cover of **The Beach Boys’** **“Wouldn't It Be Nice.”** Placed after [*Information*](/songs/information/) and [*Keep Calm Atomic Bomb*](/songs/keep-calm-atomic-bomb/), before the job-quit anthem [*a song to quit your job to*](/songs/a-song-to-quit-your-job-to/). On [Love Music More](/love-music-more/episodes/2024-in-review-a-recap-of-my-guest-pods-pt-1/#transcript-1237), Luke named this cover and *a song to quit your job to* as places where he really started pushing his background vocals past the next part he could already hear.
 
 DistroKid cover. No lyrics published here.
 

@@ -1,7 +1,7 @@
 ---
 title: "High Society"
 
-meaning: "Good-vibes-only anxiety: delete social media but lose the party invite: Y2K nostalgia you can't remember, choice paralysis, catfish in the deep end, momma make me happy."
+meaning: "He's thinking about deleting all of his social media, but then he'd never get invited to another party."
 
 year: 2022
 release: "KŌAN"
@@ -152,11 +152,11 @@ lyrics: |
 draft: false
 ---
 
-Track twelve on [*KŌAN*](/albums/koan/), **KŌAN B** era on the full LP (between [*More to Lose*](/songs/more-to-lose/) and instrumental *Intro*). Luke solo, same Riley Knapp master chain as the rest of the record. Satirical wellness pop with a party-invite panic underneath.
+Track twelve on [*KŌAN*](/albums/koan/), **KŌAN B** era on the full LP (between [*More to Lose*](/songs/more-to-lose/) and instrumental *Intro*). Luke solo, mastered by Riley Knapp like the rest of the record.
 
-The opener names the trap and stutters on the anxious words: *deleting all of my my social media, but then I'm never gonna get get get invited to another party.* From there it longs for a decade it's too young to remember (*party like it be 1999*) and runs the *good vibes only* chorus as the culture's failed command, wellness language losing to the nervous system it forbids: *no negativity, can't keep up with my anxiety.* The *high society* hook chants class satire and the Instagram *high* life as one syllable, and verse two is option paralysis sliding into a confession, *I'm a catfish, shallow in the deep end:* the curated self as fraud, depth as performance.
+*Good vibes only / No negativity / Can't keep up with / My anxiety.* By the end of the song he's still only thinking about deleting everything.
 
-The outro stacks *I'm thinking about* and *momma make me happy* until the delete-social-media verse comes back whole, the invite fear returning intact. Same KŌAN subject as [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/) and the LP-only disinformation pair ([*Miss Disinformation*](/songs/miss-disinformation/), [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/)). Lighter cousin of [*Don't Worry*](/songs/dont-worry/) on *Big Hug*: same *good vibes* poison, more pop bounce.
+*Shallow in the deep end* has a twin two tracks earlier, in [*Less than Nothing*](/songs/less-than-nothing/): *I go shallow in the deep end*.
 
 **Spotify editorial:** [@beformer confirmed Indie Brandneu](https://www.instagram.com/p/CcJEoDmPdvP/) (April 9, 2022; the Spotify for Artists email that day at 1:17 p.m. shows 118,921 followers); the same post thanks **egoFM** for on-air that week with host **Max Klement**. Same week of egoFM Munich airplay (April 2022) as the [Apr 6 interview promo](https://www.instagram.com/p/CcASTR8IrM7/). On **April 23, 2022**, egoFM’s ego 42 graphic lists **Scoobert Doobert – High Society** under **Neuzugänge** (new entries). That week’s #1 is Nilüfer Yanya’s “The Dealer.” High Society is not given a number. See [Catalog: official playlists](/catalog/#spotify-editorial).
 

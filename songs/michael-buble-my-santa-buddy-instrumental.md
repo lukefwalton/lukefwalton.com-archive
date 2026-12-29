@@ -1,7 +1,7 @@
 ---
 title: "Michael Bublé, My Santa Buddy - Instrumental"
 
-meaning: "Instrumental of [*Michael Bublé, My Santa Buddy*](/songs/michael-buble-my-santa-buddy/) on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/) (**2023**).: instrumental."
+meaning: "The instrumental version of Michael Bublé, My Santa Buddy, the one original song on the 2023 EP A Very Doobert Christmas, Vol. 1."
 
 year: 2023
 release: "A Very Doobert Christmas, Vol. 1"
@@ -24,7 +24,7 @@ draft: false
 
 Instrumental of [*Michael Bublé, My Santa Buddy*](/songs/michael-buble-my-santa-buddy/) on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/) (**2023**).
 
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks. No lyrics on instrumental pages.
+No lyrics on instrumental pages.
 
 See [Catalog](/catalog/)
 

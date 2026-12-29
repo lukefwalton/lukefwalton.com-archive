@@ -1,7 +1,7 @@
 ---
 title: "Donald Trumpet"
 
-meaning: "2018 instrumental satire sketch: political title pun (~1:13), trumpet the instrument, not the person: in the pre-$WAMI$ scatter."
+meaning: "A 73-second instrumental, one of the short singles Scoobert Doobert released in 2018 before $WAMI$."
 
 year: 2018
 releaseType: "single"
@@ -20,9 +20,9 @@ draft: false
 
 ---
 
-Standalone **2018** instrumental (**~1:13**, SoundExchange). Same pre-[*$WAMI$*](/albums/wami/) scatter as [*Cuckoo's Nest*](/songs/cuckoos-nest/), [*Speak Easy*](/songs/speak-easy/), and [*Purdie Birdie*](/songs/purdie-birdie/): one-minute distro singles with pun titles, tracked while the cartoon LP was still assembling.
+Standalone **2018** instrumental (**~1:13**, SoundExchange). Same pre-[*$WAMI$*](/albums/wami/) scatter as [*Cuckoo's Nest*](/songs/cuckoos-nest/), [*Speak Easy*](/songs/speak-easy/), and [*Purdie Birdie*](/songs/purdie-birdie/): one-minute distro singles with pun titles.
 
-The joke is in the name: *Donald Trumpet*, a brass-instrument gag from the 2018 news cycle, not a speech sample. Instrumental bed; no lyric annotation.
+Instrumental; no lyrics on this page.
 
 See [Catalog](/catalog/) · [*$WAMI$*](/albums/wami/)
 

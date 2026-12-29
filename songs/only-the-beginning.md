@@ -1,7 +1,7 @@
 ---
 title: "only the beginning"
 
-meaning: "Tokyo dawn to San Diego green flash: universe at your door, stick around: little house, little family, only the beginning."
+meaning: "Little moments in Tokyo and San Diego that make life worth sticking around for, with maybe a little house and a happy family still to come."
 
 year: 2024
 release: "I"
@@ -76,9 +76,11 @@ lyrics: |
 draft: false
 ---
 
-Track ten on [*I*](/albums/i/), Japan and California in one promise song. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Lou Roy** is on background vocals. **Nicole McCabe** is on bass clarinet. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. It opens on a Tokyo morning, the Toyosu Fish Market sushi line and the Rainbow Bridge, *pretend like this where I've always lived*: the Japan that [*Gonna Go to Japan*](/songs/gonna-go-to-japan/) (2023) wished for, on an LP partly recorded on the Shinkansen. It closes at home, a San Diego sunset and a green flash that *matches your iris*, [*Moonlight Beach*](/albums/moonlight-beach/) by name without naming it.
+Track ten on [*I*](/albums/i/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Lou Roy** is on background vocals. **Nicole McCabe** is on bass clarinet. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-The chorus is future tense without a guarantee: *stick around*, *a little house, a little happy family*. It echoes the plant-parent rehearsal of [*Getting Easier*](/songs/getting-easier/) on [*MÖB*](/albums/mob/), but here it's invitation, not anxiety. On an album about motion, this is the pause that says the life you're building isn't finished, and that's the good news.
+Toyosu Fish Market and the Rainbow Bridge are in Tokyo. [*Gonna Go to Japan*](/songs/gonna-go-to-japan/) came out in 2023, and parts of *I* were recorded on the Shinkansen and in a Tokyo hotel.
+
+[*Getting Easier*](/songs/getting-easier/), on [*MÖB*](/albums/mob/), is another song that imagines having a family.
 
 [**Lou Roy**](/with/lou-roy/), background vocals.
 

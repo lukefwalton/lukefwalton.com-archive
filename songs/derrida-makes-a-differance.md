@@ -1,7 +1,7 @@
 ---
 title: "Derrida Makes a Différance"
 
-meaning: "MMM closer: intelligence is a mistake, no friends in space: if nothing matters, living in the meaningless frees you; Big Bang separated matters into places, we are the sun, to be a son, meaning in family."
+meaning: "It’s lonely in outer space and we don’t matter much, which is a bummer until it starts to feel like freedom. He finds his meaning in his family."
 
 year: 2020
 release: "Masks and Monsters"
@@ -85,12 +85,10 @@ draft: false
 
 ---
 
-Track eighteen, the closer on [*Masks and Monsters*](/albums/masks-and-monsters/) (**August 2020**). Luke solo; the North Park lockdown record ends here, after [*Mystery Machine*](/songs/mystery-machine/)'s nostalgic sickness, by trading the cartoon shell for cosmic philosophy.
+Track eighteen, the closer on [*Masks and Monsters*](/albums/masks-and-monsters/) (**August 2020**). Luke solo; the North Park lockdown record ends here, after [*Mystery Machine*](/songs/mystery-machine/).
 
-The title puns on [différance](https://plato.stanford.edu/entries/derrida/), Derrida's term for meaning that's always deferred, never fully present. The song runs that pun through physics: *matter* the stuff, *matters* the importance. It opens in Fermi loneliness (*don't look too long for the aliens / we might as well accept we do not have a single friend out there*), works through the human comedy (*we kill and we create / we sit and masturbate*), and lets the chorus hammer the joke before spelling it out: *we do not matter much / if at all*.
+The title puns on [différance](https://plato.stanford.edu/entries/derrida/), Derrida's term for meaning that's always deferred, never fully present. Luke was reading him while making the record. "I don't think I understood half of it," he said on [Love Music More](/love-music-more/episodes/where-do-ideas-come-from/#transcript-752) in 2025, and "maybe that was the point."
 
-Then the turn, which is the whole point: *but living in the meaningless / a freedom can come out of it*. Not leaving the meaninglessness, living in it long enough for freedom to leak out. The Big Bang verse splits the pun clean (*Big Bang might've separated / all that matters into places*) and the close lands small on the sun/son homophone: *to be the sun / to be a son / I find my meaning in my family*. Meaning after the cosmic shrug comes from family, not from any answer to the purpose of life.
-
-The same questions return on [*Don't Know Much*](/songs/dont-know-much/), [*What Makes You You*](/songs/what-makes-you-you/), [*1101*](/songs/1101/). [The Bent Stick](/writing/the-bent-stick/) (*essay #1*), meaning bends at the waterline when languages meet, same stick-in-river image.
+There is more philosophy on [*Don't Know Much*](/songs/dont-know-much/), [*What Makes You You*](/songs/what-makes-you-you/), and [*1101*](/songs/1101/). In [The Bent Stick](/writing/the-bent-stick/) (*essay #1*), writing about learning Japanese, Luke links this song from the line "Meaning is not atomic."
 
 ---

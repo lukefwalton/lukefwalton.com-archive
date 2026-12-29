@@ -1,7 +1,7 @@
 ---
 title: "Where Did Our Love Go?"
 
-meaning: "Motown heartbreak on Big Hug: Supremes cover on the 2021 LP beside the originals."
+meaning: "Late on Big Hug, his 2021 album, Scoobert Doobert covers the Supremes' “Where Did Our Love Go.” It runs just under two minutes."
 
 year: 2021
 release: "Big Hug"

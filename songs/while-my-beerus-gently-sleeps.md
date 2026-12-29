@@ -1,7 +1,7 @@
 ---
 title: "While My Beerus Gently Sleeps"
 
-meaning: "Closer on [*Dragon Ball $d*](/albums/dragon-ball-d/): instrumental."
+meaning: "The instrumental closer on Dragon Ball $d, a While My Guitar Gently Weeps pun that ends on a chopped-off snippet of Coca Cola."
 
 year: 2020
 release: "Dragon Ball $d"
@@ -20,9 +20,7 @@ instrumental: true
 
 ---
 
-Closer on [*Dragon Ball $d*](/albums/dragon-ball-d/), *While My Guitar Gently Weeps* / Beerus pun; ends with a chopped [*Coca Cola*](/songs/coca-cola/) snippet.
-
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks. No lyrics on instrumental pages.
+Closer on [*Dragon Ball $d*](/albums/dragon-ball-d/). The title puts Beerus, from *Dragon Ball*, into *While My Guitar Gently Weeps*. It ends with a chopped snippet of [*Coca Cola*](/songs/coca-cola/), a teaser for the next record.
 
 See [Catalog](/catalog/)
 

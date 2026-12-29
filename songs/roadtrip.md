@@ -1,7 +1,7 @@
 ---
 title: "Roadtrip"
 
-meaning: "FEiN Little Homes: campfire road trip and future kids, move-in hunger and marriage pressure: all of this doesn't really matter anyway; someday memories fade, maybe I'll build a pyre to prove we were ever here."
+meaning: "Someone retells a relationship to the person who was there, insisting it doesn’t really matter and afraid it will be forgotten."
 
 year: 2016
 release: "Little Homes"
@@ -86,10 +86,10 @@ draft: false
 
 ---
 
-Track eleven on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Don't You*](/songs/dont-you/). Walton/Woodward co-write. A relationship told as evidence-gathering, undercut at every turn by the suspicion that none of it counts.
+Track eleven on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Don't You*](/songs/dont-you/). Walton/Woodward co-write.
 
-The memories are specific and tender: a road trip out *to see the honest side of me*, a fire, *picking names out for our future kids*; later, moving in and sinking *our teeth into each other's throats* before a family asks when the marriage is coming. Each scene lands on the same shrug, *all of this, doesn't really matter. Anyway.* The bridge turns that defense into real fear of estrangement, *someday I won't deserve a glance when I pass you on the corner*, and the last verse answers it with a strange, desperate gesture: *maybe I'll get high and build a pyre, gather up the ashes, prove that we were ever here.* The ashes are the point. When memory fails, the narrator wants physical proof the home existed at all.
+The last verse wants to build a pyre and *Prove that we were ever here*. Then the chorus comes back: *Doesn't / really matter. / Anyway.*
 
-Pairs with [*Twenty-Three*](/songs/twenty-three/) and [*Blanket*](/songs/blanket/). Where [*#Grownupz*](/songs/grownupz/) won't grow up, this one documents intimacy precisely because it might not count later. Leads into [*Lonely People*](/songs/lonely-people/).
+Leads into [*Lonely People*](/songs/lonely-people/).
 
 ---

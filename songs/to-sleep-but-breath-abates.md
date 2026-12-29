@@ -1,7 +1,7 @@
 ---
 title: "to sleep but breath abates"
 
-meaning: "to sleep (EP): track 3; improvised instrumental fragment (2018)."
+meaning: "The third track on “to sleep,” an improvised lo-fi hip-hop meditation on death that Scoobert Doobert put on Bandcamp in December 2018."
 
 year: 2018
 release: "to sleep (EP)"

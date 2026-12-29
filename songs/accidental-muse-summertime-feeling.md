@@ -1,7 +1,7 @@
 ---
 title: "Summertime Feeling"
 
-meaning: "Accidental Muse × Tamtam debut single (July 2018). Tamtam sang. Glamglare names neither of them."
+meaning: "The debut Accidental Muse × Tamtam single (July 2018). Tamtam sang; Luke Francis Walton composed, co-wrote, recorded, mixed, and played keys and guitar."
 
 year: 2018
 releaseType: "single"

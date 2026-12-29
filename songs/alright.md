@@ -1,7 +1,7 @@
 ---
 title: "Alright"
 
-meaning: "A Moonlight Beach day-check: burritos, sand, UV, and the call-and-response question, are you feeling alright?: answered until it becomes true."
+meaning: "Going to the beach together on what might be a workday. You bring the weed, I’ll bring the music."
 
 year: 2025
 release: "Alright"
@@ -83,9 +83,7 @@ draft: false
 
 Standalone single (**July 11, 2025** · [Beformer × indiemono](/music/indiemono/)), not on [*US*](/albums/us/) or any in-progress LP. On **October 5, 2026**, Spotify showed **907,635** plays, **3:22**. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. A post-*I* beach day, like the 2025 single [*best. day. ever.*](/songs/best-day-ever/).
 
-It started as a voice note on a cliff above Moonlight Beach: California burrito, waves, and a silly call-and-response, *you feeling alright?* / *yeah*. The song keeps asking until the answer sticks. The logistics are the romance: you bring the weed, I'll bring the music, is this a holiday or a workday? (*I think that it's Tuesday*.) Sunroof down, UV on purpose.
-
-The rest is beach comedy, a burrito *bigger than my forearm* and a request to be buried like a grunion with *room for my hand* to hold an ice cream. The chorus stacks *alright* until it's less a question than a fact.
+It started as a voice note on a cliff above Moonlight Beach: California burrito, waves, and a silly call-and-response, *you feeling alright?* / *yeah*.
 
 [Official music video on YouTube](https://www.youtube.com/watch?v=CkmdF0jQn2s), also on [Selected Videos](/music/#selected-videos).
 

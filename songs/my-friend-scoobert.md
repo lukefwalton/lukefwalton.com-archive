@@ -1,7 +1,7 @@
 ---
 title: "My Friend, Scoobert"
 
-meaning: "Political dread and overdrawn brain: Rome fallen, lead in the water, body under siege: then a plea to Scoobert the persona: hanging on, will you be my friend?"
+meaning: "The news is awful, your brain is overdrawn, and you could use somebody to hold your hand. Will you be my friend?"
 
 year: 2017
 release: "Finding $D"
@@ -102,14 +102,14 @@ draft: false
 
 ---
 
-Track three on [*Finding $D*](/albums/finding-d-remastered/), Luke solo, and the debut LP's first **political loneliness** song. On **October 5, 2026**, the album cut showed **5,170** plays, **3:12**. The 2017 single is a different listing and showed **28,829** plays, **3:25**. The counts move. The title names the ask. Scoobert is the invented friend, the persona the project would wear for years, and here he's the friend you make up when the world won't hold you.
+Track three on [*Finding $D*](/albums/finding-d-remastered/), Luke solo. On **October 5, 2026**, the album cut showed **5,170** plays, **3:12**. The 2017 single is a different listing and showed **28,829** plays, **3:25**. The counts move.
 
-The verses are 2017 collapse poetry: Nietzsche, fallen Rome, and Flint-era poison (*our water's full of lead*) stacked next to a glancing *Arjuna, don't kill again*, which borrows the Bhagavad Gita's pacifism-versus-duty knot. Culture-war noise and the *right to my body* land in the same breath. The pre-chorus boils all of it down to a *shitty little brain* that's *overdrawn*, which squares with the [Last Day Deaf](https://lastdaydeaf.com/91-qa-with-scoobert-doobert/)-era talk of raw chaos next to precise moments.
+Arjuna is the warrior in the Bhagavad Gita, where Krishna tells him to go ahead and fight. The song asks him for the opposite: *Arjuna, don't kill again*.
 
-The actual song lives in the chorus: *hanging on, I barely am... will you be my friend?* The bridge loops *if we could love, then we could be friends* until it slides into *then we'd be my friend*: friendship with the self, by way of the character. Same move as [*What a Velma What a Night*](/songs/what-a-velma-what-a-night/), only darker.
+There is a Mellotron on this one. On [Love Music More](/love-music-more/episodes/a-song-to-quit-your-job-to-track-production-commentary-scoobert-doobert/#transcript-597), Luke called it “kind of a steady through line for this whole project.”
 
 A live version later appeared on *Live from the Void* (2020). FEiN rerecorded the song as [*Friend*](/songs/friend/) (**2018** single): shorter, theatrical pop, no Scoobert in the title, *steel your mind* and *though I know I am* in the chorus. [r/Scoobydoo](https://www.reddit.com/r/Scoobydoo/comments/glo8mp/scoobert_doobert_my_friend_scoobert_doo_music/) shared the video in 2020.
 
-Pairs with [*My Meddling Kids (Hallelujah Sexy)*](/songs/my-meddling-kids-hallelujah-sexy/) on the same LP and leads toward [*Damned*](/songs/damned/) and [*Mother of Exile*](/songs/mother-of-exile/) before [*$WAMI$*](/albums/wami/).
+Next on the LP is [*My Meddling Kids (Hallelujah Sexy)*](/songs/my-meddling-kids-hallelujah-sexy/).
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "time with u"
 
-meaning: "Phone dead on purpose: no shiny internet, no world tour: only wanna spend time with u, doing nothing together forever."
+meaning: "A love song about doing nothing together, written after a barrage of Black Friday ads."
 
 year: 2024
 release: "I"
@@ -84,7 +84,7 @@ Track two on [*I*](/albums/i/), out ahead of the LP as a single. The DistroKid c
 
 **Blue Bottle Coffee Japan, November 15, 2024.** [＃MUSIC WITH COFFEE VOL.119： Autumn Stroll](https://store.bluebottlecoffee.jp/blogs/blog/music-with-coffee-vol-119-autumn-stroll) lists **Scoobert Doobert, time with u** on the published playlist.
 
-The opener names the bit: *I think my phone is dead but I might leave it that way*. The chorus completes the thought, and it isn't "I miss you" or "I want you," it's *nothing on the internet that's shiny and new*. On a travel record full of Shinkansen and PCH, this is the song that picks the sofa, stacking *nothing in particular* until nothing sounds like a destination.
+Luke bought a side monitor on Black Friday so he could watch train cab-view videos while he worked. In the album's [liner notes](/albums/i/#liner-notes) he says he wrote this song "after being inundated by Black Friday ads after making that purchase." It was also the first one he recorded for *I*, in his new studio, "a converted bedroom haha!"
 
 Also on [Catalog](/catalog/) as 2024 single.
 

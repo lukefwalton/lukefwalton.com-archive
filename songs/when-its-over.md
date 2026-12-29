@@ -1,7 +1,7 @@
 ---
 title: "When It's Over"
 
-meaning: "Pandemic love deferred: hold you with my toes, hoards on Fury Road outside the window: when it's over, zoo and park and 40 after dark, if my liver lives to see you; iron lung, Elon Musk, thanks be to the Ford."
+meaning: "When lockdown is over he’ll take you to the zoo, and to the park for a 40 after dark, if his liver makes it that long."
 
 year: 2020
 release: "Masks and Monsters"
@@ -88,12 +88,8 @@ draft: false
 
 ---
 
-Track four on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, North Park lockdown, August 2020. Not the December 2020 single [*2020 Is Over*](/songs/2020-is-over/), and not the later Sugar Ray cover *when it's over* (2025). This is the LP's deferred-date love song, everything good scheduled for after the plague. It opens on a few bars of nonsense-syllable cartoon filler, the same mask as track one in a lighter register.
+Track four on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, North Park lockdown, August 2020. Not the December 2020 single [*2020 Is Over*](/songs/2020-is-over/), and not the later Sugar Ray cover *when it's over* (2025). It sits between [*Creature Comfort*](/songs/creature-comfort/) and [*Pandemic Blues*](/songs/pandemic-blues/). The chorus is printed *I'll take you do the zoo*, the DistroKid spelling preserved.
 
-The romance is housebound (*when I hold you with my toes*), with *Mad Max* outside the glass and the neighbors as apocalypse traffic on fury road. The chorus treats the smallest possible normalcy as sacred: the zoo, the park, a 40 after dark (*I'll take you do the zoo*, the DistroKid spelling preserved). What makes it more than cute is the mortality running underneath. *Karma tells me I'm not going to live to see you*, then the itinerary continues anyway, *hopefully my liver's gonna live to see you*: organ humor doing the work of sincerity.
-
-Verse two jumps decades into long-hauler sci-fi (*we'll laugh inside our iron lung*) and lands the joke that ages worst and best, Elon Musk as *our new world leader, our Ford and savior, a real Bond villain who finally won*. The closing *thanks be to the Ford, Ford have mercy* rewrites the Lord's Prayer for the car brand and the escape pod both.
-
-Same end-is-near mood and pressure-valve jokes as [*It Can Get Worse*](/songs/it-can-get-worse/), [*Creature Comfort*](/songs/creature-comfort/), and [*Pandemic Blues*](/songs/pandemic-blues/). Pairs with [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) as the outside-world-deferred counterpart to happy-inside-the-trap.
+Outside the window it's *Mad Max*. In the future Elon Musk is *Our new world leader / Our Ford and savior / A real Bond villain who finally won*.
 
 ---

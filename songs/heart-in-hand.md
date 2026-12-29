@@ -1,7 +1,7 @@
 ---
 title: "Heart in Hand"
 
-meaning: "Heart-in-hand trade: 2008 EP watches her with someone else; 2010 LP gets the kiss and the phone call."
+meaning: "In the 2008 version she’s laughing at something another guy said. In the 2010 rewrite the singer said it, and they end up kissing in the street."
 
 year: 2008
 release: "Heart in Hand"
@@ -124,7 +124,7 @@ draft: false
 
 Title track of [*Heart in Hand*](/albums/heart-in-hand/) (**2008** solo EP) and track eight on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). **Two lyric sets.**
 
-**2008 EP** per [CDs & Lyrics archive](https://web.archive.org/web/20110714002356/http://lukewaltonband.com/site/CDs_and_Lyrics.html): third-person watch: *she's looking at him*, bridge ends alone *waitin' for you to call*. **2010 LP** per [Heart in Hand lyrics archive](https://web.archive.org/web/20120423002356/http://www.lukewaltonband.com/site/Heart_in_Hand_Lyrics.html): mutual romance: street kiss, phone call, *for once everything went as planned*.
+The **2008 EP** words are from the archived [CDs & Lyrics page](https://web.archive.org/web/20110714002356/http://lukewaltonband.com/site/CDs_and_Lyrics.html), and the **2010 LP** words are from the archived [Heart in Hand lyrics page](https://web.archive.org/web/20120423002356/http://www.lukewaltonband.com/site/Heart_in_Hand_Lyrics.html). The chorus is the same in both. In 2008 the plan is for *someday*, and in 2010 *for once everything went as planned*.
 
 See [Catalog](/catalog/#luke-walton-band)
 

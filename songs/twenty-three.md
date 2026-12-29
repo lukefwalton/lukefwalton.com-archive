@@ -1,7 +1,7 @@
 ---
 title: "Twenty-Three"
 
-meaning: "FEiN Little Homes bar scene: margarita, she looks like her daddy, daughter locked in her bedroom at twenty-three: father gone again, I know what he is."
+meaning: "A father at a bar buys a drink for a girl who looks younger than his own daughter, who has locked herself in her bedroom."
 
 year: 2016
 release: "Little Homes"
@@ -68,10 +68,10 @@ draft: false
 
 ---
 
-Track nine on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Intro*](/songs/little-homes-intro/) (track eight). [SoundCloud](https://soundcloud.com/feinmusic/twentythree/s-Meo3v). Walton/Woodward co-write. A bar pickup and a locked bedroom, set against each other across the family wound the song is really about.
+Track nine on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Intro*](/songs/little-homes-intro/) (track eight). [SoundCloud](https://soundcloud.com/feinmusic/twentythree/s-Meo3v). Walton/Woodward co-write.
 
-A man eyeing a woman who *couldn't be a day over nineteen* gets the line that flips the whole scene: *she tells me I look just like her daddy.* He has a daughter of his own, *twenty-three* and *locked inside her bedroom, so empty.* The chorus is hers, the child's clear sight of a father who keeps leaving and keeps pretending: *he don't know that I know, yeah I know what he is.* Then verse two answers it. The man at the bar slurs *I swear I can drive, nobody can stop me* as someone tries to take his keys, and we watch him become the exact father his daughter sees. The damage runs as inheritance, and the song closes by hollowing out the chorus to *he don't know, he don't, he don't, know.*
+The girl at the bar tells him he looks just like her daddy. He tells her his daughter just turned twenty-three. The chorus is about a father who is gone again: *He don't know that I know, / Yeah I've seen what he is.*
 
-Family is the first little home to fail here, before any politics. Pairs with [*Creatures*](/songs/creatures/) and the later Scoobert [*Damned*](/songs/damned/) (*hey momma, hey my brother*). Leads into [*Don't You*](/songs/dont-you/).
+Leads into [*Don't You*](/songs/dont-you/).
 
 ---

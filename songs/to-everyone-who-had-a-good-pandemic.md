@@ -1,7 +1,7 @@
 ---
 title: "to everyone who had a good pandemic"
 
-meaning: "KŌAN LP closer: quiet without you, podcast as noise, Google life expectancy: boss says just a cold, why'd I laugh along; don't dance and sing about it."
+meaning: "A true story. A friend's dad died, the bosses at work were joking that it was just a cold, and the singer wishes he hadn't laughed along."
 
 year: 2022
 release: "KŌAN"
@@ -75,12 +75,8 @@ draft: false
 
 ---
 
-Track twenty-six on [*KŌAN*](/albums/koan/), the **LP closer**, fourth movement only (after [*Miss Disinformation*](/songs/miss-disinformation/)). Not on the KŌAN A/B/C chapters. Luke solo. The record ends not on an answer but on an address, to the people who thrived while others didn't.
+Track twenty-five on [*KŌAN*](/albums/koan/), the **LP closer**, fourth movement only (after [*Miss Disinformation*](/songs/miss-disinformation/)). Not on the KŌAN A/B/C chapters. Luke solo.
 
-It opens on absence as sound: *it's quiet here without you / I listen to a podcast to fill the noise you left behind*, grief measured in empty hours, with background audio standing in for a person. Then the search engine as oracle, *I Google my life expectancy / how do you expect me to live another 40 years without you hearing how I'm doing*. The dead don't get updates.
-
-The title refrain isn't envy: *I hope that you won't dance and sing about it*, a plea against performative recovery, sharpened on the last pass to *I sure hope that you wouldn't brag about it*. Around it, return-to-office horror, *everybody's joking now / it's just a cold / it's over now*, where you laugh because *they are my boss after all*, same boss energy as [*a song to quit your job to*](/songs/a-song-to-quit-your-job-to/) and [*No Worries, Yes Worries*](/songs/no-worries-yes-worries/). The bridge turns that complicity over and over (*oh why'd I laugh along*), [*I'm an Idiot*](/songs/im-an-idiot/)'s social fake-laugh with a moral hangover after loss.
-
-It closes *KŌAN*, which opened with [*Think About It*](/songs/think-about-it/) and passed through pandemic-era [*Boardwalk*](/songs/boardwalk/), on one plain line: some people didn't get a good pandemic. Pairs with [*Pandemic Blues*](/songs/pandemic-blues/) and [*A Good Life*](/songs/a-good-life/) on [*Masks and Monsters*](/albums/masks-and-monsters/), and with [*Miss Disinformation*](/songs/miss-disinformation/): one lies about facts, one dances over graves.
+Luke's 2020 pandemic record is [*Masks and Monsters*](/albums/masks-and-monsters/), with [*Pandemic Blues*](/songs/pandemic-blues/) on it.
 
 ---

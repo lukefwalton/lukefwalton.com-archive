@@ -1,7 +1,7 @@
 ---
 title: "it gets better"
 
-meaning: "Reassurance for someone cloudy: ray-of-sunshine pep talk, Pacific north-star love, garden-and-family warmth: it gets better, maybe tomorrow."
+meaning: "Your ray of sunshine is having a cloudy day, and you're cheering them up. It hasn't gotten better yet, but you believe it will."
 
 year: 2024
 release: "I"
@@ -72,10 +72,8 @@ draft: false
 
 Track twelve on [*I*](/albums/i/), penultimate before [*golden state of mind*](/songs/golden-state-of-mind/) and also released as a single. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Nicole McCabe** is on bass clarinet. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-The move is **partner-as-sun, reversed**: she's *his* ray of sunshine, but today she's cloudy, and the job is to warm her back. The whole album moves west, forward, *u*-ward: *I* is defined by propulsion. This is the track that pauses and just holds someone. The language scales up as the song settles in: *ray of sunshine*, then *light of my life*, then *north star on a lonely Pacific*, then *nurturing our garden / warming up our family through the dog days of winter*. The metaphor gets more grounded and domestic the more it opens out.
+On a February 2024 episode of [Love Music More](/love-music-more/episodes/the-last-5-is-the-hardest/#transcript-657), made while he was finishing the record, Luke said that the guitar part only came once he was about to fall asleep playing it. Of the song, he said, "that's the whole thing, like hope, but you're not there yet. It hasn't gotten better. You're just hoping that it will, and believing that it will."
 
-Then the bridge refuses to close: *it gets better / it will get better soon* gives way to *maybe tomorrow* looped until the word loses its edge. It's not a promise, it's a rhythm. The *maybe* is doing real work, the song knows it can't guarantee the weather turns, only that you can stack *maybe* until it starts to feel like evidence.
-
-Pairs with [*see you again?*](/songs/see-you-again/) (who isn't here) and [*sunlight*](/songs/sunlight/) (brightness as choice). [Nagamag](https://www.nagamag.com/the-latest/it-gets-better-scoobert-doobert) reviewed the single. See also [Catalog](/catalog/).
+[Nagamag](https://www.nagamag.com/the-latest/it-gets-better-scoobert-doobert) reviewed the single. See also [Catalog](/catalog/).
 
 ---

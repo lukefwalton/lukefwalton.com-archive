@@ -1,7 +1,7 @@
 ---
 title: "Souvenir (バンプオブチキン)"
 
-meaning: "Bump of Chicken cover: Japanese rock deep cut as a standalone DistroKid single."
+meaning: "A 2023 standalone single: Scoobert Doobert covering “Souvenir” by the Japanese rock band Bump of Chicken."
 
 year: 2023
 releaseType: "single"

@@ -1,7 +1,7 @@
 ---
 title: "Wavelengths"
 
-meaning: "Exist Elsewhere, track 3 on Live on Isle of Wight Radio. Aaron Dowler on bass. The master is free on this page."
+meaning: "This is the last of three songs on Exist Elsewhere's 2012 live EP for Isle of Wight Radio. Aaron Dowler plays bass, and you can download the master free on this page."
 
 year: 2012
 release: "Live on Isle of Wight Radio"

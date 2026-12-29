@@ -1,7 +1,7 @@
 ---
 title: "September"
 
-meaning: "Earth, Wind & Fire's eternal groove on the KŌAN LP: a covers detour inside the four-part koan cycle."
+meaning: "An Earth, Wind & Fire cover that Scoobert Doobert released on the full KŌAN LP and none of its three EPs."
 
 year: 2022
 release: "KŌAN"
@@ -28,7 +28,7 @@ draft: false
 
 ---
 
-On [*KŌAN*](/albums/koan/), Scoobert’s cover of **Earth, Wind & Fire’s** **“September.”** The album is a four-part alt-pop koan (Zen paradox, Japanese songwriting, spatial sound, post-pandemic happiness); covers like this and [*Wouldn't It Be Nice*](/songs/wouldn-t-it-be-nice/) share the tracklist with originals such as [*Think About It*](/songs/think-about-it/) and [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/).
+On [*KŌAN*](/albums/koan/), Scoobert’s cover of **Earth, Wind & Fire’s** **“September.”** It is track twenty, right after [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/), and the first of the six songs that were only on the full LP. The album’s other cover is [*Wouldn't It Be Nice*](/songs/wouldn-t-it-be-nice/).
 
 DistroKid cover. No lyrics published here.
 

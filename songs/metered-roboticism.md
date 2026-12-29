@@ -1,7 +1,7 @@
 ---
 title: "Metered Roboticism"
 
-meaning: "2018 instrumental interlude (~1:23): mechanical/grid title on a pre-$WAMI$ one-minute release."
+meaning: "A 1:23 instrumental that Luke wrote, performed, and mixed, released as a single in 2018 before $WAMI$."
 
 year: 2018
 releaseType: "single"
@@ -20,8 +20,6 @@ draft: false
 
 ---
 
-Standalone **2018** instrumental (**~1:23**, SoundExchange). One of the longer one-minute scatter cuts in the pre-[*$WAMI$*](/albums/wami/) run: same era as [*Donald Trumpet*](/songs/donald-trumpet/), [*Purdie Birdie*](/songs/purdie-birdie/), and [*Speak Easy*](/songs/speak-easy/).
-
-The title names the grid: metered time, robotic feel, bedroom-pop funk experiments before the bathrobe-recorded *$WAMI$* LP. Instrumental palette cleanser; no lyric annotation.
+Standalone **2018** instrumental (**~1:23**, SoundExchange). One of the longer cuts in the run of roughly one-minute singles before the bathrobe-recorded [*$WAMI$*](/albums/wami/) LP. [*Donald Trumpet*](/songs/donald-trumpet/), [*Purdie Birdie*](/songs/purdie-birdie/), and [*Speak Easy*](/songs/speak-easy/) are from the same stretch.
 
 See [Catalog](/catalog/) · [*$WAMI$*](/albums/wami/)

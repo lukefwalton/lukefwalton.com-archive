@@ -1,7 +1,7 @@
 ---
 title: "Oozaru Transformation / Don't Kill Him, Krillin"
 
-meaning: "Dragon Ball $d medley: Vegeta flex and Oozaru, then Krillin: you thought you could get away with killing all my friends, who would spare him?"
+meaning: "Two threats in a row. Vegeta is about to go ape, literally, and Krillin, whose friends he killed, knows exactly where he's going to stick it."
 
 year: 2020
 release: "Dragon Ball $d"
@@ -57,8 +57,8 @@ draft: false
 
 Track three on [*Dragon Ball $d*](/albums/dragon-ball-d/), a Luke solo. The medley title earns its slash: **Oozaru Transformation** first, **Don't Kill Him, Krillin** second, the same way the [visual album](https://www.youtube.com/watch?v=4OaFBwv0dsw) splits chapters apart on YouTube.
 
-Part one is pure trash-talk: Galick Gun, *going ape* (the Great Ape **Oozaru**), Nappa as guarantee. Then a voice shift to **Krillin** and a crude, decidedly not cartoon-safe revenge monologue. The closer turns the franchise's famous plea into a real question, *who would spare him?* Mercy as plot beat: spare the villain or finish it.
+Part one is Vegeta talking trash. *I'm going ape* is literal: an **Oozaru** is the giant ape a Saiyan turns into. Part two is **Krillin**, and it is not cartoon-safe. The title is Goku's plea from the show, where he asks Krillin to spare Vegeta.
 
-Two saga beats, one slot, the same compression as track two. Next: [*Namek Has Dragon Balls! (A Chill's in the Air)*](/songs/namek-has-dragon-balls-a-chills-in-the-air/).
+Next: [*Namek Has Dragon Balls! (A Chill's in the Air)*](/songs/namek-has-dragon-balls-a-chills-in-the-air/).
 
 ---

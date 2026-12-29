@@ -1,7 +1,7 @@
 ---
 title: "Looking Kinda Sus (Among Us)"
 
-meaning: "Plague Beats Among Us parody: imposters, jettisoned good man, looking kinda sus: cafeteria in sight, just as I die, I'm a ghost."
+meaning: "A round of Among Us, told by a crewmate who dies just short of the cafeteria and ends the song as a ghost."
 
 year: 2021
 release: "Plague Beats, Vol. 2"
@@ -60,8 +60,6 @@ draft: false
 
 ---
 
-Track four on **Plague Beats, Vol. 2** (**May 14, 2021**), one minute, Luke solo. [**Among Us**](https://en.wikipedia.org/wiki/Among_Us) at peak meme (**2020–2021**), *sus* and emergency meetings and vent kills, turned into a full micro-song instead of a title reference.
-
-It runs the whole crewmate arc in sixty seconds: lobby dread (*and we just jettisoned a good man*), the paranoia hook (*you're looking kinda sus / I don't think I can trust / nobody but myself*), and a near-escape to the cafeteria *just as I die*. Then the outro, *I'm a ghost*: dead, still on voice chat. It's the most plot on Vol. 2, the same character-monologue mode as Vol. 1's [*Birds With Arms*](/songs/birds-with-arms/), and pure pandemic indoor gaming beside the [*Masks and Monsters*](/albums/masks-and-monsters/) lockdown.
+Track four on **Plague Beats, Vol. 2** (**May 14, 2021**), one minute, Luke solo. [**Among Us**](https://en.wikipedia.org/wiki/Among_Us) was at peak meme (**2020–2021**), and the song takes place inside a round of it.
 
 ---

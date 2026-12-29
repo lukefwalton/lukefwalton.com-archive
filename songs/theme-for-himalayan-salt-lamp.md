@@ -1,7 +1,7 @@
 ---
 title: "Theme for Himalayan Salt Lamp"
 
-meaning: "Track nine on [*Finding $D*](/albums/finding-d-remastered/): instrumental."
+meaning: "Track nine on Scoobert Doobert's debut LP, Finding $D, and one of its three instrumentals."
 
 year: 2018
 releaseType: "single"
@@ -19,9 +19,7 @@ instrumental: true
 
 ---
 
-Track nine on [*Finding $D*](/albums/finding-d-remastered/), instrumental interlude on the debut LP.
-
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks. No lyrics on instrumental pages.
+Track nine on [*Finding $D*](/albums/finding-d-remastered/), and one of three instrumentals on the debut LP. It runs 3:55. Luke Francis Walton made the whole record solo.
 
 See [Catalog](/catalog/)
 

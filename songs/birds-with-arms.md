@@ -1,7 +1,7 @@
 ---
 title: "Birds With Arms"
 
-meaning: "Plague Beats meme monologue: cursed with arms not wings, curls till huge: king of birds, flex on peasants no pheasants, consolidate power and devour."
+meaning: "A bird gets arms instead of wings, feels sorry for himself for about a verse, then figures out that arms can hold a sword."
 
 year: 2020
 release: "Plague Beats, Vol. 1"
@@ -49,8 +49,6 @@ draft: false
 
 ---
 
-Track five on [*Plague Beats, Vol. 1*](/albums/plague-beats-vol-1/) (**September 21, 2020**), one minute, Luke solo. The title is the [**Birds With Arms**](https://knowyourmeme.com/memes/birds-with-arms) meme (photoshopped birds with human arms), here given a full villain origin: wingless envy, a gym montage, then open tyranny with a sword and a stolen gun.
-
-The best line is the coup-speech homophone where the actual bird pun arrives as an afterthought: *flex on these weak-ass peasants / no / pheasants*. Like [*Decreasingly Verbose (Ya'll'd'n't've)*](/songs/decreasingly-verbose-yalldntve/), an internet image worn as a first-person monologue.
+Track five on [*Plague Beats, Vol. 1*](/albums/plague-beats-vol-1/) (**September 21, 2020**), one minute, Luke solo. The title is the [**Birds With Arms**](https://knowyourmeme.com/memes/birds-with-arms) meme (photoshopped birds with human arms), sung by one of the birds.
 
 ---

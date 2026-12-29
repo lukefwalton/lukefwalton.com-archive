@@ -1,7 +1,7 @@
 ---
 title: "QUIET YOUR MIND!!! - Instrumental"
 
-meaning: "US chapter instrumental: QUIET YOUR MIND!!! (2025)."
+meaning: "QUIET YOUR MIND!!! without the vocals, released with the song in 2025 as a chapter of the US album."
 
 year: 2025
 release: "QUIET YOUR MIND!!!"

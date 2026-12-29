@@ -1,7 +1,7 @@
 ---
 title: "Cats Are Assholes"
 
-meaning: "Plague Beats closer: cats are assholes four times: thesis stated, QED."
+meaning: "Cats are assholes. That is the entire lyric."
 
 year: 2020
 release: "Plague Beats, Vol. 1"
@@ -33,6 +33,6 @@ draft: false
 
 Track six, the **closer** on [*Plague Beats, Vol. 1*](/albums/plague-beats-vol-1/) (**September 21, 2020**), one minute, Luke solo. This is the full vocal version; track three on the same EP is **Cats Are Assholes (Drums and Bass Only)**, the instrumental pass of the same hook.
 
-The entire lyric is the title, four times. No verse, no twist: the meme is the complete argument. After philosophy, language collapse, bread, and avian tyranny, Vol. 1 ends on the plainest possible take: domestic animals, judged. QED.
+The entire lyric is the title, four times.
 
 ---

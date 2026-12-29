@@ -1,7 +1,7 @@
 ---
 title: "i'm fine"
 
-meaning: "to sleep (EP): track 12; improvised instrumental fragment (2018)."
+meaning: "Improvised lo-fi hip-hop from to sleep (EP), a 2018 meditation on death that Luke recorded at a friend's house in LA."
 
 year: 2018
 release: "to sleep (EP)"

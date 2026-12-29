@@ -1,7 +1,7 @@
 ---
 title: "LOL"
 
-meaning: "Social anxiety as punctuation: end every sentence LOL, dodge the party, don't say something wrong: philosophical songs never have answers."
+meaning: "A song without the confidence to end a sentence with anything but LOL."
 
 year: 2025
 release: "US"
@@ -116,11 +116,9 @@ draft: false
 
 ---
 
-Fifth chapter of [*US*](/albums/us/), social dread spelled out loud. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Riley Knapp** mastered it. On **October 5, 2026**, Spotify showed **43,837** plays on *LOL* (3:17), **1,277** on *THIS IS FINE* (1:41), and **1,067** on the *LOL* instrumental (3:17). The *THIS IS FINE* instrumental had no play count shown (1:41). The counts move. There's no confidence to end any sentence with anything other than *L-O-L*, and a party invite gets the softest possible decline: *maybe maybe, see you someday, LOL*.
+Fifth chapter of [*US*](/albums/us/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Riley Knapp** mastered it. On **October 5, 2026**, Spotify showed **43,837** plays on *LOL* (3:17), **1,277** on *THIS IS FINE* (1:41), and **1,067** on the *LOL* instrumental (3:17). The *THIS IS FINE* instrumental had no play count shown (1:41). The counts move.
 
-Under the punctuation is the line the bridge stacks six times: *I don't wanna say something wrong*. Small humiliations pile up (shoes-off house rules you won't enforce on friends, food in teeth nobody who *loves* you will mention) until the song shrugs off answers entirely: *philosophical songs never have answers*. Then the LOL escalates to *LMFAO* and *ROFLMAO*. Anxiety wearing joke armor.
-
-Also on the chapter EP: [*THIS IS FINE*](/songs/this-is-fine/), the meme-mantra sequel with no new verses.
+Also on the chapter EP: [*THIS IS FINE*](/songs/this-is-fine/), which has no verses at all.
 
 **SubmitHub Popular, All time, September 29, 2026.** [Sources](/press-kit/evidence/#submithub-popular-2026-09-29). Alternative / Indie, Slacker Rock: rank 10 United States, rank 14 All countries. Alternative / Indie, Slowcore: rank 13 United States, rank 22 All countries. 32 points, released Mar 14, 2025.
 

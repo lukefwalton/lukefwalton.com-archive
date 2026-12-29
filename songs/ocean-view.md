@@ -1,7 +1,7 @@
 ---
 title: "Ocean View"
 
-meaning: "Deserted-island daydream with your person: tuna again, favorite book, movie uninterrupted: quiet simple life looking at the sea."
+meaning: "A love song about a life so simple that sitting quietly together and looking at the ocean counts as important business."
 
 year: 2023
 release: "Moonlight Beach"
@@ -78,10 +78,6 @@ draft: false
 ---
 
 Track four on [*Moonlight Beach*](/albums/moonlight-beach/), released as a standalone single ahead of the LP. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. [EARMILK](https://earmilk.com/2023/02/09/scoobert-doobert-basks-in-the-serenity-of-life-on-ocean-view/) heard laidback summer guitar, bass grooves, and calm ocean-facing pop.
-
-A deserted-island domestic fantasy that keeps shrinking the world to fit two people. The island is *not very big*, so *every day we go in circles*, which is the whole ambition rather than a complaint.
-
-Less joke than [*Shrimp Burrito*](/songs/shrimp-burrito/), less ecstatic than [*Feels So Good*](/songs/feels-so-good/): ocean view as enough. Pairs with [*Tired of the Sunshine*](/songs/tired-of-the-sunshine/) as the album's push-pull on California light.
 
 Also on [Catalog](/catalog/) as 2023 single.
 

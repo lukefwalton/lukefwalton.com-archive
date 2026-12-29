@@ -1,7 +1,7 @@
 ---
 title: "where did you set My Love"
 
-meaning: "to sleep (EP): track 5; improvised instrumental fragment (2018)."
+meaning: "Track five on the 2018 EP “to sleep,” an improvised lo-fi hip-hop meditation on death recorded at a friend's house in LA and mixed in a Greenwich Village coffee shop."
 
 year: 2018
 release: "to sleep (EP)"

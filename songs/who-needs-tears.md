@@ -1,7 +1,7 @@
 ---
 title: "Who Needs Tears"
 
-meaning: "Childhood ending: who needs tears when you can be blind; faking that life's not rough while refusing to repeat what's been done."
+meaning: "Childhood is over, and now he has to put on a face and fake that life’s not rough."
 
 year: 2007
 release: "Just A Friend"
@@ -53,8 +53,6 @@ draft: false
 ---
 
 Track five on [*Just A Friend*](/albums/just-a-friend/) (**2007**). Also track nine on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120501002356/http://www.lukewaltonband.com/site/Who_Needs_Tears_Lyrics.html), same text on both releases.
-
-*Childhood ends now*, the clouds still speak but you've forgotten how to listen. The chorus chooses numbness over grief: *who needs tears / when you can be blind?* Bridge pushes back on adult condescension: *at least we're expressing something / I don't wanna do what's been done.*
 
 See [Catalog](/catalog/#luke-walton-band)
 

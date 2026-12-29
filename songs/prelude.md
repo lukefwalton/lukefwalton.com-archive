@@ -1,7 +1,7 @@
 ---
 title: "Prelude"
 
-meaning: "Instrumental opener on the 2007 Just A Friend EP: Luke Walton, music only."
+meaning: "The instrumental that opens Luke Walton's 2007 solo EP, Just A Friend."
 
 year: 2007
 release: "Just A Friend"

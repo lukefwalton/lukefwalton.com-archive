@@ -1,7 +1,7 @@
 ---
 title: "Miss Disinformation"
 
-meaning: "KŌAN LP closer penultimate: Miss disinformation: weaponized internet, social credit up up up, freeze your bank account, ouroboros snake eating its tail."
+meaning: "A pageant title for the weaponized internet, which is about to freeze your bank account. Good luck."
 
 year: 2022
 release: "KŌAN"
@@ -86,10 +86,8 @@ draft: false
 
 ---
 
-Track twenty-five on [*KŌAN*](/albums/koan/), **LP-only** fourth movement, penultimate before [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/) (LP closer). Not on the KŌAN A/B/C chapters. Luke solo.
+Track twenty-four on [*KŌAN*](/albums/koan/), **LP-only** fourth movement, penultimate before [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/) (LP closer). Not on the KŌAN A/B/C chapters. Luke solo.
 
-The title is a triple pun: **Miss** (pageant address), **miss** (fail to hit truth), and Miss Disinformation as a character, beauty queen of bad info. The hook loops *oh, weaponized internet / can't fight it*, then escalates from naming her to listing consequences: *social credit score on the up up up*, *ima freeze your bank account / good luck*. Social-credit anxiety and debanking turned into a chant you can't argue with.
-
-The bridge is the koan turn: *what's up is down, and down is up*, all of it leading to the snake eating its own tail, *just a tall tale / one that's worth reading, I think*. An ouroboros, disinformation as a self-consuming story, with *worth reading* winking at you listening anyway. Same subject as [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/) and [*High Society*](/songs/high-society/), but here weaponized and systemic. Pairs with [*Get the Funk Out of My Head*](/songs/get-the-funk-out-of-my-head/) (news stuck on loop) and [*Think About It*](/songs/think-about-it/) on epistemic dread. Leads from [*I See the Moment*](/songs/i-see-the-moment/) on *Big Hug* ([*A Good Life*](/songs/a-good-life/) collapse, how to believe again).
+The bridge has a snake eating its own tail: *Just a tall tale / One that's worth reading, I think*.
 
 ---

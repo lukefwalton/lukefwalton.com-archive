@@ -1,7 +1,7 @@
 ---
 title: "Flip Flop Phil"
 
-meaning: "Open-mic portrait: staff accountant, Jethro Tull fan, silver flute at Aztec Brewing: gather the children round, then actual recording and keep on practicing."
+meaning: "A staff accountant who loves Jethro Tull buys a flute and signs up for the open mic, shaking. Everybody is rooting for him. He should probably keep practicing."
 
 year: 2020
 release: "Masks and Monsters"
@@ -81,10 +81,8 @@ draft: false
 
 ---
 
-Track eight on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, August 2020. Based on a man Luke met at an open mic night at Aztec Brewing in North County San Diego. The [original video](https://www.instagram.com/tv/CEuvYzSHhxJ/) is Phil himself, wailing at open mic night; it is not the song. Tracks one through seven are pandemic documentary; this one is the LP's local character comedy: a real person observed, then mythologized.
+Track eight on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, August 2020. Based on a man Luke met at an open mic night at Aztec Brewing in North County San Diego. The [original video](https://www.instagram.com/tv/CEuvYzSHhxJ/) is Phil himself, wailing at open mic night; it is not the song. The track before it is [*Wash Your Fucking Hands*](/songs/wash-your-fucking-hands/).
 
-The portrait builds the flute purchase into a hero's journey. Phil is a *staff accountant, king of the break room*, who *Excels* (spreadsheet pun as identity), and whose midlife crisis runs on prog-rock longing and a pricy Yamaha. The chorus frames the open-mic crowd as a supportive fantasy, gathering *all the little children round* to hear him play, and verse two finds him backstage in tie-dye, studying a picture of Jethro Tull flautist Ian Anderson like a mirror idol, *shaking as he writes* his name on the signup sheet.
-
-The outro breaks the bit with a meta tag (*actual recording of flip flop Phil playing his flute*) and then the honest coda: *you probably should keep on practicing*. Love and roast in one breath, the same grin-under-pressure as [*A Good Life*](/songs/a-good-life/) but aimed at a stranger at the bar. After [*Wash Your Fucking Hands*](/songs/wash-your-fucking-hands/), this is San Diego open-mic folklore on the pandemic record, North County outside North Park lockdown.
+Luke told the story on [Love Music More](/love-music-more/episodes/the-beatles-break-up-prog-rock-is-born-the-history-of-rock-music-part-5/) in 2024, in an episode about prog rock. Phil's hero was Ian Anderson, the flute player in Jethro Tull, and he was up there "in a tiny brewery in an open mic night trying to do all the same moves." Luke's review: "I loved it."
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Get the Funk Out of My Head"
 
-meaning: "News-cycle funk as depression: NYT apocalypse in 4K, no mental health days for hourly workers: and the relationship split where you want to go out while I stay in, anything for you anyway."
+meaning: "You want to go out, and he's in a funk and wants to stay in again. He's trying to shake it for you, but the news keeps coming and hourly workers don't get mental health days."
 
 year: 2022
 release: "KŌAN"
@@ -114,10 +114,8 @@ lyrics: |
 draft: false
 ---
 
-Track twenty-two on [*KŌAN*](/albums/koan/), **LP-only** (fourth movement with *September*, *1101*, [*4:20 pm*](/songs/4-20-pm/), [*Miss Disinformation*](/songs/miss-disinformation/), [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/)). Not on the KŌAN A/B/C chapters. Luke solo. [@beformer announced official Spotify Soirée placement](https://www.instagram.com/p/ChNXXzZJ8Qh/) **August 13, 2022**, ahead of the full LP (**September 9, 2022**). The Spotify for Artists email is the day before, **August 12, 2022** at 1:23 p.m. (173,694 followers). The drums come from a **cleared Clyde Stubblefield sample pack**, James Brown's *Funky Drummer* lineage made literal, while the lyric uses *funk* to mean the bad thought stuck on loop.
+Track twenty-two on [*KŌAN*](/albums/koan/), **LP-only** (fourth movement with *September*, *1101*, [*4:20 pm*](/songs/4-20-pm/), [*Miss Disinformation*](/songs/miss-disinformation/), [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/)). Not on the KŌAN A/B/C chapters. Luke solo. [@beformer announced official Spotify Soirée placement](https://www.instagram.com/p/ChNXXzZJ8Qh/) **August 13, 2022**, ahead of the full LP (**September 9, 2022**). The Spotify for Artists email is the day before, **August 12, 2022** at 1:23 p.m. (173,694 followers). The drums come from a **cleared Clyde Stubblefield sample pack**. Stubblefield is the drummer on James Brown's *Funky Drummer*.
 
-The chorus is obligation pop: depression as an earworm (*do what I got to do / for me to get through*) that you serve someone else through anyway. The verse is couple mismatch after lockdown, *you want to go out / I want to stay in*, social energy against collapse, the same tension as [*Creature Comfort*](/songs/creature-comfort/) in relationship pronouns.
-
-Two bridges supply the funk. One is notification dread, the good morning ruined by a *New York Times notification* and *getting kind of used to apocalyptic situations*, *living through history / shot in 4k*, the same media vertigo as [*I See the Moment*](/songs/i-see-the-moment/) on *Big Hug*. The other is wage-labor mental health: *hourly employees like me don't get mental health days*, so *buy more coffee / it helps with anxiety*. No HR, just caffeine. The outro doubles *down down down* and lets the funk win the last bar. Pairs with [*No Worries, Yes Worries*](/songs/no-worries-yes-worries/) (title-track anxiety flip) and the KŌAN C internet cluster.
+Luke brought the song up in [A Brief History of Funk](/love-music-more/episodes/a-brief-history-of-funk/#transcript-248) on Love Music More, then said: “One of my favorite things about funk is the word play, it's everywhere.”
 
 ---

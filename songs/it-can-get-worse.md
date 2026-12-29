@@ -1,7 +1,7 @@
 ---
 title: "It Can Get Worse"
 
-meaning: "Masks and Monsters opener: Scoobert-doobert/youbert summon, dream that feel like nightmare: second summer inside, government keep me alive, pretty day through glass, say no."
+meaning: "It’s a pretty day and he’s stuck inside asking to be let out. No, no, no, no, no, no, no."
 
 year: 2020
 release: "Masks and Monsters"
@@ -78,10 +78,6 @@ draft: false
 
 ---
 
-Track one on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, North Park lockdown, August 2020. The LP opens on its title line, a weather report rather than reassurance, before the cartoon bits arrive. The avatar even gets summoned to do pandemic labor and then waved off in a parenthetical (*I didn't know there was a youbert*), the bit improvised mid-crisis.
-
-From there it runs on dissociation, sunny cognition over a nightmare body, with the grammar slipping the same way the mind does: *it feel like a dream, yeah, it feel like a nightmare*. The rest is window versus wall, a pretty day outside and contact forbidden, fixed to its exact moment by one line: *second summer spent inside, government, keep me alive*. The state as lifeline while you're still trapped. It ends on a refusal chant, exit denied.
-
-The [album essay](/albums/masks-and-monsters/) covers the whole record. [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) follows and turns the mask back on.
+Track one on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, North Park lockdown, August 2020. The record starts by calling its own singer to work: *Scoobert doobert doobert / Where are youbert*. [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) follows.
 
 ---

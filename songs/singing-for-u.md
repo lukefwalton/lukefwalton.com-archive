@@ -1,7 +1,7 @@
 ---
 title: "singing for u"
 
-meaning: "Devotion as vocation: life waiting on u, pride swallowed, every note only ever for you: music and love the same prayer."
+meaning: "He’s dreaming of the muses, but you’re the only one he sings for."
 
 year: 2024
 release: "I"
@@ -72,8 +72,8 @@ lyrics: |
 draft: false
 ---
 
-Track five on [*I*](/albums/i/), out ahead of the LP as a single. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. On a record where *I* is a moving coordinate around someone else, this is the vow: a working musician's *all of my life been waiting on you*, where even the dream of muses gets replaced. The job description rewrites itself, from singing **about** u to singing **for** u.
+Track five on [*I*](/albums/i/), out ahead of the LP as a single. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-Not the grief of [*see you again?*](/songs/see-you-again/), not the distance of [*chasing the sunset*](/songs/chasing-the-sunset/). This is the present-tense yes.
+Luke sang it through a software model of the Sony C800G, a favorite microphone for hip-hop and Top 40 vocals. Talking with Mike Post on [Love Music More](/love-music-more/episodes/mike-post/#transcript-1711), he said "it sounds like the pop thing so it makes you sing like the pop thing."
 
 ---

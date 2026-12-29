@@ -1,7 +1,7 @@
 ---
 title: "greenwich 12-17"
 
-meaning: "to sleep (EP): track 2; improvised instrumental fragment (2018)."
+meaning: "The second track on 2018's to sleep (EP), improvised lo-fi hip-hop recorded at a friend's house in LA and mixed in a Greenwich Village coffee shop."
 
 year: 2018
 release: "to sleep (EP)"

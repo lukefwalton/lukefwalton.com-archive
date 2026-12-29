@@ -23,7 +23,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 
 ### Song meanings
 
-**Summary.** What the songs mean, in the writer's own words. Annotations by Luke Francis Walton, whose primary music project is Scoobert Doobert.
+**Summary.** What the songs are about, with the writer's own notes where he has given them. Annotations by Luke Francis Walton, whose primary music project is Scoobert Doobert.
 
 Song index at /songs/. Each entry links to a song page with the meaning, credits, and listen links. Theme clusters are at /songs/themes/. Album essays are at /albums/.
 

@@ -1,7 +1,7 @@
 ---
 title: "oxytocin drunk"
 
-meaning: "Applied Communications: lead track on the 2024 Midlife Crisis EP; mixed by Scoobert Doobert. Max Wood's tale of self-discovery after a 17-year hiatus."
+meaning: "Applied Communications: lead track on the 2024 Midlife Crisis EP; mixed by Scoobert Doobert. The EP was Max Wood's comeback after a 17-year hiatus."
 
 year: 2024
 release: "applied communications has a midlife crisis"

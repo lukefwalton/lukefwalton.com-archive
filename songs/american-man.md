@@ -1,7 +1,7 @@
 ---
 title: "American Man"
 
-meaning: "FEiN Little Homes opener: guns, Bible, TV church, beer, daughter says no: mind your own business; then wallet, surgery, meds, homeless woman with a book."
+meaning: "A self-described generous guy confesses to nearly everything, then tells you to mind your own business."
 
 year: 2016
 release: "Little Homes"
@@ -87,10 +87,10 @@ draft: false
 
 ---
 
-Track one on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), the FEiN opener, co-written by Luke Walton and Brandon Woodward. [SoundCloud demo](https://soundcloud.com/feinmusic/american-man_mix-5/s-UOo60). It sets the LP's logic in miniature. Each verse hands the American man a different authority (papa, the Bible, the church he watches on TV, the wallet) and every one of them tells him what he already wanted to hear. Guns are an inheritance because *papa told me so*; the televangelist gets the tithe because the *screen told me so*.
+Track one on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), the FEiN opener, co-written by Luke Walton and Brandon Woodward. [SoundCloud demo](https://soundcloud.com/feinmusic/american-man_mix-5/s-UOo60). BMI's spotlight on the album named gun worship and cosmetic surgery among its subjects, and both are in this one.
 
-The chorus is the whole record's permission slip: *mind your own business / won't do no good to shame the man*, with shame deflected up to fathers and down to children but never owned in between. By verse two the self-improvement turns clinical: a reference photograph for surgery, a *steady stream of lethargy* to medicate, *now I'm feeling whole*.
+Papa told him so about guns, which he *likes to pretend* he likes. The TV church says God will love him, and his wallet says he's getting laid. The Bible and his daughter tell him no. When a woman with a cardboard sign tries to sell him a handwritten book, the generous guy doesn't look.
 
-Then the door of the little home. A woman with a cardboard sign tries to sell him a handwritten book and he doesn't look: *I told her no, lady no.* The song exits where it entered, on *mind your own business*, with nothing resolved. It leads into [*#Grownupz*](/songs/grownupz/). Compare the later Scoobert political song [*My Friend, Scoobert*](/songs/my-friend-scoobert/). FEiN names American denial plainly here.
+[*Sculptor*](/songs/sculptor/) is next, and [*#Grownupz*](/songs/grownupz/) is track five. Compare the later Scoobert political song [*My Friend, Scoobert*](/songs/my-friend-scoobert/).
 
 ---

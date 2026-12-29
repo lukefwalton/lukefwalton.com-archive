@@ -1,7 +1,7 @@
 ---
 title: "QUIET YOUR MIND!!!"
 
-meaning: "A lullaby for someone else's anxiety: offering something beautiful to believe in when consciousness feels like an accident, and pointing the magic back at them: quiet your mind and listen."
+meaning: "It wants to give you something to believe in, and it ends by saying the magic is in you."
 
 year: 2025
 release: "US"
@@ -54,10 +54,8 @@ lyrics: |
 draft: false
 ---
 
-First chapter of [*US*](/albums/us/), the “we” turn after *I*’s relational “u.” On **October 5, 2026**, Spotify showed **12,925** plays, **2:43**. The instrumental had no play count shown. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, and bills **background vocals**, **guitar**, and **producer** as **Scoobert Doobert**. **Sitar** is **Mahesh Pathmakumara**. Luke mixed it. **Riley Knapp** mastered it. It's addressed outward, an offer rather than a lecture: something nice, something pretty, something beautiful, if only belief were that easy to hand someone.
+First chapter of [*US*](/albums/us/), the “we” turn after *I*’s relational “u.” On **October 5, 2026**, Spotify showed **12,925** plays, **2:43**. The instrumental had no play count shown. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, and bills **background vocals**, **guitar**, and **producer** as **Scoobert Doobert**. **Sitar** is **Mahesh Pathmakumara**. Luke mixed it. **Riley Knapp** mastered it.
 
-The middle asks plainly whether consciousness is just an accident, *a sprinkle on a donut that's been sitting out all day*. Nothing gets argued. There's only old-fashioned faith that there's music to it, a pattern the speaker's own fingers can't quite play yet.
-
-Then the last line turns the camera: *you, the magic is in you*. Quiet your mind and listen isn't a shutdown, it's making room.
+There's a glazed donut on the cover. The one in the lyric has *been sitting out all day*.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "A Real Monster / Vegeta's Sacrifice"
 
-meaning: "Dragon Ball $d medley: Vegeta's sacrifice for Trunks, Bulma, Kakarot: then end of the road Majin Buu, naughty child, I will wait for you."
+meaning: "Vegeta dies for his family, and even for Goku. Then the monster gets a goodbye too, from somebody who still wants to spar with him."
 
 year: 2020
 release: "Dragon Ball $d"
@@ -62,8 +62,10 @@ draft: false
 
 Track nine on [*Dragon Ball $d*](/albums/dragon-ball-d/), **feat. Nick Belcher**. Luke wrote, played, mixed, and mastered; Belcher's **third and final** feature, and the longest track on the album (~3:28). Same [**Phineas and Ferb**](https://phineasandferb.fandom.com/wiki/Nick_Belcher) belter, two saga endings in one medley.
 
-Part one is Vegeta's Final Explosion: a goodbye to Trunks, Bulma, and *even for you, Kakarot*, capped by a narrator eulogy that repeats *his name was Vegeta* into the ground. It bookends [*Prince of All Saiyans*](/songs/prince-of-all-saiyans/). Then the track refuses to stop at the funeral. A stage direction (*Wait. Ok. Keep me going.*) hands it to part two, where Goku reframes the monster as a kid worth pitying (*you're just a naughty child*) and signs off on the Uub setup: *I will wait for you*. Death, then patience. Opera grief and cartoon tenderness in one slot.
+Part one is Vegeta's goodbye to Trunks, Bulma, and Goku, whose Saiyan name is Kakarot, and then his eulogy. His entrance was [*Prince of All Saiyans*](/songs/prince-of-all-saiyans/), back on track two.
 
-Next: [*Party at Capsule Corp. (Nah Nah Nah)*](/songs/party-at-capsule-corp-nah-nah-nah/), where Babidi & Gokudaxij return once the arc ends.
+Part two is the goodbye to Majin Buu. In the show, Buu comes back as a boy named Uub, which is what *I will wait for you!* is waiting for.
+
+Next: [*Party at Capsule Corp. (Nah Nah Nah)*](/songs/party-at-capsule-corp-nah-nah-nah/), where Babidi & Gokudaxij return.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Jingle Bells"
 
-meaning: "Christmas standard on A Very Doobert Christmas, Vol. 1: sleigh-ride cover in the Doobert holiday EP."
+meaning: "Scoobert Doobert sings James Lord Pierpont's “Jingle Bells” and plays the drums, bass, guitar, and synth. It's on his 2023 holiday EP, A Very Doobert Christmas, Vol. 1."
 
 year: 2023
 release: "A Very Doobert Christmas, Vol. 1"

@@ -1,7 +1,7 @@
 ---
 title: "to sleep?"
 
-meaning: "to sleep (EP): track 6; improvised instrumental fragment (2018)."
+meaning: "The EP's title with a question mark added. It is track six on “to sleep,” improvised lo-fi hip-hop about death that went up on Bandcamp in 2018."
 
 year: 2018
 release: "to sleep (EP)"

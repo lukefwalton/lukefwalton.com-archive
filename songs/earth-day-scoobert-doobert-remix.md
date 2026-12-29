@@ -1,7 +1,7 @@
 ---
 title: "Earth Day - Scoobert Doobert Remix"
 
-meaning: "Scoobert remix on a Free Your Inhibition / Malik LovesYall / J MESA collaboration: Earth Day single remix."
+meaning: "Scoobert Doobert's 2023 remix of Earth Day by Free Your Inhibition, Malik LovesYall, and J MESA."
 
 year: 2023
 release: "Earth Day (Scoobert Doobert Remix)"

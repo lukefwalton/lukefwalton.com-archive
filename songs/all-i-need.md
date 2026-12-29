@@ -1,7 +1,7 @@
 ---
 title: "All I Need"
 
-meaning: "MÖB's closer: American wanting versus enough: Zillow doomscroll and Mr. American desire on one side, garden-and-best-friend sunlight on the other, with teenage ambition arguing against adult contentment."
+meaning: "A guy who says he has all he needs keeps doomscrolling Zillow. His teenage self would probably be disappointed in him, but they’re both idiots."
 
 year: 2023
 release: "MÖB"
@@ -89,10 +89,8 @@ lyrics: |
 draft: false
 ---
 
-Track eleven, the [*MÖB*](/albums/mob/) closer. After illness, mania, bowling, and Gemini duality, the record lands on **enough**. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
+Track eleven, the [*MÖB*](/albums/mob/) closer. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
 
-Two wake-ups, same bed, different inventory. One is the American housing loop in miniature (tiny apartment, Zillow doomscroll, the nearest place you can *ill* afford is in another country); the other is the counter-life of a best friend, a garden, and breaking into the rich people's private beach. Between them sits the satire hook, **Mr. American**, always wanting fast cars and diamond rings and *always forgetting to be happy*. The chorus refuses to resolve it. *I got all that I need* reads as gratitude and irony at once, the Möbius move of the wanting loop and the enough loop in one mouth.
-
-The bridge stages the self-dispute: the teenage self is disappointed, but *he was an idiot*, and they can't agree on what happiness means, but *I am an idiot* too. Neither gets the last word. The album repeats the chorus anyway, because survival sometimes means singing *enough* until it sticks.
+The nearest place he can *ill afford* is in Mexico, and the for-sale sign on the cover reads *se vende casa*.
 
 ---

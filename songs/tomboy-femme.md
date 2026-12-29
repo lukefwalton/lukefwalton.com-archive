@@ -1,7 +1,7 @@
 ---
 title: "tomboy femme"
 
-meaning: "Applied Communications: Midlife Crisis EP track; mixed by Scoobert Doobert. Max Wood on identity, samples, and 17 years of reckoning."
+meaning: "Applied Communications: Midlife Crisis EP track; mixed by Scoobert Doobert. Max Wood worked on the song across 17 years."
 
 year: 2024
 release: "applied communications has a midlife crisis"

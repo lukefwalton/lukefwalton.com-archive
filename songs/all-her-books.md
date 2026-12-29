@@ -1,7 +1,7 @@
 ---
 title: "All Her Books"
 
-meaning: "FEiN Little Homes: scrib-a-lin on her pages, concrete lake, no one saw nothing wrong: all her books printed, little family covers eyes; leave our little home and we can't save you, band-aids gone, build it back on your own."
+meaning: "A writer out drinking stumbles and sinks while a cute little family walks past covering their eyes. Then the kids hear that if they leave home, they might end up like that lady on the street."
 
 year: 2016
 release: "Little Homes"
@@ -125,10 +125,12 @@ draft: false
 
 ---
 
-Track fifteen on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Blanket*](/songs/blanket/). Walton/Woodward co-write. The album's homelessness theme at its most direct: a woman dies in public while suburban families look away, and the song asks the title's quiet question of what a person leaves behind.
+Track fifteen on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Blanket*](/songs/blanket/). Walton/Woodward co-write. BMI listed homelessness among the album's subjects.
 
-She drinks, stumbles *toward the water*, and goes under in a *concrete lake* while a *cute little family passes, greenest grasses on their lawn.* The chorus is bystander guilt held flat: *there's no one left to call, does no one care at all, cuz no one here saw nothing wrong.* The family doesn't just fail to help; they *cover their eyes, and their ears and noses*, denial as a sensory choice, and the body becomes a work order, *somebody called for maintenance, come and clean this mess.* What survives her is the title, *all of her books were printed, lovely sentences are all that's left here.* Then the song turns the album's whole premise into a threat the parents tell their children: *if you leave our little home, then we can't save you, you chose to be alone.* The closing cascade hammers it, *no one will save you, your warm bed is gone, you have to build it back up on your own*, with the dead woman recast as the cautionary tale: *you might end up like that lady on the street.*
+Her books did get printed. Somebody calls maintenance to clean up. By the end the warning about leaving home has got down to *There won't be band-aids*.
 
-Pairs with [*Lonely People*](/songs/lonely-people/) and [*Don't You*](/songs/dont-you/). Closer [*Crawl*](/songs/crawl/) answers this warning with shared dreaming.
+There is a woman with a book on track one, too. In [*American Man*](/songs/american-man/) she is holding a cardboard sign and trying to sell a handwritten one.
+
+Pairs with [*Lonely People*](/songs/lonely-people/) and [*Don't You*](/songs/dont-you/). [*Crawl*](/songs/crawl/) closes the album.
 
 ---

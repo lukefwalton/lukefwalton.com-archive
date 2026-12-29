@@ -1,7 +1,7 @@
 ---
 title: "Ally to Good, Nightmare to You / Goku or Jesus"
 
-meaning: "Dragon Ball $d Goku savior speech, hope of the universe, ally to good nightmare to you: then who would you choose, Goku or Jesus?"
+meaning: "Goku announces that he is the light in the darkness, which raises a question: with the fate of the world on the line, would you pick him or Jesus?"
 
 year: 2020
 release: "Dragon Ball $d"
@@ -41,10 +41,10 @@ lyrics: |
 draft: false
 ---
 
-Track seven on [*Dragon Ball $d*](/albums/dragon-ball-d/), **feat. Nick Belcher**. Luke wrote, played, mixed, and mastered; Belcher sings, his second of three on the LP after [*Vegeta's Lament / Lord Frieza / Super Saiyan*](/songs/vegetas-lament-lord-frieza-super-saiyan/). Same [**Phineas and Ferb**](https://phineasandferb.fandom.com/wiki/Nick_Belcher) belter, here scoring **Goku** as messiah rather than Vegeta as opera victim.
+Track seven on [*Dragon Ball $d*](/albums/dragon-ball-d/), **feat. Nick Belcher**. Luke wrote, played, mixed, and mastered; Belcher sings, his second of three on the LP after [*Vegeta's Lament / Lord Frieza / Super Saiyan*](/songs/vegetas-lament-lord-frieza-super-saiyan/). Same [**Phineas and Ferb**](https://phineasandferb.fandom.com/wiki/Nick_Belcher) belter, here as **Goku**.
 
-The verse is Goku's canon savior speech to Frieza (*I am the hope of the universe... ally to good, nightmare to you*), earnest in the source material and absurd sung straight in a bedroom hip-hopera. Then the chorus turns it into a bracket: *who would you choose? / Goku or Jesus?* Twice, no resolution. Stoner theology meets Toonami christology, and the song refuses to pick. It pairs neatly with Vegeta's *you're better than me Kakarot* on the previous track: the prince surrenders, then Goku claims the cosmic job title.
+The verse is the speech Goku gives the villain Frieza in the show. The chorus puts it to a vote.
 
-Next: [*My Dad Sucks*](/songs/my-dad-sucks/), with **Gohan** energy (a fake Spotify collab).
+Next: [*My Dad Sucks*](/songs/my-dad-sucks/), where his son **Gohan** has a different opinion (and a fake Spotify collab).
 
 ---

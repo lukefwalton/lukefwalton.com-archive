@@ -1,7 +1,7 @@
 ---
 title: "Stay The Same"
 
-meaning: "Last summer before college: press pause, hold the porch swing, don’t wanna change when bags are packed a thousand miles apart."
+meaning: "The bags are packed for two schools a thousand miles apart, and he wants to press pause before anyone says goodbye."
 
 year: 2010
 release: "Goodbye/Hello"
@@ -81,7 +81,7 @@ lyrics: |
 draft: false
 ---
 
-Track three on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120508002356/http://www.lukewaltonband.com/site/Stay_The_Same_Lyrics.html). Pre-USC departure song: *bags are packed for our new schools*, porch swing denial, *goodbye is just an awful curse word that neither of us dare to speak.*
+Track three on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120508002356/http://www.lukewaltonband.com/site/Stay_The_Same_Lyrics.html).
 
 See [Catalog](/catalog/#luke-walton-band)
 

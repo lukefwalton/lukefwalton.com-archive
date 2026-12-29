@@ -1,7 +1,7 @@
 ---
 title: "Stories"
 
-meaning: "MÖB opens in the head: browsing history, invented slights, end-of-the-world loops: writing stories nobody said while smiling through a happy song."
+meaning: "A song about catastrophizing: getting mad at someone for awful things they never said, in a story you made up yourself."
 
 year: 2023
 release: "MÖB"
@@ -96,11 +96,11 @@ lyrics: |
 draft: false
 ---
 
-Track one on [*MÖB*](/albums/mob/), released as a standalone single ahead of the album. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. A Spotify for Artists email on **June 17, 2023** (1:22 p.m.) added it to **Feel-Good Indie Rock** (1,944,041 followers). The same playlist added it again on **December 2, 2023** (9:12 a.m., 1,995,455 followers). [Ear to the Ground Music](https://www.eartothegroundmusic.co/2023/10/20/album-review-digging-into-the-soulful-stylings-of-scoobert-dooberts-new-mob/) read it as a song about the stories people tell themselves, which is exactly the trick: a happy song that smiles while *never letting on how much I worry*.
+Track one on [*MÖB*](/albums/mob/), released as a standalone single ahead of the album. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. A Spotify for Artists email on **June 17, 2023** (1:22 p.m.) added it to **Feel-Good Indie Rock** (1,944,041 followers). The same playlist added it again on **December 2, 2023** (9:12 a.m., 1,995,455 followers). [Ear to the Ground Music](https://www.eartothegroundmusic.co/2023/10/20/album-review-digging-into-the-soulful-stylings-of-scoobert-dooberts-new-mob/) read it as a song about the stories people tell themselves.
 
-The chorus: *it's the end of the world in my head*, so *won't you get out of my head?* Browsing history doubles as a diary, big data and Siri can't help, and confession plays as comedy (*I don't catastrophize, that information's classified*). The final verse widens to elections, family fracture, and heat, then lands right back inside the skull. The Möbius cycle begins here, with looped dread you can dance to.
+Luke introduced it on [Love Music More](/love-music-more/episodes/sister-songs-writing-two-songs-back-to-back/) in June 2023 as the first single from the Möbius records. [A few weeks later](/love-music-more/episodes/why-music-has-worth/#transcript-830) he said it was about catastrophizing, a "self-destructive loop that, you know, everybody sometimes falls into," especially when the sun hasn't come out in San Diego for months. He wondered how you control it so you don't "accuse somebody of something they didn't do."
 
-It connects to the [*CHEW ON THIS*](/songs/chew-on-this/) lineage of internet anxiety, and sets up [*Sunlight*](/songs/sunlight/) as the album's attempted answer.
+The bass part went on [at the very end](/love-music-more/episodes/shuffling-the-creative-deck/).
 
 Also on [Catalog](/catalog/) as a 2023 single.
 

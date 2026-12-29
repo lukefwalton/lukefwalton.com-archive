@@ -1,7 +1,7 @@
 ---
 title: "Take a Breath - Live"
 
-meaning: "Live from the Void: live cut of Take a Breath."
+meaning: "Scoobert Doobert plays Take a Breath in Live from the Void, a virtual concert directed by Max Horwich."
 
 year: 2022
 release: "Live from the Void"
@@ -19,8 +19,8 @@ isrcSource: spotify
 draft: false
 ---
 
-Live version of [*Take a Breath*](/songs/take-a-breath/) on [*Live from the Void*](/albums/live-from-the-void/), eight live recordings (2021 release group; streaming dated 2022). Pre-*Little Hug* single; [Where the Music Meets](https://www.wherethemusicmeets.com/2020/11/06/scoobert-doobert-take-a-breath/) coverage.
+Live version of [*Take a Breath*](/songs/take-a-breath/) on [*Live from the Void*](/albums/live-from-the-void/), eight live recordings (2021 release group; streaming dated 2022). The studio version came out as a single before *Little Hug*, and [Where the Music Meets](https://www.wherethemusicmeets.com/2020/11/06/scoobert-doobert-take-a-breath/) covered it.
 
-Luke Francis Walton wrote, performed, and mixed the studio original. No separate lyric annotation on this page.
+Luke Francis Walton wrote, performed, and mixed the studio original. The live version has [its own video](https://www.youtube.com/watch?v=mKODjwOHgO4).
 
 ---

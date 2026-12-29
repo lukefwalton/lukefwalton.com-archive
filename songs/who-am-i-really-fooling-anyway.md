@@ -1,7 +1,7 @@
 ---
 title: "Who Am I Really Fooling Anyway"
 
-meaning: "Imposter syndrome as a pep talk: let go, lighten up, and admit the recurring dream where you're short two credits on the degree."
+meaning: "Imposter syndrome, including the recurring dream where you get the job and then they find out you were two credits short of the degree."
 
 year: 2022
 release: "KŌAN"
@@ -114,13 +114,11 @@ lyrics: |
 draft: false
 ---
 
-Track fifteen on [*KŌAN*](/albums/koan/), **KŌAN C** (June 30, 2022), after [*No Worries, Yes Worries*](/songs/no-worries-yes-worries/). Luke solo; [YouTube](https://www.youtube.com/watch?v=nh-pjqaxgjI) video.
+Track fifteen on [*KŌAN*](/albums/koan/), **KŌAN C** (June 30, 2022), after [*No Worries, Yes Worries*](/songs/no-worries-yes-worries/). Luke solo; [YouTube](https://www.youtube.com/watch?v=nh-pjqaxgjI) video. His note on [Bandcamp](https://scoobertdoobert.bandcamp.com/track/who-am-i-really-fooling-anyway): “This is a song about imposter syndrome. You have value and so do I.”
 
-Imposter syndrome dressed up as a pep talk. The self-help imperatives stack up (*lighten up*, *go deal with it*, *laugh it up*), and the title hook deflates all of them. Underneath is the exit fantasy: *how freeing it would be to quit right here*.
+The pep talk in the chorus can't agree with itself. It says *Let go of it*, then *Go deal with it*, then *No time for it*. The rock star daydream makes it as far as the Grammys: *But then my laptop crashes and there's no autotune to save me*.
 
-The anxiety gets specific in the recurring-dream verse: you graduate, get the job, and they find out you were *short two credits* and never earned the degree. The ambitions crash the same way, the dream undone by the machine it depends on (*my laptop crashes and there's no autotune to save me*).
-
-Same KŌAN C identity question as [*What Makes You You*](/songs/what-makes-you-you/) and [無門関](/songs/mumonkan/): if you're faking it, who's the you underneath? [The Bent Stick](/writing/the-bent-stick/) takes the other side, on standing behind what you can't prove.
+On [Love Music More](/love-music-more/episodes/koan-lp-overview-and-think-about-it-track-production-commentary-scoobert-doobert/#transcript-1218) in June 2022, Luke called KŌAN C "the dip of the narrative of the record." Cover artist [Grizzard Graphics](/with/grizzard-graphics/) had a name for this stretch, "Scoob's emo phase," and people online were reaching out to ask, "are you okay?"
 
 **Spotify editorial:** [@beformer confirmed Indie Pop](https://www.instagram.com/p/Cd1Q6u-v1hF/) (May 21, 2022) and [Bedroom Pop](https://www.instagram.com/p/Ce1qzrVPiys/) (June 15, 2022). A Spotify for Artists email the same afternoon as the Indie Pop post (1:20 p.m.) lists 1,695,153 followers. See [Catalog: official playlists](/catalog/#spotify-editorial). [91X Loudspeaker](https://www.91x.com/91x/loudspeaker-playlist-7-10-22/) played it in the 7 p.m. block on July 10, 2022, posted July 13.
 

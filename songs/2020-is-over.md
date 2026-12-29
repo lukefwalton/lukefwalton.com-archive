@@ -1,7 +1,7 @@
 ---
 title: "2020 Is Over"
 
-meaning: "December 2020 exhale: bad days still ahead, but the horizon brightens because the year is finally done: ape on a rock, no soma holiday, eating crow with egg and ham, turn up."
+meaning: "There are still bad days ahead, but 2020’s over, so turn up."
 
 year: 2020
 release: "2020 Is Over"
@@ -66,11 +66,11 @@ lyrics: |
 draft: false
 ---
 
-Standalone single (**December 1, 2020**), not on [*Masks and Monsters*](/albums/masks-and-monsters/) (August 2020) but the same pandemic season. On **October 5, 2026**, Spotify showed **15,217** plays, **3:05**. The count moves. A live version appears on *Live from the Void* (2021). Distinct from MMM's track four, [*When It's Over*](/songs/when-its-over/): different song, same year-end neighborhood.
+Standalone single (**December 1, 2020**), not on [*Masks and Monsters*](/albums/masks-and-monsters/) (August 2020) but the same pandemic season. On **October 5, 2026**, Spotify showed **15,217** plays, **3:05**. The count moves. A live version appears on *Live from the Void* (2021). A different song from MMM's track four, [*When It's Over*](/songs/when-its-over/).
 
-The chorus is blunt catharsis. It admits *bad days are ahead* without pretending the future is easy, and still calls 2020 done. *Turn up* is a command to yourself.
+The drumming is sampled from Nate Smith, who put out solo drum recordings for anyone to use royalty-free. On [Love Music More](/love-music-more/episodes/functional-biomechanics-in-musical-performance/#transcript-125), Luke called this song his “most notable use” of them.
 
-Underneath runs a survival inventory: an ape clutching at a rock, *I'll never soma holiday* (no chemical escape, stay awake to it), and the joke at its darkest, *I eat my crow with egg and ham*. Breakfast plated on top of humble pie. Less resolution, more momentum.
+“YouTube decided to cancel the 2020 YouTube Rewind. So I decided to make my own,” he wrote on [Bandcamp](https://scoobertdoobert.bandcamp.com/track/2020-is-over).
 
 See also: [Catalog](/catalog/).
 

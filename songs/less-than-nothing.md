@@ -1,7 +1,7 @@
 ---
 title: "Less than Nothing"
 
-meaning: "KŌAN B breath koan: where does a breath come from: viruses alive yes and no, sleepwalking through stillness, hope you find less than nothing outta this song."
+meaning: "He hasn't breathed normally for about a week, and he hopes you find less than nothing outta this song."
 
 year: 2022
 release: "KŌAN"
@@ -71,10 +71,10 @@ draft: false
 
 ---
 
-Track ten on [*KŌAN*](/albums/koan/), **KŌAN B** (May 29, 2022), after instrumental *Jolly Roger Bay (64)*. Luke solo. The title is an anti-deliverable: *I hope that you find less than nothing outta this song,* not zero but less than nothing, the payoff withheld on purpose, the same move as the EP note *a koan is and isn't a paradox* ([*KŌAN* essay](/albums/koan/)).
+Track ten on [*KŌAN*](/albums/koan/), **KŌAN B** (May 29, 2022), after instrumental *Jolly Roger Bay (64)*. Luke solo.
 
-The hook treats breath as a dumb question (*where does a breath come from? well, that question is a little dumb*) and answers with dialogue rather than anatomy. Verse one makes the sick body the paradox: *I haven't breathed normally for about a week, are viruses alive? Well, yes and no, a koan right inside of me.* Same *yes and no* as Schrödinger on [*Think About It*](/songs/think-about-it/), but internal and respiratory. The rest is a self-portrait of motion addiction (*comfortable with a fear of sitting still*) and contradiction, capped by *I'm the model of a modern man, man,* a [Gilbert-and-Sullivan](https://en.wikipedia.org/wiki/Major-General's_Song) echo turned burnout diary: the modern man as someone who drowns in the shallows.
+*Are viruses alive? / Well, yes and no / A koan right inside of me.* The Bandcamp note on KŌAN A says a koan “is and isn't a paradox.”
 
-It returns to the breath hook with no answer, only *less than nothing*. Pairs with [*More to Lose*](/songs/more-to-lose/) and [無門関](/songs/mumonkan/): can't solve it, only sing it.
+*I'm the model of a modern man, man* is a [Gilbert-and-Sullivan](https://en.wikipedia.org/wiki/Major-General's_Song) echo.
 
 ---

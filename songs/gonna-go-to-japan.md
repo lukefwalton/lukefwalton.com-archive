@@ -1,7 +1,7 @@
 ---
 title: "Gonna Go to Japan"
 
-meaning: "Pre-flight Japan fantasy on Moonlight Beach: Shinkansen ramen, capybara onsen, Mount Fuji: 日本に行きたい until けど今できない."
+meaning: "A simple, goofy song about loving his trips to Japan. In his head he's already on the plane, then he switches to Japanese and admits he can't go right now."
 
 year: 2023
 release: "Moonlight Beach"
@@ -112,13 +112,13 @@ press:
     desc: "Catalog record: GONNA GO TO JAPAN · Scoobert Doobert · title ID #38775 · 03:05. Broadcast date unconfirmed from the accessible search result."
 ---
 
-Track eight on [*Moonlight Beach*](/albums/moonlight-beach/): the Japan song on a California place-record. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. [*KŌAN*](/albums/koan/) came first (Japanese lyrics, Zen paradox, spatial sound); this one keeps the longing alive while Encinitas is still home base.
+Track eight on [*Moonlight Beach*](/albums/moonlight-beach/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. [*KŌAN*](/albums/koan/) came first (Japanese lyrics, Zen paradox, spatial sound).
 
-It's a whole trip taken entirely in the imagination: pre-flight jitters that lose to butterflies, a maximalist tourist itinerary of Shinkansen and 7-Eleven ramen, capybara onsen, a Miyazaki mountain hike, beer in the Sapporo snow. The chorus stacks *gonna go to Japan* until belief almost feels like booking. Then the brake: after the Japanese builds (*日本に行きたい*, I want to go to Japan), the last line lands, *けど今できない*, **but I can't right now**. The whole song is future tense, and that's the honest crack in it.
+The second verse ends in Japanese: *日本に行きたい*, I want to go to Japan, and then *けど今できない*, **but I can't right now**. Luke told [Rock Da Fuq Out](https://www.rockdafuqout.com/post/scoobert-doobert-new-album-being-diy-and-thoughts-on-the-san-diego-scene-interview) it's a favorite “because it's a simple, goofy song about loving my Japan trips.”
 
 A Spotify for Artists email on **August 25, 2023** (4:30 p.m.) added it to **Feel Good** (277,942 followers).
 
-[*I*](/albums/i/) was recorded partly on the Tōkaidō, San'yō, and Tōhoku Shinkansen. On *Moonlight Beach* Japan is still the horizon. See also [*MÖB*](/albums/mob/) and the Möbius tag on the closer.
+[*I*](/albums/i/) was recorded partly on the Tōkaidō, San'yō, and Tōhoku Shinkansen.
 
 **Before the Shinkansen sessions:** Luke's first night in Japan, landing on his birthday, ended in a four-hour Kanda jam (20+ songs with local musicians). [Instagram TV archive](https://www.instagram.com/tv/CDZttU3lGrU/).
 

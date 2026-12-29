@@ -1,7 +1,7 @@
 ---
 title: "easy to love - Scoobert Doobert Remix"
 
-meaning: "Scoobert remix for Okudaxij: Japan-side remix credit in the post-WINK TOGETHER era."
+meaning: "Scoobert Doobert remix of easy to love by Okudaxij (Eric Radloff), released as a single on Beformer in 2022."
 
 year: 2022
 release: "easy to love (Scoobert Doobert Remix)"
@@ -24,7 +24,7 @@ isrcSource: spotify
 draft: false
 ---
 
-Scoobert Doobert remix of **Okudaxij**’s **“easy to love.”** Okudaxij is **Eric Radloff**. [Spotify](https://open.spotify.com/album/3ghMkf2NsactU8ZIzbjsjH) lists the 2022 single at **2:47**, credited to Okudaxij and Scoobert Doobert, © 2022 Beformer, ℗ 2022 Beformer. On **October 5, 2026** that page showed **4,686** plays ([screenshot](/evidence/okudaxij-easy-to-love-scoobert-remix-spotify-2026-10-05.png)). Standalone remix single. Scoobert's other Japan remix and production credits: [*Miracle (Scoobert Doobert Remix)*](/songs/miracle-scoobert-doobert-remix/) and the later CHAI work.
+Scoobert Doobert remix of **Okudaxij**’s **“easy to love.”** Okudaxij is **Eric Radloff**. [Spotify](https://open.spotify.com/album/3ghMkf2NsactU8ZIzbjsjH) lists the 2022 single at **2:47**, credited to Okudaxij and Scoobert Doobert, © 2022 Beformer, ℗ 2022 Beformer. On **October 5, 2026** that page showed **4,686** plays ([screenshot](/evidence/okudaxij-easy-to-love-scoobert-remix-spotify-2026-10-05.png)). Standalone remix single. Scoobert also remixed CHAI's [*Miracle*](/songs/miracle-scoobert-doobert-remix/) in 2022.
 
 Credit and streaming page only.
 

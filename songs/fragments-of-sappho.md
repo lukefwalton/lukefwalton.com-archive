@@ -1,7 +1,7 @@
 ---
 title: "Fragments of Sappho"
 
-meaning: "Bandcamp-only $WAMI$ interlude (~1:12): Sappho-title collage bed between I Want Yu Yu and the Sessions satire, not on the Spotify album."
+meaning: "A little over a minute long and named for the scraps of Sappho’s poetry that survive. It’s only on the Bandcamp version of $WAMI$."
 
 year: 2018
 release: "$WAMI$"
@@ -17,7 +17,7 @@ themes: ["Sappho", "WAMI", "2018"]
 draft: false
 ---
 
-Track seven on the [Bandcamp *$WAMI$ (LP)*](/albums/wami/) (**May 9, 2018**, ~**1:12**). Sits between [*I Want Yu Yu (feat. Babidi)*](/songs/i-want-yu-yu-feat-babidi/) and [*Jeff Sessions (Good People Don't Smoke Marijuana)*](/songs/jeff-sessions-good-people-dont-smoke-marijuana-feat-beauregard-the-third/). The title points at [Sappho](https://en.wikipedia.org/wiki/Sappho)'s surviving fragments: leftover lines as the concept, collage LP as the form.
+Track seven on the [Bandcamp *$WAMI$ (LP)*](/albums/wami/) (**May 9, 2018**, ~**1:12**). Sits between [*I Want Yu Yu (feat. Babidi)*](/songs/i-want-yu-yu-feat-babidi/) and [*Jeff Sessions (Good People Don't Smoke Marijuana)*](/songs/jeff-sessions-good-people-dont-smoke-marijuana-feat-beauregard-the-third/). The title points at [Sappho](https://en.wikipedia.org/wiki/Sappho)'s surviving fragments.
 
 **Bandcamp-only.** Spotify's *$WAMI$* drops this slot and puts [*Essence of You*](/songs/essence-of-you/) in the mid-album instrumental lane instead. Venue split on the [album page](/albums/wami/).
 

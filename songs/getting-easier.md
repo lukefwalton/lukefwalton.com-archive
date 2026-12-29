@@ -1,7 +1,7 @@
 ---
 title: "Getting Easier"
 
-meaning: "Imagining fatherhood before it exists: plant-parent trial run, drowned cactus, California fire and drought: wanting someone happy and a little lazy on the clouds until ready gets easier."
+meaning: "A song of love and hope about trying to conceive of being a father."
 
 year: 2023
 release: "MÖB"
@@ -80,8 +80,10 @@ Track ten on [*MÖB*](/albums/mob/), penultimate before [*All I Need*](/songs/al
 
 An instrumental of this song ran in **rhode** social and ads, one of two Scoobert Doobert instrumentals in that placement with [*Chasing the Sunset*](/songs/chasing-the-sunset/). See [Catalog: brand and social sync](/catalog/#brand-sync) · [Press: Sync & placements](/press/music/#sync).
 
-The fantasy starts small and honest. *Maybe you and I become plant parents*, then *I killed our tiny cactus*, overwatered, *drowning in doubt*: parenting anxiety scaled to something you can kill on a windowsill. Verse two widens to the state, Yosemite green again while older trees turn to ash, and to a crack in the relationship (*I hate it when you say that*), before the bridge asks the real question under the fire and waterfall: *will I ever be ready*.
+The trial run is a houseplant: *maybe you and I become plant parents*, and then the cactus drowns. Outside, California burns and Yosemite turns green again. In parentheses, under the fire and the waterfall: *will I ever be ready*.
 
-The chorus is the answer he can give now: *I want you to be happy and a little lazy drifting on the clouds*. Not a kid yet, a wish. *Nothing is ever easy*, but the title lands twice: *it's getting easier to me*. This is *MÖB* trying on adulthood without pretending it's arrived.
+*I want you to be happy and a little lazy drifting on the clouds.* *Nothing is ever easy*, and by the last line it's *getting easier*.
+
+Talking with Patrick Hart on [Love Music More](/love-music-more/episodes/patrick-hart/#transcript-2699) in July 2023, Luke said he had married fairly recently and people were asking about kids. The song idea carried this one, and the arrangement only had to support it. He told [Rock Da Fuq Out](https://www.rockdafuqout.com/post/scoobert-doobert-new-album-being-diy-and-thoughts-on-the-san-diego-scene-interview) it was a favorite “because it's a love song in a unique way.”
 
 ---

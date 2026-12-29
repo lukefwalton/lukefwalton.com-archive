@@ -1,7 +1,7 @@
 ---
 title: "echo boom"
 
-meaning: "Applied Communications: later single on greatest applied communications music (Max Wood). Same project as the Midlife Crisis EP Luke mixed."
+meaning: "A 2025 track by Applied Communications (Max Wood), from greatest applied communications music. Luke Francis Walton mixed it."
 
 year: 2025
 release: "greatest applied communications music"

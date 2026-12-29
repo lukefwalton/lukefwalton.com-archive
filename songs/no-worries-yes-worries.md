@@ -1,7 +1,7 @@
 ---
 title: "No Worries, Yes Worries"
 
-meaning: "KŌAN C title-track flip: Genie with Monkey's Paw, no worries yes worries no meaning: live forever? frozen-over hell; same boss/office dread as quit-your-job."
+meaning: "Living forever is all he thinks about, until he really thinks about it. It sounds boring enough to be hell."
 
 year: 2022
 release: "KŌAN"
@@ -133,8 +133,8 @@ press:
 
 Track fourteen on [*KŌAN*](/albums/koan/), **KŌAN C** (June 30, 2022), immediately after instrumental **Intro** (track thirteen). Luke solo. *KŌAN* was built for headphones, with spatial and binaural work across the EP chapters; **Intro** is binaural, then this song lands. [@beformer confirmed Indie Brandneu](https://www.instagram.com/p/CffVLt-Jht_/) the day after **KŌAN C** dropped (July 1, 2022; next to Broken Bells) and [Today's Indie Rock](https://www.instagram.com/p/CfiDPxwFONB/) the next day. Spotify for Artists emails match those days: Indie Brandneu at 1:19 p.m. (121,659 followers) and Today's Indie Rock at 2:19 p.m. (836,293 followers). [Nagamag](https://www.nagamag.com/the-latest/scoobert-doobert-no-worries-yes-worries) confirms both playlist adds. See [Catalog: official playlists](/catalog/#spotify-editorial).
 
-The title flips [*Don't Worry*](/songs/dont-worry/) on [*Big Hug*](/albums/big-hug/): not *don't worry* but *no worries / yes worries* at once, with *no meaning* and *I'm running* alongside. Verse one is mortality at a party, a *shadow on my birthday* and *thinking about the permanent,* then a bad bargain: a *good deal on a Genie, came with a [Monkey's Paw](https://en.wikipedia.org/wiki/The_Monkey%27s_Paw) thrown in,* every wish inverting. The immortality verse cuts off before naming hell, interrupted by an office verse that mirrors [*a song to quit your job to*](/songs/a-song-to-quit-your-job-to/): *boss wants us in the office, who am I to question,* management as a shared delusion of agency that distracts *from how little we're in control.*
+*I got a good deal on a Genie / Came with a [Monkey's Paw](https://en.wikipedia.org/wiki/The_Monkey%27s_Paw) / Thrown in*
 
-When forever comes back it finally names the destination, *probably more like hell, a frozen-over hell,* Dante's ice or just stuck forever bored, dissolving into *oh wha ha ha ha ho,* laughter as the only exit from the koan. Same wellness-command satire as [*High Society*](/songs/high-society/) and [*Think About It*](/songs/think-about-it/), and part of the KŌAN C cluster with [*Who Am I Really Fooling Anyway*](/songs/who-am-i-really-fooling-anyway/) and [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/).
+The first time he gets to what forever is *probably more like*, the line stops short and he goes back to his day job. The second time he says it: *Hell*.
 
 ---

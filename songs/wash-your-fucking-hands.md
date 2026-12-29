@@ -1,7 +1,7 @@
 ---
 title: "Wash Your Fucking Hands"
 
-meaning: "CDC hand-washing PSA as song: the refrain runs exactly twenty seconds: functional pandemic gag on Masks and Monsters."
+meaning: "A hand-washing PSA with a refrain that runs exactly twenty seconds, so you can sing it at the sink."
 
 year: 2020
 release: "Masks and Monsters"
@@ -32,10 +32,8 @@ draft: false
 
 ---
 
-Track seven on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, North Park lockdown, August 2020. A one-joke interstitial after the emotional run of tracks one through six, in the same [memetic production](/albums/masks-and-monsters/) register the [Critical Meme Reader](/publications/masks-monsters-and-memes/) later named on this LP.
+Track seven on [*Masks and Monsters*](/albums/masks-and-monsters/): Luke solo, North Park lockdown, August 2020. [*A Good Life*](/songs/a-good-life/) comes before it and [*Flip Flop Phil*](/songs/flip-flop-phil/) after. The [Critical Meme Reader](/publications/masks-monsters-and-memes/) later treated the LP as memetic production.
 
-The lyrics are just the March 2020 public-health script, [CDC guidance](https://www.cdc.gov/clean-hands/about/index.html) to scrub for at least twenty seconds, turned into a chorus. The catch: the refrain runs exactly twenty seconds, so the song is a timer you can sing in the sink. Comedy that also works as instruction, same spirit as the album's cartoon shell carrying real COVID weight.
-
-Sits between [*A Good Life*](/songs/a-good-life/) and the back-half absurdity, a palate cleanser between love-song denial and the rest of the monster tracklist. Pairs with [*Creature Comfort*](/songs/creature-comfort/) as another early-pandemic hygiene beat on the same record.
+The lyrics are the March 2020 public-health script, [CDC guidance](https://www.cdc.gov/clean-hands/about/index.html) to scrub for at least twenty seconds, turned into a chorus. The refrain runs exactly twenty seconds, so the song is a timer.
 
 ---

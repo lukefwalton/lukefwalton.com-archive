@@ -1,7 +1,7 @@
 ---
 title: "Wavy"
 
-meaning: "Post-Big Hug summer single feat. Celeste Krishna: IPA, heated jacuzzi, local summer: wavy on the beach, sweet spot when you tryna catch a wave."
+meaning: "Local summer is starting, friends are back home for the weekend, and everybody’s feeling wavy. Featuring Celeste Krishna."
 
 year: 2021
 release: "Wavy"
@@ -78,10 +78,10 @@ lyrics: |
 draft: false
 ---
 
-Standalone single (**October 22, 2021**), **feat. [Celeste Krishna](https://celestekrishna.com/)** (Alabama-bred, Brooklyn-based singer-songwriter). On **October 5, 2026**, Spotify showed **20,712** plays, **2:14**. The count moves. Luke Francis Walton wrote, performed, and mixed; Riley Knapp mastered. It landed two weeks after [*Big Hug*](/albums/big-hug/) (**October 8, 2021**), the same post-pandemic re-entry summer as the LP but in standalone beach-pop with a guest voice.
+Standalone single (**October 22, 2021**), **feat. [Celeste Krishna](https://celestekrishna.com/)** (Alabama-bred, Brooklyn-based singer-songwriter). On **October 5, 2026**, Spotify showed **20,712** plays, **2:14**. The count moves. Luke Francis Walton wrote, performed, and mixed; Riley Knapp mastered. It landed two weeks after [*Big Hug*](/albums/big-hug/) (**October 8, 2021**), where [*Kick It in Nirvana*](/songs/kick-it-in-nirvana/) was already *Getting wavy with that good grass*.
 
-The first verse is a local-paradise checklist, an IPA, a heated jacuzzi, friends home for the weekend, a San Diego *local summer* breaking through June gloom. The chorus reuses the *wavy* vocabulary of [*Kick It in Nirvana*](/songs/kick-it-in-nirvana/) (*getting wavy with that good grass*) on *Big Hug*, here sober and sunlit. The cartoon-beach verse stacks absurd images, *swinging in a coconut* to the beat of a *dophin jump* (the typo is preserved from DistroKid).
+The *dophin* typo in the lyric is preserved from DistroKid.
 
-The bridge is surf philosophy: *when you tryna catch a wave / you gonna have to find the sweet spot*, repeated with *gotta learn what you forgot*, skill as memory and the relationship as wave-riding. Beach-pop two years before [*Moonlight Beach*](/albums/moonlight-beach/) (2023) and [*Feels So Good*](/songs/feels-so-good/), and the opposite season from the [*Little Hug*](/albums/little-hug/) lockdown.
+See also: [*Little Hug*](/albums/little-hug/) · [*Moonlight Beach*](/albums/moonlight-beach/) (2023) · [*Feels So Good*](/songs/feels-so-good/).
 
 ---

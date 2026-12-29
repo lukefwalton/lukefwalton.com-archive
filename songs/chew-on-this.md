@@ -1,7 +1,7 @@
 ---
 title: "CHEW ON THIS"
 
-meaning: "Big-data gnaw: sunset hope clouded over, robot output fed to the monster you helped build: chew on this, don't choke. July 2024 single, also sequenced on US."
+meaning: "The internet used to feel like paddling out together to surf. Now big data eats everything you make, so chew on this, and don’t choke."
 
 year: 2024
 release: "CHEW ON THIS"
@@ -88,10 +88,7 @@ draft: false
 
 Standalone single (**July 26, 2024** · Beformer), also on the [indiemono](/music/indiemono/) [*GOLDEN BAY* compilation](https://music.apple.com/us/album/chew-on-this/1759489046?i=1759489048). Sequenced on [*US*](/albums/us/), the LP scheduled for **January 2027**. This page covers the **single**. On **October 5, 2026**, Spotify showed **97,092** plays, **2:35**. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
 
-It opens in the same sunset language as [*chasing the sunset*](/songs/chasing-the-sunset/), then the mood curdles: *what if it gets cloudy*, *ain't no money for dreamers*. Hope as something you chase until the weather wins. The chorus sharpens internet dread into body horror, **big data** feeding on the output of your soul: *don't take another bite / swallow me whole*.
-
-Verse two asks when the internet started to suck. We used to paddle out and surf like an adventure; now you need to escape *the monster we made*. The title hook is both taunt and warning: *chew on this, don't choke*.
-
+The first line, *I'm chasing a sunset*, turns up again in [*chasing the sunset*](/songs/chasing-the-sunset/), released two weeks later.
 A Spotify for Artists email on **July 27, 2024** (10:12 a.m.) added it to **Indie Brandneu** (168,046 followers). See also: [*Stories*](/songs/stories/) · [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/) · [Catalog](/catalog/).
 
 ---

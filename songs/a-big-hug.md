@@ -1,7 +1,7 @@
 ---
 title: "A Big Hug"
 
-meaning: "Big Hug closer, Luke solo: no one here gets out alive, and that's okay: flawed and beautiful, a big hug is all we need."
+meaning: "None of us gets out of here alive, and that's okay. We're only human, and a big hug is all I need."
 
 year: 2021
 release: "Big Hug"
@@ -68,8 +68,10 @@ draft: false
 
 Title track of [*Big Hug*](/albums/big-hug/), Luke solo, no co-writes. DistroKid and Apple list it as **A Big Hug**; the album tracklist may show *Big Hug*, same song. The **June Lake water recording** belongs to [*A Little Hug*](/songs/a-little-hug/) on the earlier EP. This is the LP closer.
 
-For a uke song it's quietly philosophical without announcing it. The first verse runs epistemology through bandwidth limits, other minds reduced to *480p vision* and *the infinite simplified and alien*, too much to take in and not enough to trust. The second verse asks the big ones plainly, *what are we really? Are we the only consciousness we've got?*, the same cosmic loneliness as [*Derrida Makes a Différance*](/songs/derrida-makes-a-differance/) and [*What Makes You You*](/songs/what-makes-you-you/), but landing on warmth instead of nihilism.
+*No one here gets out alive* is a Doors echo.
 
-The chorus borrows a mortal refrain (*no one here gets out alive*, a Doors echo) and answers it: *a big hug is all I need... we are only human, flawed and beautiful.* The outro lets it rest, *and that's okay, it's the only way for us to get a big hug.* Finite life as the precondition for tenderness. [*A Little Hug*](/songs/a-little-hug/) came first, on the EP; this is the full hug. On the LP strangers can enter ([*I'm an Idiot*](/songs/im-an-idiot/), SDMA era), collaborators appear ([*Hold Up*](/songs/hold-up/), [*All in the Feeling*](/songs/all-in-the-feeling/)), and the record closes here on mortality and warmth. The next record is [*KŌAN*](/albums/koan/).
+Luke told [Mundane Magazine](https://mundanemag.com/scoobert-doobert-releases-full-length-big-hug-on-beformer-records/) about the album: “We’re little apes on a little rock in a sea of nothingness, in the midst of a moment that crystallizes and highlights our impermanence and futility. But dude, we have each other. And after all, life’s all a lot better when we get a big hug.”
+
+[*A Little Hug*](/songs/a-little-hug/) came first, on the EP. The next record is [*KŌAN*](/albums/koan/).
 
 ---

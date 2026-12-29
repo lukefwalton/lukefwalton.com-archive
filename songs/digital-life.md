@@ -1,7 +1,7 @@
 ---
 title: "Digital Life"
 
-meaning: "Exist Elsewhere, track 2 on Live on Isle of Wight Radio. Aaron Dowler on bass. The master is free on this page."
+meaning: "Exist Elsewhere recorded Digital Life live for Isle of Wight Radio in 2012 and also played it at Macworld/iWorld in 2013. Aaron Dowler plays bass here, and the master is free on this page."
 
 year: 2012
 release: "Live on Isle of Wight Radio"

@@ -1,7 +1,7 @@
 ---
 title: "Tom Bombadil's Song (Halloween Special, Pt. 2)"
 
-meaning: "2018 Halloween mantra: Tolkien Tom Bombadil: the whole lyric is I'm Tom Bombadil, repeated ~10 times (~1:02)."
+meaning: "Tom Bombadil introduces himself ten times in about a minute. Happy Halloween."
 
 year: 2018
 releaseType: "single"
@@ -32,9 +32,9 @@ draft: false
 
 ---
 
-Standalone **2018** cut (**~1:02**, SoundExchange). **Halloween Special, Pt. 2** in the title: Tolkien's *Old Tom Bombadil* reduced to a trick-or-treat mantra in the pre-[*$WAMI$*](/albums/wami/) scatter, same lab-notebook era as [*Finding $D*](/albums/finding-d-remastered/) remaster activity.
+Standalone **2018** cut (**~1:02**, SoundExchange). It is from the same year as [*$WAMI$*](/albums/wami/) and the [*Finding $D*](/albums/finding-d-remastered/) remaster. Tom Bombadil is Tolkien's. The title calls this **Halloween Special, Pt. 2**, and Pt. 1 is not on this site.
 
-There is no plot. The lyric is *I'm Tom Bombadil* on loop (~10 passes), same insistence grammar as later [*Shrimp Burrito*](/songs/shrimp-burrito/) (*it's time to eat a shrimp burrito* until true). Pt. 1 is not indexed on this site; only this SoundExchange single surfaced.
+[*Shrimp Burrito*](/songs/shrimp-burrito/) later got nearly as far on *it's time to eat a shrimp burrito*.
 
 See [Catalog](/catalog/) · [*$WAMI$*](/albums/wami/)
 

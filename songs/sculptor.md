@@ -1,7 +1,7 @@
 ---
 title: "Sculptor"
 
-meaning: "FEiN Little Homes cosmetic-surgery satire: age of the surgeon, staple me baby, any price to be young again: fear of aging and dying."
+meaning: "A love song with staples and needles in it, from someone who would pay any price to be young again."
 
 year: 2016
 release: "Little Homes"
@@ -93,10 +93,8 @@ Track two on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), af
 
 [The Listen Local Show](https://soundcloud.com/listenlocalradio/the-listen-local-show-3-10-16) (Listen Local Radio, San Diego, with Cathryn Beeks) opened with *Sculptor* on **March 10, 2016**. The week's bill lists FEiN first.
 
-It is the body-as-project song, the one little home you carry around with you.
+The surgery comes with pet names: *Staple me baby, / Yeah staple me good.* By the second verse the *age of the surgeon* is the age of the sculptor, and the singer promises *I'll love mah body, / When you say that I should.*
 
-The trick is how it makes the knife sound like a lover. *Staple me baby, yeah staple me good / make me so pretty like you promised you would*: consent to mutilation phrased as romance. By the second verse the surgeon has become the *sculptor* of the title and asks for a little more blood; the patient agrees to *look thin / how you wish I had been*, accepting someone else's fantasy as her own face. Self-love arrives only on permission: *I'll love mah body when you say that I should.*
-
-Underneath the dark comedy is a plain fear, *all my life I've had a fear of dying, aging and dying*, and the chorus keeps answering it with the same purchase: *any price to be young again.* The song never lets her off that hook. It leads into [*Girl You Can't Hide It*](/songs/girl-you-cant-hide-it/). BMI called it "haunting and intense."
+The chorus is plainer: *all my life I've had a fear of dying.* The song leads into [*Girl You Can't Hide It*](/songs/girl-you-cant-hide-it/). BMI called it "haunting and intense."
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "All in the Feeling"
 
-meaning: "Big Hug funk sermon: Malik LovesYall in the room, Moses jokes and beast mode: knowledge wants a pill but it's all in the feeling, chains turned to gold, Rosetta Stone peace that still feels wrong."
+meaning: "A funk song with Malik LovesYall about people who were hunted, lied to and torn down, and who rebuilt anyway. It's all in the feeling."
 
 year: 2021
 release: "Big Hug"
@@ -133,8 +133,6 @@ draft: false
 
 ---
 
-Track fourteen on [*Big Hug*](/albums/big-hug/), co-written and performed with **Malik LovesYall**, the same collaborator as [*Kick It in Nirvana*](/songs/kick-it-in-nirvana/). It opens as party-as-survival, *everybody breathe* and a fake Moses with *no fro*, then turns into a time-jump pep talk: hunted, then *turn into a beast, gnashing teeth on thine*, *living so divine*. The pre-chorus is a bar fight of self-belief, *if you know that you the shit then real legit and rip the lie*, and the title chorus stacks *it's all in the feeling* until the word itself wears down to *all in the feel*. Body over argument.
-
-Verse two flips it: *knowledge tend to make you want a pill*, overthinking against being underwhelmed, *tear us down yet we rebuild*. The bridge turns alchemical, *chains are turned to gold*, *my help your sister Rosetta Stone, speak peace most calm but it's feeling wrong*, translation that never quite resolves. Same *Big Hug* question as [*I See the Moment*](/songs/i-see-the-moment/), belief after collapse, but reached through groove and confidence instead of media dread. Bass-central LP energy, the sound Luke described in press for this era.
+Track fourteen on [*Big Hug*](/albums/big-hug/), co-written and performed with **Malik LovesYall**, the same collaborator as [*Kick It in Nirvana*](/songs/kick-it-in-nirvana/).
 
 ---

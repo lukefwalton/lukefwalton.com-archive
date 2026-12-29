@@ -1,7 +1,7 @@
 ---
 title: "San Diego Super Chargers Theme"
 
-meaning: "A 2:25 remix of the San Diego Chargers song, November 3, 2020. A 15-minute Beats and Brews episode uses the remix and is not a second play count."
+meaning: "A 2:25 remix of the San Diego Chargers song, November 3, 2020. It also plays in the first Beats and Brews episode, a homebrew video from the same day."
 
 year: 2020
 releaseType: "single"

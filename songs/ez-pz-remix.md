@@ -1,7 +1,7 @@
 ---
 title: "ez pz - Remix"
 
-meaning: "Scoobert's own remix of ez pz: self-remix on the I-era single, same lazy-day song, different pass."
+meaning: "Scoobert Doobert remixes his own ez pz. It came out on the 2024 single with the album version."
 
 year: 2024
 release: "ez pz"

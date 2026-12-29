@@ -1,7 +1,7 @@
 ---
 title: "Fear"
 
-meaning: "FEiN 2017: cutting into friends, golden door disgust: not afraid of you, terrified of your friends; fear is all I understand."
+meaning: "Someone reaches the golden door, gets looks of disgust, and admits that fear is all they understand."
 
 year: 2017
 release: "Fear"
@@ -91,8 +91,6 @@ draft: false
 
 **FEiN** single (**2017**, ℗ Tiny Giant), co-written by **Luke Francis Walton** and **Brandon Michael Woodward**. On **October 5, 2026**, Spotify showed **48,096** plays, **3:09**. The count moves. Mixed and mastered by **[Frank Rosato](/with/frank-rosato/)**. Post-*Little Homes* 2017 cluster with [*LOVED*](/songs/loved/), [*It's Alright*](/songs/its-alright/), [*P.A.R.T.S.*](/songs/p-a-r-t-s/), and [*All Mine*](/songs/all-mine/).
 
-The hook is a paradox: *I'm not afraid of you / I'm terrified of your friends*. Not the person, the network. Fear is the only fluency anyone has left here (*fear is all I understand*, stacked to a mantra), and the stretched *cle-ea-ea-ea* never resolves into a word.
-
-The second verse pulls the title into immigration myth: *put my hand on the golden door / native looks of disgust*, the Statue of Liberty tableau turned hostile, the body pulled taut to expel it. Same register as [*American Man*](/songs/american-man/) and [*LOVED*](/songs/loved/), except here fear itself is the American product being sold back to you. It pairs with later [*Liminal*](/songs/liminal/) (*fear is not enough*) and [*Stupid Forever*](/songs/stupid-forever/).
+The *golden door* is also the last image in Emma Lazarus's Statue of Liberty poem, “The New Colossus.” Here a hand on it gets *native looks of disgust*. The stretched *cle-ea-ea-ea* in the chorus never resolves into a word.
 
 ---

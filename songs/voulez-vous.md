@@ -1,7 +1,7 @@
 ---
 title: "Voulez-Vous"
 
-meaning: "I Don't Speak French × Scoobert Doobert: ABBA cover on Indieshake (Aug 2023); NMF, Indie Covers, Apple NMD."
+meaning: "I Don't Speak French and Scoobert Doobert cover ABBA's “Voulez-Vous.” Indieshake released it in August 2023."
 
 year: 2023
 releaseType: "single"

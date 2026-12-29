@@ -1,7 +1,7 @@
 ---
 title: "Winter Wonderland"
 
-meaning: "Christmas standard on A Very Doobert Christmas, Vol. 1: seasonal cover beside original holiday chaos."
+meaning: "The Felix Bernard and Richard B. Smith standard gets a Scoobert Doobert cover on A Very Doobert Christmas, Vol. 1, his 2023 holiday EP."
 
 year: 2023
 release: "A Very Doobert Christmas, Vol. 1"

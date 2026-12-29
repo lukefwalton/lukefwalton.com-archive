@@ -1,7 +1,7 @@
 ---
 title: "I Don't Need No Doctor"
 
-meaning: "Ray Charles soul standard via John Scofield and John Mayer: blues-band closer on The Other Side."
+meaning: "Luke Walton and his high-school blues trio, Blue Suburbia, cover the Ray Charles song by way of John Scofield and John Mayer's 2005 version. It closes their 2009 EP, The Other Side."
 
 year: 2009
 release: "The Other Side"

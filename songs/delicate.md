@@ -1,7 +1,7 @@
 ---
 title: "Delicate"
 
-meaning: "FEiN co-write: never the right time to come back down: cover your shit up, cancel vacation for the blood, delicate creature digging a grave and calling it shelter."
+meaning: "There are too many ways to cover it up. Does it work, or is it eating you?"
 
 year: 2021
 release: "Delicate"
@@ -98,9 +98,5 @@ draft: false
 ---
 
 **FEiN** single (**2021**), co-written by **Luke Francis Walton** and **Brandon Michael Woodward**. On **October 5, 2026**, Spotify showed **134,036** plays, **3:28**. The count moves. Mixed and mastered by [Frank Rosato](/with/frank-rosato/), same Woodcliff engineer chain as [*Behave*](/songs/behave/), [*Bodies*](/songs/bodies/) (Oct 2021) uses Cary Singer / Riley Knapp per Discogs. Not on [*Little Homes*](/albums/little-homes-fein/) (2016); later-era FEiN, same duo.
-
-Avoidance as a habit. The hook keeps asking *does it work, or is it eating ya* because the answer never arrives, and the *oh my god* refrains are social panic, speaking without confessing, keeping the wrong thing visible but unnamed.
-
-The title verse reframes self-destruction as care: *digging a grave but calling it shelter*, with *delicate* working as both insult and diagnosis. The second pass finally admits the trade, *the light is worth the bruises*, a contradiction the song holds without resolving. Pairs with [*Bodies*](/songs/bodies/) (2021, choking on too much) and [*Behave*](/songs/behave/) (2019, commanded loyalty).
 
 ---

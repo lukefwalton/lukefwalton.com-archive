@@ -1,7 +1,7 @@
 ---
 title: "A Good Girl"
 
-meaning: "Saturday night stood up again: moon like a prison spotlight; I just want a good girl who understands me."
+meaning: "Stood up on another Saturday night, he admits he doesn’t choose them wisely and plans to keep going out anyway."
 
 year: 2010
 release: "Goodbye/Hello"
@@ -103,7 +103,7 @@ lyrics: |
 draft: false
 ---
 
-Track four on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120514002356/http://www.lukewaltonband.com/site/A_Good_Girl_Lyrics.html). Staccato verse blocks and repeated hook: betrayal under *prison spotlight* moon, then the earnest ask: *just what a little love can really bring.*
+Track four on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120514002356/http://www.lukewaltonband.com/site/A_Good_Girl_Lyrics.html).
 
 See [Catalog](/catalog/#luke-walton-band)
 

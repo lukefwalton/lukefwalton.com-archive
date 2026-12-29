@@ -1,7 +1,7 @@
 ---
 title: "Marry You On the Dance Floor"
 
-meaning: "Christofi & FEiN collab: club marriage pitch: bouncer is a pastor, groovin on one knee, honeymoon in the restroom; ends asking her name."
+meaning: "The bouncer is a pastor, both families are here, and the proposal is happening on the dance floor. All that’s left is to ask her name."
 
 year: 2016
 
@@ -87,9 +87,5 @@ draft: false
 **Christofi & FEiN** collaboration (Walton/Woodward co-write with **Christofi**). Released **February 9, 2016** ([Apple Music](https://music.apple.com/us/album/marry-you-on-the-dance-floor/1082187036?i=1082187040) · [Spotify](https://open.spotify.com/album/5YrlJBROviX741AbKMbWYx)), 4:16, © and ℗ 2016 Christofi & FEiN. On **October 5, 2026**, Spotify showed **1,079,462** plays ([screenshot](/evidence/fein-marry-you-spotify-2026-10-05.png)). [SoundCloud](https://soundcloud.com/christofi/christofi-fein-marry-you-on-the-dance-floor) showed **130,151** plays the same day. A lyrics video uploaded **March 3, 2016** by Aviencloud, not an official FEiN video, had **95,545** views: [Christofi & FEiN – Marry You On The Dance Floor (Lyrics)](https://youtu.be/IL1ift1_qho). **[Brian Robert Jones](/with/brian-robert-jones/)**, bass: same Tiny Giant session player as [*Little Homes*](/albums/little-homes-fein/) and [Fresh Fruit](/songs/fresh-fruit/). Public [Facebook session video (audio)](https://fb.watch/HHqNjxvaOl/) documents Brian tracking the bass part. Not on [*Little Homes*](/albums/little-homes-fein/); a FEiN **collab** slot alongside [*Boomerang*](/songs/boomerang/).
 
 **Mexico Viral 50:** A **May 21, 2016** FEiN Facebook post ([screenshot](/evidence/fein-marry-you-mexico-viral-50.png)): *We passed Justin Timberlake and are now #2 on the Spotify Mexico Viral Charts! Christofi woooo!!* Screenshot shows **Christofi, FEiN: Marry You on the Dance Floor** at **#2** on Spotify's **Mexico Viral 50**, ahead of Justin Timberlake's *CAN'T STOP THE FEELING!* (#4) and Drake's *One Dance* (#10). Aligns with [ReverbNation Blog](https://web.archive.org/web/20220628192349/https://blog.reverbnation.com/2017/01/27/spotify-playlists-dragon-ball-z-and-collabs-an-interview-with-fein/) (**Jan 2017**) citing FEiN near the top of Spotify Viral 50 **US, Canada, and Mexico**: here the Mexico slot is this Christofi collab, not [*#Grownupz*](/songs/grownupz/).
-
-A club-comedy marriage sprint: instant courtship (*you're shining like a diamond / and I know how to mine*) that outsources the sacrament to nightlife staff. *The bouncer is a pastor*, both families conveniently in attendance, the whole institution improvised between songs.
-
-The joke is in how fast the romance collapses into farce. The honeymoon gets relocated to the restroom, and the punchline lands when the groom realizes he never caught the bride's name: *hey, what's your name? / wait whats your name*. Pairs with [*Roadtrip*](/songs/roadtrip/) (*genuflecting knee*) and [*Lonely People*](/songs/lonely-people/) (marriage as extraction), FEiN's institution satire in party clothes.
 
 ---

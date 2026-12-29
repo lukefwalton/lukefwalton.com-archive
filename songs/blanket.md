@@ -1,7 +1,7 @@
 ---
 title: "Blanket"
 
-meaning: "FEiN Little Homes: hospital wake-up, prescription drugs, cable without a plug: Marx all that's solid melts, parking lot chase, doctor pulls blanket over skin; cradled child dreaming, face to face with all you ever made."
+meaning: "You wake up in a hospital with a couple of questions, and about all the doctor can do is write a prescription and pull the blanket back up."
 
 year: 2016
 release: "Little Homes"
@@ -94,10 +94,10 @@ draft: false
 
 ---
 
-Track fourteen on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Pretty Things*](/songs/pretty-things/). Walton/Woodward co-write. The little home dissolves in a hospital, and the song reaches for Marx to name what is happening.
+Track fourteen on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Pretty Things*](/songs/pretty-things/). Walton/Woodward co-write.
 
-It opens disoriented, *wake up in a moving chair, you catch the smell of this sterile air*, the body struggling to *send that thought from your brain to your tongue through your mouth*. The doctor offers only a ceiling, *there isn't much that we can do for you outside of write a prescription*, and the verses scatter through memory: a scraped knee in the neighbor's driveway, a partner's things *unpacked to help her feel at home*, a self diagnosed as *a cable without a plug*. The chorus lifts the [Communist Manifesto](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm) almost verbatim, *sobered senses, all that's solid ends up fallin away, all that's holy is profaned, face to face with all you ever made*, capitalism's dissolution of everything fixed turned into a deathbed reckoning. The eviction is literal too: *chased out of a parking lot, running with all you've got*, the homelessness BMI flagged on the LP.
+The chorus is borrowed from the [Communist Manifesto](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm), the passage where all that is solid melts into air and all that is holy is profaned. Here it plays to a patient *lost to delirium*. The last thing before it comes around again is a child asleep in your arms.
 
-The title earns its last meaning when *the doctor pulls your blanket back up so it covers your skin*, a small mercy where the system has only scripts. It answers [*Don't You*](/songs/dont-you/), where someone asked *open your blanket up and let me in.* Leads into [*All Her Books*](/songs/all-her-books/).
+[*Don't You*](/songs/dont-you/), four tracks earlier, has a blanket too: *Open your blanket up and let me in*. Leads into [*All Her Books*](/songs/all-her-books/).
 
 ---

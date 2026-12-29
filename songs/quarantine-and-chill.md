@@ -1,7 +1,7 @@
 ---
 title: "Quarantine and Chill"
 
-meaning: "Pandemic phone call with Babidi: checking in, your voice makes me sing: gotta chill through the quarantine, call me back when it's over and I'm running back to you."
+meaning: "A lockdown phone call, just checking in, with a promise to come running back when this is over. Co-written and sung with Babidi."
 
 year: 2020
 release: "Masks and Monsters"
@@ -69,10 +69,10 @@ draft: false
 
 ---
 
-Track nine on [*Masks and Monsters*](/albums/masks-and-monsters/), feat. Babidi (Taylor James / J MESA). Co-written and performed with Luke Francis Walton, North Park lockdown, August 2020. Babidi also features on [*Dragon Ball $d*](/albums/dragon-ball-d/), [*$WAMI$*](/albums/wami/), and later [*Hold Up*](/songs/hold-up/) on *Big Hug*: a cartoon-era feature voice on the pandemic record.
+Track nine on [*Masks and Monsters*](/albums/masks-and-monsters/), feat. Babidi (Taylor James / J MESA). Co-written and performed with Luke Francis Walton, North Park lockdown, August 2020. Babidi also features on [*Dragon Ball $d*](/albums/dragon-ball-d/), [*$WAMI$*](/albums/wami/), and later [*Hold Up*](/songs/hold-up/) on *Big Hug*.
 
-It plays as a phone check-in, the distance call as lifeline, with safety and sanity both in question (*wondering if you found a place that was safe, feeling crazy, I know*). The hook makes the meme title sincere, rewriting *Netflix and chill* into survival instruction: *gotta chill through the quarantine*. The bridge defers the reunion with a promise and a self-aware punchline (*when this is over, I'm running back to you, what'd you think that I say*), and widens past the couple to collective grief: *feeling all the people, feeling misery*.
+The title is a *Netflix and chill* joke. The song is a sweet phone call: *Your voice makes me sing*.
 
-Less character-comedy than [*Flip Flop Phil*](/songs/flip-flop-phil/), less PSA than [*Wash Your Fucking Hands*](/songs/wash-your-fucking-hands/). Babidi brings collaborator warmth back into the LP after eight Luke-alone tracks. Pairs with [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) as the voice-on-the-line version. Next on the album: [*My Mind Is Slowly Slipping*](/songs/my-mind-is-slowly-slipping/), the second Babidi co-write here.
+The first eight tracks are Luke alone, so Babidi is the first guest on the record. Next on the album: [*My Mind Is Slowly Slipping*](/songs/my-mind-is-slowly-slipping/), the second Babidi co-write here.
 
 ---

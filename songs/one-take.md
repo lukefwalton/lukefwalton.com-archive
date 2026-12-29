@@ -1,7 +1,7 @@
 ---
 title: "One Take"
 
-meaning: "Ultimatum pop: one take, one chance; secrets in daylight and a relationship that never gave anything back."
+meaning: "A take-me-or-leave-me ultimatum that’s already over by the end of the chorus."
 
 year: 2007
 release: "Just A Friend"
@@ -40,8 +40,6 @@ draft: false
 ---
 
 Track two on [*Just A Friend*](/albums/just-a-friend/) (**2007**). Co-written with **No One Famous** (per archive credits).
-
-The hook is a recording-studio metaphor turned relationship deadline: *one take, one chance*: no overdubs, no second passes. Verse two names what was withheld: *secrets that you kept / away from me*, now visible *in this light of day*. The chorus stays blunt: *you never gave me anything, now we're through.*
 
 See [Catalog](/catalog/#luke-walton-band)
 

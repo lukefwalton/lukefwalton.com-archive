@@ -1,7 +1,7 @@
 ---
 title: "KODOMO MITAI"
 
-meaning: "KŌAN C Japanese song: mama's voice won't reach: lost key to forgotten memories, want to be like a child, secret-base simple feelings before adulthood stole them."
+meaning: "He wants to be like a child again, back when feelings were simple inside the secret fort. Sung in Japanese."
 
 year: 2022
 release: "KŌAN"
@@ -104,9 +104,7 @@ draft: false
 
 Track sixteen on [*KŌAN*](/albums/koan/), **KŌAN C** (June 2022), after [*Who Am I Really Fooling Anyway*](/songs/who-am-i-really-fooling-anyway/). Luke solo. Title means **like a child** (子ども *kodomo*, child; みたい *mitai*, like). The second major Japanese lyric on the LP after [*SHIAWASE NO IMI*](/songs/shiawase-no-imi/), from the same Japan/Zen season as [無門関](/songs/mumonkan/) and [The Bent Stick](/writing/the-bent-stick/).
 
-It opens on a closeness that won't connect: mama calls *帰っておいで* (come back) even though she's standing right in front of you, and still it doesn't reach. The childhood memories are locked in a sealed place, the key lost and left behind on purpose, because *better not to know too much*.
-
-The chorus is one wish said four ways: like a free bird, like a quiet mountain, like knowing nothing, like a child. Verse two names the cost. In the *秘密基地*, the kids' secret fort, you found simple feelings, and leaving it changed you: trapped by the future, same days repeating, *what am I doing?* No resolution, only longing backward. Pairs with [*SHIAWASE NO IMI*](/songs/shiawase-no-imi/) and [*Who Am I Really Fooling Anyway*](/songs/who-am-i-really-fooling-anyway/) on KŌAN C: child self against adult performance.
+It opens with mama calling *帰っておいで* (come home). A *秘密基地* is a kids' secret fort. The last verse is roughly: found simple feelings inside the secret fort, and changed after leaving it.
 
 **KCRW:** [Morning Becomes Eclectic](https://www.kcrw.com/shows/morning-becomes-eclectic/stories/morning-becomes-eclectic-playlist-july-5-2022) spun **KODOMO MITAI** **July 5, 2022** (KŌAN C · Beformer); published DJ note: *Out of San Diego. Translates to "like a child" in Japanese.* [@beformer celebrated the spin](https://www.instagram.com/p/CiN9BHmPbR2/) and quoted host **Anthony Valadez** on air: Scoobert Doobert has *probably one of the coolest names in music*. See [Radio Playlists](/catalog/#radio-playlists) · [Radio Playlists](/press/music/#radio-playlists).
 

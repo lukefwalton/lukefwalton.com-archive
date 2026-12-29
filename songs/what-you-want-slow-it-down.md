@@ -1,7 +1,7 @@
 ---
 title: "What You Want (Slow It Down)"
 
-meaning: "Julia Ryan soul-pop single (2016 SoundCloud): self-love before romantic love: slow it down until your own inner love is solid. FEiN production and recording; Luke Walton guitars."
+meaning: "Julia Ryan soul-pop single (2016, SoundCloud). FEiN produced and recorded it, and Luke Walton played the guitars."
 
 year: 2016
 releaseType: "single"

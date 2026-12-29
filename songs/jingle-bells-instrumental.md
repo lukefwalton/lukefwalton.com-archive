@@ -1,7 +1,7 @@
 ---
 title: "Jingle Bells - Instrumental"
 
-meaning: "Instrumental of [*Jingle Bells*](/songs/jingle-bells/) on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/).: instrumental."
+meaning: "Scoobert Doobert's Jingle Bells cover without the vocals, from the 2023 EP A Very Doobert Christmas, Vol. 1."
 
 year: 2023
 release: "A Very Doobert Christmas, Vol. 1"
@@ -24,7 +24,7 @@ draft: false
 
 Instrumental of [*Jingle Bells*](/songs/jingle-bells/) on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/).
 
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks, placement on the parent release matters as much as the riff. No lyrics on instrumental pages.
+No lyrics on instrumental pages.
 
 See [Catalog](/catalog/)
 

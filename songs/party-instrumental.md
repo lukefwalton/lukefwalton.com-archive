@@ -1,7 +1,7 @@
 ---
 title: "PARTY - Instrumental"
 
-meaning: "US chapter instrumental: PARTY (2025)."
+meaning: "The instrumental version of PARTY, and the second of two tracks on the 2025 PARTY chapter EP."
 
 year: 2025
 release: "PARTY"

@@ -1,7 +1,7 @@
 ---
 title: "daydreaming"
 
-meaning: "I opens in the classroom window: coastal escape as daydream you can share: Pacific train, Santa Ana air, San Diego sand, come over."
+meaning: "Stuck in a classroom, dreaming up a train ride down the coast to San Diego and wishing you were here."
 
 year: 2024
 release: "I"
@@ -95,9 +95,9 @@ lyrics: |
 draft: false
 ---
 
-Track one on [*I*](/albums/i/), the LP's front door, released ahead of the album as a single. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The *I* album pane lists Grizzard Graphics on graphic design. The standalone single pane does not. *I* is the second Möbius LP, after [*MÖB*](/albums/mob/).
+Track one on [*I*](/albums/i/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The *I* album pane lists Grizzard Graphics on graphic design. The standalone single pane does not. *I* is the second Möbius LP, after [*MÖB*](/albums/mob/).
 
-The classroom window is the old escape fantasy updated for California: drive down the coast, *a permanent vacation*. Not a plan yet, a daydream with infrastructure. What keeps it from being a postcard is that it's shared. *Wish you were here* names the distance, *but it's closer than you know* collapses it, and the album that follows is mostly how that invitation gets lived.
+The *coastal train* is the Pacific Surfliner. On [Love Music More](/love-music-more/episodes/oblique-strategies-breaking-through-creative-walls/#transcript-421), Luke said the song began with him picturing himself on it at sunset, somewhere between Los Angeles and San Diego. Then he thought, "I'm gonna go ride that train." He started the beat on board, and sang the vocals later with a video of the train playing.
 
 Also released as a standalone single ahead of the LP. See: [Catalog](/catalog/).
 

@@ -1,7 +1,7 @@
 ---
 title: "Essence of You"
 
-meaning: "2018 instrumental interlude (~1:12): on the Spotify $WAMI$ album, not on the Bandcamp LP."
+meaning: "A 2018 instrumental, a little over a minute long, that appears on the Spotify version of $WAMI$ and not on the Bandcamp one."
 
 year: 2018
 release: "$WAMI$"
@@ -23,9 +23,9 @@ draft: false
 
 ---
 
-**Spotify *$WAMI$* only** (**~1:12**, SoundExchange): mid-album instrumental on the [18-song streaming LP](https://open.spotify.com/album/0snncczcASNqBLeu3TbH3h), not on the [Bandcamp 20-track sequence](/albums/wami/). Spotify uses this slot where Bandcamp keeps [*Fragments of Sappho*](/songs/fragments-of-sappho/). Same lab-notebook texture as [*Tincture*](/songs/tincture/) and [*Lone Pine*](/songs/lone-pine/).
+**Spotify *$WAMI$* only** (**~1:12**, SoundExchange): mid-album instrumental on the [18-song streaming LP](https://open.spotify.com/album/0snncczcASNqBLeu3TbH3h), not on the [Bandcamp 20-track sequence](/albums/wami/). Spotify uses this slot where Bandcamp keeps [*Fragments of Sappho*](/songs/fragments-of-sappho/).
 
-The title reads romantic; the cut reads interlude. Instrumental; no lyrics on this page.
+Instrumental; no lyrics on this page.
 
 See [Catalog](/catalog/#singles) · [*$WAMI$* album notes](/albums/wami/)
 

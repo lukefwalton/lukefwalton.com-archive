@@ -1,7 +1,7 @@
 ---
 title: "Doin' It Right"
 
-meaning: "FEiN original for Freeform, later heard in Tell Me Lies (Hulu) episode one."
+meaning: "An invitation to the good life from someone who still needs to hear they’re doing it right. FEiN wrote it for Freeform, and it was later heard in episode one of Tell Me Lies (Hulu)."
 
 year: 2017
 releaseType: "single"

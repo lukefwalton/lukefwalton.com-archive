@@ -1,7 +1,7 @@
 ---
 title: "omw"
 
-meaning: "Lead single for I: fast-lane homecoming: Trader Joe's frozen dinner for two, hand out the window, moon over the mountain, and nothing in the world beats being on my way back to u."
+meaning: "Nothing in the world beats the drive home to you. Want me to stop by Trader Joe's?"
 
 year: 2024
 release: "I"
@@ -74,8 +74,8 @@ draft: false
 
 Track eight on [*I*](/albums/i/), the **lead single** ahead of the LP. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. [EARMILK](https://earmilk.com/2024/06/25/scoobert-doobert-is-omw-to-his-love/) heard anticipation after a long time apart: warm nostalgic pads, guitar plucks in the bridge, laid-back vocal runs, paired with an AI visual of a dog on his way to meet his favorite cat.
 
-The hook is domestic and specific: *do you want me to stop by Trader Joe's? / a frozen dinner for two*. Not a grand romantic gesture, a grocery run on the drive home. The whole song is the text-speak title, the stretch between departure and arrival, and the bridge echoes [*time with u*](/songs/time-with-u/): you could travel all the world, but *nothing like being on my way* back.
+*I could travel all the world / Looking for something to do* is nearly a line from [*time with u*](/songs/time-with-u/).
 
-On a record written across the Grand Tetons, Sierra Nevada, Mount Whitney, Shinkansen, and PCH, this is the **home vector**. Motion isn't wanderlust, it's the fast lane toward u. Pairs with [*don't drive sleepy*](/songs/dont-drive-sleepy/) and [*that's how u know i love u*](/songs/thats-how-u-know-i-love-u/). A Spotify for Artists email on **June 16, 2024** (3:59 a.m.) added it to **Indie Brandneu** (166,820 followers).
+It opens side two of the vinyl, between [*don't drive sleepy*](/songs/dont-drive-sleepy/) and [*that's how u know i love u*](/songs/thats-how-u-know-i-love-u/). A Spotify for Artists email on **June 16, 2024** (3:59 a.m.) added it to **Indie Brandneu** (166,820 followers).
 
 ---

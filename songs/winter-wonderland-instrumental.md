@@ -1,7 +1,7 @@
 ---
 title: "Winter Wonderland - Instrumental"
 
-meaning: "Instrumental of [*Winter Wonderland*](/songs/winter-wonderland/) (cover) on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/).: instrumental."
+meaning: "An instrumental version of Scoobert Doobert's Winter Wonderland cover. It closes the 2023 EP A Very Doobert Christmas, Vol. 1."
 
 year: 2023
 release: "A Very Doobert Christmas, Vol. 1"
@@ -24,7 +24,7 @@ draft: false
 
 Instrumental of [*Winter Wonderland*](/songs/winter-wonderland/) (cover) on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/).
 
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks. No lyrics on instrumental pages.
+No lyrics on instrumental pages.
 
 See [Catalog](/catalog/)
 

@@ -1,7 +1,7 @@
 ---
 title: "My Home Was Invaded by Crickets"
 
-meaning: "Track three on [*Little Hug*](/albums/little-hug/): instrumental."
+meaning: "A 39-second instrumental on Little Hug, named for the real crickets that got into Luke's place in North Park, San Diego."
 
 year: 2021
 release: "Little Hug"

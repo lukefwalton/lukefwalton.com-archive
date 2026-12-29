@@ -1,7 +1,7 @@
 ---
 title: "JAZZ FLUTE - Instrumental"
 
-meaning: "US chapter instrumental: JAZZ FLUTE (2025)."
+meaning: "The instrumental version of JAZZ FLUTE, which closes the three-track JAZZ FLUTE EP from 2025."
 
 year: 2025
 release: "JAZZ FLUTE"

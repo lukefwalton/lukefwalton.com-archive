@@ -1,7 +1,7 @@
 ---
 title: "Pretty Things"
 
-meaning: "FEiN Little Homes: naked waiting for body to take shape, friends photogenic and skinny: treadmill, pectoral muscles, dehydrate accentuate soft abdomen; cosmetic surgery satire on the little home of the body."
+meaning: "Everyone else looks great in the pictures, so it’s back to the treadmill. Happiness is just a year away."
 
 year: 2016
 release: "Little Homes"
@@ -65,10 +65,10 @@ draft: false
 
 ---
 
-Track thirteen on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Lonely People*](/songs/lonely-people/). Walton/Woodward co-write. This is the LP's other body song. BMI's Indie Spotlight lists cosmetic surgery among the album's subjects; here it plays as comedy of perpetual self-improvement: the body as an unfinished project whose payoff is always a year away.
+Track thirteen on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Lonely People*](/songs/lonely-people/). Walton/Woodward co-write. It is the LP's other body song, with [*Sculptor*](/songs/sculptor/).
 
-The narrator *stands naked waiting for my sickly body to take shape*, insisting *don't look, I'm still getting ready, oh my happiness just a year away.* Around him the chorus pipes in the envy that drives it, *all my friends are interesting, photogenic pretty things*, *all my friends are happy with their skinny little bodies*, social comparison years before the feed made it constant. Verse two is the regimen itself, the gym as a sculpture studio: *gotta hit the treadmill, gotta earn that body make it pop pop pop pop*, then the clinical wishlist, *peculiar pectoral muscles, dehydrate, accentuate, my soft abdomen.* The song never reaches the year-away happiness. It just loops back to *can't make sense of it all.*
+In April 2016, [Fresh Beats 365](https://freshbeats365.com/2016/04/09/fein-interview/) asked FEiN what had brought on the “age of the sculptor,” a line from *Sculptor*. Luke said it was *exacerbated by having a screen in front of us at all times*. Brandon pictured *screens full of pretty peeps who understand photographing the right angles way better than I may ever*. Luke replied, *Can't help showin' it off.* The chorus here has *Can't help showing it off.*
 
-[*Sculptor*](/songs/sculptor/) plays this haunting; *Pretty Things* plays it as the grind. Where [*Lonely People*](/songs/lonely-people/) sold loneliness, here the self taxes its own flesh. Leads into [*Blanket*](/songs/blanket/).
+Leads into [*Blanket*](/songs/blanket/).
 
 ---

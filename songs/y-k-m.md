@@ -1,7 +1,7 @@
 ---
 title: "Y K M"
 
-meaning: "FEiN co-write from a dark place: you'll never see me again: social alien, abusive kindness, locked in orbit; you know me; come to the binding."
+meaning: "The singer keeps promising to disappear, and keeps saying ‘you know me.’"
 
 year: 2019
 release: "Y K M"
@@ -79,9 +79,5 @@ draft: false
 **FEiN** single (**June 13, 2019**), co-written by **Luke Francis Walton** and **Brandon Michael Woodward**. On **October 5, 2026**, Spotify showed **275,962** plays, **3:11**. The count moves. Mixed and mastered by **[Frank Rosato](/with/frank-rosato/)**. Not on [*Little Homes*](/albums/little-homes-fein/) (2016); 2019 single cluster with [*Infant*](/songs/infant/) (May), [*800,000*](/songs/800-000/) (May), [*Culling*](/songs/culling/) (June), and [*Behave*](/songs/behave/). Title **Y K M** reads as **you know me**: last line of the repeating chorus.
 
 Luke has said this one is **really tough for him to listen to**, that it **came from a dark place**. Listen when you're ready.
-
-Disappearance as desire, the contradiction held rather than resolved: *you'll never see me again / I promise* set against *I want this / my love, my love / you know me*. The verses read as wrongness mistaken for clarity, a *social alien* drifting *out of orbit*, mimicry and makeover offered in exchange for belonging, the dynamic named plain as *abusive kindness*.
-
-The outro shifts voice into invitation as capture: *come with me to the binding / I will keep you*, cult comfort or parent-god, ending on the loneliness question rather than any answer. Heavier than [*Lucky You*](/songs/lucky-you/) (sarcastic rescue) or *Little Homes* satire, FEiN theatrical pop at **self-destruction and control**. Pairs with [*Behave*](/songs/behave/) (scripted loyalty) and [*Infant*](/songs/infant/) (misreading, loss).
 
 ---

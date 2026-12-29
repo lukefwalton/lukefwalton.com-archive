@@ -1,7 +1,7 @@
 ---
 title: "What a Velma What a Night"
 
-meaning: "Cartoon-funk confession: don't expect oratory: a brutish loser offers Velma a magic brownie while the hook keeps asking what a night, like the future might still happen."
+meaning: "Oh Velma, come try a bit of this brownie. It gives you powers. A stoner come-on from a guy who calls himself a loser."
 
 year: 2017
 release: "Finding $D"
@@ -102,10 +102,6 @@ draft: false
 
 Track one on [*Finding $D*](/albums/finding-d-remastered/), the debut LP opener and one of its first two singles alongside *My Scoobert Snack* (instrumental; [Stereofox](https://www.stereofox.com/scoobert-doobert-my-scoobert-snack/), July 2017). Luke solo; [every song on the LP](/albums/finding-d-remastered/) was written, recorded, mixed, and mastered in a single day. It reappears on [*$WAMI$*](/albums/wami/) as *What a Velma, What a Night (Quickie)*, a shorter collage cut on the 2018 LP.
 
-The song opens by swearing off grandeur (*don't expect some great long oratory*) and then breaks the promise, offering *stories of a druggy in frenzy*. The joke is the disclaimer; the song is the revelry it claimed it wouldn't deliver. Underneath the pop-funk chant, a self-roast doubles as a pickup line: a *brutish man* offering a brownie that *gives you powers right inside your pretty head*. The whole thing is bookended by one word, *the future*, left hanging like a thesis nobody finished.
-
-The clowning buys the song permission to be sincere, weird, and rough ([*Finding $D* album essay](/albums/finding-d-remastered/)). [r/listentothis](https://www.reddit.com/r/listentothis/comments/7i12ds/scoobert_doobert_what_a_velma_what_a_night_popfunk/) picked it up as pop/funk in 2017.
-
-Pairs with [*My Meddling Kids (Hallelujah Sexy)*](/songs/my-meddling-kids-hallelujah-sexy/) on the debut, before [*$WAMI$*](/albums/wami/) (2018) and the hip-hopera on [*Dragon Ball $d*](/albums/dragon-ball-d/).
+[r/listentothis](https://www.reddit.com/r/listentothis/comments/7i12ds/scoobert_doobert_what_a_velma_what_a_night_popfunk/) picked it up as pop/funk in 2017.
 
 ---

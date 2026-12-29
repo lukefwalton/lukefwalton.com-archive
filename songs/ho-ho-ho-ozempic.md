@@ -1,7 +1,7 @@
 ---
 title: "Ho Ho Ho (Ozempic)"
 
-meaning: "Holiday meme single: Ozempic Christmas joke on indiemono compilation, outside the Doobert Christmas EP."
+meaning: "A Christmas song for the year Santa ships by Amazon Prime and got skinny on Ozempic, sung by somebody who misses the old Christmas."
 
 year: 2025
 releaseType: "single"
@@ -87,7 +87,7 @@ draft: false
 
 ---
 
-**Ho Ho Ho (Ozempic)**, standalone holiday meme single, separate from [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/) (**2023**). [Catalog](/catalog/#singles) lists it on an [indiemono](/music/indiemono/) holiday compilation (**2025**), title pairs Santa’s *ho ho ho* with **Ozempic** / GLP-1 cultural moment as punchline. The lyric stacks that with Amazon Prime drones, AI Rudolph, iPhone 30 sleigh bells, and *ho ho ho inflation*.
+**Ho Ho Ho (Ozempic)**, standalone holiday meme single, separate from [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/) (**2023**). [Catalog](/catalog/#singles) lists it on an [indiemono](/music/indiemono/) holiday compilation (**2025**).
 
 Not part of the MÖBIUS LP cycle. One of Scoobert’s one-off holiday drops, with [*Merry Christmas from the Beach*](/songs/merry-christmas-from-the-beach/) and the Christmas covers.
 

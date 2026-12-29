@@ -1,7 +1,7 @@
 ---
 title: "Goodness Gracious"
 
-meaning: "FEiN Little Homes marriage panic: Popsicle stick house, bullshit confidence, macaroni art from France: goodness gracious, is this how I die?"
+meaning: "Somebody believes in the singer enough to talk about having kids, which is terrifying when your house is made of Popsicle sticks."
 
 year: 2016
 release: "Little Homes"
@@ -67,10 +67,10 @@ draft: false
 
 ---
 
-Track six on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*#Grownupz*](/songs/grownupz/). Walton/Woodward co-write. The marriage as a structure that might not hold the weight, with a panic attack for a chorus: *goodness gracious, is this how I die?*
+Track six on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*#Grownupz*](/songs/grownupz/). Walton/Woodward co-write.
 
-The whole house is built from craft supplies. The narrator works to keep their *Popsicle stick house from falling into funny pieces on the couch* and offers, in the song's sharpest line, *a sense of bullshit confidence / so then can you pretend I'm someone you believe in.* Belief here is a performance both sides agree to: she poses him in front of friends and *macaroni art they had commissioned on sabbatical in France*, then prods him toward children. When the confidence runs out in verse two, so does the belief. The bridge upgrades the metaphor without fixing it, imagining a *reinforced Lincoln Log home out in the snow*, a sturdier toy house but a toy house all the same.
+The friends have macaroni art they commissioned in France. The singer promises *a sense of bullshit confidence* in the first verse and can't provide it by the second.
 
-Pairs with [*Girl You Can't Hide It*](/songs/girl-you-cant-hide-it/) as the LP's marital diptych, and runs opposite [*#Grownupz*](/songs/grownupz/). Leads into [*Creatures*](/songs/creatures/).
+Pairs with [*Girl You Can't Hide It*](/songs/girl-you-cant-hide-it/). Leads into [*Creatures*](/songs/creatures/).
 
 ---

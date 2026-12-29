@@ -1,7 +1,7 @@
 ---
 title: "i just need to Sleep"
 
-meaning: "to sleep (EP): track 13; improvised instrumental fragment (2018)."
+meaning: "Next to last on to sleep (EP), Scoobert Doobert's improvised 2018 meditation on death."
 
 year: 2018
 release: "to sleep (EP)"

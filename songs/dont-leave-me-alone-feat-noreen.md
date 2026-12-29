@@ -1,7 +1,7 @@
 ---
 title: "Don't Leave Me Alone (Feat. Noreen)"
 
-meaning: "FEiN single featuring Noreen: Walton/Woodward co-write on the pre-Little Homes run."
+meaning: "The bedroom door is rusted shut, and past it is a hallway where everyone’s home and every door is bolted. A 2017 FEiN single featuring Noreen."
 
 year: 2017
 release: "Don't Leave Me Alone (Feat. Noreen)"

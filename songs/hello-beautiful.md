@@ -1,7 +1,7 @@
 ---
 title: "Hello Beautiful"
 
-meaning: "Strawberry hair and blue eyes: too scared to speak, then hello beautiful on loop until tomorrow’s second chance."
+meaning: "He saw her, panicked and ran away, so this song is the hello he didn’t say, stammering included."
 
 year: 2010
 release: "Goodbye/Hello"
@@ -114,7 +114,7 @@ lyrics: |
 draft: false
 ---
 
-Track two on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120501002356/http://www.lukewaltonband.com/site/Hello_Beautiful_Lyrics.html). Opposite register from [**Goodbye**](/songs/goodbye/) opener: nervous crush anthem, *hello beautiful* as the repeated dare. *Consider this my way to say hello* lands the LP title.
+Track two on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120501002356/http://www.lukewaltonband.com/site/Hello_Beautiful_Lyrics.html). It follows [**Goodbye**](/songs/goodbye/), so the first two titles spell out the album's name.
 
 See [Catalog](/catalog/#luke-walton-band)
 

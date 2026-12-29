@@ -1,7 +1,7 @@
 ---
 title: "_"
 
-meaning: "to sleep (EP): track 4; improvised instrumental fragment (2018)."
+meaning: "The title is a single underscore. It is track four on “to sleep,” Scoobert Doobert's improvised lo-fi hip-hop EP about death, out on Bandcamp in 2018."
 
 year: 2018
 release: "to sleep (EP)"

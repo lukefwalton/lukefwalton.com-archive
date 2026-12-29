@@ -1,7 +1,7 @@
 ---
 title: "Department of Motor Vehicles (DMV)"
 
-meaning: "The DMV as accidental block party: richest man lost his license, Musak in the corner, whole city waiting: never seen a party like the DMV."
+meaning: "Everybody in the city ends up at the DMV sooner or later, even the richest guy alive, so it might as well be a party."
 
 year: 2023
 release: "MÖB"
@@ -88,8 +88,6 @@ draft: false
 
 ---
 
-Track four on [*MÖB*](/albums/mob/), bureaucratic purgatory reframed as the best party in town. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The premise is pure people-watching comedy: the richest man alive lost his license and is sitting next to you, the world's smelliest child is puking in the doorway, and you *can't look away*. What sells it is the lack of ironic distance. The chorus fully commits (*never seen a party like the DMV*) and the bit pays off in the PA break delivered completely straight: *Attention all DMV patrons, it is now time to party.*
-
-It's the same instinct as [*Feels So Good*](/songs/feels-so-good/) (*am I in a commercial?*), finding the silly buoyant observation inside a heavy album. Between [*Sunlight*](/songs/sunlight/) and [*Aliens*](/songs/aliens/), it's the record taking a social-satire breath.
+Track four on [*MÖB*](/albums/mob/), between [*Sunlight*](/songs/sunlight/) and [*Aliens*](/songs/aliens/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
 
 ---

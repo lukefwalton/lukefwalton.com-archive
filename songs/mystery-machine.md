@@ -1,7 +1,7 @@
 ---
 title: "Mystery Machine"
 
-meaning: "Nostalgic sickness: pre-pandemic beach runs and garage band local bars: can't afford to see friends, steal a van, Mystery Machine back to what you're missing."
+meaning: "A broke guy misses his old friends and the garage band that never made it out of the local bars. He wants to round everybody up, even if he has to steal a van."
 
 year: 2020
 release: "Masks and Monsters"
@@ -127,12 +127,10 @@ lyrics: |
 draft: false
 ---
 
-Track seventeen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. Penultimate before [*Derrida Makes a Différance*](/songs/derrida-makes-a-differance/) closes the LP; [Last Day Deaf](https://lastdaydeaf.com/91-qa-with-scoobert-doobert/) tied the naming story to this title. The Mystery Machine works here as van, as band vehicle, and as time machine pointed backward.
+Track seventeen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. Penultimate before [*Derrida Makes a Différance*](/songs/derrida-makes-a-differance/) closes the LP; [Last Day Deaf](https://lastdaydeaf.com/91-qa-with-scoobert-doobert/) tied the naming story to this title. The cartoon turns up elsewhere on the record in [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) and [*Shaggy's Anthem*](/songs/shaggys-anthem/).
 
-It opens in pre-pandemic San Diego freedom (*summertime / dropping by your house*, *burrito everyday / pick up all of our friends*) and a teenage ritual the lockdown can't reach: *stir crazy need to see my dudes / jam after school / why can't we run it back?* (the second pass has *tir crazy*, the DistroKid spelling preserved). Same *stir crazy* vocabulary as [*Pandemic Blues*](/songs/pandemic-blues/), aimed at the missing crew rather than moldy bread. The reunion turns into a fantasy priced out, self-deprecation as planning: *need money to afford to see ya / need a sugar daddy / too ugly to get paid to make out*.
+The second *stir crazy* is printed *tir crazy*, the DistroKid spelling preserved.
 
-The chorus names the condition (*oh I got the nostalgic sickness*) and lets it stack at the end, a before-times ache on a pandemic record. Verse two is band biography, Luke's own: *toured local bars / tried to keep playing but playing was all it was*, stars dreamed and bars stayed, *I guess I never grew my way out of it*. The closing scheme escalates the capitalism satire into cartoon theft: *work for a bank for twenty years / forget that I had friends to start with / I could steal a van / mystery machine*.
-
-Same friend-yearning as [*Quarantine and Chill*](/songs/quarantine-and-chill/) and the [*Happy Birthday*](/songs/happy-birthday/) drive-by; same cartoon mask as [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) and [*Shaggy's Anthem*](/songs/shaggys-anthem/). It hands off to Derrida for cosmic nihilism; this one stays in San Diego.
+In his [*Boardwalk* production commentary](/love-music-more/episodes/boardwalk-track-production-commentary-scoobert-doobert/#transcript-565) on Love Music More, Luke said one part of that track "was kind of like my song Mystery Machine," with "super quantized" hi-hats over an untouched bass.
 
 ---

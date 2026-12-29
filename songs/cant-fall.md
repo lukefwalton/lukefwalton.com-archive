@@ -1,7 +1,7 @@
 ---
 title: "Can't Fall"
 
-meaning: "Exist Elsewhere 413 heartbreak: I can't fall in love, broken inside and out, don't wait for me: then please fix me, savior; synced nationally in Pantene."
+meaning: "Burned twice, the singer warns off every lover in the world, then asks this one to open him up anyway. It ended up in a national Pantene commercial."
 
 year: 2013
 release: "413"
@@ -123,9 +123,9 @@ lyrics: |
 draft: false
 ---
 
-Track two on [*413*](/albums/413/) (**August 2, 2013**), between [*Tokyo*](/songs/tokyo/) and [*Unwhole*](/songs/unwhole/). Straight wounded boy-band heartbreak: Walton and Woodward harmonizing over *I can't fall in love with you*, stacked until it fractures, with the verdict already in (*I've never known a love that didn't shatter when the times got tough*). Sincerely played. Walton and Woodward's later project was [FEiN](/albums/little-homes-fein/).
+Track two on [*413*](/albums/413/) (**August 2, 2013**), between [*Tokyo*](/songs/tokyo/) and [*Unwhole*](/songs/unwhole/). Boy-band heartbreak, sincerely played, with Walton and Woodward harmonizing on *I can't fall in love with you*. Walton and Woodward's later project was [FEiN](/albums/little-homes-fein/).
 
-A song built entirely around refusing to fall in love got synced nationally in a [Pantene campaign with Zooey Deschanel](https://www.youtube.com/watch?v=8OjGDtr83kE), a can't-fall-in-love anthem repurposed to sell shampoo. The band's [PR Newswire bio](https://www.prnewswire.com/news-releases/becky-g-shawn-mendes-bea-miller-and-r5-to-perform-at-free-rock-the-red-kettle-concert-at-la-live-in-downtown-los-angeles-on-december-6-benefiting-the-salvation-army-282454791.html) names the placement, Exist Elsewhere's first national sync.
+Then a song about not being able to fall in love sold shampoo, in a national [Pantene campaign with Zooey Deschanel](https://www.youtube.com/watch?v=8OjGDtr83kE). The band's [PR Newswire bio](https://www.prnewswire.com/news-releases/becky-g-shawn-mendes-bea-miller-and-r5-to-perform-at-free-rock-the-red-kettle-concert-at-la-live-in-downtown-los-angeles-on-december-6-benefiting-the-salvation-army-282454791.html) names the placement, Exist Elsewhere's first national sync.
 
 See: [413 EP](/albums/413/) · [Exist Elsewhere](/music/exist-elsewhere/) · [Catalog](/catalog/)
 

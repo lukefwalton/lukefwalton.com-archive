@@ -1,7 +1,7 @@
 ---
 title: "ホログラム"
 
-meaning: "Nico Touches the Walls' Fullmetal Alchemist: Brotherhood OP: early Japanese-anime cover in the pre-Beformer catalog."
+meaning: "Scoobert Doobert's 2020 cover of “ホログラム” by Nico Touches the Walls, an opening theme for Fullmetal Alchemist: Brotherhood."
 
 year: 2020
 releaseType: "single"

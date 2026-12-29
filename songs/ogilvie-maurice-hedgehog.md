@@ -1,7 +1,7 @@
 ---
 title: "Ogilvie Maurice Hedgehog"
 
-meaning: "2018 instrumental interlude (~1:14): Sonic-the-Hedgehog pun name as a pre-$WAMI$ one-minute cut."
+meaning: "A short instrumental single from 2018, released before $WAMI$."
 
 year: 2018
 releaseType: "single"
@@ -21,7 +21,7 @@ draft: false
 
 ---
 
-Standalone **2018** instrumental (**~1:14**, SoundExchange). Pre-[*$WAMI$*](/albums/wami/) era; title reads as a hedgehog-character gag in the same scatter run as [*Purdie Birdie*](/songs/purdie-birdie/) and [*Donald Trumpet*](/songs/donald-trumpet/). No lyrics on instrumental pages.
+Standalone **2018** instrumental (**~1:14**, SoundExchange). It came out before [*$WAMI$*](/albums/wami/), in the same run of short singles as [*Purdie Birdie*](/songs/purdie-birdie/) and [*Donald Trumpet*](/songs/donald-trumpet/).
 
 See [Catalog](/catalog/)
 

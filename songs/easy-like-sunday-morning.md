@@ -1,7 +1,7 @@
 ---
 title: "easy (like sunday morning)"
 
-meaning: "Commodores slow-jam cover as a 2024 standalone: Sunday morning ease outside the MÖBIUS cycle LPs."
+meaning: "Scoobert Doobert covered the Commodores' “Easy” as a standalone single in 2024. Luke called it smooth R&B “that you can drive to.”"
 
 year: 2024
 releaseType: "single"
@@ -28,6 +28,8 @@ draft: false
 ---
 
 Standalone DistroKid cover of **The Commodores’** **“Easy (Like Sunday Morning).”** The credit pane lists **music and lyrics** as **Lionel Richie**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Not on [*I*](/albums/i/) or [*MÖB*](/albums/mob/); a one-off chill cover among the Scoobert singles. On **October 5, 2026**, Spotify showed **44,174** plays, **3:15**. The count moves.
+
+Luke was working on it the same week as a 170 BPM drum and bass remix of a Tokyo band. On [Love Music More with Lindy Day](/love-music-more/episodes/lindy-day/#transcript-3012), he said the cover had “very little abrasion except for the guitar solo.”
 
 Original by Lionel Richie / Commodores. No lyrics published here.
 

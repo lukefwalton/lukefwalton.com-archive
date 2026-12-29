@@ -1,7 +1,7 @@
 ---
 title: "All My Friends Live on the Internet"
 
-meaning: "Platonic love for the group chat: best friends you might never meet IRL, and a wifi router you have to slap to keep them in frame."
+meaning: "For your best friend on the internet, who you never really want to meet in person because it might kill the vibe."
 
 year: 2022
 release: "KŌAN"
@@ -94,11 +94,11 @@ lyrics: |
 draft: false
 ---
 
-Track twenty on [*KŌAN*](/albums/koan/), **KŌAN C** closer energy, also a standalone single with [video](https://www.youtube.com/watch?v=16Xymn7W9_w).
+Track twenty on [*KŌAN*](/albums/koan/), the last song on **KŌAN C**, also a standalone single with [video](https://www.youtube.com/watch?v=16Xymn7W9_w).
 
-The hook is a contradiction the song keeps on purpose: *all my friends live on the internet*, but *there's nothing virtual about you*. The relationships are real, the geography isn't. *Would you be mad if I said I never really wanna meet ya in-person* isn't antisocial; it's the fear that flesh would kill the vibe you already have. *You're probably my best friend* while *my mom thinks I'm pathetic / I think she's getting old*.
+His mom thinks he's pathetic. He thinks she's getting old. *There's nothing virtual about you.*
 
-Then infrastructure as comedy: Wi-Fi down, DSP throttling, slap the router, neighbor's password is *Secret123*. Lucky me. A platonic love song for people who only exist as voice and memes and late-night co-op, and it treats that as worth celebrating. Pairs with [*5G BABY*](/songs/5g-baby/) (always-on pocket love) and [*4:20 pm*](/songs/4-20-pm/) (shared lonely rock). KŌAN C cluster with [*Who Am I Really Fooling Anyway*](/songs/who-am-i-really-fooling-anyway/), [無門関](/songs/mumonkan/), [*What Makes You You*](/songs/what-makes-you-you/).
+When the Wi-Fi drops mid-call he slaps the router, then notices the neighbor's password is *Secret123*. *Lucky me.*
 
 **USEN, channel D-03.** [Koji Takahashi / 高橋孝治](https://note.com/usen_apres_midi/n/nfe9be1d050cc), in the usen for Cafe Apres-midi crew notes for August 29–October 9, 2022 (published August 29), puts *All My Friends Live On The Internet* in the late-dinner stretch of his Early Autumn Selection, after Drugdealer's "Madison" and Steve Lacy's "Bad Habit." He picks it again in the [2022 Best Selection](https://note.com/usen_apres_midi/n/n8e94c5c8b949) (published December 26, 2022, on air December 26–January 15). That is a named selector on a Japanese in-store music channel, not a claim about how many cafes played it.
 

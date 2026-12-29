@@ -1,7 +1,7 @@
 ---
 title: "Dancing Alone"
 
-meaning: "Pre-weekend waiting song: dinner for two, playlist they sent, Kool and the Gang as stand-in: dancing alone until you come through."
+meaning: "Dinner’s made, the playlist you sent is on, and you’re not here yet. He’s got butterflies, and he’s been dancing all night long ever since he met you."
 
 year: 2024
 release: "Dancing Alone"
@@ -89,11 +89,7 @@ lyrics: |
 draft: false
 ---
 
-Standalone single (**July 12, 2024** · Beformer), not on [*I*](/albums/i/) or any LP tracklist. On **October 5, 2026**, Spotify showed **106,574** plays, **2:38**. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**, and **Mike Ladman**. Producer is billed as **Scoobert Doobert** and **Mike Ladman**. Mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as Scoobert Doobert. **Riley Knapp** mastered it. Same summer-2024 subject as [*chasing the sunset*](/songs/chasing-the-sunset/) and [*CHEW ON THIS*](/songs/chew-on-this/): love measured in waiting, windows, and phones.
-
-It's an apartment tableau, traffic flowing past, eyes scanning for your car, a homemade dinner for two that's really for one. The chorus is joy and ache together, dancing all night long since I met ya but wanting to *pull ya through the phone*, with Kool and the Gang standing in as surrogate dance partner.
-
-The plea underneath the party is the whole song: *don't leave me dancing alone*, stacked at the outro until loneliness and motion become the same thing.
+Standalone single (**July 12, 2024** · Beformer), not on [*I*](/albums/i/) or any LP tracklist. On **October 5, 2026**, Spotify showed **106,574** plays, **2:38**. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**, and **Mike Ladman**. Producer is billed as **Scoobert Doobert** and **Mike Ladman**. Mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as Scoobert Doobert. **Riley Knapp** mastered it. The next two singles that summer were [*CHEW ON THIS*](/songs/chew-on-this/) and [*chasing the sunset*](/songs/chasing-the-sunset/).
 
 A Spotify for Artists email on **July 13, 2024** (9:54 a.m.) added it to **Indie Brandneu** (167,616 followers). See also: [*I*](/albums/i/) · [Catalog](/catalog/).
 

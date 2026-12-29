@@ -1,7 +1,7 @@
 ---
 title: "Saints And Sinners"
 
-meaning: "Julia Ryan rock single (2016 SoundCloud): other people's opinions don't control who you choose to be. Saints and sinners, neither side better or worse. FEiN production and recording."
+meaning: "Julia Ryan rock single (2016, SoundCloud), produced and recorded by FEiN: Luke Walton and Brandon Woodward."
 
 year: 2016
 releaseType: "single"

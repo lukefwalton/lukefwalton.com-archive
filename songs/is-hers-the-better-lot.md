@@ -1,7 +1,7 @@
 ---
 title: "is her's the Better Lot"
 
-meaning: "to sleep (EP): track 8; improvised instrumental fragment (2018)."
+meaning: "Track eight of fourteen on to sleep (EP), a lo-fi hip-hop meditation on death that Luke improvised in 2018."
 
 year: 2018
 release: "to sleep (EP)"

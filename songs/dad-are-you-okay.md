@@ -1,7 +1,7 @@
 ---
 title: "dad, are you okay"
 
-meaning: "to sleep (EP): track 10; improvised instrumental fragment (2018)."
+meaning: "The tenth track on to sleep (EP), a Bandcamp-only set of improvised lo-fi hip-hop about death from 2018."
 
 year: 2018
 release: "to sleep (EP)"

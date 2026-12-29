@@ -1,7 +1,7 @@
 ---
 title: "Party at Capsule Corp. (Nah Nah Nah)"
 
-meaning: "Dragon Ball $d victory lap: nah nah nah at Capsule Corp: Babidi & Gokudaxij scat party after the Buu arc, Snickers at the end."
+meaning: "There's a party at Bulma's house. The lyrics are nah nah nah."
 
 year: 2020
 release: "Dragon Ball $d"
@@ -71,10 +71,10 @@ draft: false
 
 ---
 
-Track ten on [*Dragon Ball $d*](/albums/dragon-ball-d/), **feat. Babidi & Gokudaxij** (**Taylor James / J MESA** and **Eric Radloff**). Luke wrote, played, mixed, and mastered; they sing the feature. The fourth Babidi & Gokudaxij track on the LP, returning after three Nick Belcher opera and grief features with pure party noise.
+Track ten on [*Dragon Ball $d*](/albums/dragon-ball-d/), **feat. Babidi & Gokudaxij** (**Taylor James / J MESA** and **Eric Radloff**). Luke wrote, played, mixed, and mastered; they sing the feature. The fourth Babidi & Gokudaxij track on the LP, returning after the run of Nick Belcher features.
 
-There are almost no plot lyrics. The title's *(Nah Nah Nah)* is the whole song: a wall of scat with Babidi & Gokudaxij as hype men at **Bulma's** house rather than narrators. The saga earns a nonsense victory lap. The outro tag, *oooooo (Snickers)*, is the same dumb-product joke register as early Scoobert: not a real sponsorship, just a laugh after the funeral track.
+Capsule Corp. is **Bulma's** house. The last word on the lyric sheet is *(Snickers)*.
 
-Penultimate before [*While My Beerus Gently Sleeps*](/albums/dragon-ball-d/) (party, then nap). That instrumental closer fades out on a chopped *Coca Cola* snippet. This one pairs with [*In Peacetime Goku Smokes Blunts*](/songs/in-peacetime-goku-smokes-blunts/) as chill bookends at opposite ends of the LP.
+Penultimate before [*While My Beerus Gently Sleeps*](/albums/dragon-ball-d/) (party, then nap). That instrumental closer fades out on a chopped *Coca Cola* snippet. The LP opened with [*In Peacetime Goku Smokes Blunts*](/songs/in-peacetime-goku-smokes-blunts/).
 
 ---

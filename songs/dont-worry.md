@@ -1,7 +1,7 @@
 ---
 title: "Don't Worry"
 
-meaning: "Big Hug anxiety satire: schedule a breakdown at 2 pm, Rock God meditation guilt, Duolingo owl: don't worry, I'm gonna worry that I'm not living in the now."
+meaning: "A groovy little song about worrying about worrying, with a phone that nags you to meditate and an angry Duolingo owl."
 
 year: 2021
 release: "Big Hug"
@@ -101,11 +101,13 @@ lyrics: |
 draft: false
 ---
 
-Track two on [*Big Hug*](/albums/big-hug/) (**October 2021**), out earlier as a standalone single (**March 26, 2021**, [91X Local Break](https://www.91x.com/)). Luke solo. Wellness-app satire as a pop hook, where the title command fails on contact: *don't worry, I'm gonna worry about it now. I'll worry that I'm not living in the now.* "Living in the now" becomes one more thing to fail at.
+Track two on [*Big Hug*](/albums/big-hug/) (**October 2021**), out earlier as a standalone single (**March 26, 2021**, [91X Local Break](https://www.91x.com/)). Luke solo.
 
-The detail is what dates it to 2021. Panic gets penciled in (*how does 2 pm sound?*), the phone scolds you (*Rock God, you haven't meditated in a week*), and the angry Duolingo owl turns the language you're learning into the language you plead in. The bridge stacks an impossible self-care list, every wellness podcast at once, down to an *80 hour week, but make time for some fun*. Then the song names its own mechanism: *like when I say don't think of a cat, you think of a cat*, which is [ironic process theory](https://en.wikipedia.org/wiki/Ironic_process_theory) in two lines. The outro lets the apps talk back in Japanese, *meditate* as a command and *you want to live, right?* as the darker punchline.
+It was his favorite track on the record. He told [Mundane Magazine](https://mundanemag.com/scoobert-doobert-releases-full-length-big-hug-on-beformer-records/): “It’s just a groovy little song about worrying about worrying. It makes me smile everytime I listen to it, reminds me of what’s important in life, and it’s super fun to play on any instrument.”
 
-Same post-pandemic anxiety as [*I'm an Idiot*](/songs/im-an-idiot/) and *Scared to Reunite* on the LP, lighter than [*Don't Know Much*](/songs/dont-know-much/) on *Little Hug* but the same spiral.
+The crickets at the end are real. They had infested his old apartment in North Park, San Diego. “That was just what the inside of that terrible apartment sounded like,” he told Mundane.
+
+*Don't think of a cat* is [ironic process theory](https://en.wikipedia.org/wiki/Ironic_process_theory). The Japanese at the end says to meditate, then asks: you want to live, right?
 
 The [91X Local Break feature](https://www.91x.com/music/scoobert-doobert-dont-worry/) covers the Encinitas background: Swami's, the Surfing Madonna, the Cardiff Kook, bandmates leaving for college, learning drums and bass by jamming alone. [egoFM Munich](https://www.egofm.de/radiowelt/scoobert-doobert-interview) ran an interview with Scoobert Doobert. Walton had interned at [Surfdog Records](https://surfdog.com/) in **2007–2008** on [Brian Setzer](https://surfdog.com/artists/brian-setzer/) and [Dave Stewart](https://surfdog.com/artists/dave-stewart/) releases, packing CDs into mailers while 91X played in the background.
 

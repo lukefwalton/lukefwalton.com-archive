@@ -1,7 +1,7 @@
 ---
 title: "Aaahh!!! Real Monsters"
 
-meaning: "Closer on [*Finding $D*](/albums/finding-d-remastered/): instrumental."
+meaning: "The instrumental that closes Finding $D. The same recording closes $WAMI$ on Bandcamp, retitled Next Time on Dragon Ball SD."
 
 year: 2018
 releaseType: "single"
@@ -20,8 +20,6 @@ instrumental: true
 ---
 
 Closer on [*Finding $D*](/albums/finding-d-remastered/), same recording as the Bandcamp *$WAMI$* closer *Next Time on Dragon Ball SD* ([album notes](/albums/wami/)). Spotify *$WAMI$* closes on the Nick Belcher vocal [*Next Time on Dragon Ball Sd*](/songs/next-time-on-dragon-ball-sd-feat-nick-belcher/) instead. Same DBZ-trailer idea as the later [*Dragon Ball $d*](/albums/dragon-ball-d/) hip-hopera.
-
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks.
 
 See [Catalog](/catalog/)
 

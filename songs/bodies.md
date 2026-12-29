@@ -1,7 +1,7 @@
 ---
 title: "Bodies"
 
-meaning: "FEiN co-write: too much to consume without choking on bodies: catatonic Elysian, speak when we're alone, wide awake after I fall asleep, just want to feel less alone."
+meaning: "It's all too much, and it would feel less lonely if the other person spoke when the two of them are alone."
 
 year: 2021
 release: "Bodies"
@@ -75,10 +75,6 @@ draft: false
 ---
 
 **FEiN** single (**October 22, 2021**), co-written by **Luke Francis Walton** and **Brandon Michael Woodward**. On **October 5, 2026**, Spotify showed **42,958** plays, **3:41**. The count moves. [Discogs](https://www.discogs.com/release/20743678-FEiN-3-Bodies): self-released WAV single · **3:41** · Electronic / Rock / Pop · Alternative Rock · **produced by FEiN** · **mixed by Cary Singer** · **mastered by Riley Knapp** · ISRC **QZ2QB2100003**: the same engineers as on [*800,000*](/songs/800-000/), [*Culling*](/songs/culling/), and [*Liminal*](/songs/liminal/); [*Little Homes*](/albums/little-homes-fein/) had [Frank Rosato](/with/frank-rosato/) at Woodcliff. Not on the 2016 LP; later-era FEiN, same duo as [*Behave*](/songs/behave/) and [*Delicate*](/songs/delicate/) (2021 cluster).
-
-Overload at the edge of release. The opening races past its own intention (*I want out of the moment*) and the chorus reframes love as insomnia: *will you always be wide awake after I fall asleep*. *Catatonic Elysian*, paradise frozen, repeats *I just want to feel less alone* until the word wears thin.
-
-The title lands in verse two. *Too much to consume without choking on bodies* makes consumption both literal and social, and *nothing breaks without terminal tension* is FEiN's drama physics in one line. Less satirical than *Little Homes*, less apocalyptic than *800,000*: intimate claustrophobia in theatrical-pop dress.
 
 See: [FEiN](/music/fein/) · [Catalog](/catalog/).
 

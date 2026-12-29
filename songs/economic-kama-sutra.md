@@ -1,7 +1,7 @@
 ---
 title: "Economic Kama Sutra"
 
-meaning: "Finding $D body-politics satire: women as currency, Ring of Gyges, Al Franken: welcome to your future hell, economic kama sutra, blow your way to the top."
+meaning: "A gross-out funk rant about men who treat women as currency. The sentence is the pillory, naked, in the town square."
 
 year: 2017
 release: "Finding $D"
@@ -96,10 +96,8 @@ draft: false
 
 ---
 
-Track six on [*Finding $D*](/albums/finding-d-remastered/), Luke solo; [every song on the LP](/albums/finding-d-remastered/) was written, recorded, mixed, and mastered in a single day. It sits between [*Damned*](/songs/damned/) and [*Gud Gud Medicine*](/songs/gud-gud-medicine/), and it's **body politics and sexual economics** delivered as a gross-out funk sermon.
+Track six on [*Finding $D*](/albums/finding-d-remastered/), Luke solo; [every song on the LP](/albums/finding-d-remastered/) was written, recorded, mixed, and mastered in a single day. It sits between [*Damned*](/songs/damned/) and [*Gud Gud Medicine*](/songs/gud-gud-medicine/).
 
-The opening verse is anatomy-as-mysticism in deliberately broken rhyme, with the misspellings (*nuckle*, *vestigal*, *mistical*) left intact and pain and pleasure collapsed into one. Then the song names its target: *when men determine women to be currency / they living like Gheddafi in a tyranny*. The references are pointed but oblique. An *oompa loompa man* who *slipped the ring of Gyges on his itty bitty hand* fuses an unnamed enabler with Plato's myth of invisible impunity, before the blame gets passed to *his brother Al Franken*, who resigned amid the 2017 #MeToo reckoning.
-
-The chorus is a trap with no exit (*welcome to your future hell... there is no more room for escape*), where pleasure reads as guilt and reproduction as a sentence handed down to babies who *have no hope for escape*. The hook inverts a sacred text for capitalism, and the bridge spells out the climb: *you'll blow your way up / to the top*. Same satire register as [*My Meddling Kids (Hallelujah Sexy)*](/songs/my-meddling-kids-hallelujah-sexy/) and the senator verses of [*My Friend, Scoobert*](/songs/my-friend-scoobert/), the horror here being economic sex under patriarchy, no comic mask in sight.
+The *ring of Gyges* is from Plato's *Republic*. It turns the wearer invisible, so he can do whatever he wants and never get caught.
 
 ---

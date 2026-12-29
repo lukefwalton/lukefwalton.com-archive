@@ -1,7 +1,7 @@
 ---
 title: "watercolor sky"
 
-meaning: "Look up from the river: pink-purple watercolor sky, garden breeze, mosquitos and all: spend more time outside, never worry."
+meaning: "Stop in the middle of the river, wet sock and all, and look up at the sky. This is why you gotta spend more time outside."
 
 year: 2024
 release: "I"
@@ -76,9 +76,11 @@ lyrics: |
 draft: false
 ---
 
-Track six on [*I*](/albums/i/), released ahead of the LP as a single. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The *I* liner notes also put **Lou Roy** on background vocals here; this pane does not. It opens as movement mindfulness: it's *hard to look up when you're crossing a river*, all your attention on rock-to-rock and the water in your sock, until the instruction lands (*take time to stop and look on up*). The reward is the chorus, nature as prescription after [*the cycle*](/songs/the-cycle/)'s harm loops: *under a pink and purple sky / I never worry*.
+Track six on [*I*](/albums/i/), released ahead of the LP as a single. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The *I* liner notes also put **Lou Roy** on background vocals here; this pane does not.
 
-What keeps it from toxic positivity is that the beauty stays honest. The garden breeze is *the only hope I'm finding*, the sun is beating down, and the mosquitos get a verse of dark comedy: *surely you could swallow me whole in time*. Outside anyway. The *I* album's **look up** song.
+Luke wrote the songs on *I* over about eight months that took him through the Grand Tetons, the Sierra Nevada and up Mount Whitney. "On these long, grueling hikes, I mumbled into voice notes, captured little glimpses of lyrics," he says in the [liner notes](/albums/i/#liner-notes).
+
+The mosquitos get a verse too: *Fill your belly, is that enough? / Surely you could swallow me whole in time*
 
 A Spotify for Artists email on **March 2, 2024** (9:52 a.m.) added it to **Indie Brandneu** (162,866 followers). [Nagamag](https://www.nagamag.com/the-latest/scoobert-doobert-watercolor-sky-pop-music-review) reviewed it on March 11, 2024. The page is a template: the English blurb is marked as an automatic translation, and the quoted line says "her voice." Also on [Catalog](/catalog/) as a 2024 single.
 

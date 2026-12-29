@@ -1,7 +1,7 @@
 ---
 title: "do what i wanna"
 
-meaning: "Originally released as Kajax × Scoobert Doobert, then re-released as Sanguine Penguin. Kevin Tubbs. Japan collab single (Mar 2022)."
+meaning: "A Japan-facing single with Kevin Tubbs, released in March 2022 when he was Kajax and re-released under his newer name, Sanguine Penguin."
 
 year: 2022
 releaseType: "single"

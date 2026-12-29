@@ -1,7 +1,7 @@
 ---
 title: "MAIN CHARACTER ENERGY"
 
-meaning: "Bashō's frog pond, then RPG brain: speed-run life, empty inventory, stuck in cutscenes: main character energy, see it to believe it."
+meaning: "Somebody is playing life like a video game and wondering why you never look at them."
 
 year: 2025
 release: "US"
@@ -80,9 +80,7 @@ draft: false
 
 Sixth and final released chapter of [*US*](/albums/us/) (Jan 3, 2025). It opens the LP sequence. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The full album is scheduled for **January 2027**. On **October 5, 2026**, Spotify showed **30,458** plays on the song and **1,028** on the instrumental, both **2:30**. The counts move.
 
-It opens on Bashō's *old pond* haiku, 古池や, frog and the sound of water, then hard-cuts to game brain: *speed run it, become rich and gun it*. Stillness, then main-character syndrome at full volume. The chorus grinds *life XP* and needs more DLC; verse two names the glitch when the loot screen turns up nothing: *digging through inventory and it's surprisingly empty*.
-
-The outro stacks *see it to believe it* eight times, affirmation or cope, which rhymes with the haiku up top: a single moment you have to witness to know. The Japan of [*KŌAN*](/albums/koan/) and [*Gonna Go to Japan*](/songs/gonna-go-to-japan/) meets internet-gamer Scoobert, and the anxiety of [*LOL*](/songs/lol/) meets the fantasy that you're the plot.
+It opens on Bashō's haiku about the old pond, the frog, and the sound of water. On [Love Music More](/love-music-more/episodes/where-do-ideas-come-from/#transcript-904) in March 2025, Luke said it “might not have been the most commercial decision,” but “I thought it sounded cool over the beat.” He also liked how groups of five and seven spill over the bar line when the beat stays in four.
 
 Also on the chapter EP: *MAIN CHARACTER ENERGY (Instrumental)*.
 

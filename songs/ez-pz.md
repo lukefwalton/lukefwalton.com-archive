@@ -1,7 +1,7 @@
 ---
 title: "ez pz"
 
-meaning: "Late-summer sick day as power move: too cozy to listen, walk off the edge of the earth, then admit lazy can be lonely: come over, easy company."
+meaning: "Calling in sick to be lazy all day, and hoping somebody will come over and be lazy too."
 
 year: 2024
 release: "I"
@@ -73,10 +73,9 @@ lyrics: |
 draft: false
 ---
 
-Track four on [*I*](/albums/i/), the lazy song that isn't actually lazy about feelings. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Lou Roy** is on background vocals. **Nicole McCabe** is on bass clarinet. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. Call in sick, stay under covers, zero shame about it. The chorus reframes sloth as sovereignty: *you can fire me, but honestly / you can't control my weather*. Rest as something nobody else gets to schedule.
+Track four on [*I*](/albums/i/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Lou Roy** is on background vocals. **Nicole McCabe** is on bass clarinet. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-Then the crack: *being lazy can be lonely*. The title only lands in the outro, after the song admits ease still wants company (*won't you come over? I'm easy company*). On an album full of *u*, this is the track that says rest is allowed, and so is asking someone to share it.
-
+*You can fire me, but honestly / You can't control my weather.*
 [**Lou Roy**](/with/lou-roy/), background vocals.
 
 **SubmitHub Popular, Alternative / Indie, Slacker Rock, All time, September 29, 2026.** Rank 9 United States, rank 13 All countries. 36 points, including +3 #RGB bonus points. [Sources](/press-kit/evidence/#submithub-popular-2026-09-29).

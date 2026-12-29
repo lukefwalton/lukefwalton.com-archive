@@ -1,7 +1,7 @@
 ---
 title: "Underwater"
 
-meaning: "When stability was a bluff: anxiety pulls people away, stationary-bike life, sliding into the ocean: meant to be underwater."
+meaning: "A song about having too much going on and being sad."
 
 year: 2023
 release: "MÖB"
@@ -18,7 +18,7 @@ imageCredit: "Artwork by Grizzard Graphics."
 apple: "https://music.apple.com/us/album/underwater/1708670332?i=1708670340"
 spotify: "https://open.spotify.com/album/7kAZdCuQ89YJHbJQI0xeOB"
 
-themes: ["Anxiety", "Mental health", "Guillain-Barré", "MÖB", "2023"]
+themes: ["Anxiety", "Mental health", "MÖB", "2023"]
 
 isrc: QZNWV2383907
 isrcSource: soundexchange
@@ -83,11 +83,11 @@ lyrics: |
 draft: false
 ---
 
-Track seven on [*MÖB*](/albums/mob/), the emotional low point before the record turns to mania, bowling, and [*All I Need*](/songs/all-i-need/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. [Ear to the Ground Music](https://www.eartothegroundmusic.co/2023/10/20/album-review-digging-into-the-soulful-stylings-of-scoobert-dooberts-new-mob/) called it heavy and unusually chart-capable.
+Track seven on [*MÖB*](/albums/mob/), between [*TOO HOT*](/songs/too-hot/) and [*fuck it let's go bowling*](/songs/fuck-it-lets-go-bowling/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. [Ear to the Ground Music](https://www.eartothegroundmusic.co/2023/10/20/album-review-digging-into-the-soulful-stylings-of-scoobert-dooberts-new-mob/) called it heavy and unusually chart-capable.
 
-The damage is reported from the inside. *I don't wanna talk anymore* because talking *brings you down*; the best image is effort without arrival, a *stationary bike* and the dread it might be the rest of your life. From there it slides into the chorus, *bluff failure*, *never shoulda pretended to be stable*, *I'm meant to be underwater*, repeated until it sounds like fact and plea at once.
+A bluff failure is a sea cliff giving way, and the cover is a danger sign about unstable cliffs. The other kind of bluff is in there too: *I never shoulda / pretended to be stable*.
 
-Luke discussed the LP with [Guillain-Barré](https://en.wikipedia.org/wiki/Guillain%E2%80%93Barr%C3%A9_syndrome) and nearly losing music in the background ([Rock Da Fuq Out](https://www.rockdafuqout.com/post/scoobert-doobert-new-album-being-diy-and-thoughts-on-the-san-diego-scene-interview)); the sinking is both psychological and bodily. Between [*TOO HOT*](/songs/too-hot/) and [*fuck it let's go bowling*](/songs/fuck-it-lets-go-bowling/), it's the depth the buoyant songs are floating above.
+On a [Love Music More episode about fugues](/love-music-more/episodes/thinking-polyphonically-fugue-state/), Luke played Bach's "Little" Fugue in G minor and said *Underwater* "kind of uses some of these same changes."
 
 A Spotify for Artists email the morning after release (**August 26, 2023**, 7:46 a.m.) added it to **Bedroom Pop** (1,092,567 followers).
 

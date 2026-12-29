@@ -1,7 +1,7 @@
 ---
 title: "Boardwalk"
 
-meaning: "KŌAN A beach song: negative balance but Luffy straw-hat energy: on the boardwalk nothing to do while your friend counts millions and good depression meds; why did no one else come to the beach?"
+meaning: "Having fun on a boardwalk with a straw hat, an overdrawn bank account and nothing to do."
 
 year: 2022
 release: "KŌAN"
@@ -92,10 +92,10 @@ lyrics: |
 draft: false
 ---
 
-Track three on [*KŌAN*](/albums/koan/), **KŌAN A** (March 2022), also a standalone single. Luke solo. The setup is broke-but-free: a negative balance, *of course, that's pretty obvious*, and *strutting around like Luffy by the ocean.* One Piece as posture, not plot recap. The chorus is idle joy, *feel my hair getting bleached by the sun*, with *do do do* as the actual activity.
+Track three on [*KŌAN*](/albums/koan/), **KŌAN A** (March 2022), also a standalone single. Luke solo. The Luffy he's *strutting around like* is the one from *One Piece*, straw hat included.
 
-The sting is in verse two. A friend *made his first million*, *checking out his allocations across diversification / good depression medications*. Rich, medicated, diversified, and absent. Scoobert is the one on the sand with no money, asking *why did no one else come to the beach?*
+“It's a song about having fun on a Boardwalk. Doesn't get simpler than that,” Luke said in his [production commentary](/love-music-more/episodes/boardwalk-track-production-commentary-scoobert-doobert/#transcript-0) on Love Music More. He wanted more beach rock in his music. The first things he learned on guitar were by the Ventures, because his grandpa showed them to him. The seagulls at the top are chopped up in a granular synthesizer.
 
-Same coastal idle as [*a song to quit your job to*](/songs/a-song-to-quit-your-job-to/) and a preview of [*Moonlight Beach*](/albums/moonlight-beach/), though KŌAN A keeps the boardwalk as nothing-to-do on purpose before the later record commits to Encinitas. Pairs with [*Let's Move to the Top of a Mountain*](/songs/lets-move-to-the-top-of-a-mountain/): movement against wandering.
+His note on [Bandcamp](https://scoobertdoobert.bandcamp.com/track/boardwalk): “Some of my best memories are returning from tour, jetlagged to hell, buying some (legal) weed, and strolling the boardwalk with nothing much to do. That’s it. That’s the song.”
 
 ---

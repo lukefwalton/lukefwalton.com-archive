@@ -1,7 +1,7 @@
 ---
 title: "golden state of mind"
 
-meaning: "I closes on California as state of mind: Coronado Bay, Catalina, Sierra drift: worries washed away, picnic-by-fire, golden ease not golden hustle."
+meaning: "California in such a good mood that the birds say good morning and the rain wishes the shore a good day."
 
 year: 2024
 release: "I"
@@ -61,9 +61,11 @@ lyrics: |
 draft: false
 ---
 
-Track thirteen, the [*I*](/albums/i/) closer. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Nicole McCabe** is on bass clarinet. **Lou Roy** is on background vocals. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. Coronado, Catalina, Sierra: a coast-to-mountain slice of the state, mapped in drift mode rather than hustle. The line that gives it more than postcard is *talking by the fire about fate*, the LP's only verse where the *u* and the *I* sit still long enough to argue cosmology. Everything else is the album exhaling.
+Track thirteen, the [*I*](/albums/i/) closer. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Nicole McCabe** is on bass clarinet. **Lou Roy** is on background vocals. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-The second turn of the Möbius cycle ends on ease, before [*US*](/albums/us/) begins its chapter EPs in progress. A Spotify for Artists email on **April 20, 2024** (10:38 a.m.) added it to **All New Indie** (1,270,398 followers).
+Talking field recording with Bryson Barnes on [Love Music More](/love-music-more/episodes/bryson-barnes/#transcript-2861), Luke brought up this song and the sounds he had recorded while camping with friends, like rain on a tent. "It really puts me in a great headspace," he said.
+
+This is the end of the second turn of the Möbius cycle. [*US*](/albums/us/) is the third. A Spotify for Artists email on **April 20, 2024** (10:38 a.m.) added it to **All New Indie** (1,270,398 followers).
 
 [**Lou Roy**](/with/lou-roy/), background vocals.
 

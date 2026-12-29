@@ -1,7 +1,7 @@
 ---
 title: "Boomerang"
 
-meaning: "FEiN & Nina Francis: airport delay countdown, week-or-two visits: spun back and forth like a boomerang, kiss feels like home but I wanna stay."
+meaning: "A long-distance love song about flying in to see someone, already knowing you'll be flying back in a week or two."
 
 artist: "FEiN & Nina Francis"
 artistId: "#fein"
@@ -61,8 +61,6 @@ draft: false
 
 Walton **co-wrote** Boomerang; did **not** write [*Between Dreams*](/albums/between-dreams/) (2017 production only). The USC connection predates both: [Neon Tommy](https://www.neontommy.com/news/2014/04/usc-thorntons-pop-showcase-highlights-seniors-troubadour.html) on the April 2014 Thornton Pop Showcase at the Troubadour lists **FEiN**, **Nina Francis**, and **Nick Belcher** on the same senior lineup. Not on [*Little Homes*](/albums/little-homes-fein/); a FEiN **collab** alongside [*Marry You On the Dance Floor*](/songs/marry-you-on-the-dance-floor/). [With Nina Francis](/with/nina-francis/).
 
-Long distance as physics. The verses run on departure arithmetic, the parenthetical countdowns (*six hours til I see you*, then *nine* once the flight slips) stretching the absence before it even begins. Home gets measured in visit length: *this trip will only last a week or two*.
-
-The title turns that motion into an identity the narrator can't shake. *Spun back and forth just like a boomerang*, the want is plain and repeated (*I wanna stay*) but overruled by the return arc built into the trip. Opposite of [*Roadtrip*](/songs/roadtrip/) (*doesn't really matter anyway*): here the narrator wants the little home to stick.
+The countdown in the parentheses goes the wrong way first: *Six hours til I see you*, then *Nine hours til I see you* once the flight is delayed. By the second verse it is down to *ten minutes*.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Michael Bublé, My Santa Buddy"
 
-meaning: "A holiday prayer to the hibernating crooner: loop the Christmas playlist forever, keep him out of the cave, and ask for nothing more than a platonic Santa Buddy who sings Fanny Bright twice."
+meaning: "Michael Bublé thaws out of his ice cave to sing holiday music again, and Scoobert would like to be his platonic Christmas friend."
 
 year: 2023
 release: "Michael Bublé, My Santa Buddy"
@@ -82,8 +82,6 @@ draft: false
 
 A Scoobert Christmas deep cut (2023): [**"Michael Bublé, My Santa Buddy"**](/songs/michael-buble-my-santa-buddy/) (original song, not a Bublé cover), also on [*A Very Doobert Christmas, Vol. 1*](/albums/a-very-doobert-christmas-vol-1/). The DistroKid credit pane on that EP lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Cover art by Grizzard Graphics. Not part of the [*US*](/albums/us/) chapter cycle; it's seasonal standalone absurdism. A Spotify for Artists email on **November 11, 2023** (9:22 a.m.) added it to **La magie de Noël** (70,825 followers).
 
-The joke is affection without irony poisoning it: Michael Bublé as a Canadian hibernating creature who must emerge each winter to sing for the children kept inside, hockey bro, Vegas carnival energy, platonic Santa Buddy. The middle verse runs the holiday songbook (Fanny Bright, silent night, Frosty), asks whether Frosty's corncob pipe had CBD in it, then panics that Michael might be *done*, leaving only one theology: **loop the playlist**.
-
-The ending lands on wonderland domesticity: won't you be my friend, make our day, play again tonight. Bu-bu-bu-Bublé as mantra. It's parody that still wants the warmth.
+[Jesse McGinty](/love-music-more/episodes/jesse-mcginty/) did the horn arrangement. In a [2024 recap on Love Music More](/love-music-more/episodes/2024-in-review-a-recap-of-my-guest-pods-pt-1/), Luke said the song is “all about Michael Bublé thawing out from his ice cave and coming out to sing holiday music once again.” He added, “No, no disrespect, Michael Bublé. It's a meme.”
 
 ---

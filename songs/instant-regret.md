@@ -1,7 +1,7 @@
 ---
 title: "Instant Regret"
 
-meaning: "Plague Beats Vol. 2: when you do some dumb shit you get what you get: instant regret chant till et et et."
+meaning: "For the second right after you do some dumb shit. You get what you get."
 
 year: 2021
 release: "Plague Beats, Vol. 2"
@@ -45,8 +45,8 @@ draft: false
 
 ---
 
-Track two on **Plague Beats, Vol. 2** (**May 14, 2021**), one minute, Luke solo. Title riffs the [**Instant Regret**](https://knowyourmeme.com/memes/instant-regret-clicking-on-this-link) fail-compilation meme: *when you do some dumb shit / you get what you get*, consequence without lecture.
+Track two on **Plague Beats, Vol. 2** (**May 14, 2021**), one minute, Luke solo. Title riffs the [**Instant Regret**](https://knowyourmeme.com/memes/instant-regret-clicking-on-this-link) fail-compilation meme.
 
-The chorus chants *instant regret* until it decays into *et / et / et*, regret shortened to syllable debris, the same language-collapse trick as [*Decreasingly Verbose (Ya'll'd'n't've)*](/songs/decreasingly-verbose-yalldntve/). The last stack cuts off after three, abrupt like the dumb shit itself. Sits between [*Better Every Loop*](/songs/better-every-loop/) and [*Looking Kinda Sus (Among Us)*](/songs/looking-kinda-sus-among-us/).
+The first chorus wears *regret* down to *et / et / et*. Words also get shorter on [*Decreasingly Verbose (Ya'll'd'n't've)*](/songs/decreasingly-verbose-yalldntve/), from Vol. 1. On the EP it follows [*Better Every Loop*](/songs/better-every-loop/), with [*Cringe*](/songs/cringe/) and [*Looking Kinda Sus (Among Us)*](/songs/looking-kinda-sus-among-us/) after it.
 
 ---

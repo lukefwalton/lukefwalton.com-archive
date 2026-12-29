@@ -1,7 +1,7 @@
 ---
 title: "Tokyo"
 
-meaning: "Exist Elsewhere 413 opener: off to Tokyo, love in my heart: Kokoro on the past that made me, told without falsehood; keep answerability live, not posthumous."
+meaning: "Two people in love plan to run off to Japan and get married in a Tokyo garden. Before the last verse there's a passage from Natsume Sōseki's Kokoro, in Japanese."
 
 year: 2013
 release: "413"
@@ -112,19 +112,15 @@ Track one on [*413*](/albums/413/) (**August 2, 2013**), the opener before [*Can
 
 **Vexare** uploaded [Tokyo (Vexare Remix)](/songs/tokyo-vexare-remix/) to [SoundCloud](https://soundcloud.com/vexare/exist-elsewhere-tokyo-vexare-1). The timestamp is **2013-08-19T19:33:07Z**. His description: “Big ups to Exist Elsewhere for having me do this remix!” That is his remix, not a co-write.
 
-On the surface it's a pop travelogue: lover as travel agent, Tokyo gardens, the Osaka sun, *beneath the trees all day*. Verse two turns to vows: *married in Rikugien*, a *neon sky of luminescent butterflies*, this far-off land as home. Escape as romance, *off to Tokyo* as the destination.
+Rikugien, where they want to get married, is a garden in Tokyo.
 
-Then the bridge drops the travel brochure. Walton sets a passage from [**Kokoro**](https://www.aozora.gr.jp/cards/000148/files/773_14560.html) (*Heart*), Natsume Sōseki's 1914 novel and one of his favorite books, in the original Japanese:
+For the bridge, Walton sets a passage from [**Kokoro**](https://www.aozora.gr.jp/cards/000148/files/773_14560.html) (*Heart*), Natsume Sōseki's 1914 novel and one of his favorite books, in the original Japanese:
 
 > 私は酔興に書くのではありません。  
 > 私を生んだ私の過去は、人間の経験の一部分として、私より外に誰も語り得るものはないのですから、それを偽りなく書き残して置く私の努力は、人間を知る上において、あなたにとっても、外の人にとっても、徒労ではなかろうと思います。  
 > 渡辺華山は邯鄲という画を描くために、死期を一週間繰り延べたという話をつい先達って聞きました。
 
 Roughly: *I am not writing out of whim. The past that made me what I am is one part of human experience, and since no one but I can tell it, I do not think my effort to leave it written down without falsehood will be wasted: for you, or for others, in coming to know human beings. I only recently heard the story that Watanabe Kazan postponed his death by a week to finish his painting Handan.*
-
-In Sōseki, Sensei isn't asking to be forgiven. He's leaving a true account of the past that made him (*私を生んだ私の過去*, "the past that gave birth to me") because no one else can tell it. But his letter arrives only after his death: honest, and too late to be answered. Walton keeps the channel open instead, tell it while you can still be asked. The outro holds both the confession and the trip: *through the rain and snow / our eyes may overflow / but someday soon I know / we'll wake up in Tokyo*.
-
-The same concern returns in [*What Makes You You*](/songs/what-makes-you-you/) and the essays [The Bent Stick](/writing/the-bent-stick/) and [The Decision No One Authored](/writing/the-decision-no-one-authored/).
 
 Japan comes back on [*Gonna Go to Japan*](/songs/gonna-go-to-japan/) and [*Only the Beginning*](/songs/only-the-beginning/).
 

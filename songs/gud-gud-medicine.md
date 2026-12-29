@@ -1,7 +1,7 @@
 ---
 title: "Gud Gud Medicine"
 
-meaning: "Flu-haunted fever gospel: Doobert grinning through hell, Madeline and parquet crucifixion, then begging for good good medicine: drugs, love, or the song itself."
+meaning: "Luke had the flu when he recorded this one. Doobert is drunk in the sick ward, wagging his tail and headed for hell."
 
 year: 2017
 release: "Finding $D"
@@ -101,10 +101,8 @@ draft: false
 
 ---
 
-Track seven on [*Finding $D*](/albums/finding-d-remastered/), Luke solo. [Every song on the LP](/albums/finding-d-remastered/) was written, recorded, mixed, and mastered in a single day, and **this is the one Luke tracked while sick with the flu**. The title spelling *Gud Gud* against the chorus's *good good medicine* sets the tone: typo as gospel.
+Track seven on [*Finding $D*](/albums/finding-d-remastered/), Luke solo. [Every song on the LP](/albums/finding-d-remastered/) was written, recorded, mixed, and mastered in a single day, and **this is the one Luke tracked while sick with the flu**.
 
-It's a call-and-response fever dream, *Doobert* shouts bookending verses of sacrilege played as vaudeville. Three-line jingles escalate from *nude in a convent* to *nailed to parquet*, domestic crucifixion on the floorboards with sin as the punchline. The *Madeline* bridge carries a convent-school echo (Ludwig Bemelmans' Parisian girls, Catholic childhood) into relapse theology: *my gods / are back again / falling*. The gods return when you're already on the way down.
-
-What the chorus actually wants is the medicine, doubled and pun intact: NyQuil, affection, music, or all three on a flu day. By the extended outro of *good good good good / hahaha / unh*, the song is overdosing on its own hook. Same debut-lab energy as [*My Friend, Scoobert*](/songs/my-friend-scoobert/) and [*What a Velma What a Night*](/songs/what-a-velma-what-a-night/); leads into *Theme for Himalayan Salt Lamp* (instrumental) and *Aaahh!!! Real Monsters* (instrumental closer, the same cut as [*Next Time on Dragon Ball SD*](/albums/wami/) on [*$WAMI$*](/albums/wami/)).
+[*Mother of Exile*](/songs/mother-of-exile/) is next, then two instrumentals: *Theme for Himalayan Salt Lamp* and the closer, *Aaahh!!! Real Monsters* (the same cut as [*Next Time on Dragon Ball SD*](/albums/wami/) on [*$WAMI$*](/albums/wami/)).
 
 ---

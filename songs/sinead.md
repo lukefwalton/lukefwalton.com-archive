@@ -1,7 +1,7 @@
 ---
 title: "sinéad"
 
-meaning: "Applied Communications: Midlife Crisis EP closer; mixed by Scoobert Doobert. Max Wood with Emperor X edits: LA mental-breakdown song."
+meaning: "Applied Communications: Midlife Crisis EP closer; mixed by Scoobert Doobert. Max Wood's song, with edits by Emperor X."
 
 year: 2024
 release: "applied communications has a midlife crisis"

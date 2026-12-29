@@ -1,7 +1,7 @@
 ---
 title: "While Away"
 
-meaning: "TOMMASO × Scoobert Doobert: Chicago collab single (May 6, 2022); Tommaso Veronesi produced, Scoobert mixed."
+meaning: "No shame in wasting days at the beach with you, even when the green runs out and the car won’t start."
 
 year: 2022
 releaseDate: 2022-05-06
@@ -101,7 +101,9 @@ Collaborating artist with **TOMMASO**, the Chicago-based artist, producer, songw
 
 **Release week:** [@tommaso_music posted a presave carousel](https://www.instagram.com/p/CdDquJOr0CV/?img_index=2) (May 2, 2022 · Evanston) with full credits on slide 2: **Tommaso Veronesi** produced and played most instruments; **Scoobert Doobert** (Luke Francis Walton) on lead/background vocals, bass, and **mix**; **Sean Burke** acoustic guitar; **Andrew Krull** pedal steel; **Riley Knapp** master. Photo [@thenicklanglois](https://www.instagram.com/thenicklanglois/); video [@marleykinkead](https://www.instagram.com/marleykinkead/). [@beformer confirmed Today's Indie Rock](https://www.instagram.com/p/CdRFvhTvSds/) (May 7, 2022). The Spotify for Artists email that afternoon, 2:20 p.m., shows 832,204 followers. See [Catalog: official playlists](/catalog/#spotify-editorial).
 
-The lyric is Encinitas geography wearing a Chicago session: [*Moonlight Beach*](/albums/moonlight-beach/) snow cone, Ocean Beach conga circle, wasting the day on purpose. Co-written with **Tommaso Veronesi**.
+Co-written with **Tommaso Veronesi**. The beaches are San Diego County ones: Ocean Beach, and Moonlight Beach in Encinitas, which later gave its name to the Scoobert Doobert album [*Moonlight Beach*](/albums/moonlight-beach/).
+
+On [Love Music More](/love-music-more/episodes/lightbulb-vocals-figuring-out-formant-shifting/#transcript-851), Luke used this song as an example of formant shifting. The “female sounding voice” is a male vocal that Tommaso pitched up.
 
 Veronesi later **produced** and Walton **mixed** [Chan Fuze](/with/chan-fuze/) singles (Chicago, 2023).
 

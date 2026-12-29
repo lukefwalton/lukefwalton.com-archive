@@ -1,7 +1,7 @@
 ---
 title: "My Mind Is Slowly Slipping - Live"
 
-meaning: "Live from the Void: live cut of My Mind Is Slowly Slipping."
+meaning: "J MESA and Malik LovesYall are the featured guests on this Live from the Void version of My Mind Is Slowly Slipping."
 
 year: 2022
 release: "Live from the Void"
@@ -19,8 +19,8 @@ isrcSource: spotify
 draft: false
 ---
 
-Live version of [*My Mind Is Slowly Slipping*](/songs/my-mind-is-slowly-slipping/) on [*Live from the Void*](/albums/live-from-the-void/) (**Bravo Buggs** on drums). Public metadata: **feat. J MESA & Malik LovesYall**: studio was **feat. Babidi** on [*Masks and Monsters*](/albums/masks-and-monsters/).
+Live version of [*My Mind Is Slowly Slipping*](/songs/my-mind-is-slowly-slipping/) on [*Live from the Void*](/albums/live-from-the-void/) (**Bravo Buggs** on drums). Public metadata lists it as **feat. J MESA & Malik LovesYall**. The studio version was **feat. Babidi** on [*Masks and Monsters*](/albums/masks-and-monsters/). Babidi is J MESA's earlier billing.
 
-See [With J MESA](/with/j-mesa/).
+The live version has [its own video](https://www.youtube.com/watch?v=Bw-J_GT0doo). See [With J MESA](/with/j-mesa/).
 
 ---

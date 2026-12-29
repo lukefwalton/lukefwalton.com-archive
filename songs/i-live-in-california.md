@@ -1,7 +1,7 @@
 ---
 title: "I Live in California"
 
-meaning: "Big Hug opener: Ohio kid performing California: beach selfies, fake surf cred, swim in unaffordable weed, waiter dead on CSI, vegan holistic AF with cocaine weekends."
+meaning: "A guy from Ohio tells his family he surfs every day. He has never caught a wave, he can't afford the weed, and he is never leaving California."
 
 year: 2021
 release: "Big Hug"
@@ -79,11 +79,9 @@ lyrics: |
 draft: false
 ---
 
-The [*Big Hug*](/albums/big-hug/) opener runs on one joke: performing California while the math doesn't work. Luke solo, October 2021. An Ohio kid takes a selfie at the beach in winter and tells his family he surfs every day, though he never even caught a wave, then loops back home anyway. *From Cali back to Cleveland, I am never leaving.* The *no* reads as a defiant stay, not an escape fantasy.
+The [*Big Hug*](/albums/big-hug/) opener. Luke solo, October 2021. The transplant from Ohio is a character. Luke is from Encinitas.
 
-The chorus sells the state as bargain-bin paradise, where you *swim in the marijuana that no one can afford* and everyone still lives with their momma: legal-weed glamour against the rent crisis, hustle as regional identity. The westside waiter cast as a dead guy on CSI, the crystals, the vegan posting, the *cocaine on the weekend*: same good-vibes hypocrisy as *High Society* on [*KŌAN*](/songs/high-society/) a year later.
-
-Approachable post-pandemic weirdness rather than dread, the California myth as a softening device. Pairs with [*Heffalumps and Woozles*](/songs/heffalumps-and-woozles/) and [*I'm an Idiot*](/songs/im-an-idiot/) ([*Big Hug* album essay](/albums/big-hug/)).
+[egoFM](https://www.egofm.de/blog/bier-burritos-und-marihuana) wrote in 2022 that the song takes on all the prejudices about the state, good and bad.
 
 **SubmitHub Popular, Alternative / Indie, Psychedelic Rock, All time, United States, September 29, 2026.** Rank 45, 37 points including +1 #RGB bonus points. [Sources](/press-kit/evidence/#submithub-popular-2026-09-29).
 

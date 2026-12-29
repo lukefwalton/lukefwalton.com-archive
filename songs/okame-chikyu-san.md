@@ -33,7 +33,7 @@ isrcSource: spotify
 draft: false
 ---
 
-Track 6 on [***DEBUT***](/albums/okame-debut/), **地球さん** (*Chikyū-san* / “Earth-san”) in the eight-track sequence per [Natalie](https://natalie.mu/music/news/655580) and [Rooftop](https://rooftop1976.com/news/2026/01/09183000.php). Album-cut between [**ハートの中で**](/songs/okame-heart-no-naka-de/) and [**それいけ！シンデレラ**](/songs/okame-soreike-cinderella/); no standalone single or film tie-in documented in English/Japanese press reviewed here.
+Track 6 on [***DEBUT***](/albums/okame-debut/), **地球さん** (*Chikyū-san* / “Earth-san”) in the eight-track sequence per [Natalie](https://natalie.mu/music/news/655580) and [Rooftop](https://rooftop1976.com/news/2026/01/09183000.php). Album-cut between [**ハートの中で**](/songs/okame-heart-no-naka-de/) and [**それいけ！シンデレラ**](/songs/okame-soreike-cinderella/).
 
 The [Apple Music credits pane](https://music.apple.com/us/song/mr-earth/1867075176) lists **Scoobert Doobert** as **Mixing Engineer**. No Scoobert lyrics. See [DEBUT album notes](/albums/okame-debut/) · [With OKAME](/with/okame/) · [Catalog](/catalog/#production)
 

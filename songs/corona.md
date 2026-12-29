@@ -1,7 +1,7 @@
 ---
 title: "Corona"
 
-meaning: "Love terror above the sea: corona plasma aura, diamond eyes, don't fuck it up: panic attack staring at your death, she's all you can't live without."
+meaning: "He meets a girl as bright as the sun and is terrified he’ll fuck it up."
 
 year: 2020
 release: "Masks and Monsters"
@@ -79,10 +79,7 @@ draft: false
 
 ---
 
-Track fourteen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. The [album essay](/albums/masks-and-monsters/) names it alongside *It Can Get Worse* and *My Mind Is Slowly Slipping* in the LP's **direct emotional center**, but here the title word does triple duty: solar corona (*plasma aura*, *sun is all I see*), beach-above-the-sea romance, and the beer brand everyone couldn't stop saying in 2020. It's not a COVID PSA; it's love panic with an unavoidable cultural shadow.
+Track fourteen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. It follows [*Coca Cola*](/songs/coca-cola/). [*I Am a Slave to the Yeast*](/songs/i-am-a-slave-to-the-yeast/) is next.
 
-The romance is meet-cute as cosmology (*corona plasma aura / sun is all I see*), one person as an entire timeline: *all future held incarnate / I was terrified*. The hook is a self-sabotage loop where anxiety predicts the failure it's trying to prevent: *don't fuck it up / oh / it's all I can think about*. By verse two attraction has become a near-death experience (*panic attack / you might be staring at your death*), the same mortal register as [*When It's Over*](/songs/when-its-over/) but romantic, not epidemiological.
-
-After [*Coca Cola*](/songs/coca-cola/)'s branding satire, *Corona* is sincere romantic overwhelm on the same LP: title pun the joke, lyrics the pressure valve. Opposite register from [*Wash Your Fucking Hands*](/songs/wash-your-fucking-hands/).
-
+The corona in the lyric is the sun's: *Corona plasma aura / Sun is all I see*.
 ---

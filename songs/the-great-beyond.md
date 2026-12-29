@@ -1,7 +1,7 @@
 ---
 title: "The Great Beyond"
 
-meaning: "Exist Elsewhere, track 1 on Live on Isle of Wight Radio. Aaron Dowler on bass. The master is free on this page."
+meaning: "The Great Beyond opens the three-song live EP that Exist Elsewhere recorded for Isle of Wight Radio in 2012, with Aaron Dowler on bass. The master is free on this page."
 
 year: 2012
 release: "Live on Isle of Wight Radio"

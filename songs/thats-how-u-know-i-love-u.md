@@ -1,7 +1,7 @@
 ---
 title: "that's how u know i love u"
 
-meaning: "Love as domestic proof: bakery kitchen, Supermoon rooftop, Tokyo pancakes, rainy-day Ghibli: never leave you without Gatorade."
+meaning: "Making a happy little home with you, and never leaving you without Gatorade."
 
 year: 2024
 release: "I"
@@ -73,8 +73,8 @@ lyrics: |
 draft: false
 ---
 
-Track nine on [*I*](/albums/i/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The *I* album pane lists Grizzard Graphics on graphic design. The standalone single pane does not. The title's logic lands in one line: *I'll never ever leave you lonely / or without Gatorade*, devotion as practical supply, hangover specific. Everything else is the inventory it earns: Supermoon rooftop, Tokyo pancakes, rainy-day Chopin, Ghibli with the headache, puzzle on the table. Love shown as **how**, not announced.
+Track nine on [*I*](/albums/i/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The *I* album pane lists Grizzard Graphics on graphic design. The standalone single pane does not.
 
-On an album of *u*, the domestic proof track, after [*singing for u*](/songs/singing-for-u/)'s vocational vow.
+In the album's [liner notes](/albums/i/#liner-notes), Luke thanks his wife and adds: "I hope you don't mind me releasing my cheesy love songs about u to the world."
 
 ---

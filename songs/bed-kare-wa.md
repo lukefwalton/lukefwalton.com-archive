@@ -1,7 +1,7 @@
 ---
 title: "Kare Wa 3.0"
 
-meaning: "bed single (2025); Luke Francis Walton co-wrote (Lyricist/Composer) and Scoobert Doobert produced (Studio Producer), and Luke mixed. Opening theme for Fuji TV × Skybound drama HEART ATTACK: director wanted live 2.0 energy; bed recorded the definitive TV version."
+meaning: "The third version of bed’s “Kare Wa” (2025), newly recorded as the opening theme for the Fuji TV × Skybound drama HEART ATTACK. Luke Francis Walton co-wrote, produced, and mixed it."
 
 year: 2025
 releaseType: "single"

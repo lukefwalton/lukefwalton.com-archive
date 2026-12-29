@@ -1,7 +1,7 @@
 ---
 title: "Holding On"
 
-meaning: "J.VEN R&B single (2016): grief, injustice, and holding on. Sandra Bland, Tamir Rice, storms, playground safety. Co-written with Michael O'Konis. Recorded by Luke Walton and Brandon Woodward at Tiny Giant."
+meaning: "J.VEN R&B single (2016), written by J.VEN and Michael O'Konis. Recorded by Luke Walton and Brandon Woodward at Tiny Giant."
 
 year: 2016
 releaseType: "single"

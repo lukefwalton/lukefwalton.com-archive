@@ -1,7 +1,7 @@
 ---
 title: "Creature Comfort"
 
-meaning: "Lockdown loop: scream, nap, Alexa pizza, plan a party when the future ends, stay home cause you're not a killa, creature comfort and wash another pan: time to celebrate, no time, toilet paper."
+meaning: "Stuck at home in 2020 with nothing to do but wash another pan and plan a party for when the future ends. He’s staying in because he’s not a killer."
 
 year: 2020
 release: "Masks and Monsters"
@@ -123,10 +123,7 @@ lyrics: |
 draft: false
 ---
 
-Track three on [*Masks and Monsters*](/albums/masks-and-monsters/), also a standalone single (April 2020). Luke solo, North Park lockdown record. Not a cover: the title plays on *creature comfort* as domestic coping, not travel nostalgia.
+Track three on [*Masks and Monsters*](/albums/masks-and-monsters/), also a standalone single (April 2020). Luke solo, North Park lockdown record. It comes right after [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/), and [*A Good Life*](/songs/a-good-life/) followed as a single in May.
 
-The verses run on shrunk ambitions (scream, nap, ask Alexa for pizza), with travel and bar culture filed under lost pleasures and social life deferred to *when the future ends*. The pre-chorus names the moral math of early COVID plainly: *I'm not a killa, so I'll stay in my home*. Responsibility as simply staying put. The best line balances small mercies against endless dishes, *creature comfort come and comfort me, then wash another pan*, and a break drops the March 2020 panic into a single word: *(toilet paper)*. The outro loops *time to celebrate, no time to celebrate*, holidays on the calendar with no party to throw.
-
-Same locked-in room and grin-under-pressure as [*A Good Life*](/songs/a-good-life/). Pairs with [*Snuggle With Shaggy*](/songs/snuggle-with-shaggy/) and [*Pandemic Blues*](/songs/pandemic-blues/); the exhale comes later on [*2020 Is Over*](/songs/2020-is-over/). A 2022 [r/ifyoulikeblank](https://www.reddit.com/r/ifyoulikeblank/comments/uzgof5/iil_chill_bedroom_pop_like_slum_sociable_still/) post asks for chill bedroom pop like Slum Sociable and Still Woozy. The thread did not reopen here, so the reply is not transcribed.
-
+A [live version](/songs/creature-comfort-live/) opens [*Live from the Void*](/albums/live-from-the-void/), the virtual concert directed by Max Horwich. A 2022 [r/ifyoulikeblank](https://www.reddit.com/r/ifyoulikeblank/comments/uzgof5/iil_chill_bedroom_pop_like_slum_sociable_still/) post asks for chill bedroom pop like Slum Sociable and Still Woozy.
 ---

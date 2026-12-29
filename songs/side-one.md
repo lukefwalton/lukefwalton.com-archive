@@ -1,7 +1,7 @@
 ---
 title: "Side One"
 
-meaning: "to sleep (EP): track 1; improvised instrumental fragment (2018)."
+meaning: "The opening track on to sleep (EP), an improvised lo-fi hip-hop meditation on death released on Bandcamp in 2018."
 
 year: 2018
 release: "to sleep (EP)"

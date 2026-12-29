@@ -1,7 +1,7 @@
 ---
 title: "If I Could Only"
 
-meaning: "Little Hug self-improvement loop: if I could only be better, fruit-fly patience, can't get up: army ads, self-help grift, alone untethered; reworked on Big Hug."
+meaning: "A song about the quintessential human experience of feeling like an alien. He'd like to be a little better, but he has the patience of a fruit fly, and the internet keeps serving him ads for the army."
 
 year: 2021
 release: "Little Hug"
@@ -76,13 +76,9 @@ lyrics: |
 draft: false
 ---
 
-Track two on [*Little Hug*](/albums/little-hug/) (**April 2021**), after the instrumental *Walking Balboa*. It returns as track nine on [*Big Hug*](/albums/big-hug/) ([Apple LP cut](https://music.apple.com/us/album/if-i-could-only/1585121212?i=1585121221)), reworked with the same lyrics alongside [*Can't Imagine Feeling Better*](/songs/cant-imagine-feeling-better/) and [*Debby*](/songs/debby/) (Extended). Luke solo. The problem is plainer than the satire of [*Don't Worry*](/songs/dont-worry/) or [*I Love Money*](/songs/i-love-money/): how to become a person when improvement keeps not sticking.
+Track two on [*Little Hug*](/albums/little-hug/) (**April 2021**), after the instrumental *Walking Balboa*. It returns as track nine on [*Big Hug*](/albums/big-hug/) ([Apple LP cut](https://music.apple.com/us/album/if-i-could-only/1585121212?i=1585121221)), reworked with the same lyrics alongside [*Can't Imagine Feeling Better*](/songs/cant-imagine-feeling-better/) and [*Debby*](/songs/debby/) (Extended). Luke solo. On *Big Hug* it leads into [*Scared to Reunite*](/songs/scared-to-reunite/).
 
-The hook is a loop that never resolves. Vows made and abandoned, loneliness underneath (*I don't wanna wake alone untethered*), and the honest reason it never lands: *I'm an alien that got the patience of a fruit fly*. The two-line scene says the rest: *get up / can't get up*. Same bed as [*I'm an Idiot*](/songs/im-an-idiot/), heavier.
-
-The second verse is where it gets funny and bleak at once. The narrator considers joining the army to *get it hammered into me*, then can't escape the search that thought it up: *I always close the tab and redirect my madness / but the cookies keep following me / serving ads of martial glory*. The algorithm reads the spiral better than he can. Recruitment and self-help retargeting close the loop, the wellness industry recast as polite extraction (*self help take all my money / please smile and ignore me*).
-
-On *Big Hug* it leads into [*Scared to Reunite*](/songs/scared-to-reunite/) and the title track, the LP's scared-to-be-a-person stretch ([*Big Hug* essay](/albums/big-hug/)).
+Luke introduced the single on [Bandcamp](https://scoobertdoobert.bandcamp.com/track/if-i-could-only): “a new single about the quintessential human experience of feeling like an alien. Pretty relatable, I guess.”
 
 **SubmitHub Popular, Blogwave, All time, United States, September 29, 2026.** Rank 94 with no sub-genre selected, and rank 49 with Chillwave selected. 33 points, released Nov 10, 2020. [Sources](/press-kit/evidence/#submithub-popular-2026-09-29).
 

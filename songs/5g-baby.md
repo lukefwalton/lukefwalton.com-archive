@@ -1,7 +1,7 @@
 ---
 title: "5G BABY"
 
-meaning: "Co-write with Robel Ketema and Cary Singer: from AIM dial-up to always-on pocket love: consume ya, blueprint your footprint, 5G baby, never lonely on the long road again."
+meaning: "A horny hyperpop love song to someone who used to hit you up on AIM and now lives in your pocket. Written with Robel Ketema and Cary Singer."
 
 year: 2021
 release: "5G BABY (feat. Robel Ketema)"
@@ -107,9 +107,11 @@ Standalone single (**November 19, 2021** · Beformer), not on [*Big Hug*](/album
 
 Cary Singer is the same USC Thornton classmate named in [Mora Mora](https://today.usc.edu/rising-stars/) on USC Today (March 10, 2016): Matias Mora, Leland Cox, Cary Singer, Riley Knapp, and Nick Campbell, the 2013 popular-music class. Riley Knapp later mastered a long run of Scoobert records, and records as [RKCB](/love-music-more/episodes/release-and-you-shall-receive-with-riley-knapp-rkcb/#transcript-1318-2) with Casey Barth. His [SoundBetter profile](https://soundbetter.com/profiles/129798-riley-knapp) lists that duo and Discogs-verified credits for Scoobert Doobert, FEiN, and Applied Communications. [Brandon Woodward's SoundBetter profile](https://soundbetter.com/profiles/383947-brandon-woodward) credits FEiN, RKCB, and LostBoyCrow. Woodward was RKCB's touring drummer. Singer also mixed several FEiN singles Riley mastered ([*Bodies*](/songs/bodies/), [*Culling*](/songs/culling/), [*800,000*](/songs/800-000/), [*Liminal*](/songs/liminal/)).
 
-The hook makes appetite into intimacy: *I wanna consume ya / another little bite of your soul*. Love as data harvest, the phone as the container the whole relationship lives in, loneliness made optional because *I keep you in my pocket*.
+Talking with [Luke Moellman](/love-music-more/episodes/luke-moellman/#transcript-852) on Love Music More, Luke Walton said the song is built on a pad made from “a chant and people playing in a playground,” pitched into the key until it became “a weird synthesizer.” “It's very unsettling,” he said, “but because it's hyper pop that's kind of what you want.”
 
-The second verse runs the always-on economy from dial-up AIM through Venmo, crypto and IG to the punchline: *so so many wires / now it makes sense that we tied up*. The title leans into the same 5G it sexualizes, the network that during the pandemic also got blamed for spreading the virus by [conspiracy theorists](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7205032/). Here it just means never lonely on the long road again. Same subject as [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/), hornier and poppier.
+During the pandemic, 5G was also the network [conspiracy theorists](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7205032/) blamed for spreading the virus.
+
+The song has the same subject as [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/), hornier and poppier.
 
 See also: [Catalog](/catalog/).
 

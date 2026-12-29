@@ -1,7 +1,7 @@
 ---
 title: "Lucky You"
 
-meaning: "FEiN co-write: sarcastic rescue, you begged for company and relief, take the mother in a cage, bleed me to medicate: lucky you, invited to the party cause you're looking so sorry."
+meaning: "Someone reminds you that you begged for relief and company, tells you to take what you’re given, and calls you lucky to have them looking out for you."
 
 year: 2018
 release: "Lucky You"
@@ -82,10 +82,6 @@ draft: false
 ---
 
 **FEiN** single (**August 24, 2018**), co-written by **Luke Francis Walton** and **Brandon Michael Woodward**. On **October 5, 2026**, Spotify showed **135,318** plays, **2:53**. The count moves. Mixed and mastered by **[Frank Rosato](/with/frank-rosato/)** (same Woodcliff chain as [*Behave*](/songs/behave/) and [*Infant*](/songs/infant/)). Not on [*Little Homes*](/albums/little-homes-fein/) (2016); 2018 single cluster after [*Friend*](/songs/friend/) (June 2018).
-
-A deal you already asked for, with the need admitted upfront (*didn't you beg for a minute of relief*) and a grotesque price tag attached: *so what if it came with a mother in a cage*. *Little Homes* theatrical cruelty applied to intimacy, where acceptance means swallowing the whole package. The chorus is sarcasm as care, pity dressed up as a VIP pass: *you get invited to the party / cause you're looking so sorry*. The title repeats like a host congratulating a guest who had no choice.
-
-The bridge turns medical. *Immediate release* carries the pharma double meaning, instant relief against a record-label release date, and the helper becomes the drain: *bleed me*, six times, mantra as extraction. Same FEiN register as [*Behave*](/songs/behave/) (scripted loyalty) and [*Infant*](/songs/infant/) (misread safety), but here the hook is **mock gratitude**. Pairs with [*Friend*](/songs/friend/) as the other 2018 Walton/Woodward single on this site.
 
 [I Heart Moosiq](https://iheartmoosiq.tumblr.com/post/177593085294/premiere-fein-lucky-you-lucky-us-we-get) ran the premiere with direct Luke/Brandon quotes. See [Interviews](/interviews/) for FEiN press and Q&As.
 

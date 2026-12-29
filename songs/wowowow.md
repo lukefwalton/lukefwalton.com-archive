@@ -1,7 +1,7 @@
 ---
 title: "wowowow"
 
-meaning: "Sanguine Penguin × Scoobert Doobert: Japan collab single (Apr 2023)."
+meaning: "Kevin Tubbs records as Sanguine Penguin, and this April 2023 single is his third with Scoobert Doobert."
 
 year: 2023
 releaseType: "single"

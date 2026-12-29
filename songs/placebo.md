@@ -1,7 +1,7 @@
 ---
 title: "PLACEBO + 野田洋次郎"
 
-meaning: "Kenshi Yonezu feat. RADWIMPS' Yojiro Noda: Japanese cover of a STRAY SHEEP deep cut, standalone DistroKid single."
+meaning: "Scoobert Doobert's cover of a song from Kenshi Yonezu's STRAY SHEEP. The original features Yojiro Noda of RADWIMPS."
 
 year: 2022
 releaseType: "single"

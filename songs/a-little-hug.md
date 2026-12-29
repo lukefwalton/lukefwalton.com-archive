@@ -1,7 +1,7 @@
 ---
 title: "A Little Hug"
 
-meaning: "Little Hug closer, recorded in the water at June Lake: company for everybody, piece of God though I'm a piece of shit: little reminder what love can do."
+meaning: "Everybody could use a little company and a hug, including the guy singing, who is a piece of God and also a piece of shit."
 
 year: 2021
 release: "Little Hug"
@@ -65,8 +65,8 @@ draft: false
 
 Title track of [*Little Hug*](/albums/little-hug/) (**April 2021**), the EP closer, track twelve. Luke solo. **Core vocal and ukulele recorded in the water at June Lake** (Sierra Nevada). Not to be confused with [*A Big Hug*](/songs/a-big-hug/) on the later LP: the lake recording is this song.
 
-The hook frames the need as communal and circular: *everybody including me could use a little company*, and the hug travels *from me to you to me*, a loop rather than one-directional charity. The bridge is plain repair (*let's take our time and reassess / think for ourselves and make amends*), post-pandemic re-entry in language anyone can use after eleven tracks of baths, crickets, *Debby*, and *so what*. The chorus holds dignity and self-disgust in one breath, *piece of God / though I'm a piece of shit*, the same flawed-and-beautiful energy [*A Big Hug*](/songs/a-big-hug/) would later echo at scale.
+The lake recording was [meant to be a demo](/love-music-more/episodes/how-to-create-more-art/#transcript-326). Luke planned to do it properly at home, away from the kids yelling in the background, and ended up releasing the demo. He wrote about it [on the blog](/blog/the-spell-of-the-sensuous-iv/) in December 2026: “You can hear the families playing at the end of the song. And that’s pretty much what I was trying to get at when I wrote it sitting on that boulder in the lake. I’d written a song about how everybody could use a little company and my first inclination was to get rid of all these people.”
 
-After the parasocial plea of [*Debby*](/songs/debby/) and the epistemic spiral of [*Don't Know Much*](/songs/dont-know-much/), this is contact actually offered, and the *little reminder of what love can do* lands as something you do, not something you theorize. Not fine, but reaching for warmth anyway ([*Little Hug* essay](/albums/little-hug/)). The [*Big Hug*](/albums/big-hug/) LP followed a few months later.
+It follows [*Debby*](/songs/debby/) on the EP. The [*Big Hug*](/albums/big-hug/) LP came out a few months later.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Intro"
 
-meaning: "Little Homes track 8 instrumental interlude: Justin Klunk baritone sax between Creatures and Twenty-Three."
+meaning: "A 44-second instrumental interlude on Little Homes, with Justin Klunk on baritone sax. It sits between Creatures and Twenty-Three."
 
 year: 2016
 release: "Little Homes"

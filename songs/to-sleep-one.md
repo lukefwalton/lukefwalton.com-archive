@@ -1,7 +1,7 @@
 ---
 title: "/one"
 
-meaning: "to sleep (EP): track 14; improvised instrumental fragment (2018)."
+meaning: "The last of fourteen short tracks on “to sleep,” Scoobert Doobert's improvised lo-fi hip-hop EP about death, released on Bandcamp in 2018."
 
 year: 2018
 release: "to sleep (EP)"

@@ -1,7 +1,7 @@
 ---
 title: "A La Carte"
 
-meaning: "Scoobert Doobert cover of Okudaxij’s A La Carte, track 4 on Friends Covering Friends Vol. II (Z Tapes, September 12, 2021). Bandcamp only."
+meaning: "Scoobert Doobert covers Okudaxij’s “A La Carte” on Friends Covering Friends Vol. II, a 2021 Z Tapes compilation where Okudaxij covers him back. It's only on Bandcamp."
 
 year: 2021
 release: "Friends Covering Friends Vol. II"

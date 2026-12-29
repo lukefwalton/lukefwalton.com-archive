@@ -1,7 +1,7 @@
 ---
 title: "Smarter Child (Slight Return)"
 
-meaning: "WAMI sequel to the SmarterChild eulogy: bot comes back one track before RIP."
+meaning: "The title echoes Jimi Hendrix’s Voodoo Child (Slight Return), with the name of AOL’s SmarterChild chatbot in it."
 
 year: 2018
 release: "$WAMI$"
@@ -21,9 +21,9 @@ draft: false
 
 ---
 
-Track eighteen on [*$WAMI$*](/albums/wami/), **Smarter Child (Slight Return)** sits right before [*Rest in Peace Smarter Child*](/songs/rest-in-peace-smarter-child/) and the DBZ-trailer instrumental closer. The title riffs on comic-book sequel syntax (*…Slight Return*) for AOL’s **SmarterChild** chatbot, the same early-internet character the next track eulogizes (1996–2017).
+Track eighteen on [*$WAMI$*](/albums/wami/), **Smarter Child (Slight Return)** sits right before [*Rest in Peace Smarter Child*](/songs/rest-in-peace-smarter-child/) and the DBZ-trailer instrumental closer. The title echoes Jimi Hendrix's *Voodoo Child (Slight Return)* and names AOL’s **SmarterChild** chatbot, the same early-internet character in the next track's title (1996–2017).
 
-On the 2018 LP, recurring bits (*Scoobert Snack*, [*What a Velma, What a Night*](/songs/what-a-velma-what-a-night/), anime theology) revisit [*Finding $D*](/albums/finding-d-remastered/)’s world. The SmarterChild pair is peak collage energy: nostalgia, punchline, then fake funeral.
+On the 2018 LP, recurring bits (*Scoobert Snack*, [*What a Velma, What a Night*](/songs/what-a-velma-what-a-night/)) revisit [*Finding $D*](/albums/finding-d-remastered/)’s world.
 
 See [Catalog](/catalog/) · [*$WAMI$* album notes](/albums/wami/)
 

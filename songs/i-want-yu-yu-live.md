@@ -1,7 +1,7 @@
 ---
 title: "I Want Yu Yu - Live"
 
-meaning: "Live from the Void: live cut of I Want Yu Yu with Babidi (J MESA); virtual-concert recording, not instrumental."
+meaning: "A live version of I Want Yu Yu with J MESA, who was billed as Babidi on the 2018 original. It comes from the virtual concert Live from the Void."
 
 year: 2022
 release: "Live from the Void"

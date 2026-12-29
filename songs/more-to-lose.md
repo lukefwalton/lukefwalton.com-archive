@@ -1,7 +1,7 @@
 ---
 title: "More to Lose"
 
-meaning: "KŌAN B loneliness loop: don't wanna be alone or die alone: the more you live the more you lose, not much else to do, then no no no no."
+meaning: "A short, plain song about not wanting to be alone, and not wanting to die that way either."
 
 year: 2022
 release: "KŌAN"
@@ -57,10 +57,6 @@ draft: false
 
 ---
 
-Track eleven on [*KŌAN*](/albums/koan/), **KŌAN B** (May 2022), between [*Less than Nothing*](/songs/less-than-nothing/) and [*High Society*](/songs/high-society/). Luke solo. Where *Less than Nothing* asks dumb questions and withholds the payoff, this strips to a single fear stated plainly.
-
-The verse toggles between *I* and *we* (*it's all I've ever known* / *it's all we've ever known*), loneliness as both personal history and the shared dread after the pandemic years on this record. The title hook is the koan without jokes: *the more you live, the more you lose, not much else to do.* No NFT, no beach, no army ads, just arithmetic, and the only refusal is *no* tagged after each line. The song ends still asking.
-
-Same post-*Big Hug* loneliness as [*If I Could Only*](/songs/if-i-could-only/) (*wake alone untethered*) and [*All My Friends Live on the Internet*](/songs/all-my-friends-live-on-the-internet/) on KŌAN C, but minimal here: no characters, no internet, just the loop. Pairs with [*Less than Nothing*](/songs/less-than-nothing/) as KŌAN B's body-versus-isolation diptych, breath you can't trust and company you can't keep.
+Track eleven on [*KŌAN*](/albums/koan/), **KŌAN B** (May 2022), between [*Less than Nothing*](/songs/less-than-nothing/) and [*High Society*](/songs/high-society/). Luke solo.
 
 ---

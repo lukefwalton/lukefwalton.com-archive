@@ -1,7 +1,7 @@
 ---
 title: "LOVED"
 
-meaning: "FEiN generational satire: boomer parent vs millennial kid, participation trophies, follow your passion, you are loved / were you too: FEiN's most-streamed song (more than 9 million on Spotify)."
+meaning: "A parent tears into the grown kid: ‘You play with the piano while I work.’ The pre-chorus answers like a Greek chorus: you are loved, were you too. FEiN's most-streamed song, with more than 9 million plays on Spotify."
 
 year: 2017
 release: "LOVED"
@@ -113,10 +113,8 @@ The [YouTube audio](https://www.youtube.com/watch?v=ADkxKe2iDhM) is FEiN's recor
 
 **Second life:** **LOVED** developed a **second life in YouTube fan-animation culture**, especially **Wings of Fire** and **Warrior Cats** PMV/AMV circles, where several fan videos using the song reached **six-figure view counts**. Among them: [**Loved - FEIN - PMV**](https://www.youtube.com/watch?v=4BSRbAMuHQg) (Banshee / TheeBaansh; the description credits *song: Loved by FEIN*) · [**You Were Loved [PMV]**](https://www.youtube.com/watch?v=qRnWKVGCfzE) (Bob Sheepbob, ft. ReficulChild) · [**[Alderheart AU PMV] you were loved**](https://www.youtube.com/watch?v=JG4SGihUILc) (Warrior Cats Alderheart AU; description credits *Song: Loved - FEiN*; 630,626 views) · [**Prince Arctic // WoF PMV // Loved**](https://www.youtube.com/watch?v=UTM19b7bAjE) (Wings of Fire; 611,362 views) · [**LOVED || A Prince Albatross AU PMV**](https://www.youtube.com/watch?v=vqEcbQ2bOkY) (Seawhirl; a different Wings of Fire video) · [**loved (crowfeather pmv)**](https://www.youtube.com/watch?v=16ufuyFgvik) (Warrior Cats Crowfeather; 169,095 views). Listener comments on LOVED aggregations report discovering the track through **WoF PMVs** and **Warrior Cats animated music videos** (*same*, *been in my favorites since the warrior cats vid*). More: [YouTube search for LOVED FEiN](https://www.youtube.com/results?search_query=LOVED+FEIN).
 
-Two voices, one argument: a boomer parent's contempt against a millennial kid's counter-blame. It's the same *Little Homes* social satire without the sixteen-song album concept around it: a fight everyone recognizes. The parent admits to *participation trophies*, then offloads the failure onto the parenting-industrial complex (*all the books I read proclaimed that they had cracked the secret*); the kid names the boomerang right back, *I told you do whatever makes you happy / and you'll never truly work*.
+The verses are all the parent talking, and some of it is confession: the participation trophies, and *I told you do whatever makes you happy*.
 
-The hook is the trap. *You are loved / were you too*, affirmation curdling into accusation. By the second chorus *loved* stacks into *la-la-la-la-la-loved*, nursery-rhyme sarcasm wearing the word out until it means nothing, like a trophy.
-
-Same DNA as [*#Grownupz*](/songs/grownupz/) (rich kid, never grow up), [*American Man*](/songs/american-man/) (national male script), and [*Goodness Gracious*](/songs/goodness-gracious/) (household performance). The difference is reach: more than 9 million Spotify streams, then the **fan-animation PMV** videos on YouTube. It pairs with later Walton/Woodward singles [*Stupid Forever*](/songs/stupid-forever/) and [*Friend*](/songs/friend/).
+Later Walton/Woodward singles include [*Stupid Forever*](/songs/stupid-forever/) and [*Friend*](/songs/friend/).
 
 ---

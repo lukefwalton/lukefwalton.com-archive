@@ -1,7 +1,7 @@
 ---
 title: "Lonely People"
 
-meaning: "FEiN Little Homes: we're all happy lying to ourselves frolicking through hell: welcome to your new family, bride pulled up by hair and teeth; love me with your wallet, lonely people will pay, laugh at it all."
+meaning: "A singalong about lying to yourself because it beats being alone, with somebody standing by to take your money."
 
 year: 2016
 release: "Little Homes"
@@ -86,10 +86,12 @@ draft: false
 
 ---
 
-Track twelve on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Roadtrip*](/songs/roadtrip/). Walton/Woodward co-write. A fingerpicked satire on loneliness as a thing to be sold back to you, tied to the homelessness theme BMI described.
+Track twelve on [*Little Homes*](/albums/little-homes-fein/) (**May 31, 2016**), after [*Roadtrip*](/songs/roadtrip/). Walton/Woodward co-write.
 
-The refrain is the album's bleakest comfort: *we're all just happy lying to ourselves, but at least we're not alone / we're all just happy frolicking through hell, but at least we're not some sad sad sucker there alone.* Hell is bearable as a group activity, and the loneliness gets exported onto whichever sucker is left outside. Brandon's verse plays the salesman, *welcome to your new family, I will show you to your room, buy you all your wildest dreams*, the little home as showroom. Luke's bride verse turns rescue into extraction, *pulled her up from poverty by her hair and teeth*, and the duo finally states the terms outright: *love me with your wallet baby, love me with your checkbook, nothing is wrong.* The hook names the business model, *lonely people staying lonely, lonely people will pay*, and the song fractures into four bare repetitions of *Alone*, the sucker revealed at last as the listener.
+Luke opens with the refrain over fingerpicked guitar. Brandon takes the welcome: *I will show you to your room.* Then Luke sings a groom who pulled his bride up from poverty *By her hair and teeth* and calls it love. Both of them sing *Love me with / your wallet baby*.
 
-Where [*Don't You*](/songs/dont-you/) reached toward another person, this one monetizes the reaching. Same satirical line as [*American Man*](/songs/american-man/) and [*#Grownupz*](/songs/grownupz/). Leads into [*Pretty Things*](/songs/pretty-things/).
+In the last refrain, the *sad sad sucker* becomes a *sad sad fucker*.
+
+Leads into [*Pretty Things*](/songs/pretty-things/).
 
 ---

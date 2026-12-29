@@ -1,7 +1,7 @@
 ---
 title: "Fresh Fruit (FEiN x Lara Johnston)"
 
-meaning: "FEiN x Lara Johnston end-of-summer funk collab (2015): put on your dancing fruits. Produced and recorded at Tiny Giant; Luke Walton guitar/keys."
+meaning: "Lara Johnston sings an end-of-summer funk come-on made almost entirely of fruit. Put on your dancing fruits. Luke Walton plays guitar and keys, and FEiN produced and recorded it at Tiny Giant."
 
 artist: "FEiN & Lara Johnston"
 artistId: "#fein"

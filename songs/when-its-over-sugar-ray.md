@@ -1,7 +1,7 @@
 ---
 title: "when it's over"
 
-meaning: "Sugar Ray's 2001 hit as a 2025 standalone cover: not the 2020 Scoobert original When It's Over on Masks and Monsters."
+meaning: "Scoobert Doobert's cover of the 2001 Sugar Ray hit. He also has an original called When It's Over, from 2020, on Masks and Monsters."
 
 year: 2025
 releaseType: "single"

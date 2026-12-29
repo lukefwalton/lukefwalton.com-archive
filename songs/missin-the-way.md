@@ -1,7 +1,7 @@
 ---
 title: "Missin' the Way"
 
-meaning: "LP closer: missin the way we used to be; praying for God to turn around this day."
+meaning: "Nine lines about missing someone and wishing the two of them could start over."
 
 year: 2010
 release: "Goodbye/Hello"
@@ -30,7 +30,7 @@ lyrics: |
 draft: false
 ---
 
-Closing track on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010, track 11). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120423002356/http://www.lukewaltonband.com/site/Missin_the_Way_Lyrics.html). Short coda after the reissued solo-era cuts: echoes [**Goodbye**](/songs/goodbye/) opener’s loss without the dream logic, just *missin the way* three times.
+Closing track on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010, track 11). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120423002356/http://www.lukewaltonband.com/site/Missin_the_Way_Lyrics.html). It comes after the reissued solo-era cuts, on a record that opens with [**Goodbye**](/songs/goodbye/).
 
 See [Catalog](/catalog/#luke-walton-band)
 

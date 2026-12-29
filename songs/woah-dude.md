@@ -1,7 +1,7 @@
 ---
 title: "Woah Dude"
 
-meaning: "Closer on [*Plague Beats Vol. 2*](/albums/plague-beats-vol-2/): instrumental."
+meaning: "The instrumental that closes Plague Beats, Vol. 2, Scoobert Doobert's May 2021 beat tape of roughly one-minute tracks with meme titles."
 
 year: 2021
 releaseType: "single"
@@ -20,9 +20,7 @@ instrumental: true
 
 ---
 
-Closer on [*Plague Beats Vol. 2*](/albums/plague-beats-vol-2/), beat-tape outro; stoner / Keanu *whoa* meme energy.
-
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks. No lyrics on instrumental pages.
+Closer on [*Plague Beats Vol. 2*](/albums/plague-beats-vol-2/), and the only instrumental of its six tracks. The title is the stoner / Keanu *whoa* meme.
 
 See [Catalog](/catalog/)
 

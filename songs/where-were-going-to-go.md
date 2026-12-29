@@ -1,7 +1,7 @@
 ---
 title: "Where We're Going To (Go)"
 
-meaning: "Class crush to porch date: planning dates instead of notes, then finally knowing where we’re going to go."
+meaning: "A girl from class has him planning their whole life when he knows not to look too far ahead, and it’s going well."
 
 year: 2010
 release: "Goodbye/Hello"
@@ -86,7 +86,7 @@ lyrics: |
 draft: false
 ---
 
-Track six on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120329002356/http://www.lukewaltonband.com/site/Where_Were_Going_To_%28Go%29_Lyrics.html). Classroom crush narrative that pays off: anxiety verses (*plannin' dates instead*) resolve in the sunset kiss: *yeah now we know just where we're going to go.*
+Track six on [*Goodbye/Hello*](/albums/goodbye-hello/) (2010). Lyrics per [archived lukewaltonband.com](https://web.archive.org/web/20120329002356/http://www.lukewaltonband.com/site/Where_Were_Going_To_%28Go%29_Lyrics.html).
 
 See [Catalog](/catalog/#luke-walton-band)
 

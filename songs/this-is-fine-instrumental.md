@@ -1,7 +1,7 @@
 ---
 title: "THIS IS FINE - Instrumental"
 
-meaning: "US chapter instrumental: LOL (2025)."
+meaning: "THIS IS FINE without its few words. The instrumental is the last track on the 2025 LOL EP."
 
 year: 2025
 release: "LOL"

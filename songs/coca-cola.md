@@ -1,7 +1,7 @@
 ---
 title: "Coca Cola"
 
-meaning: "Personal branding satire: sell lover and customer a dream, lie to keep them happy: keep it coca cola, treat yourself just do it, vanity in the storm."
+meaning: "Personal branding taken all the way home. Your lover is a customer now, and so is your mother."
 
 year: 2020
 release: "Masks and Monsters"
@@ -121,11 +121,11 @@ draft: false
 
 ---
 
-Track thirteen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. After the pandemic tenderness of [*Happy Birthday*](/songs/happy-birthday/), the back half turns to advertising brain: the album that named masks literally and socially now names personal branding as intimacy's evil twin.
+Track thirteen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. It comes between [*Happy Birthday*](/songs/happy-birthday/) and [*Corona*](/songs/corona/).
 
-The refrain is the whole argument, repeated until it sticks: *whether it's your lover or your customer / sell em on a dream / lie to all you love / it's the only way that they can stay happy*. Romance and commerce run the same script, lying reframed as kindness. The chorus turns a soda name into a verb for staying on-message, Coke as a stand-in for every personal feed rather than a jingle for the drink. The bridge stacks borrowed slogans (*treat yourself / just do it*), Nike meeting self-care.
+The bridge borrows *Just do it* from Nike.
 
-Same capitalism register as [*Shaggy's Anthem*](/songs/shaggys-anthem/), but influencer-native. A chopped snippet of this song also closes [*While My Beerus Gently Sleeps*](/albums/dragon-ball-d/) on [*Dragon Ball $d*](/albums/dragon-ball-d/), teasing the next record before cutting it short. Leads into [*Corona*](/songs/corona/).
+A chopped snippet of this song also closes [*While My Beerus Gently Sleeps*](/albums/dragon-ball-d/) on [*Dragon Ball $d*](/albums/dragon-ball-d/), teasing the next record before cutting it short.
 
 **Okudaxij** (Eric Radloff) covered it on [**Friends Covering Friends Vol. II**](https://ztapes.bandcamp.com/album/friends-covering-friends-vol-ii) (**Z Tapes**, **September 12, 2021**, Bandcamp only): track 15, **2:58**, [Okudaxij — Coca Cola (Scoobert Doobert)](https://ztapes.bandcamp.com/track/coca-cola-scoobert-doobert). The same compilation has Scoobert’s cover of Okudaxij’s [*A La Carte*](/songs/a-la-carte/).
 

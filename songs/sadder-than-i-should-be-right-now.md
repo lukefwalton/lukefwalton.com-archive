@@ -1,7 +1,7 @@
 ---
 title: "Sadder Than I Should Be Right Now"
 
-meaning: "2018 instrumental standalone (~2:17): emotional title in the pre-$WAMI$ scatter, no vocal annotation."
+meaning: "A standalone 2018 instrumental by Scoobert Doobert, a little over two minutes long."
 
 year: 2018
 releaseType: "single"
@@ -21,8 +21,7 @@ draft: false
 
 ---
 
-Standalone **2018** instrumental (**~2:17**, SoundExchange). Longer than the one-minute interludes in the same scatter era ([*Tincture*](/songs/tincture/), [*Donald Trumpet*](/songs/donald-trumpet/)), still pre-[*$WAMI$*](/albums/wami/). Title as the whole feeling; no lyrics on instrumental pages.
-
+Standalone **2018** instrumental (**~2:17**, SoundExchange). Longer than the one-minute interludes in the same scatter era ([*Tincture*](/songs/tincture/), [*Donald Trumpet*](/songs/donald-trumpet/)), still pre-[*$WAMI$*](/albums/wami/).
 See [Catalog](/catalog/)
 
 ---

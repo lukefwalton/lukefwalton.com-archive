@@ -1,7 +1,7 @@
 ---
 title: "that's known only to the god"
 
-meaning: "to sleep (EP): track 9; improvised instrumental fragment (2018)."
+meaning: "Track nine on “to sleep,” Scoobert Doobert's improvised 2018 lo-fi hip-hop EP about death. It comes right after “is her's the Better Lot.”"
 
 year: 2018
 release: "to sleep (EP)"

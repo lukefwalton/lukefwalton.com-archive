@@ -1,7 +1,7 @@
 ---
 title: "Out of (This) Place"
 
-meaning: "Trapped behind glass in the flash and noise: please help me get out of this place, deeper than this empty space."
+meaning: "Stuck in a flashy scene with so-called friends, asking somebody, please, to come get him out."
 
 year: 2008
 release: "Heart in Hand"
@@ -44,7 +44,7 @@ draft: false
 
 Track two on [*Heart in Hand*](/albums/heart-in-hand/) (**2008**). **Out of (This) Place**, not the EP title; the EP is *Heart in Hand*.
 
-Scene-setting verse: LA flash, souls sold *to be a small part of the whole*. The refrain is rescue from enclosure: *behind this glass*: toward somewhere *deeper than this empty space*. Bridge names the social trap: *so-called friends*, hurt traded as habit, *we trade hate for love 'cause we're afraid of the world outside of this place.*
+By the last verse he counts himself in with the rest of them: *We trade hate for love*.
 
 See [Catalog](/catalog/#luke-walton-band)
 

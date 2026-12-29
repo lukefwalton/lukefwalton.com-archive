@@ -1,7 +1,7 @@
 ---
 title: "All Mine"
 
-meaning: "FEiN 2017: your focus is my weapon: mine all mine, teardrop drink up, remember nothing; affection fogging fiction till the day you drop."
+meaning: "Drink up, leave your questions at the door and hand over everything you’ve got. A 2017 FEiN single in a villain’s voice."
 
 year: 2017
 release: "All Mine"
@@ -109,8 +109,6 @@ draft: false
 
 **FEiN** single (**2017**, ℗ Tiny Giant), co-written by **Luke Francis Walton** and **Brandon Michael Woodward**. On **October 5, 2026**, Spotify showed **122,117** plays, **3:31**. The count moves. Mixed and mastered by **[Frank Rosato](/with/frank-rosato/)**. Closes the post-*Little Homes* 2017 single run with [*LOVED*](/songs/loved/), [*It's Alright*](/songs/its-alright/), [*Fear*](/songs/fear/), and [*P.A.R.T.S.*](/songs/p-a-r-t-s/).
 
-A villain's monologue, extraction dressed as flirtation. *Your focus is my weapon*, and the chorus turns reassurance into threat: *you'll be fine / till the day you drop*. The title is a deed.
-
-The interlude plays as hospitality horror, the host as predator: *drink up / remember nothing / leave your questions at the door*. By the outro the amnesia hardens into *leave your logic at the door*, body and memory and reason all surrendered. FEiN host-as-villain theater, of a piece with [*Lucky You*](/songs/lucky-you/) (mock gratitude) and [*Behave*](/songs/behave/) (scripted loyalty).
+By the last round of this villain's monologue, the glass is filling with *liquid lifeblood*.
 
 ---

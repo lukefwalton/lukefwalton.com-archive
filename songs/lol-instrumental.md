@@ -1,7 +1,7 @@
 ---
 title: "LOL - Instrumental"
 
-meaning: "US chapter instrumental: LOL (2025)."
+meaning: "LOL with the vocals taken out, from the 2025 LOL EP."
 
 year: 2025
 release: "LOL"

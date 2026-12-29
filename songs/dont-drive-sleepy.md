@@ -1,7 +1,7 @@
 ---
 title: "don't drive sleepy"
 
-meaning: "Island-drive lull: zoning on the bay road, eyes open on sunshine: call your person awake, laugh, pull up home."
+meaning: "He's nodding off at the wheel, so he calls his baby, and they laugh until he's pulling up at home."
 
 year: 2024
 release: "I"
@@ -48,8 +48,8 @@ draft: false
 
 ---
 
-Track seven on [*I*](/albums/i/), the drowsy-drive song that's also a love song. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. The title is the PSA, the verses are the confession: island loop, lighthouse on the water, the slide into *zoning zoning out*. The danger is comfort itself, *cozy as molasses*. The fix isn't caffeine, it's *calling up my baby* to *love me back awake*, a partner's voice as stimulant. The outro is the arrival it buys: laughing, *soon I'm pulling up / home to you*.
+Track seven on [*I*](/albums/i/), and the end of side one on the vinyl. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-On an album built from train rides, hikes, and coastal motion, this is the small-circle version: island loop, partner on the phone, home as endpoint. Pairs with [*omw*](/songs/omw/), the other driving-home song on *I*.
+In the [liner notes](/albums/i/#liner-notes), Luke sends listeners to the very end of Side A to hear Adaptiverb, a reverb that doesn't emulate a room: "My vocals swell into the plugin and drift out into space itself, with no reflections!" Flip the record and [*omw*](/songs/omw/) is the other driving-home song on *I*.
 
 ---

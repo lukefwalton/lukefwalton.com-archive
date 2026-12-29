@@ -1,7 +1,7 @@
 ---
 title: "Why, How, Yeah, Yeah, Yeah"
 
-meaning: "If you got a why you got a how: woke bedrock rust, derivative writer, gods and flags for purpose: build don't question, computer needs your best, afterlife assured."
+meaning: "There’s nothing left to stand on, so he’ll write some myths to make it worth it. Then it’s take a shower and get back to work. Yeah, yeah, yeah."
 
 year: 2020
 release: "Masks and Monsters"
@@ -100,10 +100,8 @@ draft: false
 
 Track sixteen on [*Masks and Monsters*](/albums/masks-and-monsters/). **Luke solo**, North Park lockdown, **August 2020**. [Apple Music](https://music.apple.com/us/album/why-how-yeah-yeah/1526427944?i=1526428038) titles it **Why, How, Yeah, Yeah**; the LP tracklist adds a third *yeah*, same song.
 
-The hook is hustle gospel, TED-talk logic as a chant: *if you got a why then you've got a how*. Underneath it everything is hollow. Verse one collapses ideology and infrastructure together (*everyone's so fucking woke / we've got nothing left to stand on*, *the bedrock / oh, the rusty steel / never really real*), and the *yeah yeah yeah* stacks like nervous filler. Verse two is self-own and holy war at once: the songwriter admits the bit (*all I write is derivative*) before flattening the culture war into mutual delusion (*everyone thinks God's on their side / no he ain't*).
+It follows [*I Am a Slave to the Yeast*](/songs/i-am-a-slave-to-the-yeast/), with [*Mystery Machine*](/songs/mystery-machine/) and [*Derrida Makes a Différance*](/songs/derrida-makes-a-differance/) still to come.
 
-The back half turns satirical. The bridge manufactures meaning (*we'll believe in gods and flags / with some purpose*), then a boss-voice barks hygiene and dignity into exploitation: *won't you give your life to progress / my computer needs your best*, lockdown WFH bleeding through. The final sermon is startup eschatology, *this work will give you freedom / afterlife is all by assured* (the typo *by* preserved from DistroKid), before eight bars of *yeah yeah yeah* and a single *yeah*.
-
-Penultimate before [*Mystery Machine*](/songs/mystery-machine/) and [*Derrida Makes a Différance*](/songs/derrida-makes-a-differance/), the LP's philosophy closer. Same anti-certainty as Derrida, same capitalism roast as [*Coca Cola*](/songs/coca-cola/) and [*Shaggy's Anthem*](/songs/shaggys-anthem/). After [*I Am a Slave to the Yeast*](/songs/i-am-a-slave-to-the-yeast/)'s domestic captivity, this is cultural captivity.
+*Afterlife is all by assured* is printed that way, the *by* preserved from DistroKid.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Highs & Lows - Scoobert Doobert Remix"
 
-meaning: "Scoobert remix for Skinny Dippers: 2023 single remix outside the Scoobert LP cycle."
+meaning: "Scoobert Doobert's 2023 remix of “Highs & Lows” by Skinny Dippers, released as a single."
 
 year: 2023
 release: "Highs & Lows (Scoobert Doobert Remix)"

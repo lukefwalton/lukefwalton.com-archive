@@ -1,7 +1,7 @@
 ---
 title: "PARTY"
 
-meaning: "US party chapter: bottomless glass, pills that don't hit, ask the crowd if you're happy: pleasure-only mode until the come-down."
+meaning: "A party song that asks the party, “Can you tell me if I'm happy?”"
 
 year: 2025
 release: "US"
@@ -76,10 +76,8 @@ draft: false
 
 ---
 
-Fourth chapter of [*US*](/albums/us/) (April 4, 2025), the party *before* the after-party. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. On **October 5, 2026**, Spotify showed **28,661** plays, **3:02**. The instrumental had no play count shown. The count moves. Where [*JAZZ FLUTE*](/songs/jazz-flute/) unplugged and [*AFTER-PARTY*](/songs/after-party/) chased 2 a.m. elsewhere, **PARTY** stays inside the room and asks the crowd to tell it how it feels.
+Fourth chapter of [*US*](/albums/us/) (April 4, 2025), the party *before* the [*AFTER-PARTY*](/songs/after-party/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. On **October 5, 2026**, Spotify showed **28,661** plays, **3:02**. The instrumental had no play count shown. The count moves.
 
-The pleasures keep failing on contact: the bottomless glass still bores you, the pill *don't hit that hard anymore*. So the chorus outsources the rest, *can you tell me if I'm happy? Better yet, can you control me?* Then the crack: soul heavy, eyes drooping, *oh no, why I'm thinking like this ain't for a reason?*
-
-Same nah-nah hook as [*LOL*](/songs/lol/), but here the crowd is the mirror. The chapter EP is otherwise instrumental only, with no sequel strip. A Spotify for Artists email on **April 5, 2025** (9:45 a.m.) added it to **Indie Brandneu** (176,821 followers).
+The chapter EP is the song and its instrumental. A Spotify for Artists email on **April 5, 2025** (9:45 a.m.) added it to **Indie Brandneu** (176,821 followers).
 
 ---

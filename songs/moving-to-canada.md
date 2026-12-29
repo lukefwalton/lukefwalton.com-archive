@@ -1,7 +1,7 @@
 ---
 title: "Moving to Canada"
 
-meaning: "September 2020 escape fantasy: brighter days under a pine, Narnia north: people turning funny, land of milk and honey, Montreal je t'aime, am I happy to be hiding?"
+meaning: "A MAGA man told Luke that if he didn’t like it here, he should move. Come to think of it, he just might, so here’s a song to whistle on the way to Canada."
 
 year: 2020
 release: "Moving to Canada"
@@ -99,10 +99,8 @@ lyrics: |
 draft: false
 ---
 
-Standalone single (**September 8, 2020**), not on [*Masks and Monsters*](/albums/masks-and-monsters/) (August 2020) but the same season: a post-LP exit fantasy from when America felt unlivable. On **October 5, 2026**, Spotify showed **6,277** plays, **3:04**. The count moves. Luke solo. [Official music video](https://www.youtube.com/watch?v=oNmOB8WVc_U); [Backseat Mafia](https://www.backseatmafia.com/premiere-scoobert-doobert-releases-new-video-for-moving-to-canada/) premiered it. [91X's Loudspeaker Top 5 for September 2020](https://www.91x.com/loudspeaker/91x-loudspeaker-top-5-september-2020/) ranked it **#4**. The station page is dated September 3, 2020, and Tim Pyles produced the monthly list. Per Luke's note, it started with a MAGA man telling him *if you don't like it here, then move*. The reply: *hell, guy, come to think of it I just might.* A song to whistle on the way.
+Standalone single (**September 8, 2020**), not on [*Masks and Monsters*](/albums/masks-and-monsters/) (August 2020). On **October 5, 2026**, Spotify showed **6,277** plays, **3:04**. The count moves. Luke solo. [Official music video](https://www.youtube.com/watch?v=oNmOB8WVc_U); [Backseat Mafia](https://www.backseatmafia.com/premiere-scoobert-doobert-releases-new-video-for-moving-to-canada/) premiered it. [91X's Loudspeaker Top 5 for September 2020](https://www.91x.com/loudspeaker/91x-loudspeaker-top-5-september-2020/) ranked it **#4**. The station page is dated September 3, 2020, and Tim Pyles produced the monthly list. Per [Luke's note on Bandcamp](https://scoobertdoobert.bandcamp.com/track/moving-to-canada), it started with a MAGA man telling him *if you don't like it here, then move*. The reply: *hell, guy, come to think of it I just might.* A song to whistle on the way.
 
-So Canada becomes a maple-syrup wonderland, the *land of milk and honey* where cold is a feature not a bug and *I could take a winter with you*. The portal is a wardrobe (*oh, Narnia*), the panic is real (*people turning funny / got a little running to do*), and the relocation plays as romance. Verse two is tourist French, *parlez-vous Français*, *je t'aime*, Montreal is *pretty pretty nice*, freedom treated as geography rather than abstraction. The punchline is the faux-Canadian *eh? / eh eh*.
-
-Then one line undercuts the whole whistle-along: *am I happy to be hiding?* Escape or cowardice, the song won't say. Same 2020 political exhaustion as [*When It's Over*](/songs/when-its-over/) and [*Why, How, Yeah, Yeah, Yeah*](/songs/why-how-yeah-yeah-yeah/), but pop-funk instead of lockdown blues, and an exhale cousin to [*2020 Is Over*](/songs/2020-is-over/). Next on the timeline: [*Little Hug*](/albums/little-hug/).
+See also: [*When It's Over*](/songs/when-its-over/) · [*Why, How, Yeah, Yeah, Yeah*](/songs/why-how-yeah-yeah-yeah/) · [*2020 Is Over*](/songs/2020-is-over/) · [*Little Hug*](/albums/little-hug/).
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "now4now"
 
-meaning: "GrimesAI vocal collab, free on this page: post-I standalone tied to the LMM elf.tech episode."
+meaning: "A song about living in the now, with Luke’s singing run through an AI model of Grimes’ voice."
 
 year: 2024
 releaseType: "single"
@@ -27,7 +27,7 @@ draft: false
 
 The Riley Knapp master is free on this page. Play it above, or download the [MP3](/audio/now4now.mp3) or the [WAV](/audio/now4now.wav) (16-bit/44.1 kHz, 1:47). It is not hosted on GrimesAI.
 
-Luke documented the process on Love Music More: [*Making a Song with GrimesAI (AI Vocals)*](/love-music-more/episodes/making-a-song-with-grimesai-ai-vocals/). Listed in [Catalog: non-album singles](/catalog/#singles).
+Luke documented the process on Love Music More: [*Making a Song with GrimesAI (AI Vocals)*](/love-music-more/episodes/making-a-song-with-grimesai-ai-vocals/). He builds a second, sillier track on the show and says this one's concept was “I'm scared of the future, I'm sad about the past, let's live in the now.” He wanted the use of the tool to be “part of the message of the song.” Listed in [Catalog: non-album singles](/catalog/#singles).
 
 See [Catalog](/catalog/) · [MÖBIUS status](/albums/i/)
 

@@ -1,7 +1,7 @@
 ---
 title: "Walking Balboa"
 
-meaning: "Opener on [*Little Hug*](/albums/little-hug/): instrumental."
+meaning: "The 18-second instrumental that opens Little Hug, right before If I Could Only."
 
 year: 2021
 release: "Little Hug"
@@ -20,9 +20,7 @@ draft: false
 
 ---
 
-Opener on [*Little Hug*](/albums/little-hug/), **instrumental** San Diego beach-walk threshold before the lyrical run.
-
-Luke Francis Walton uses instrumentals as interludes between vocal collage tracks. No lyrics on instrumental pages.
+Opener on [*Little Hug*](/albums/little-hug/), **instrumental**. [*If I Could Only*](/songs/if-i-could-only/) comes next.
 
 See [Catalog](/catalog/)
 

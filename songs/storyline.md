@@ -1,7 +1,7 @@
 ---
 title: "Storyline"
 
-meaning: "Crowded-room small talk: tryin' ta fit the storyline, kow-towin' the rusty sign, dead air from inside of you."
+meaning: "Trying to get through to someone in a crowded room when all the two of you ever do is make small talk."
 
 year: 2008
 release: "Heart in Hand"
@@ -52,7 +52,7 @@ draft: false
 
 Track three on [*Heart in Hand*](/albums/heart-in-hand/) (**2008**).
 
-*All alone in a crowded place / small talk is all we sing*, performance without contact. The hook is ritual: *tryin' ta fit the storyline, kow-towin' the rusty sign*, scripted romance, worn signage, *take this five times and repeat*. Verse two reframes intimacy as surface (*the skin was where it ends*). Bridge: *dead air from the side from inside of you*: tried to get through anyway.
+The chorus ends with an instruction, *take this five times and repeat*. It comes around four times.
 
 See [Catalog](/catalog/#luke-walton-band)
 

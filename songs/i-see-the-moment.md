@@ -1,7 +1,7 @@
 ---
 title: "I See the Moment"
 
-meaning: "Big Hug post-pandemic vertigo: white lies and the popular feed, COVID breaking the spell: I see the moment coming down, people crying till they find the way home, wondering how much clout it'll take to get things started."
+meaning: "A pandemic song with J MESA about being worn out from not knowing who to believe, and still hoping everybody finds the way home."
 
 year: 2021
 release: "Big Hug"
@@ -135,8 +135,6 @@ draft: false
 
 Track thirteen on [*Big Hug*](/albums/big-hug/), co-written and performed with **J MESA** (Taylor James / Babidi on earlier Scoobert records like [*Masks and Monsters*](/albums/masks-and-monsters/) and [*Dragon Ball $d*](/albums/dragon-ball-d/); later [*Prisoner*](/songs/prisoner/), 2024). **Title split:** [Bandcamp](https://scoobertdoobert.bandcamp.com/album/big-hug-lp) lists **I See the Monument**; DistroKid and [Apple Music](https://music.apple.com/us/album/i-see-the-moment/1585121212?i=1585121526) list **I See the Moment**. Same song; this page uses the distributor title.
 
-On a re-entry record turning toward strangers, this is the political-media hangover track. Belief keeps slipping out of reach: *the book isn't clean, smeared in ink*, meaning as a puzzle you can't read straight. The chorus puts the doubt next to its mirror image, people *crying till they find the best way to our home* against the cynical *how much clout I'll need to get things started*, belief versus the influence economy. Verse two names the source, *white lies taking over the scene... beyond the popular feed*, and ties it to *breaking the spell sung by COVID disease*. The bridge finally slows hope down and reaches recovery language, *let's go home to a place that we know where all the good things go*.
-
-Heavier than [*Heffalumps and Woozles*](/songs/heffalumps-and-woozles/) on the same LP, and the same *Big Hug* question as [*A Good Life*](/songs/a-good-life/) on MMM: how to believe again after collapse. [*KŌAN*](/albums/koan/) returns to the subject on [*Miss Disinformation*](/songs/miss-disinformation/) and [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/).
+[*KŌAN*](/albums/koan/) returns to the subject on [*Miss Disinformation*](/songs/miss-disinformation/) and [*to everyone who had a good pandemic*](/songs/to-everyone-who-had-a-good-pandemic/).
 
 ---

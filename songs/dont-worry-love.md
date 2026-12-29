@@ -1,7 +1,7 @@
 ---
 title: "don't worry, Love"
 
-meaning: "to sleep (EP): track 11; improvised instrumental fragment (2018)."
+meaning: "One of fourteen improvised lo-fi hip-hop tracks on to sleep (EP), released only on Bandcamp in December 2018."
 
 year: 2018
 release: "to sleep (EP)"

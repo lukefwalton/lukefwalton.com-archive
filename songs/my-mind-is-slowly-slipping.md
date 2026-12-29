@@ -1,7 +1,7 @@
 ---
 title: "My Mind Is Slowly Slipping"
 
-meaning: "Pandemic dissociation with Babidi: WFH fun while family hurts, Kafka skies and mask police: gently forgetting, quarantine and chill, mind slowly slipping."
+meaning: "Working from home is kind of fun, his family is hurting, and there’s nothing else to do but chill and gently forget. A 2020 lockdown song with Babidi."
 
 year: 2020
 release: "Masks and Monsters"
@@ -126,10 +126,8 @@ draft: false
 
 ---
 
-Track ten on [*Masks and Monsters*](/albums/masks-and-monsters/), **feat. Babidi** (**Taylor James / J MESA**). Co-written and performed with Luke Francis Walton; North Park lockdown, **August 2020**. The [album essay](/albums/masks-and-monsters/) names it alongside *It Can Get Worse* and *Corona* as the LP's direct emotional center.
+Track ten on [*Masks and Monsters*](/albums/masks-and-monsters/), **feat. Babidi** (**Taylor James / J MESA**). Co-written and performed with Luke Francis Walton; North Park lockdown, **August 2020**. It is Babidi's second co-write on the record, right after [*Quarantine and Chill*](/songs/quarantine-and-chill/), and that title turns up in the break: *Don't forget / All the lovely things we plan to do today / (Quarantine and chill)*.
 
-The whole song runs on guilt. *Getting to work from home but my brother's hurting some*, and on the second pass it's *my mother's hurting some*: the same sentence reopened on a different wound, WFH ease against family suffering. The chorus turns dissociation into a lullaby (*nothing else to do but chill / and gently forgetting*), and the spoken break folds in track nine, [*Quarantine and Chill*](/songs/quarantine-and-chill/), pulling its domestic-plans script into the collapse.
-
-Babidi's second co-write here, heavier than that phone-call love song but sharing its *chill* vocabulary. Pairs with [*A Good Life*](/songs/a-good-life/) and [*Pandemic Blues*](/songs/pandemic-blues/) as the record's unraveling songs.
+The first time around it's *My brother's hurting some*. The second time it's *My mother's hurting some*.
 
 ---

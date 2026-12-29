@@ -1,7 +1,7 @@
 ---
 title: "I Am a Lobster, I Am a Barnacle"
 
-meaning: "Little Hug marine-biology love song: barnacles on whales, helpful lice, commensalism: I'm barnacle and you're the sea; does it itch?"
+meaning: "A love song that starts as a lesson about barnacles and gets badly distracted by whale lice."
 
 year: 2021
 release: "Little Hug"
@@ -64,10 +64,8 @@ lyrics: |
 draft: false
 ---
 
-Track nine on [*Little Hug*](/albums/little-hug/) (**April 2021**). Luke solo. After the title hook, it's mostly spoken marine biology read aloud and turned, accidentally, into a love poem. The text is real: [whale barnacles](https://en.wikipedia.org/wiki/Whale_barnacle) ride along without harming the whale (textbook commensalism), and the narrator keeps snagging on the detail that they give *helpful lice* ([cyamids](https://en.wikipedia.org/wiki/Cyamidae)) somewhere to hang. The phrase loops and breaks down (*helpful lice? lice? like hair lice?*) as the fact collides with the gross-out image, *commensalism* repeated like a mantra he can't quite hold.
+Track nine on [*Little Hug*](/albums/little-hug/) (**April 2021**). Luke solo. The animals are real: [whale barnacles](https://en.wikipedia.org/wiki/Whale_barnacle) ride along without harming the whale (textbook commensalism), and the whale lice are [cyamids](https://en.wikipedia.org/wiki/Cyamidae).
 
-Then it slips into meaning: *it's symbiotic / but it's also kinda parasitic / like you and me / I'm barnacle / and you're the sea*. The metaphor wobbles on purpose, a barnacle rides the whale, not the sea, and the relationship is the unstable ecology. It ends on the one human question buried in the citations: *does it itch?* No answer, just the fact repeated.
-
-After [*Can't Imagine Feeling Better*](/songs/cant-imagine-feeling-better/) and before [*Don't Know Much*](/songs/dont-know-much/): joy, weird science love, then epistemic spiral. Same domestic weirdness as [*I'm Addicted to Baths*](/songs/im-addicted-to-baths/), Little Hug letting the joke be the whole song.
+Luke brought it up at the end of [a Love Music More episode about whale song](/love-music-more/episodes/the-cultural-changes-of-whalesong/#transcript-582): “I do have a song about a whale. It's on my, I think it's on Big Hug and it's weird or is it Little Hug? You go tell me.” It's *Little Hug*, after [*Can't Imagine Feeling Better*](/songs/cant-imagine-feeling-better/) and before [*Don't Know Much*](/songs/dont-know-much/).
 
 ---

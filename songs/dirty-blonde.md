@@ -1,7 +1,7 @@
 ---
 title: "Dirty Blonde"
 
-meaning: "Cheerleader vs not-so-normal guy: April the all-American girl who played with your heart until trust was gone."
+meaning: "A not-so-normal guy looks back on dating a cheerleader named April, who had all the power and, he heard, was cheating."
 
 year: 2007
 release: "Just A Friend"
@@ -47,7 +47,7 @@ lyrics: |
 draft: false
 ---
 
-Track six on [*Just A Friend*](/albums/just-a-friend/) (**2007**). Character sketch: **April**, the *dirty blonde*: dancer, pop-culture junkie, cheerleader archetype against *the not so normal guy*. Cheating rumor kills what was left: *then my trust was gone.*
+Track six, the last one, on [*Just A Friend*](/albums/just-a-friend/) (**2007**).
 
 See [Catalog](/catalog/#luke-walton-band)
 

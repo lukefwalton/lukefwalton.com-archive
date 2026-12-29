@@ -1,7 +1,7 @@
 ---
 title: "MAIN CHARACTER ENERGY - Instrumental"
 
-meaning: "US chapter instrumental: MAIN CHARACTER ENERGY (2025)."
+meaning: "The instrumental version of MAIN CHARACTER ENERGY, released with the song in 2025 ahead of the US album."
 
 year: 2025
 release: "MAIN CHARACTER ENERGY"

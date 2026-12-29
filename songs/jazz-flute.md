@@ -1,7 +1,7 @@
 ---
 title: "JAZZ FLUTE"
 
-meaning: "US chapter two as private island: nothing to do, vinyl jazz flute, candlelit dim dinner: breathe, stick together, slow down, let it go."
+meaning: "A love song about having nothing to do all day and one person to do it with."
 
 year: 2025
 release: "US"
@@ -65,11 +65,9 @@ draft: false
 
 ---
 
-Second chapter of [*US*](/albums/us/), the unplugged fantasy after [*QUIET YOUR MIND!!!*](/songs/quiet-your-mind/)'s belief lullaby: *ain't got shit to do*, our own private island, me and you. On **October 5, 2026**, Spotify showed **23,050** plays, **2:27**. *MOAR FLUTE* and the instrumental had no play count shown. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. **Music** is **Nicole McCabe**. **Flute** is **Nicole McCabe**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design. Two matching erasures are the trick of it. No internet (*I never heard of it*), no politics (*I never heard of him*). Ignorance as intimacy.
+Second chapter of [*US*](/albums/us/), after [*QUIET YOUR MIND!!!*](/songs/quiet-your-mind/). On **October 5, 2026**, Spotify showed **23,050** plays, **2:27**. *MOAR FLUTE* and the instrumental had no play count shown. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. **Music** is **Nicole McCabe**. **Flute** is **Nicole McCabe**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Grizzard Graphics did the graphic design.
 
-The bridge is the earnest center, breathe in, breathe out, *we can make it if we stick together*, then the permission to slow it down. Not a travel montage and not the party refusal of [*AFTER-PARTY*](/songs/after-party/), just doing nothing together on purpose.
-
-The song's named instrument is on the recording: **Nicole McCabe** on flute. The track actually has the jazz flute it imagines digging out of the crates. A Spotify for Artists email on **May 24, 2025** (10:36 a.m.) added it to **Indie Brandneu** (178,191 followers).
+The lyric asks *How bout jazz flute?* and **Nicole McCabe** plays some. A Spotify for Artists email on **May 24, 2025** (10:36 a.m.) added it to **Indie Brandneu** (178,191 followers).
 
 Also on the chapter EP: [*JAZZ FLUTE (MOAR FLUTE)*](/songs/jazz-flute-moar-flute/), a flute-forward **instrumental** of the same song, plus [*JAZZ FLUTE (Instrumental)*](/songs/jazz-flute-instrumental/). Lyrics stay on this page.
 

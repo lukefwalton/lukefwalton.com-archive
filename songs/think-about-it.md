@@ -1,7 +1,7 @@
 ---
 title: "Think About It"
 
-meaning: "KŌAN A opener: NFT end-of-days dread, procreate or use your hand: Schrödinger koan, identity on loan, don't think I'm not thinking bout it, then think about it."
+meaning: "The world might be ending, and he can't decide whether to have kids or just use his hand. Don't think he's not thinking about it."
 
 year: 2022
 release: "KŌAN"
@@ -89,10 +89,10 @@ draft: false
 
 ---
 
-Track one on [*KŌAN*](/albums/koan/), opener of **KŌAN A** (March 18, 2022), full LP September 9, 2022. Luke solo on a spatial, headphone-built EP. [Glasse Factory](https://glassefactory.com/scoobert-dooberts-new-track-think-about-it-is-experimental-funk-at-its-finest/) called it experimental funk, ambient layers tipping into alt-rock guitar and then an indie-pop-funk anthem. **Radio premiere:** [@thedropwithdanno](https://www.instagram.com/thedropwithdanno/) hosted a **full-hour guest session** on **GFN** (98.7 Gwangju · 93.7 Yeosu, South Korea) with [@thedamyanghouse](https://www.instagram.com/thedamyanghouse/), **world premiere** of *Think About It* on **February 25, 2022** ([podcast replay](https://podbay.fm/p/the-drop-with-danno-on-gfn/e/1645786860)), three weeks before KŌAN A dropped; CHAI production discussed on air · [Instagram recap](https://www.instagram.com/p/CagJIpehMDgyck9nJ7tnJoDKsKF8xrXnXEvlII0/) (Feb 27) · [Spotify guest playlist](https://open.spotify.com/playlist/77UWmPK3oGauWe5xs5d2S6) · screenshot on [Photos](/music/#photos). The hook works like [*Don't Worry*](/songs/dont-worry/) on [*Big Hug*](/albums/big-hug/), a command that fails on contact: *don't think I'm not thinking 'bout it* runs eight times, and saying it makes you do it.
+Track one on [*KŌAN*](/albums/koan/), opener of **KŌAN A** (March 18, 2022), full LP September 9, 2022. Luke solo on a spatial, headphone-built EP. [Glasse Factory](https://glassefactory.com/scoobert-dooberts-new-track-think-about-it-is-experimental-funk-at-its-finest/) called it experimental funk, ambient layers tipping into alt-rock guitar and then an indie-pop-funk anthem. **Radio premiere:** [@thedropwithdanno](https://www.instagram.com/thedropwithdanno/) hosted a **full-hour guest session** on **GFN** (98.7 Gwangju · 93.7 Yeosu, South Korea) with [@thedamyanghouse](https://www.instagram.com/thedamyanghouse/), **world premiere** of *Think About It* on **February 25, 2022** ([podcast replay](https://podbay.fm/p/the-drop-with-danno-on-gfn/e/1645786860)), three weeks before KŌAN A dropped; CHAI production discussed on air · [Instagram recap](https://www.instagram.com/p/CagJIpehMDgyck9nJ7tnJoDKsKF8xrXnXEvlII0/) (Feb 27) · [Spotify guest playlist](https://open.spotify.com/playlist/77UWmPK3oGauWe5xs5d2S6) · screenshot on [Photos](/music/#photos).
 
-Underneath the funk is a 2022 dread stack, NFTs and the end of days and *should I procreate or just use my hand?* The bridge condenses the record's title, [Schrödinger's cat](https://en.wikipedia.org/wiki/Schr%C3%B6dinger's_cat) read as Zen paradox: *is Schrödinger alive? well yes and no, a koan in disguise.* Identity comes on loan, and if time doesn't exist we're all simultaneously eternal.
+The second verse gets the record's title in by way of [Schrödinger's cat](https://en.wikipedia.org/wiki/Schr%C3%B6dinger's_cat): *Is Schrödinger alive? / Well yes and no / A koan in disguise*.
 
-It runs into [*SHIAWASE NO IMI*](/songs/shiawase-no-imi/) and then [*Keep Calm Atomic Bomb*](/songs/keep-calm-atomic-bomb/) ([*KŌAN* essay](/albums/koan/)): paradox jokes, happiness-pop, atomic dread. Pairs with [無門関](/songs/mumonkan/) and [*What Makes You You*](/songs/what-makes-you-you/) on Zen and identity.
+Luke took the track apart on [Love Music More](/love-music-more/episodes/koan-lp-overview-and-think-about-it-track-production-commentary-scoobert-doobert/#transcript-763) in June 2022. He pitched the guitars up at the end of the build for excitement, and because a rising line can sound like a question. That suits the hook, he said, "because there's no freaking answer. So it's like the whole song is its own little question."
 
 ---

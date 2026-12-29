@@ -1,7 +1,7 @@
 ---
 title: "Meteor Shower"
 
-meaning: "Featuring Jamie Drake: meteor or firefly, wishes always spent on you: leopard sharks underneath, worthy of happiness if you believe it."
+meaning: "A love song with Jamie Drake about spending every wish you get on someone who sometimes doubts they deserve to be happy."
 
 year: 2023
 release: "Moonlight Beach"
@@ -71,9 +71,5 @@ draft: false
 ---
 
 Track seven on [*Moonlight Beach*](/albums/moonlight-beach/), **featuring [Jamie Drake](/with/jamie-drake/)**. Luke Francis Walton wrote it. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Jamie Drake** sings on it. **Riley Knapp** mastered it. A Spotify for Artists email on **May 6, 2023** (1:21 p.m.) added it to **Chill Vibes** (2,428,400 followers). Another email on **September 30, 2023** (9:40 a.m.) added it again (2,461,650 followers). Drake's debut *Everything's Fine* landed NPR, PopMatters, and Flood praise. See also Walton's [**New Girl** remix](/songs/new-girl-scoobert-doobert-remix/) for Drake.
-
-A night at the shore counted out in small creatures: meteor or firefly, leopard sharks under the paddleboard, a ladybug on the wrist. Every wish goes the same place: *I spend it on you every time*. The bridge says it plain, *you're worthy of finding happiness*, with the catch that you have to believe it first, and the last line turns devotion into a small con: *I wish for many more wishes / so that you'll stick around for them.*
-
-Less joke-forward than much of the catalog, closer to [*it gets better*](/songs/it-gets-better/) but rooted in place. One of the *Moonlight Beach* tracks with a guest on it.
 
 ---

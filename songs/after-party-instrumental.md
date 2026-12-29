@@ -1,7 +1,7 @@
 ---
 title: "AFTER-PARTY - Instrumental"
 
-meaning: "US chapter instrumental: AFTER-PARTY (2025)."
+meaning: "AFTER-PARTY without the vocals, from the 2025 chapter EP of the same name."
 
 year: 2025
 release: "AFTER-PARTY"

@@ -1,7 +1,7 @@
 ---
 title: "TOO HOT"
 
-meaning: "California heat as comedy and crisis: hotel pool in 4K, melting ice bucket, broken AC, bana-na0na smoothie: too hot, too hot."
+meaning: "It’s too hot outside, and he already got caught breaking into the hotel pool."
 
 year: 2023
 release: "MÖB"
@@ -93,10 +93,8 @@ lyrics: |
 draft: false
 ---
 
-Track six on [*MÖB*](/albums/mob/), body-weather comedy after [*Sunlight*](/songs/sunlight/) chose the sun and before [*Underwater*](/songs/underwater/) goes heavy. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The hook is the whole weather report: *too hot outside*, stacked until it's ambient fact.
+Track six on [*MÖB*](/albums/mob/), three songs after [*Sunlight*](/songs/sunlight/) and right before [*Underwater*](/songs/underwater/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
 
-Underneath are survival bits with a money problem inside them. Break into a hotel pool, get *caught in 4K*, set an ice bucket by the fan *but they melting*, and ask *can I afford to see a movie?* (No.) The same verse comes back twice because the day doesn't change: arm out the window, *molten-leather car seat*, broken AC, *oh lucky me*.
-
-Where [*Stories*](/songs/stories/) names rising temperature alongside elections and family fracture, *TOO HOT* is the personal-scale version: not a policy essay, just sweat on the seat. Pairs with [*Tired of the Sunshine*](/songs/tired-of-the-sunshine/) when light becomes burden.
+The smoothie on the cover is the *bana-na0na smoothie* he drinks on the way to the coast, hoping for a brain freeze.
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "to Journey?"
 
-meaning: "to sleep (EP): track 7; improvised instrumental fragment (2018)."
+meaning: "An improvised lo-fi hip-hop track from the 2018 Bandcamp EP “to sleep,” a meditation on death. It is seventh of fourteen, straight after “to sleep?”"
 
 year: 2018
 release: "to sleep (EP)"

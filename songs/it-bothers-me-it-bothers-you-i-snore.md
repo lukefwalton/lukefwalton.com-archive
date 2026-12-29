@@ -1,7 +1,7 @@
 ---
 title: "it bothers me it bothers you i snore"
 
-meaning: "Applied Communications: greatest applied communications music (Max Wood); Luke Francis Walton mix credit on the project."
+meaning: "Applied Communications (Max Wood) track on greatest applied communications music (2025), mixed by Luke Francis Walton."
 
 year: 2025
 release: "greatest applied communications music"

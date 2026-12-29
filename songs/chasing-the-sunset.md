@@ -1,7 +1,7 @@
 ---
 title: "chasing the sunset"
 
-meaning: "Post-I distance song: map the country to where your person is going, floor it west chasing the light, and name it forever love at the tarmac."
+meaning: "Wherever you go, I go, even if it turns out to be Indiana. A long-distance love song with the gas pedal down."
 
 year: 2024
 release: "chasing the sunset"
@@ -99,11 +99,7 @@ lyrics: |
 draft: false
 ---
 
-Standalone single (**August 9, 2024** · Beformer), released after [*I*](/albums/i/) (Jun 14, 2024). Sequenced on [*US*](/albums/us/), the LP scheduled for **January 2027**. On **October 5, 2026**, Spotify showed **51,281** plays, **3:02**. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Riley Knapp** mastered it. Same subject as *I* (*wherever you go I go*), except here the geography is literal and the stakes are airports.
-
-Verse one is the American map as love language, Hawaii or Boston College, Atlanta or Savannah, Chicago, Denver. Half geography quiz, half willingness test, and the answer isn't a city: it's *with love*. The chorus turns that into motion, flooring it west, following the colors, *we'll follow the sun* stacked until it's a mantra.
-
-The turn is the tarmac, tears held back and a hollow stomach, then the line that reframes it all: *this ain't just summer love, no / this is forever love*. The second chorus shifts *I could* to *we could*. A distance song that refuses to treat distance as temporary.
+Standalone single (**August 9, 2024** · Beformer), released after [*I*](/albums/i/) (Jun 14, 2024). Sequenced on [*US*](/albums/us/), the LP scheduled for **January 2027**. On **October 5, 2026**, Spotify showed **51,281** plays, **3:02**. The count moves. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Bass** is **Bubby Lewis**. **Riley Knapp** mastered it.
 
 [@91xsandiego](https://www.instagram.com/p/C_b9pfFvyra/) spun it on Hilary's **Planet Nü Nü** (**Sep 1, 2024** broadcast), Instagram audio track attached; the [91x.com playlist log](https://www.91x.com/91x/planet-nu-nu-playlist-9-1-24/) confirms it.
 

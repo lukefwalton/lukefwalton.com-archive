@@ -1,7 +1,7 @@
 ---
 title: "a song to quit your job to"
 
-meaning: "KŌAN anti-work fantasy: delete Outlook, silence the Pavlov phone, sit your ass on the beach on a Monday: not gonna work another day here, watching money disappear and feeling free."
+meaning: "Exactly what it says. Delete Outlook and Teams, silence your phone, and go sit on the beach with your whole family on a Monday."
 
 year: 2022
 release: "KŌAN"
@@ -103,9 +103,7 @@ draft: false
 
 Track eight on [*KŌAN*](/albums/koan/), on **KŌAN B** (May 2022) and the full LP. Also a standalone single. The title does the job: this is the song you play when you're done.
 
-It runs the resignation in plain language, from the spreadsheet nightmare (*40 years till I retire*) through COVID-office politics (boss wants bodies back, *cut my hourly to cover losses while I sat in the traffic*) to the beach. The honest twist is in the second hook, *I'm feeling so free watching money disappear,* freedom and financial panic in the same breath, and *with my whole family* turns it from solo escape to household dream. The bridge is digital detox, the corporate leash as software: *no Outlook or Teams, ima Pavlovian dog with notification tones,* until *imma silence my phone* locks out both the boss and the algorithm.
-
-Same beach-Monday register as [*JAZZ FLUTE*](/songs/jazz-flute/) (*ain't got shit to do*) and a preview of [*Moonlight Beach*](/albums/moonlight-beach/), Encinitas as the place you quit toward, not just a vacation. Pairs with [*4:20 pm*](/songs/4-20-pm/), another permission-to-stop-worrying clock, on the full LP.
+Luke broke down the production on [Love Music More](/love-music-more/episodes/a-song-to-quit-your-job-to-track-production-commentary-scoobert-doobert/#transcript-201) a few days after it came out. He called it “a chill song” that is also “a somewhat uncomfortable song”: quit your job so you can be free, but free to do what? The harmony drops from three parts to two on *Nah nah* because it's supposed to sound like a playground taunt.
 
 **[360° music video + spatial audio](https://www.youtube.com/watch?v=YIHcBx5EkEI)** with [Max Horwich](/with/max-horwich/), also on [Selected Videos](/music/#selected-videos).
 

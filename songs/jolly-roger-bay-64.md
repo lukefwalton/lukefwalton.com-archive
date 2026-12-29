@@ -1,7 +1,7 @@
 ---
 title: "Jolly Roger Bay (64)"
 
-meaning: "KŌAN instrumental: N64 title riff on the LP."
+meaning: "An instrumental on KŌAN named after a level in Super Mario 64."
 
 year: 2022
 release: "KŌAN"
@@ -21,9 +21,9 @@ draft: false
 
 ---
 
-Track nine on [*KŌAN*](/albums/koan/), Nintendo 64–era title riff (*Super Mario 64* level name). Instrumental palette cleanser in the LP sequence.
+Track nine on [*KŌAN*](/albums/koan/). Jolly Roger Bay is a level in *Super Mario 64*, and the 64 in the title is the Nintendo 64.
 
-*KŌAN* (2022) threads game-console nostalgia, J-pop features, and spatial/binaural experiments, instrumentals are deliberate palette cleansers in the LP sequence. Luke Francis Walton wrote, produced, and mixed the record.
+Luke Francis Walton wrote, produced, and mixed *KŌAN* (2022).
 
 No lyrics on instrumental pages. See [KŌAN](/albums/koan/) · [Catalog](/catalog/)
 

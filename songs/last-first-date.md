@@ -1,7 +1,7 @@
 ---
 title: "last first date"
 
-meaning: "The day Luke met his wife, as song: first-date nerves, sand walk, bioluminescence, basement shoegaze: you only get one first impression."
+meaning: "Written about the day Luke met his wife: a nervous first date that could be their last first date."
 
 year: 2024
 release: "last first date"
@@ -114,8 +114,6 @@ draft: false
 
 Non-album standalone single (**June 28, 2024** · Beformer), not on [*I*](/albums/i/), [*US*](/albums/us/), or any LP tracklist. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. Luke's note: **written about the day he met his wife.** On **October 5, 2026**, Spotify showed **16,060** plays, **3:07**. The count moves.
 
-It's all first-date physics, a *sheeply* wave, *gotta be confident* on loop, small talk through family and pet peeves until *finally you laugh*. Then the beach: a sand walk, a bioluminescent glow, nervousness shaking off *like leaves in the winter*, later *like sakura in summer*. The detail that dates it perfectly is the *high heart rate Apple Watch alert* right before the kiss.
-
-The title carries the whole idea: *we can never have a first date again*, never another first impression, so *this could be our last first date*, the only one you'll get with this person, treat it like it matters. The cycle repeats because memory does. Same relationship subject as [*chasing the sunset*](/songs/chasing-the-sunset/) and [*Dancing Alone*](/songs/dancing-alone/), but origin story rather than distance. See: [Catalog](/catalog/).
+See also: [*chasing the sunset*](/songs/chasing-the-sunset/) · [*Dancing Alone*](/songs/dancing-alone/) · [Catalog](/catalog/).
 
 ---

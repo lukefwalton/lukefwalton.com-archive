@@ -1,7 +1,7 @@
 ---
 title: "Cuckoo's Nest"
 
-meaning: "2018 instrumental interlude (~1:01): title nods to One Flew Over the Cuckoo's Nest; pre-$WAMI$ scatter."
+meaning: "A one-minute instrumental that Scoobert Doobert put out on its own in 2018, before $WAMI$."
 
 year: 2018
 releaseType: "single"
@@ -21,7 +21,7 @@ draft: false
 
 ---
 
-Standalone **2018** instrumental (**~1:01**, SoundExchange). Same pre-[*$WAMI$*](/albums/wami/) scatter era as [*Finding $D*](/albums/finding-d-remastered/) and the other **2018** one-minute drops (e.g. [*Tincture*](/songs/tincture/), [*Donald Trumpet*](/songs/donald-trumpet/)). Title nods to *One Flew Over the Cuckoo's Nest*; the bit is the name. No lyrics on instrumental pages.
+Standalone **2018** instrumental (**~1:01**, SoundExchange). Same pre-[*$WAMI$*](/albums/wami/) scatter era as [*Finding $D*](/albums/finding-d-remastered/) and the other **2018** one-minute drops (e.g. [*Tincture*](/songs/tincture/), [*Donald Trumpet*](/songs/donald-trumpet/)). No lyrics on instrumental pages.
 
 See [Catalog](/catalog/)
 

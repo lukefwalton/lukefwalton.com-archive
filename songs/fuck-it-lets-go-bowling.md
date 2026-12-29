@@ -1,7 +1,7 @@
 ---
 title: "fuck it let's go bowling"
 
-meaning: "MÖB mania break: insomnia leg-bounce, boss on voicemail, beach-movie-gummy escape: until the title becomes the plan: fuck it, let's go bowling."
+meaning: "He wants to quit his job so badly. The boss keeps calling, and he’s going bowling."
 
 year: 2023
 release: "MÖB"
@@ -101,9 +101,7 @@ lyrics: |
 draft: false
 ---
 
-Track eight on [*MÖB*](/albums/mob/), the manic permission-slip song. The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. It opens in Saturday insomnia (leg bouncing, floor shaking, *never calm down*) and names the politics underneath: *freedom wanting liberty*, *no assembly line*, *taking back my time*. Then the coping vocabulary collapses to one word. Go to the beach, smoke weed, the boss keeps calling, go to the movies, eat another gummy, and *when it gets too heavy* just say *fuck it*.
-
-The hook is dumb on purpose: not the beach, not the movie, **bowling**, four times over. The most mundane rebellion wins, and the coda admits what's actually driving it: *I wanna quit my fucking job so badly*. [*All I Need*](/songs/all-i-need/) closes the album with enough; this track is what enough sounds like when you're still vibrating.
+Track eight on [*MÖB*](/albums/mob/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
 
 Spotify for Artists emails in the release week: **All New Indie** on **September 9, 2023**, 10:08 a.m. (1,285,508 followers); **Bedroom Pop** on **September 10**, 9:49 a.m. (1,093,623 followers); **Fresh Finds** on **September 14**, 10:33 a.m. (1,162,266 followers).
 

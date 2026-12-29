@@ -1,7 +1,7 @@
 ---
 title: "Walk Don't Run"
 
-meaning: "The Ventures surf instrumental as Moonlight Beach opener: Encinitas beach-pop claiming the local boardwalk before the originals kick in."
+meaning: "An instrumental Ventures cover that opens Moonlight Beach. Luke's grandpa burned him a Ventures CD when he was first learning guitar."
 
 year: 2023
 release: "Moonlight Beach"
@@ -24,7 +24,9 @@ draft: false
 
 ---
 
-Opener on [*Moonlight Beach*](/albums/moonlight-beach/), Scoobert’s cover of **The Ventures’** 1960 surf-guitar standard **“Walk Don't Run.”** The DistroKid credit pane lists the music as **Johnny Smith**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it. The LP essay frames the record as a place-record: named Encinitas geography, covers, guests, and songs built to play outside. Starting with a Ventures pass signals beach-guitar lineage before the originals (*Feels So Good*, *Ocean View*, etc.).
+Opener on [*Moonlight Beach*](/albums/moonlight-beach/), Scoobert’s cover of **The Ventures’** 1960 surf-guitar standard **“Walk Don't Run.”** The DistroKid credit pane lists the music as **Johnny Smith**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Riley Knapp** mastered it.
+
+In his notes for [*I*](/albums/i/), Luke gives the reason it opens the record: “I remember my grandpa burning me a CD of the Ventures when I was first learning guitar.” On [Love Music More](/love-music-more/episodes/the-types-of-reverb-with-examples/) he said surf rock is what he started on.
 
 Public radio logs show [FIP](https://en.wikipedia.org/wiki/FIP_(radio_station)) plays for this cover alongside *Dancing in the Moonlight (Beach)*: part of the French/German radio traction around the *Moonlight Beach* era.
 

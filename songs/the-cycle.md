@@ -1,7 +1,7 @@
 ---
 title: "the cycle"
 
-meaning: "The loop nobody escapes cleanly: carry everyone's weight, pass hurt downward, feel better: smile, shake it off, try not think too much."
+meaning: "Everybody’s dealing with their own shit. The singer figures he’ll get older, hurt the people below him and feel so much better."
 
 year: 2024
 release: "I"
@@ -70,9 +70,7 @@ lyrics: |
 draft: false
 ---
 
-Track three on [*I*](/albums/i/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Lou Roy** is on background vocals. **Riley Knapp** mastered it. The *I* album pane lists Grizzard Graphics on graphic design. The standalone single pane does not. The title echoes the **Möbius** cycle (MÖB, I, US, MÖBIUS), but here the cycle is personal and ugly. The confession is that pain rolls downhill: *get older then I'll be hurting people below me / and feeling so much better*. It isn't an endorsement, just a naming, and the song knows it's posturing too. Mercury retrograde becomes an excuse you don't fully believe, *a reason for abuse*, and the coping stack (*smile shake it off / smile have a drink*) repeats until repetitious becomes the point.
-
-On an LP mostly about *u*, travel, and tenderness, this is the crack where the singer admits how harm propagates and how easy it is to numb past it. It sits after [*daydreaming*](/songs/daydreaming/) and before [*ez pz*](/songs/ez-pz/); neither solves the loop, they alternate with it.
+Track three on [*I*](/albums/i/), between [*time with u*](/songs/time-with-u/) and [*ez pz*](/songs/ez-pz/). The DistroKid credit pane lists **music and lyrics** as **Luke Francis Walton**, BMI **00579587572**. Producer, mixing, recording, drums, bass, guitar, synthesizer, and singing are billed as **Scoobert Doobert**. **Lou Roy** is on background vocals. **Riley Knapp** mastered it. The *I* album pane lists Grizzard Graphics on graphic design. The standalone single pane does not.
 
 [**Lou Roy**](/with/lou-roy/), background vocals. [Nagamag](https://www.nagamag.com/the-latest/scoobert-doobert-the-cycle-pop-music-review) (February 13, 2024) is a short Greek blurb; the English on the page is marked as an automatic translation, and it calls the melody relaxed and the vocals a tonic.
 

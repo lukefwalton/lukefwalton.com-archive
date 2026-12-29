@@ -1,7 +1,7 @@
 ---
 title: "I Can Show You A Whole New World (on a Magic Carpet Ride)"
 
-meaning: "Bandcamp-only $WAMI$ collage cut: Aladdin-title joke between Shaggy Connections and Mother of Exile, not on the Spotify album."
+meaning: "The title borrows from Aladdin. The track runs about two minutes and is on the Bandcamp version of $WAMI$ only."
 
 year: 2018
 release: "$WAMI$"
@@ -17,7 +17,7 @@ themes: ["Satire and absurdism", "WAMI", "Bandcamp", "2018"]
 draft: false
 ---
 
-Track fifteen on the [Bandcamp *$WAMI$ (LP)*](/albums/wami/) (**May 9, 2018**, **~2:07**). Sits between [*Shaggy Connections*](/songs/shaggy-connections/) (Louis Cole drums) and [*Mother of Exile*](/songs/mother-of-exile/). The title borrows the *Aladdin* pitch line as collage humor, not a streaming cover credit: *$WAMI$* treating cartoon and Disney language the same way it treats DBZ and Scooby.
+Track fifteen on the [Bandcamp *$WAMI$ (LP)*](/albums/wami/) (**May 9, 2018**, **~2:07**). Sits between [*Shaggy Connections*](/songs/shaggy-connections/) (Louis Cole drums) and [*Mother of Exile*](/songs/mother-of-exile/). The title borrows the *Aladdin* pitch line. It is not credited as a cover.
 
 **Bandcamp-only.** Spotify jumps from *Shaggy Connections* to *Mother of Exile*. Venue split on the [album page](/albums/wami/).
 
