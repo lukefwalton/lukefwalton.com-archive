@@ -3663,6 +3663,33 @@
   },
   {
     "collection": "blog",
+    "slug": "the-closed-fist",
+    "title": "The Closed Fist",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-closed-fist/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-closed-fist/",
+    "archive": {
+      "markdown": "blog/the-closed-fist.md",
+      "html": "blog/the-closed-fist.html"
+    },
+    "source": "src/content/blog/the-closed-fist.md",
+    "metadata": {
+      "title": "The Closed Fist",
+      "description": "What exactly is fixed at the moment of death?",
+      "date": "2026-12-30",
+      "keywords": [
+        "Philosophy",
+        "Religion and heaven",
+        "Authorship",
+        "Answerability",
+        "Death",
+        "AI"
+      ]
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "the-consolation-of-philosophy",
     "title": "The Consolation of Philosophy",
     "type": "BlogPosting",

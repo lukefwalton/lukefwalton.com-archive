@@ -5261,6 +5261,25 @@
     ]
   },
   {
+    "path": "/photos/bobson-at-the-sanctuary.webp",
+    "archive": "photos/bobson-at-the-sanctuary.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/bobson-at-the-sanctuary.webp",
+    "sourcePath": "public/photos/bobson-at-the-sanctuary.webp",
+    "bytes": 306942,
+    "sha256": "ae9815e4761c4234925505e8884d753c2d8367f4d6e87348c019b2d3d00db7d1",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for The Closed Fist. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/the-closed-fist",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/bobson-dugnutt-swamis.jpg",
     "archive": "photos/bobson-dugnutt-swamis.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/bobson-dugnutt-swamis.jpg",
