@@ -14371,6 +14371,63 @@
     ]
   },
   {
+    "path": "/photos/mark-chaparral-trail.webp",
+    "archive": "photos/mark-chaparral-trail.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/mark-chaparral-trail.webp",
+    "sourcePath": "public/photos/mark-chaparral-trail.webp",
+    "bytes": 237276,
+    "sha256": "77effef3265bf007df0bfc160ca4b4cb7e4cda22f39e7eb51b9fffab0e1ab9c6",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Mark. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/keeping-my-appointment-mark",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
+    "path": "/photos/mark-gay-science-disco.webp",
+    "archive": "photos/mark-gay-science-disco.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/mark-gay-science-disco.webp",
+    "sourcePath": "public/photos/mark-gay-science-disco.webp",
+    "bytes": 261180,
+    "sha256": "2aeeb2d1f469ee11e2f69dc8daa7d15ddd31c4341f087d488fadfc832592fc6a",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Mark. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/keeping-my-appointment-mark",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
+    "path": "/photos/mark-santa-bobson.webp",
+    "archive": "photos/mark-santa-bobson.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/mark-santa-bobson.webp",
+    "sourcePath": "public/photos/mark-santa-bobson.webp",
+    "bytes": 50346,
+    "sha256": "69caaff9b828418bdb19f4947e1cf3a065a3f1d42c0fef3d37678aba8a6bd890",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Mark. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/keeping-my-appointment-mark",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/n0service-feels-so-good-edit-remix-whatever-2023-03-03.jpg",
     "archive": "photos/n0service-feels-so-good-edit-remix-whatever-2023-03-03.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/n0service-feels-so-good-edit-remix-whatever-2023-03-03.jpg",
