@@ -5,8 +5,8 @@ description: "I believe we can come closer to the truth about the Good, yet we c
 authorName: "Luke F. Walton"
 authorAffiliation: "Independent Researcher"
 orcid: "0009-0005-9263-1954"
-date: 2026-12-28
-version: "1.40"
+date: 2026-12-30
+version: "1.47"
 status: "Working paper. Not yet peer-reviewed."
 canonical: "https://lukefwalton.com/writing/the-asymptotic-good/"
 pdf: "https://lukefwalton.com/writing/the-asymptotic-good.pdf"
@@ -44,7 +44,7 @@ bibtex: |
     title        = {The Asymptotic Good},
     year         = {2026},
     month        = dec,
-    note         = {Working paper, Draft 1.40},
+    note         = {Working paper, Draft 1.47},
     url          = {https://lukefwalton.com/writing/the-asymptotic-good/}
   }
 ---
@@ -97,6 +97,10 @@ I take it that it was up to me whether to let that painful signal run.
 
 I then play you a recording of my voice, twenty times. Each time you hear me say, “Let it run.” How many times have I decided to let it run? Once, presumably. If the whole history of the universe is merely a matter of playback, how did I come by the one? You could feel every bit of what I’m doing to you. Such a universe could be a very bad place to live in. If nothing was ever up to anybody, I doubt there could be any morality to speak of. Whether determinism puts us on playback is a further question. 
 
+Give me the happiest life I can imagine. I’m in love. I’m loved. I sit down at the piano and surprise myself with the last chord of a song I’ve been working on for a year. I wouldn’t change a note. Suppose the whole of my life is on playback, right down to my considerable satisfaction at having thought of that chord.
+
+I think it’s still hell.
+
 So, I will set aside solipsism, that variety of monism, and playback. If you think we live in any of those universes, our disagreement begins here.
 
 ### Which freedom?
@@ -115,6 +119,24 @@ This time we’ve just met. Suppose I’ve lived all my life with an intellectua
 
 Let me go back to the universe on playback. Nothing at all is up to either of us. I could spend a very happy hour listening to a record I couldn’t have asked you to play. I could also spend it in considerable pain. Make one exception to the playback. It’s up to you whether to cut the signal that’s hurting me. I think you owe it to me to cut it. I seem to have left you the only author in that universe.
 
+<a name="the-second-fader"></a>*The Second Fader*
+
+You cut the signal. Thank you. I’m still in hell.
+
+Let’s put that record back on. Give yourself two faders, one for your studio monitors and one for my headphones. You get the volume of my headphones exactly right.
+
+Suppose there’s one other thing you can do. You can leave it up to me how loud to play the record in my headphones. I could watch my hand move the fader on playback. I mean that for the first time in my life I get to decide.
+
+I leave it where you put it.
+
+You can still turn your monitors up and down as you please. Neither of us heard the slightest difference when you gave me control of my headphones. I’d been wondering what it would take to set me free. Until a moment ago you’d never been an author among other authors. In that universe, by my own definition, you couldn’t set yourself free without setting me free too.
+
+And I’d already said you owed it to me to cut the signal.
+
+To wrong you, perhaps I need some freedom.
+
+To be wronged by me, perhaps you need something of your own at stake.
+
 I suspect flourishing is part of the Good. I don’t know what priority, if any, I ought to give to human flourishing. How we’re to live together is a matter of negotiation. Our lives are of equal worth even if only one of us can take part in it. I could lose much of my capacity to flourish without being worth any less. I’m a good deal more certain of that than I am of my definition of freedom.
 
 Kant and I could spend fifteen years treating my dog, Bobson, identically. Were I to neglect the old fellow, we might agree about every remedy and disagree profoundly about whom I’d wronged. For Kant, gratitude for the long service of an old dog is a duty I have *with regard to* the dog. I owe it *to* myself. Loving Bobson has done me a great deal of good. I think it would be good to love him even if it hadn’t. I owe Bobson a walk. I’ve gone to considerable trouble to prevent him from taking himself for one. You can release me from a promise to take him. I still owe Bobson the walk. Can I make the promise to Bobson?
@@ -129,11 +151,29 @@ Darwall would have us provide trustees for those who can’t claim their own rig
 
 Bobson and I are playing. He bites down a little too hard on my hand. I yelp and he lets go. If all he wanted was for me to stop yelping, that would do it. Which volume did he turn down?[^13] I’m willing to credit him with deciding to let go. Must he also be able to entertain an argument about whether he ought to? I don’t know how far back through my ancestry I’d have to go to find a hominid incapable of wronging me. I can imagine getting there. Her inability to understand what she was doing might count in her defense if she stood on my hand. I’d be embarrassed to offer it in my own defense for standing on hers.
 
-Sharon Street imagines intelligent aliens intent on eating us. On the Humean view she considers, we might fight for our lives while conceding they’d made no normative mistake. Elsewhere her aliens torture us for sport.[^14] Suppose they can eat just as well without me. They prolong my agony because they like the sound I make. Give them every relevant fact and correct every inconsistency. Suppose there’s still nothing in what they value that gives them a reason to stop. I think my agony gives *them* one. I don’t know how to settle my disagreement with Street. I’m no longer sure why I thought I had to win that argument before I could say they’d wronged me.
+### Whose reason?
+
+Sharon Street imagines intelligent aliens intent on eating us. On the Humean view she considers, we might fight for our lives while conceding they’d made no normative mistake. Elsewhere her aliens torture us for sport.[^14] Suppose they can eat just as well without me. They prolong my agony because they like the sound I make. Give them every relevant fact and correct every inconsistency. Suppose there’s still nothing in what they value that gives them a reason to stop. I think my agony gives *them* one.
+
+<a name="the-aliens-fee"></a>*The Alien’s Fee*
+
+Let me tell you less about another alien. She works at the studio. She gets paid to press the mute button at noon. She wants the money. She earns just as much on days when nobody’s plugged in. Today she’s sending that painfully loud signal through my headphones. She knows exactly what she’s doing to me. At noon she cuts the signal.
+
+“I did it for the money.”
+
+I believe her.
+
+“The fact that I was hurting you gave me no reason to stop.”
+
+I think she’s mistaken. For all I’ve told you about the alien, Street might agree with me. Suppose the two of us take everything the alien values, put it together with all the facts of the case and write down every reason to stop that follows. Could the fact that she’s hurting me be missing from our list and still be a reason *for her* to stop? Once would do.
+
+I don’t know how to settle my disagreement with Street. I’m no longer sure why I thought I had to win that argument before I could say they’d wronged me.
 
 There’s a distinction between my attitudes giving them a reason and a reason coming out of what they’re doing to me that neither of us could supply alone. I think the second is possible.
 
 In “The Seduction of the ‘Grand Theory’” I called the problem of universal normativity the Grand Canyon. I don’t need to build a freeway over it. I don’t need to fully explore the other bank. I just need to show that it’s a canyon and not just a cliff.
+
+<a name="bobsons-walk"></a>*Bobson’s Walk*
 
 If it takes me fifteen years to figure out what I owed Bobson the first day, I’ve established that I could figure it out. Bobson’s occupied with something in a patch of grass. We have all afternoon. I pull him away. Suppose I owed it to him to let him finish. Now vary my capacity to understand what’s at stake for Bobson. I can still wait. What I did to him and what it cost him are unchanged. I can see how I might come by an excellent excuse for interfering. I’m less certain how I’d come by the right.
 
@@ -181,7 +221,7 @@ You and your producer go into the booth. I’ve promised you privacy. Nothing’
 
 I want to hear the end of that sentence. I turn down my studio monitors. The very same knob.
 
-* * *
+<a name="another-ten-seconds"></a>*Another Ten Seconds*
 
 Suppose instead I break my promise and listen for another ten seconds.
 
@@ -191,7 +231,11 @@ You hesitate. “He stopped every time I asked him to.”
 
 Three times this week. I’ve counted all three in my favor. I’ve corrected the routing in three sessions. The mistake is still in the template I use to start each one. I knew all that. I hadn’t understood that after the first session I’d left you to discover my mistake by suffering it. I said I couldn’t name a single occasion on which I’d have done anything differently. I’d been counting the occasions from the moment you screamed. In “I’m hurting you” I put myself back in and left out most of the time I had to do something about it. I’ve learned something about what I owed you yesterday by knowingly wronging you today.
 
-Now let me keep my promise. The last words I hear are “What he doesn’t understand is…” The two of you have precisely the same conversation. I’ve been assuming you knew how that sentence was going to end. Merleau-Ponty writes that “even the objection raised by my interlocutor draws from me thoughts I did not know I possessed.”[^24] You knew better than either of us what it felt like. It was your producer who thought to ask how many times, perhaps only because you’d offered something in my defense. I might have taken it for an acquittal. I can help two people come to a better understanding of what I owe you. I needn’t be one of them.
+Now let me keep my promise. The last words I hear are “What he doesn’t understand is…” The two of you have precisely the same conversation. I’ve been assuming you knew how that sentence was going to end. Merleau-Ponty writes that “even the objection raised by my interlocutor draws from me thoughts I did not know I possessed.”[^24] You knew better than either of us what it felt like. It was your producer who thought to ask how many times, perhaps only because you’d offered something in my defense. I might have taken it for an acquittal.
+
+I could have had my “more eyes” by asking each of you separately for an opinion of my conduct. Would the question have occurred to either of you? The two of you could spend the rest of the afternoon arguing about what I ought to be apologizing for.
+
+I can help two people come to a better understanding of what I owe you. I needn’t be one of them.
 
 If you’ve discovered that I wronged you, you’ve learned something about the Right. Have you learned anything about the Good? On Saturday I reread the email in which I promised you the mix by Friday. I had Monday on my calendar. I doubt my understanding of the Good has improved appreciably. I thought I knew what was so good about privacy. You could speak candidly. And you did, whether I listened or kept my promise.
 
@@ -203,7 +247,11 @@ In the *Bṛhadāraṇyaka Upaniṣad* the Self wishes for a second. He divides 
 
 She becomes a cow. He becomes a bull. Ten verses later we come to the creation of Law (*dharma*). The weaker can appeal to it against the stronger. How long did she have to wait for the right to hide?
 
-In Jeremiah, God asks, “Can anyone hide in secret without my seeing them?” In Matthew, to speak to my Father in private I’m to go into my room and shut the door.[^26] Where in Heaven could Job’s ten children go to discuss God without His overhearing them? One of Job’s daughters asks the other nine to listen while she rehearses what she might say to Him. He hears every word. Has she said it to Him yet?
+In Jeremiah, God asks, “Can anyone hide in secret without my seeing them?” In Matthew, Jesus tells you, “Your Father knows what you need before you ask him.” Then He gives you the words.[^26]
+
+And He tells you to go into a room by yourself, shut the door, and say *Our*.
+
+Where in Heaven could Job’s ten children go to discuss God without His overhearing them? One of Job’s daughters asks the other nine to listen while she rehearses what she might say to Him. He hears every word. Has she said it to Him yet?
 
 Some two thousand years after the Crucifixion, I’m sitting on a [sofa](https://lukefwalton.com/songs/time-with-u/) in California wondering why God would forsake His Son.
 
@@ -233,6 +281,18 @@ You don’t come into the control room and tell me everything. I’m recording s
 
 I have all three sessions on my hard drive. I can open a fourth from the same template and spend the evening tracing the signal with nobody in the booth. I think I owe it to tomorrow’s singer to make sure it doesn’t happen again. In fact, I owed you an investigation after the first session. I can fix the template tonight and go on thinking I did you three favors. I suspect the work of figuring out what I’m apologizing for is itself something I owe you.
 
+<a name="the-retired-singer"></a>*The Retired Singer*
+
+Go back to the first session. It was your last. You’ve retired. I’ve replaced the console and thrown out the template. We both know tomorrow’s singer is safe. I can still open the session and trace the signal. Do I owe you an investigation? What good would it do you?
+
+Suppose my assistant engineer has done the work. He’s sent you a complete and accurate account of what I did. He’s copied me on the email. I haven’t opened it.
+
+Could I owe you the trouble of reading an explanation you already have?
+
+You reply to both of us. “Thank you. That explains everything. Please don’t contact me again.”
+
+I’d like to ask you whether I still owe you the trouble of reading it.
+
 ## III. I believe we can come closer to the truth about the Good and that we can never finish understanding it.
 
 ### What takes two?
@@ -257,6 +317,8 @@ I think the Good is *recognizable* only through plurality. I doubt we need two h
 
 Back to the first take. I solo the guitar again. I correct the B natural and bring your vocal back in. I’ve edited out the very thing you were answering. Suppose we both prefer the B flat on the record. I’m delighted I didn’t play it. I think the two of us can make something up and both be wrong about how good it is. The next decimal place of π is settled in advance. What we’d make of that B natural was up to us. Peirce’s mathematician invents hypotheses and discovers relations in them that surprise him (*Collected Papers*, 5.567). I think you discovered a particularly good use for my mistake. I’m reluctant to withdraw the word *discovered* on the grounds that you invented it.
 
+<a name="last-years-vocal"></a>*Last Year’s Vocal*
+
 Suppose I meant to play the B natural the first time. A year later, while we’re getting levels, I play you those four bars. You laugh. I know exactly what you’re going to sing. You sing it. Without changing a note I’ve asked you a question about the first take that I couldn’t have asked you while we were making it.
 
 *Remember?*
@@ -277,7 +339,9 @@ Suppose He answers her. A year later she comes back.
 
 “Do you remember what you said to me?”
 
-I’m trying to imagine praying for the Rapture, knowing somebody I love would be left behind to suffer. Suppose God assures me He’ll take everyone I love and everyone I think just. There’s a fellow I’d like Him to give another year to repent. A year goes by. He hasn’t repented. We’ve been playing together on Thursday nights and I’ve come to love the son of a bitch. I’d asked God to be patient with *him*.[^36] For all I know, God was willing to give us the year precisely because He’d finished understanding the Good. I wonder whether He learned anything about it on a Thursday.
+<a name="the-mercy-of-not"></a>*The Mercy of Not*
+
+I’m trying to imagine praying for the Rapture, knowing somebody I love would be left behind to suffer. Suppose God assures me He’ll take everyone I love and everyone I think just. There’s a fellow I’d like Him to give another year to repent. A year goes by. He hasn’t repented. We’ve been playing together on Thursday nights and I’ve come to love the son of a bitch. I’d asked God to be patient with *him*.[^36] Suppose God didn’t owe either of us the year. Would it have been just as good of Him to refuse? And if He did owe us the year, would He have been any less merciful? For all I know, God was willing to give us the year precisely because He’d finished understanding the Good. I wonder whether He learned anything about it on a Thursday.
 
 You have the same assurance I had. You can bring about the Rapture at the push of a button. Do you press it? Would you be raptured?
 
@@ -307,11 +371,11 @@ Years later, you come back to the studio. I’ve gotten much better at hearing o
 
 [^3]: Maurice Merleau-Ponty, [*Phenomenology of Perception*](https://static1.squarespace.com/static/5e265eb50aee2d7e8a81ae69/t/614a0d939e6cdc02ebf22112/1632243096452/Merleau-Ponty-M-Phenomenoloy-of-Perception.pdf#page=459), trans. Donald A. Landes (Routledge, 2012), part II, ch. IV, p. 372.
 
-[^4]: P. F. Strawson, [“Freedom and Resentment”](https://www.thebritishacademy.ac.uk/documents/4837/48p187.pdf) (1962), p. [191](https://www.thebritishacademy.ac.uk/documents/4837/48p187.pdf#page=5). Stephen Darwall, [“Respect and the Second-Person Standpoint”](https://doi.org/10.2307/3219724), *Proceedings and Addresses of the American Philosophical Association* 78(2) (2004), 43–59 ([address, p. 2](https://www.mit.edu/~shaslang/mprg/DarwallRSPS.pdf#page=2)), and [“Bipolar Obligation”](https://www.law.nyu.edu/sites/default/files/bipolarobligation.pdf#page=18) (2013), esp. p. 32.
+[^4]: P. F. Strawson, [“Freedom and Resentment”](https://www.thebritishacademy.ac.uk/documents/4837/48p187.pdf) (1962), p. [191](https://www.thebritishacademy.ac.uk/documents/4837/48p187.pdf#page=5). Stephen Darwall, [“Respect and the Second-Person Standpoint”](https://doi.org/10.2307/3219724), *Proceedings and Addresses of the American Philosophical Association* 78(2) (2004), 43–59 ([address, p. 2](https://www.mit.edu/~shaslang/mprg/DarwallRSPS.pdf#page=2)), and [“Bipolar Obligation”](https://www.law.nyu.edu/sites/default/files/bipolarobligation.pdf#page=18) (2013), esp. p. 32. In [*The Second-Person Standpoint*](https://www.jstor.org/stable/j.ctv1bzfp0f) (2006), pp. 140–142, Darwall imagines someone who scrupulously observes his duties while denying anyone’s authority to demand that he do so. Could I recognize your authority to call me to account and still be wrong about doing you a favor?
 
 [^5]: David Abram describes the perceiver and the perceived as “in some sense even reversible.” [*The Spell of the Sensuous*](https://www.penguinrandomhouse.com/books/319/the-spell-of-the-sensuous-by-david-abram/9780679776390/) (Vintage, 1997), ch. 2, p. 67. On the same page: “this stranger who stands before me and is an object for my gaze suddenly opens his mouth and speaks to me.” See Maurice Merleau-Ponty, [“The Intertwining—The Chiasm,”](https://doubleoperative.com/wp-content/uploads/2009/12/merleau-ponty-the-intertwining.pdf#page=9) in *The Visible and the Invisible*, trans. Alphonso Lingis (Northwestern University Press, 1968), pp. 147–48. “Likewise, I do not hear myself as I hear the others.”
 
-[^6]: Luke F. Walton, [“What a Fool Believes,” under “Freedom”](https://lukefwalton.com/blog/what-a-fool-believes/#freedom). On negotiation, see [“Keeping Up”](https://lukefwalton.com/blog/keeping-up/).
+[^6]: Luke F. Walton, [“What a Fool Believes,” under “Freedom”](https://lukefwalton.com/blog/what-a-fool-believes/#freedom). On negotiation, see [“Keeping Up”](https://lukefwalton.com/blog/keeping-up/). In John Locke’s [*An Essay Concerning Humane Understanding*, II.xxi.10](https://www.gutenberg.org/files/10615/10615-h/10615-h.htm#:~:text=Again%3A%20suppose%20a%20man%20be%20carried), a man wakes in a locked room with someone he’s been longing to see. He stays willingly, though “he is not at liberty not to stay.” Suppose you call me on my way home. “I’ve changed my mind. I’m staying.” Have you told me I can keep the key?
 
 [^7]: Writing of the interval from Adam to Moses, Paul says that “sin was in the world, though sin is not accounted when there is no law” ([Romans 5:13–14](https://bible.usccb.org/bible/romans/5), NABRE). When, if ever, did I become liable to be locked up myself?
 
@@ -327,7 +391,7 @@ Years later, you come back to the studio. I’ve gotten much better at hearing o
 
 [^13]: I think Bobson can wrong me. My argument doesn’t depend on it. See David Hume, [*A Treatise of Human Nature*, 2.2.12](https://davidhume.org/texts/t/2/2/12).
 
-[^14]: Sharon Street, [“Objectivity and Truth: You’d Better Rethink It”](https://doi.org/10.1093/acprof:oso/9780198784647.003.0012), *Oxford Studies in Metaethics* 11 (2016), pp. 293–334. For the aliens see [the author’s manuscript](https://www.academia.edu/19887912/Objectivity_and_Truth_Youd_Better_Rethink_It#:~:text=an%20intelligent%20alien%20species%20intent%20on%20eating%20us), §11, p. 39. See also Street, [“In Defense of Future Tuesday Indifference: Ideally Coherent Eccentrics and the Contingency of What Matters”](https://doi.org/10.1111/j.1533-6077.2009.00170.x), *Philosophical Issues* 19 (2009), §4, Lesson 11, p. 293, where she considers aliens who torture us for sport.
+[^14]: Sharon Street, [“Objectivity and Truth: You’d Better Rethink It”](https://doi.org/10.1093/acprof:oso/9780198784647.003.0012), *Oxford Studies in Metaethics* 11 (2016), pp. 293–334. For the aliens see [the author’s manuscript](https://www.academia.edu/19887912/Objectivity_and_Truth_Youd_Better_Rethink_It#:~:text=an%20intelligent%20alien%20species%20intent%20on%20eating%20us), §11, p. 39. See also Street, [“In Defense of Future Tuesday Indifference: Ideally Coherent Eccentrics and the Contingency of What Matters”](https://doi.org/10.1111/j.1533-6077.2009.00170.x), *Philosophical Issues* 19 (2009), §4, Lesson 11, p. 293, where she considers aliens who torture us for sport. The fee is my addition. Street’s test applies to each consideration. It must follow, logically or instrumentally, from the agent’s whole set of normative attitudes and the non-normative facts that *this consideration* is a reason for the agent to act. See [“Nothing ‘Really’ Matters, but That’s Not What Matters”](https://doi.org/10.1093/acprof:oso/9780199653836.003.0006), in Peter Singer (ed.), *Does Anything Really Matter?* (2017), §5, [author’s manuscript](https://www.academia.edu/19888551/Nothing_Really_Matters_but_Thats_Not_What_Matters#:~:text=no%20fact%20or%20consideration%20X%20is%20ever), p. 10.
 
 [^15]: [Romans 8:19–22](https://bible.usccb.org/bible/romans/8) (NABRE).
 
@@ -351,7 +415,7 @@ Years later, you come back to the studio. I’ve gotten much better at hearing o
 
 [^25]: [*Bṛhadāraṇyaka Upaniṣad*, 1.4.1–5, 14](https://aartis.dharmasthan.in/books/principal-upanishads/brihadaranyaka-upanishad/adhyaya-1-brahmana-4), trans. F. Max Müller, *The Upanishads*, part II (1884). See [1.4.1](https://heritage.iitk.ac.in/BRU/1.4.1), [1.4.4](https://heritage.iitk.ac.in/BRU/1.4.4) and [1.4.14](https://heritage.iitk.ac.in/BRU/1.4.14) in Sanskrit.
 
-[^26]: [Jeremiah 23:23–24](https://bible.usccb.org/bible/jeremiah/23) and [Matthew 6:6](https://bible.usccb.org/bible/matthew/6) (NABRE).
+[^26]: [Jeremiah 23:23–24](https://bible.usccb.org/bible/jeremiah/23) and [Matthew 6:6–9](https://bible.usccb.org/bible/matthew/6) (NABRE). In the [Greek](https://biblehub.com/sbl/matthew/6.htm), *you* is singular in v. 6 and plural in v. 9. Why pray if He knows? John Chrysostom begins his answer with “Not to instruct Him, but to prevail with Him.” He takes up *my* and *our* in the next section. See [*Homilies on Matthew*, XIX, §§5–6](https://www.newadvent.org/fathers/200119.htm). Compare Aquinas, [*Summa Theologiae*, II–II, q. 83, a. 2](https://www.newadvent.org/summa/3083.htm#article2), especially the replies to objections 1 and 2.
 
 [^27]: The NABRE note on [Mark 15:34](https://bible.usccb.org/bible/mark/15) identifies the cry as an Aramaic rendering of [Psalm 22:2](https://bible.usccb.org/bible/psalms/22). What could the God who’d heard every prayer of abandonment learn by praying one? See [Hebrews 5:7–8](https://bible.usccb.org/bible/hebrews/5). Aquinas has Christ learn by experience what He already knew by “simple recognition,” including “how difficult it is to obey.” [*Commentary on Hebrews*, ch. 5, lect. 2, §259](https://isidore.co/aquinas/english/SSHebrews.htm#:~:text=But%20there%20is%20also%20the%20knowledge%20gained%20by%20experience).
 
@@ -361,7 +425,7 @@ Years later, you come back to the studio. I’ve gotten much better at hearing o
 
 [^30]: William James, [“On a Certain Blindness in Human Beings”](https://www.gutenberg.org/cache/epub/16287/pg16287-images.html#:~:text=Take%20our%20dogs%20and%20ourselves), in *Talks to Teachers on Psychology and to Students on Some of Life’s Ideals* (1899). The quotation is from the [preface](https://www.gutenberg.org/cache/epub/16287/pg16287-images.html#:~:text=The%20facts%20and%20worths). James includes the Absolute among those who can’t take it all in.
 
-[^31]: In his notes on European nihilism Nietzsche describes how the loss of *an* interpretation can look like the loss of all meaning if it had passed for *the* interpretation. [“Der europäische Nihilismus,” §4](https://ksa.apoliteia.ru/12_5#:~:text=Eine%20Interpretation%20gieng%20zu%20Grunde), Lenzer Heide, 10 June 1887, *KSA* 12, 5[71].
+[^31]: In his notes on European nihilism Nietzsche describes how the loss of *an* interpretation can look like the loss of all meaning if it had passed for *the* interpretation. [“Der europäische Nihilismus,” §4](https://ksa.apoliteia.ru/12_5#:~:text=Eine%20Interpretation%20gieng%20zu%20Grunde), Lenzer Heide, 10 June 1887, *KSA* 12, 5[71]. Compare Martin Buber on the tree and the melody, [*I and Thou*](https://web.ics.purdue.edu/~akantor/readings/BuberMartin-i-and-thou.pdf#page=17), trans. Ronald Gregor Smith (T. & T. Clark, 1937), pp. 7–9.
 
 [^32]: On the possibility of quoting even a spoken word and putting it to work in another context, see Jacques Derrida, [“Signature Event Context,”](https://blogs.princeton.edu/voicecourse/wp-content/uploads/sites/662/2019/02/Limited_Inc_Derrida-pp1-23.pdf#page=12) trans. Samuel Weber and Jeffrey Mehlman, in *Limited Inc* (Northwestern University Press, 1988), p. 12.
 
