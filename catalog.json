@@ -4171,6 +4171,33 @@
     }
   },
   {
+    "collection": "blog",
+    "slug": "who-the-hell-am-i",
+    "title": "Who the Hell Am I?",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/who-the-hell-am-i/",
+    "canonicalUrl": "https://lukefwalton.com/blog/who-the-hell-am-i/",
+    "archive": {
+      "markdown": "blog/who-the-hell-am-i.md",
+      "html": "blog/who-the-hell-am-i.html"
+    },
+    "source": "src/content/blog/who-the-hell-am-i.md",
+    "metadata": {
+      "title": "Who the Hell Am I?",
+      "description": "Can Stephen hear Paul laugh? Could Gabriel and I play jazz together? I have a few questions about the resurrection of the body.",
+      "date": "2026-12-31",
+      "keywords": [
+        "Religion and heaven",
+        "Philosophy",
+        "Perception",
+        "Death",
+        "Jazz",
+        "Singing and vocals"
+      ]
+    }
+  },
+  {
     "collection": "interviews",
     "slug": "91x-91x-loudspeaker-top-5-for-april-2021",
     "title": "91X FM: Loudspeaker Top 5 (April 2021)",

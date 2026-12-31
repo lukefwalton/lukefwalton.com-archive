@@ -7859,6 +7859,25 @@
     ]
   },
   {
+    "path": "/photos/double-peak-christmas-ornament.webp",
+    "archive": "photos/double-peak-christmas-ornament.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/double-peak-christmas-ornament.webp",
+    "sourcePath": "public/photos/double-peak-christmas-ornament.webp",
+    "bytes": 293022,
+    "sha256": "4d25f2e12d90463ce2c8194801268805da05b9e8b87a554e2c607bf3fa3d52d2",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for the Double Peak walk in Who the Hell Am I? Photographer unrecorded, no copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/who-the-hell-am-i",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
     "path": "/photos/double-peak-mahnita-boyden-wofford.webp",
     "archive": "photos/double-peak-mahnita-boyden-wofford.webp",
     "canonicalUrl": "https://lukefwalton.com/photos/double-peak-mahnita-boyden-wofford.webp",
