@@ -712,7 +712,7 @@ This sure seems like an early nod to purgatory\. There seems to be some distance
 
 ## Matthew 20
 
-This pairs beautifully with the [prodigal son](https://bible.usccb.org/bible/luke/15)\. The older brother’s been working in the field\. He gets close enough to the house to hear music and dancing and has to ask somebody what the occasion is\. His little brother had been rehearsing a speech on the way home about how he’d be happy to work for his father for wages\.
+The parable of the workers in the vineyard pairs beautifully with the [prodigal son](https://bible.usccb.org/bible/luke/15)\. The older brother’s been working in the field\. He gets close enough to the house to hear music and dancing and has to ask somebody what the occasion is\. His little brother had been rehearsing a speech on the way home about how he’d be happy to work for his father for wages\.
 
 In [the vineyard](https://bible.usccb.org/bible/matthew/20) the men who went to work at dawn get to watch the owner pay a full day’s wages to the people who showed up an hour before quitting time\. The part they object to is that he’s made those men equal to them\.
 
@@ -982,7 +982,9 @@ I wish we had the woman’s [name](https://www.biblegateway.com/passage/?search=
 
 I know whose house she was in when she poured the oil on Jesus’ head\. Simon the leper’s\.
 
-[26:14\.](https://bible.usccb.org/bible/matthew/26) Where does this show intent? Where does this show that Judas DECIDED to do this? Could Judas have been possessed by a demon?
+[26:14–15.](https://www.biblegateway.com/passage/?search=Matthew+26%3A14-16&version=NABRE) Judas to the chief priests. “What are you willing to give me if I hand him over to you?”
+
+Where does this show intent? Where does this show that Judas DECIDED to do this? Could Judas have been possessed by a demon?
 
 And ok look\. This whole book we are asked to give mercy and understanding to mortal men\. Only once they are dead are they fixed\. The only bad guys are Bad Entities as in fallen angels as in demons and Satan\.
 
@@ -1161,7 +1163,9 @@ Reminds me of the artifacts of saints, unfortunately\.
 
 [27:41\.](https://www.biblegateway.com/passage/?search=Matthew%2027%3A41&version=NKJV) Mocking with the SCRIBES and elders\.
 
-[Remember John Paul?](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html#:~:text=I%20take%20my%20inspiration%20from%20the%20Gospel%20image)
+[Remember John Paul II?](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html#:~:text=I%20take%20my%20inspiration%20from%20the%20Gospel%20image)
+
+“I take my inspiration from the Gospel image of ‘the scribe who has been trained for the kingdom of heaven’…” — *Centesimus Annus*, §3
 
 All said\. I am attempting to also be a scribe\. Not a prophet\. Not a leader of that kind\.
 

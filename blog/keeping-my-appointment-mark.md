@@ -98,7 +98,7 @@ Now, it’s time for me to keep my appointment with Mark.
 
 ## Mark 1
 
-[1:2.](https://www.biblegateway.com/passage/?search=Mark+1&version=NKJV) Johnny Cash’s Bible says “in the Prophets.” So does the [Russian Synodal Bible](https://azbyka.ru/biblia/?Mk.1) (*у пророков*). My [New American Bible](https://www.biblegateway.com/passage/?search=Mark+1&version=NABRE) says “in Isaiah the prophet.”
+[1:2.](https://www.biblegateway.com/passage/?search=Mark+1&version=NKJV) [Johnny Cash’s Bible](https://lukefwalton.com/blog/keeping-my-appointment-matthew/#matthew-1), the New King James, says “in the Prophets.” So does the [Russian Synodal Bible](https://azbyka.ru/biblia/?Mk.1) (*у пророков*). My [New American Bible](https://www.biblegateway.com/passage/?search=Mark+1&version=NABRE) says “in Isaiah the prophet.”
 
 The [footnote](https://bible.usccb.org/bible/mark/1#:~:text=Although%20Mark%20attributes) sends me to Malachi and Exodus. We get to Isaiah in the next verse.
 
@@ -1950,9 +1950,11 @@ From within.
 
 [Cato, *On Agriculture* 132.](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/H%2A.html#132) Wash your hands. Take up the wine. Roast meat and wine for Jupiter.
 
-[7:27–29.](https://bible.usccb.org/bible/mark/7) The dogs under the table eating the children’s crumbs.
+[7:25–29.](https://www.biblegateway.com/passage/?search=Mark+7%3A24-30&version=NKJV) A woman keeps asking Jesus to drive a demon out of her daughter. Jesus says to feed the children *first*. It wouldn’t be right to take the children’s bread and throw it to the dogs.
 
-Jesus says to feed the children *first*. Do the dogs have to wait for the children to finish eating?
+“Yes, Lord, yet even the little dogs under the table eat from the children’s crumbs.”
+
+Do the dogs have to wait for the children to finish eating?
 
 [Matthew 15:28.](https://www.biblegateway.com/passage/?search=Matthew+15&version=SBLGNT) *πίστις*. Her faith.
 
@@ -2916,7 +2918,9 @@ Judas.
 
 Yeah but it was like almost elenchus. It was the setup but not the payoff.
 
-*Ἐὰν εἴπωμεν.* If we say…
+[11:27–30.](https://www.biblegateway.com/passage/?search=Mark+11%3A27-33&version=NABRE) The chief priests, scribes and elders ask Jesus who gave him his authority. He asks them, “Was John’s baptism of heavenly or of human origin?”
+
+*Ἐὰν εἴπωμεν.* If we say, “Of heavenly origin”…
 
 [Plato, *Protagoras* 331c. Gregory Vlastos’s translation, *Socratic Studies*, p. 8.](https://assets.cambridge.org/97805214/47355/excerpt/9780521447355_excerpt.pdf#page=8)
 
@@ -3002,9 +3006,11 @@ Another Judas. Aw cmon.
 
 Against Judas Maccabeus.
 
+### Is no one in heaven married?
+
 [12:25.](https://bible.usccb.org/bible/mark/12) Still doesn’t make sense to me. In Matthew’s account or Mark’s.
 
-I called this section in Matthew “The transfiguration of US.”
+I called this section in Matthew [“The transfiguration of US.”](https://lukefwalton.com/blog/keeping-my-appointment-matthew/#the-transfiguration-of-us)
 
 > I know this is egoic, but when I’m told we’ll be transformed, I’m very interested in what becomes of *us*.
 

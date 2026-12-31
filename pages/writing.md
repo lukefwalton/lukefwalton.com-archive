@@ -40,7 +40,7 @@ _Static prose extracted from the page source; dynamic parts omitted. See the rec
 </article>
 </section>
 <section>
-<p>An introduction to the series →</p>
+<p>Read the appointments →</p>
 </section>
 <section>
 <h4>Love Music More</h4>
