@@ -10522,6 +10522,89 @@
     ]
   },
   {
+    "path": "/photos/luke-calavera-bob.webp",
+    "archive": "photos/luke-calavera-bob.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-calavera-bob.webp",
+    "sourcePath": "public/photos/luke-calavera-bob.webp",
+    "bytes": 268096,
+    "sha256": "be9fa49043f5e7be7bccbd79e615d7897ff456e6e2460036b7bbcc1fda6059bd",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Luke. No copyright ownership claimed.",
+    "referencedBy": [
+      "blog/keeping-my-appointment-luke"
+    ]
+  },
+  {
+    "path": "/photos/luke-calavera-graffiti.webp",
+    "archive": "photos/luke-calavera-graffiti.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-calavera-graffiti.webp",
+    "sourcePath": "public/photos/luke-calavera-graffiti.webp",
+    "bytes": 308750,
+    "sha256": "9c1f6a179f019ff0a8ebb7fee8e160856aece8f8f48a57bebec4fb63c6e59b8c",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Luke. No copyright ownership claimed.",
+    "referencedBy": [
+      "blog/keeping-my-appointment-luke"
+    ]
+  },
+  {
+    "path": "/photos/luke-calavera-lake.webp",
+    "archive": "photos/luke-calavera-lake.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-calavera-lake.webp",
+    "sourcePath": "public/photos/luke-calavera-lake.webp",
+    "bytes": 127380,
+    "sha256": "6e6002705952d304ff1deffbb1f478513050cd6bc0b9daf4abffec8ecd848389",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Luke. No copyright ownership claimed.",
+    "referencedBy": [
+      "blog/keeping-my-appointment-luke"
+    ]
+  },
+  {
+    "path": "/photos/luke-calavera-summit.webp",
+    "archive": "photos/luke-calavera-summit.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-calavera-summit.webp",
+    "sourcePath": "public/photos/luke-calavera-summit.webp",
+    "bytes": 291982,
+    "sha256": "68a22393edb1827fb6aff935a34a2033b7def00f4ee60f143b868972d33cd73f",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Luke. No copyright ownership claimed.",
+    "registry": "page-reference",
+    "referencedBy": [
+      "blog/keeping-my-appointment-luke",
+      "registry:page-reference",
+      "source:src/pages/blog/[slug].astro"
+    ]
+  },
+  {
+    "path": "/photos/luke-calavera-trail.webp",
+    "archive": "photos/luke-calavera-trail.webp",
+    "canonicalUrl": "https://lukefwalton.com/photos/luke-calavera-trail.webp",
+    "sourcePath": "public/photos/luke-calavera-trail.webp",
+    "bytes": 287782,
+    "sha256": "7526e1e838083822607a040c95458acc5fbcf0f0d4d1ce52ebed2ae37ba0520e",
+    "mediaType": "image/webp",
+    "rights": "unknown",
+    "archivePolicy": "include",
+    "basis": "override",
+    "reason": "Personal archive photograph supplied by Luke for Keeping My Appointment: Luke. No copyright ownership claimed.",
+    "referencedBy": [
+      "blog/keeping-my-appointment-luke"
+    ]
+  },
+  {
     "path": "/photos/luke-cardiff-california-stop-street.jpg",
     "archive": "photos/luke-cardiff-california-stop-street.jpg",
     "canonicalUrl": "https://lukefwalton.com/photos/luke-cardiff-california-stop-street.jpg",

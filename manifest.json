@@ -8,14 +8,14 @@
   "generatedAt": "2027-01-01",
   "source": {
     "repo": "lukefwalton/lukefwalton.com",
-    "commit": "bf7ef3b66476005457e59473f6cd796747e441c4"
+    "commit": "489f2b2ff8914be47e1f9a5a77b5f98a1513811e"
   },
-  "total": 1203,
+  "total": 1205,
   "counts": {
     "songs": 404,
     "albums": 36,
     "writing": 6,
-    "blog": 29,
+    "blog": 31,
     "letters": 4,
     "publications": 1,
     "interviews": 30,
@@ -23,7 +23,7 @@
     "lmm-essays": 4
   },
   "records": {
-    "collections": 720,
+    "collections": 722,
     "publisherStubs": 28,
     "surfaces": 224,
     "transcripts": 231
@@ -31,12 +31,12 @@
   "assets": {
     "manifest": "assets.json",
     "html": "assets.html",
-    "included": 415,
+    "included": 420,
     "evidence": 326,
     "metadataOnly": 57,
     "excluded": 0,
     "missing": 0,
-    "bytes": 295150047
+    "bytes": 296434037
   },
   "linkPolicy": "Links to archived records and copied assets are relative; links to anything not in this archive point at the canonical site.",
   "catalog": "catalog.json",
