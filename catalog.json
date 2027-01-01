@@ -4094,6 +4094,44 @@
   },
   {
     "collection": "blog",
+    "slug": "the-spell-of-the-sensuous-vi",
+    "title": "The Spell of the Sensuous, VI",
+    "type": "BlogPosting",
+    "recordKind": "collection",
+    "liveUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-vi/",
+    "canonicalUrl": "https://lukefwalton.com/blog/the-spell-of-the-sensuous-vi/",
+    "archive": {
+      "markdown": "blog/the-spell-of-the-sensuous-vi.md",
+      "html": "blog/the-spell-of-the-sensuous-vi.html"
+    },
+    "source": "src/content/blog/the-spell-of-the-sensuous-vi.md",
+    "metadata": {
+      "title": "The Spell of the Sensuous, VI",
+      "description": "David Abram, Merleau-Ponty, and a question about participation. How many first persons are there in a “we”?",
+      "date": "2027-01-01",
+      "encounterDate": "2026-12-20",
+      "keywords": [
+        "When Gods Meet",
+        "Philosophy",
+        "Perception",
+        "Music production",
+        "Animism"
+      ],
+      "novelConnection": "What does it mean to address a raven, a blade of grass or a river as “you”?",
+      "source": {
+        "author": "David Abram",
+        "title": "The Spell of the Sensuous",
+        "locator": "Chapter two, Philosophy on the Way to Ecology, pp. 55, 59–63 and 67–68, and endnote 16",
+        "edition": "English audiobook, with page references to the linked print edition",
+        "language": "en",
+        "url": "https://shikshantar.org/sites/default/files/PDF/spell_of_the_sensuous.pdf#page=74",
+        "rightsStatus": "limited-quotation",
+        "rightsBasis": "Brief quotations for criticism and discussion from Abram’s book and his reply to Ted Toadvine, Merleau-Ponty’s Phenomenology of Perception in the English translations by Colin Smith and Donald A. Landes, and Luke F. Walton’s interview with Rani Adi. The passages link to their sources."
+      }
+    }
+  },
+  {
+    "collection": "blog",
     "slug": "wash-your-bowl",
     "title": "Wash Your Bowl",
     "type": "BlogPosting",
